@@ -14,7 +14,7 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const OUTPUT_PATH = path.join(ROOT_DIR, 'data', 'edition.json');
 
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash'];
+const GEMINI_MODELS = ['gemini-3.8-flash', 'gemini-3.0-flash', 'gemini-2.5-flash'];
 
 // ======================== PARSER RSS/ATOM LIGERO ========================
 function stripCdata(str = '') {
@@ -211,13 +211,38 @@ ${JSON.stringify(grouped, null, 0)}
 }
 
 // ======================== LLAMADA A GEMINI API ========================
+async function discoverFlashModels() {
+  try {
+    const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models', {
+      headers: { 'x-goog-api-key': GEMINI_API_KEY }
+    });
+    if (!res.ok) return [];
+    const data = await res.json();
+    return (data.models || [])
+      .filter(
+        (m) =>
+          Array.isArray(m.supportedGenerationMethods) &&
+          m.supportedGenerationMethods.includes('generateContent') &&
+          /gemini.*flash/i.test(m.name) &&
+          !/lite|8b|thinking|audio|image|live|tts/i.test(m.name)
+      )
+      .map((m) => m.name.replace(/^models\//, ''))
+      .reverse();
+  } catch {
+    return [];
+  }
+}
+
 async function callGemini(prompt) {
   if (!GEMINI_API_KEY) {
     throw new Error('Falta la variable de entorno GEMINI_API_KEY');
   }
 
+  const discovered = await discoverFlashModels();
+  const candidates = [...new Set([...GEMINI_MODELS, ...discovered])];
+
   let lastError = null;
-  for (const model of GEMINI_MODELS) {
+  for (const model of candidates) {
     console.log(`🤖 Llamando a Gemini (${model})...`);
     const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 
@@ -232,6 +257,7 @@ async function callGemini(prompt) {
           contents: [{ role: 'user', parts: [{ text: prompt }] }],
           generationConfig: {
             temperature: 0.35,
+            maxOutputTokens: 16384,
             responseMimeType: 'application/json'
           }
         })

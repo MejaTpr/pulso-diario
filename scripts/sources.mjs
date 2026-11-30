@@ -19,10 +19,10 @@ export const RSS_SOURCES = [
     limit: 8
   },
   {
-    name: 'RTVE Noticias',
+    name: '20Minutos Nacional',
     category: 'espana',
     bias: 'center',
-    url: 'https://www.rtve.es/api/noticias.rss',
+    url: 'https://www.20minutos.es/rss/nacional/',
     limit: 8
   },
   {
@@ -164,10 +164,10 @@ export const RSS_SOURCES = [
 
   // ======================== DEPORTES (Resumen breve) ========================
   {
-    name: 'RTVE Deportes',
+    name: 'AS Deportes',
     category: 'deportes',
     bias: 'center',
-    url: 'https://www.rtve.es/api/deportes.rss',
+    url: 'https://feeds.as.com/mrss-s/pages/as/site/as.com/portada/',
     limit: 5
   },
   {
