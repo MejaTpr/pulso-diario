@@ -399,7 +399,7 @@ function renderArticleModalContent(article) {
         ${article.sources
           .map(
             (s) => `
-          <a class="source-item" href="${escapeAttr(s.url)}" target="_blank" rel="noopener noreferrer">
+          <a class="source-item" href="${safeHttpUrl(s.url)}" target="_blank" rel="noopener noreferrer">
             <div class="source-meta">
               <span class="source-name">
                 ${escapeHtml(s.name)}
@@ -650,6 +650,18 @@ function escapeHtml(str = '') {
 
 function escapeAttr(str = '') {
   return escapeHtml(str);
+}
+
+function safeHttpUrl(rawUrl = '') {
+  try {
+    const parsed = new URL(String(rawUrl));
+    if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+      return escapeAttr(parsed.href);
+    }
+  } catch {
+    // URL inválida
+  }
+  return '#';
 }
 
 function registerServiceWorker() {
