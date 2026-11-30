@@ -1,28 +1,28 @@
 // ============================================================
-// PULSO DIARIO — Lógica principal de la PWA
+// PULSO DIARIO — Apple News Editorial UI & Reader View
 // ============================================================
 
 const STORAGE_KEYS = {
-  PREFS: 'pulso_prefs_v1',
+  PREFS: 'pulso_prefs_v2',
   READ: 'pulso_read_v1'
 };
 
 const CATEGORIES = [
-  { id: 'espana', label: 'España', emoji: '🇪🇸' },
-  { id: 'internacional', label: 'Internacional (EN/ES)', emoji: '🌍' },
-  { id: 'viral', label: 'Viral / Internet', emoji: '🔥' },
-  { id: 'gtavi', label: 'GTA VI y Videojuegos', emoji: '🎮' },
-  { id: 'tecnologia', label: 'Tecnología', emoji: '⚡' },
-  { id: 'deportes', label: 'Deportes', emoji: '⚽' }
+  { id: 'espana', label: 'España', short: 'España', monogram: 'ES' },
+  { id: 'internacional', label: 'Internacional (EN/ES)', short: 'Internacional', monogram: 'EN' },
+  { id: 'viral', label: 'Viral / Internet', short: 'Viral', monogram: 'VR' },
+  { id: 'gtavi', label: 'GTA VI y Videojuegos', short: 'GTA VI', monogram: 'VI' },
+  { id: 'tecnologia', label: 'Tecnología', short: 'Tecnología', monogram: 'AI' },
+  { id: 'deportes', label: 'Deportes', short: 'Deportes', monogram: 'SP' }
 ];
 
 const LEVEL_LABELS = ['Ocultar', 'Poco', 'Normal', 'Mucho'];
 
 const VERDICT_META = {
-  contrastado: { label: 'Hecho contrastado', icon: '✓' },
-  opinativo: { label: 'Alta carga opinativa', icon: '⚖' },
-  viral_sin_confirmar: { label: 'Viral / Sin confirmar', icon: '⚡' },
-  bulo_desmentido: { label: 'Bulo / Engañoso', icon: '!' }
+  contrastado: { label: 'Contrastado', icon: '✓' },
+  opinativo: { label: 'Opinativo', icon: '⚖' },
+  viral_sin_confirmar: { label: 'Sin confirmar', icon: '⚡' },
+  bulo_desmentido: { label: 'Bulo', icon: '!' }
 };
 
 const BIAS_LABELS = {
@@ -32,16 +32,17 @@ const BIAS_LABELS = {
 };
 
 const DEFAULT_PREFS = {
-  theme: 'auto', // 'auto' | 'light' | 'dark'
-  intlLang: 'en', // 'en' | 'es' (por defecto en inglés para practicar)
-  mode: 'full', // 'express' | 'full'
+  theme: 'auto',
+  intlLang: 'en',
+  mode: 'full',
+  readerSize: 18,
   weights: {
     espana: 3,
     internacional: 2,
     viral: 2,
     gtavi: 3,
     tecnologia: 2,
-    deportes: 1 // "un poco muy poco de deporte"
+    deportes: 1
   }
 };
 
@@ -50,13 +51,14 @@ let state = {
   activeCategory: 'all',
   prefs: loadPrefs(),
   readIds: new Set(),
-  cardLangOverrides: {}, // { [articleId]: 'en' | 'es' }
+  cardLangOverrides: {},
   openArticleId: null
 };
 
 // ======================== INICIALIZACIÓN ========================
 document.addEventListener('DOMContentLoaded', async () => {
   applyTheme(state.prefs.theme);
+  applyReaderSize(state.prefs.readerSize);
   bindUIEvents();
   registerServiceWorker();
   await loadEdition();
@@ -104,7 +106,7 @@ function saveReadIds() {
   );
 }
 
-// ======================== TEMA ========================
+// ======================== TEMA Y LETRA ========================
 function applyTheme(theme) {
   document.documentElement.setAttribute('data-theme', theme);
   document.querySelectorAll('#theme-segmented button').forEach((btn) => {
@@ -112,17 +114,20 @@ function applyTheme(theme) {
   });
 }
 
+function applyReaderSize(size) {
+  const clamped = Math.min(24, Math.max(15, Number(size) || 18));
+  state.prefs.readerSize = clamped;
+  document.documentElement.style.setProperty('--reader-size', `${clamped}px`);
+}
+
 function cycleThemeQuick() {
   const current = state.prefs.theme;
   const isSystemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   let next;
-  if (current === 'auto') {
-    next = isSystemDark ? 'light' : 'dark';
-  } else if (current === 'dark') {
-    next = 'light';
-  } else {
-    next = 'dark';
-  }
+  if (current === 'auto') next = isSystemDark ? 'light' : 'dark';
+  else if (current === 'dark') next = 'light';
+  else next = 'dark';
+
   state.prefs.theme = next;
   savePrefs();
   applyTheme(next);
@@ -145,7 +150,7 @@ async function loadEdition() {
     document.getElementById('news-feed').innerHTML = `
       <div class="empty-state">
         <h3>No se pudo cargar la edición de hoy</h3>
-        <p>Comprueba tu conexión o ejecuta el generador de noticias.</p>
+        <p>Comprueba tu conexión o ejecuta el workflow de noticias en GitHub.</p>
       </div>
     `;
   }
@@ -155,7 +160,6 @@ function renderHeaderMeta() {
   const { date, generatedAt, dailyDigest } = state.edition;
   const dateObj = new Date(date + 'T12:00:00');
   const formatted = new Intl.DateTimeFormat('es-ES', {
-    weekday: 'long',
     day: 'numeric',
     month: 'long'
   }).format(dateObj);
@@ -166,30 +170,27 @@ function renderHeaderMeta() {
     document.getElementById('daily-digest-text').textContent = dailyDigest;
     const updatedDate = generatedAt ? new Date(generatedAt) : null;
     const updatedStr = updatedDate
-      ? `Actualizado a las ${updatedDate.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })}`
+      ? `Edición actualizada · ${updatedDate.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })}`
       : '';
     document.getElementById('edition-updated').textContent = updatedStr;
     banner.classList.remove('hidden');
   }
 }
 
-// ======================== ALGORITMO DE FILTRADO ========================
+// ======================== FILTRO / ALGORITMO ========================
 function getFilteredArticles() {
   if (!state.edition || !Array.isArray(state.edition.articles)) return [];
   const all = state.edition.articles;
 
-  // Si el usuario eligió una pestaña concreta, mostramos todas las de esa categoría
   if (state.activeCategory !== 'all') {
     return all.filter((a) => a.category === state.activeCategory);
   }
 
-  // En la vista "Hoy", aplicamos el algoritmo personal + modo 5 min / 15 min
   const countsByCat = {};
   const maxPerWeightFull = { 0: 0, 1: 1, 2: 2, 3: 4 };
   const maxPerWeightExpress = { 0: 0, 1: 0, 2: 1, 3: 2 };
   const limits = state.prefs.mode === 'express' ? maxPerWeightExpress : maxPerWeightFull;
 
-  // Ordenar por importancia (1..5) + peso del usuario
   const scored = [...all].sort((a, b) => {
     const scoreA = (a.importance || 3) * 2 + (state.prefs.weights[a.category] ?? 2);
     const scoreB = (b.importance || 3) * 2 + (state.prefs.weights[b.category] ?? 2);
@@ -207,39 +208,57 @@ function getFilteredArticles() {
     }
   }
 
-  return state.prefs.mode === 'express' ? selected.slice(0, 6) : selected.slice(0, 15);
+  return state.prefs.mode === 'express' ? selected.slice(0, 6) : selected.slice(0, 14);
 }
 
-// ======================== RENDER DEL FEED ========================
+// ======================== RENDER DEL FEED APPLE NEWS ========================
 function renderFeed() {
   const feedEl = document.getElementById('news-feed');
   const finishEl = document.getElementById('finish-card');
   const articles = getFilteredArticles();
+
+  const catObj = CATEGORIES.find((c) => c.id === state.activeCategory);
+  document.getElementById('section-heading').textContent =
+    state.activeCategory === 'all' ? 'Destacadas' : catObj?.short || 'Sección';
 
   updateProgressBar(articles);
 
   if (!articles.length) {
     feedEl.innerHTML = `
       <div class="empty-state">
-        <h3>No hay noticias para este filtro</h3>
-        <p>Ajusta tu algoritmo en el botón superior derecho o selecciona otra categoría.</p>
+        <h3>Sin noticias en esta sección</h3>
+        <p>Ajusta tu algoritmo abajo a la derecha o prueba otra categoría.</p>
       </div>
     `;
     finishEl.classList.add('hidden');
     return;
   }
 
-  feedEl.innerHTML = articles.map((article, idx) => renderArticleCard(article, idx === 0)).join('');
-  finishEl.classList.remove('hidden');
+  const [hero, ...rest] = articles;
+  const featured = rest.slice(0, 2);
+  const compact = rest.slice(2);
 
-  // Actualizar estado de la tarjeta final
+  let html = renderHeroCard(hero);
+
+  if (featured.length > 0) {
+    html += `<div class="featured-grid">${featured.map(renderGridCard).join('')}</div>`;
+  }
+
+  if (compact.length > 0) {
+    html += `<div class="compact-group">${compact.map(renderCompactRow).join('')}</div>`;
+  }
+
+  feedEl.innerHTML = html;
+  attachImageFallbacks(feedEl);
+
+  finishEl.classList.remove('hidden');
   const allRead = articles.every((a) => state.readIds.has(a.id));
   document.getElementById('finish-title').textContent = allRead
     ? '¡Edición completada!'
-    : 'Fin de la edición de hoy';
+    : 'Fin de tu edición';
   document.getElementById('finish-subtitle').textContent = allRead
-    ? 'Has leído todo lo importante de hoy sin caer en el scroll infinito. Puedes cerrar Pulso y seguir con tu día.'
-    : 'Ya has visto todos los titulares clave del día. Puedes marcar el resto como leído o abrir las tarjetas que te interesen.';
+    ? 'Ya estás 100 % al día sin caer en el scroll infinito. Puedes cerrar Pulso.'
+    : 'Has recorrido todos los temas clave del día. Abre los que quieras leer al completo.';
   document.getElementById('mark-all-read-btn').classList.toggle('hidden', allRead);
   document.getElementById('reset-read-btn').classList.toggle('hidden', state.readIds.size === 0);
 }
@@ -250,81 +269,172 @@ function getArticleLang(article) {
 }
 
 function getArticleContent(article, lang) {
-  if (article.bilingual && lang === 'en' && article.en) {
-    return article.en;
-  }
+  if (article.bilingual && lang === 'en' && article.en) return article.en;
   return article.es || article;
 }
 
-function renderArticleCard(article, isHero) {
-  const lang = getArticleLang(article);
-  const content = getArticleContent(article, lang);
-  const isRead = state.readIds.has(article.id);
-  const verdict = VERDICT_META[article.verdict] || VERDICT_META.contrastado;
-  const catObj = CATEGORIES.find((c) => c.id === article.category);
-  const catLabel = catObj ? `${catObj.emoji} ${catObj.label.replace(' (EN/ES)', '')}` : article.category;
+function getCatMeta(catId) {
+  return CATEGORIES.find((c) => c.id === catId) || { short: catId, monogram: 'PL' };
+}
 
-  const biasHtml = renderBiasBar(article.biasDistribution, article.sources?.length || 0);
-  const langToggleHtml = article.bilingual
-    ? `
-      <div class="lang-toggle" data-stop-card="true">
-        <button class="lang-btn ${lang === 'en' ? 'active' : ''}" data-card-lang="en" data-article-id="${article.id}">EN</button>
-        <button class="lang-btn ${lang === 'es' ? 'active' : ''}" data-card-lang="es" data-article-id="${article.id}">ES</button>
-      </div>
-    `
-    : '';
+function renderMediaBlock(article, isSmall = false) {
+  const cat = getCatMeta(article.category);
+  const safeImg = safeHttpUrl(article.imageUrl);
+  const fallbackHtml = `<div class="typo-cover typo-${escapeAttr(article.category)} ${isSmall ? 'typo-cover-small' : ''}" data-monogram="${escapeAttr(cat.monogram)}"></div>`;
+
+  if (safeImg && safeImg !== '#') {
+    return `<img src="${safeImg}" alt="" loading="lazy" data-fallback-cat="${escapeAttr(article.category)}" data-fallback-mono="${escapeAttr(cat.monogram)}" data-fallback-small="${isSmall ? '1' : '0'}" />`;
+  }
+  return fallbackHtml;
+}
+
+function attachImageFallbacks(container) {
+  container.querySelectorAll('img[data-fallback-cat]').forEach((img) => {
+    img.addEventListener(
+      'error',
+      () => {
+        const cat = img.dataset.fallbackCat || 'espana';
+        const mono = img.dataset.fallbackMono || 'PL';
+        const small = img.dataset.fallbackSmall === '1';
+        const div = document.createElement('div');
+        div.className = `typo-cover typo-${cat} ${small ? 'typo-cover-small' : ''}`;
+        div.dataset.monogram = mono;
+        img.replaceWith(div);
+      },
+      { once: true }
+    );
+  });
+}
+
+function renderMicroBias(article) {
+  const dist = article.biasDistribution;
+  if (!dist) return '';
+  const l = dist.left || 0;
+  const c = dist.center || 0;
+  const r = dist.right || 0;
+  const total = l + c + r;
+  if (!total) return '';
+
+  const pL = Math.round((l / total) * 100);
+  const pC = Math.round((c / total) * 100);
+  const pR = Math.max(0, 100 - pL - pC);
+  const count = article.sources?.length || total;
 
   return `
-    <article class="news-card ${isHero ? 'is-hero' : ''} ${isRead ? 'is-read' : ''}" data-article-id="${article.id}">
-      <div class="card-top-row">
-        <div class="card-badges">
-          <span class="cat-badge">${catLabel}</span>
-          <span class="verdict-badge verdict-${article.verdict}">${verdict.icon} ${verdict.label}</span>
-        </div>
-        <div class="card-top-right">
-          ${langToggleHtml}
-          <span class="read-time">${article.readMinutes || 1} min</span>
-          ${isRead ? '<span class="read-check-dot" title="Leída">✓</span>' : ''}
+    <span class="micro-bias" title="Cobertura: Izq ${pL}% · Centro ${pC}% · Der ${pR}%">
+      <span class="micro-bias-bar">
+        ${pL > 0 ? `<span class="bias-seg-left" style="width:${pL}%"></span>` : ''}
+        ${pC > 0 ? `<span class="bias-seg-center" style="width:${pC}%"></span>` : ''}
+        ${pR > 0 ? `<span class="bias-seg-right" style="width:${pR}%"></span>` : ''}
+      </span>
+      <span>${count} ${count === 1 ? 'fuente' : 'fuentes'}</span>
+    </span>
+  `;
+}
+
+function renderLangSwitch(article, lang) {
+  if (!article.bilingual) return '';
+  return `
+    <div class="lang-switch">
+      <button class="lang-btn ${lang === 'en' ? 'active' : ''}" data-card-lang="en" data-article-id="${escapeAttr(article.id)}">EN</button>
+      <button class="lang-btn ${lang === 'es' ? 'active' : ''}" data-card-lang="es" data-article-id="${escapeAttr(article.id)}">ES</button>
+    </div>
+  `;
+}
+
+function renderHeroCard(article) {
+  const lang = getArticleLang(article);
+  const content = getArticleContent(article, lang);
+  const cat = getCatMeta(article.category);
+  const verdict = VERDICT_META[article.verdict] || VERDICT_META.contrastado;
+  const isRead = state.readIds.has(article.id);
+
+  return `
+    <article class="hero-card ${isRead ? 'is-read' : ''}" data-article-id="${escapeAttr(article.id)}">
+      <div class="hero-media">
+        ${renderMediaBlock(article, false)}
+        <div class="hero-media-scrim"></div>
+        <div class="hero-media-kicker">
+          <span>PORTADA · ${escapeHtml(cat.short)}</span>
         </div>
       </div>
-
-      <h2 class="card-headline">${escapeHtml(content.headline)}</h2>
-      <p class="card-summary">${escapeHtml(content.summary)}</p>
-
-      ${biasHtml}
+      <div class="hero-body">
+        <div class="meta-row" style="margin-bottom:8px;">
+          <div class="kicker-group">
+            <span class="verdict-chip verdict-${escapeAttr(article.verdict)}">${verdict.icon} ${verdict.label}</span>
+          </div>
+          ${renderLangSwitch(article, lang)}
+        </div>
+        <h2 class="hero-headline">${escapeHtml(content.headline)}</h2>
+        <p class="hero-summary">${escapeHtml(content.summary)}</p>
+        <div class="meta-foot">
+          ${renderMicroBias(article)}
+          <span>${article.readMinutes || 2} min de lectura ${isRead ? '· ✓ Leída' : ''}</span>
+        </div>
+      </div>
     </article>
   `;
 }
 
-function renderBiasBar(dist, sourceCount) {
-  if (!dist) return '';
-  const left = dist.left || 0;
-  const center = dist.center || 0;
-  const right = dist.right || 0;
-  const total = left + center + right;
-  if (total === 0) return '';
-
-  const pLeft = Math.round((left / total) * 100);
-  const pCenter = Math.round((center / total) * 100);
-  const pRight = Math.max(0, 100 - pLeft - pCenter);
+function renderGridCard(article) {
+  const lang = getArticleLang(article);
+  const content = getArticleContent(article, lang);
+  const cat = getCatMeta(article.category);
+  const verdict = VERDICT_META[article.verdict] || VERDICT_META.contrastado;
+  const isRead = state.readIds.has(article.id);
 
   return `
-    <div class="bias-box">
-      <div class="bias-header">
-        <span>Cobertura de medios (${sourceCount} ${sourceCount === 1 ? 'fuente' : 'fuentes'})</span>
-        <span>Ver análisis →</span>
+    <article class="grid-card ${isRead ? 'is-read' : ''}" data-article-id="${escapeAttr(article.id)}">
+      <div class="grid-media">
+        ${renderMediaBlock(article, false)}
       </div>
-      <div class="bias-bar" role="img" aria-label="Izquierda ${pLeft}%, Centro ${pCenter}%, Derecha ${pRight}%">
-        ${pLeft > 0 ? `<div class="bias-seg-left" style="width:${pLeft}%"></div>` : ''}
-        ${pCenter > 0 ? `<div class="bias-seg-center" style="width:${pCenter}%"></div>` : ''}
-        ${pRight > 0 ? `<div class="bias-seg-right" style="width:${pRight}%"></div>` : ''}
+      <div class="grid-body">
+        <div class="meta-row">
+          <div class="kicker-group">
+            <span class="kicker">${escapeHtml(cat.short)}</span>
+            <span class="verdict-chip verdict-${escapeAttr(article.verdict)}">${verdict.icon} ${verdict.label}</span>
+          </div>
+          ${renderLangSwitch(article, lang)}
+        </div>
+        <h3 class="grid-headline">${escapeHtml(content.headline)}</h3>
+        <p class="grid-summary">${escapeHtml(content.summary)}</p>
+        <div class="meta-foot">
+          ${renderMicroBias(article)}
+          <span>${article.readMinutes || 2} min${isRead ? ' · ✓' : ''}</span>
+        </div>
       </div>
-      <div class="bias-legend">
-        <span><i class="dot dot-left"></i>Izq ${pLeft}%</span>
-        <span><i class="dot dot-center"></i>Centro ${pCenter}%</span>
-        <span><i class="dot dot-right"></i>Der ${pRight}%</span>
+    </article>
+  `;
+}
+
+function renderCompactRow(article) {
+  const lang = getArticleLang(article);
+  const content = getArticleContent(article, lang);
+  const cat = getCatMeta(article.category);
+  const verdict = VERDICT_META[article.verdict] || VERDICT_META.contrastado;
+  const isRead = state.readIds.has(article.id);
+
+  return `
+    <article class="compact-row ${isRead ? 'is-read' : ''}" data-article-id="${escapeAttr(article.id)}">
+      <div class="compact-main">
+        <div class="meta-row">
+          <div class="kicker-group">
+            <span class="kicker">${escapeHtml(cat.short)}</span>
+            <span class="verdict-chip verdict-${escapeAttr(article.verdict)}">${verdict.icon} ${verdict.label}</span>
+          </div>
+          ${renderLangSwitch(article, lang)}
+        </div>
+        <h3 class="compact-headline">${escapeHtml(content.headline)}</h3>
+        <p class="compact-summary">${escapeHtml(content.summary)}</p>
+        <div class="meta-foot">
+          ${renderMicroBias(article)}
+          <span>${article.readMinutes || 2} min${isRead ? ' · ✓' : ''}</span>
+        </div>
       </div>
-    </div>
+      <div class="compact-thumb">
+        ${renderMediaBlock(article, true)}
+      </div>
+    </article>
   `;
 }
 
@@ -333,7 +443,7 @@ function updateProgressBar(articles) {
   const readCount = articles.filter((a) => state.readIds.has(a.id)).length;
   const remainingMins = articles
     .filter((a) => !state.readIds.has(a.id))
-    .reduce((sum, a) => sum + (a.readMinutes || 1), 0);
+    .reduce((sum, a) => sum + (a.readMinutes || 2), 0);
 
   const pct = total > 0 ? Math.round((readCount / total) * 100) : 0;
   document.getElementById('reading-progress-fill').style.width = `${pct}%`;
@@ -343,7 +453,7 @@ function updateProgressBar(articles) {
     `${readCount} de ${total} leídas · ${timeText}`;
 }
 
-// ======================== MODAL DE DETALLE ========================
+// ======================== READER VIEW (PERIÓDICO COMPLETO) ========================
 function openArticleModal(articleId) {
   const article = state.edition?.articles?.find((a) => a.id === articleId);
   if (!article) return;
@@ -353,20 +463,53 @@ function openArticleModal(articleId) {
   saveReadIds();
   renderFeed();
 
-  renderArticleModalContent(article);
-  document.getElementById('article-modal').classList.remove('hidden');
+  renderReaderContent(article);
+  const overlay = document.getElementById('article-modal');
+  overlay.classList.remove('hidden');
+  document.getElementById('modal-body').scrollTop = 0;
   document.body.style.overflow = 'hidden';
 }
 
-function renderArticleModalContent(article) {
+function buildProseParagraphs(content) {
+  if (Array.isArray(content.fullArticle) && content.fullArticle.length > 0) {
+    return content.fullArticle.filter((p) => typeof p === 'string' && p.trim().length > 0);
+  }
+  // Fallback elegante si una edición anterior no trae fullArticle
+  return [content.whatHappened, content.whyItMatters, content.perspectives].filter(Boolean);
+}
+
+function renderFullBiasBar(dist) {
+  if (!dist) return '';
+  const l = dist.left || 0;
+  const c = dist.center || 0;
+  const r = dist.right || 0;
+  const total = l + c + r;
+  if (!total) return '';
+
+  const pL = Math.round((l / total) * 100);
+  const pC = Math.round((c / total) * 100);
+  const pR = Math.max(0, 100 - pL - pC);
+
+  return `
+    <div class="bias-bar-full" role="img" aria-label="Izquierda ${pL}%, Centro ${pC}%, Derecha ${pR}%">
+      ${pL > 0 ? `<div class="bias-seg-left" style="width:${pL}%"></div>` : ''}
+      ${pC > 0 ? `<div class="bias-seg-center" style="width:${pC}%"></div>` : ''}
+      ${pR > 0 ? `<div class="bias-seg-right" style="width:${pR}%"></div>` : ''}
+    </div>
+    <div class="bias-legend">
+      <span><i class="dot dot-left"></i>Izquierda ${pL}%</span>
+      <span><i class="dot dot-center"></i>Centro ${pC}%</span>
+      <span><i class="dot dot-right"></i>Derecha ${pR}%</span>
+    </div>
+  `;
+}
+
+function renderReaderContent(article) {
   const lang = getArticleLang(article);
   const content = getArticleContent(article, lang);
+  const cat = getCatMeta(article.category);
   const verdict = VERDICT_META[article.verdict] || VERDICT_META.contrastado;
-  const catObj = CATEGORIES.find((c) => c.id === article.category);
-
-  document.getElementById('modal-category-badge').textContent = catObj
-    ? `${catObj.emoji} ${catObj.label.replace(' (EN/ES)', '')}`
-    : article.category;
+  const paragraphs = buildProseParagraphs(content);
 
   const langToggle = document.getElementById('modal-lang-toggle');
   if (article.bilingual) {
@@ -382,7 +525,7 @@ function renderArticleModalContent(article) {
     article.bilingual && lang === 'en' && Array.isArray(article.vocab) && article.vocab.length
       ? `
         <div class="vocab-box">
-          <h3>Vocabulario clave para practicar</h3>
+          <h3>Vocabulario clave (English Practice)</h3>
           <ul class="vocab-list">
             ${article.vocab
               .map((v) => `<li><strong>${escapeHtml(v.term)}</strong> — ${escapeHtml(v.meaning)}</li>`)
@@ -392,81 +535,100 @@ function renderArticleModalContent(article) {
       `
       : '';
 
-  const sourcesHtml = Array.isArray(article.sources) && article.sources.length
-    ? `
-      <div class="sources-section">
-        <h3>Fuentes consultadas (${article.sources.length})</h3>
-        ${article.sources
-          .map(
-            (s) => `
-          <a class="source-item" href="${safeHttpUrl(s.url)}" target="_blank" rel="noopener noreferrer">
-            <div class="source-meta">
-              <span class="source-name">
-                ${escapeHtml(s.name)}
-                <span class="bias-tag bias-tag-${s.bias || 'center'}">${BIAS_LABELS[s.bias] || 'Centro'}</span>
-              </span>
-              <span class="source-orig-title">${escapeHtml(s.originalTitle || 'Abrir artículo original')}</span>
-            </div>
-            <span aria-hidden="true">↗</span>
-          </a>
-        `
-          )
-          .join('')}
-      </div>
-    `
-    : '';
+  const sourcesHtml =
+    Array.isArray(article.sources) && article.sources.length
+      ? `
+        <div class="analysis-panel">
+          <h3>Fuentes originales (${article.sources.length})</h3>
+          <div class="sources-list">
+            ${article.sources
+              .map(
+                (s) => `
+              <a class="source-item" href="${safeHttpUrl(s.url)}" target="_blank" rel="noopener noreferrer">
+                <div class="source-meta">
+                  <div class="source-name">
+                    ${escapeHtml(s.name)}
+                    <span class="bias-tag bias-tag-${escapeAttr(s.bias || 'center')}">${BIAS_LABELS[s.bias] || 'Centro'}</span>
+                  </div>
+                  <div class="source-orig-title">${escapeHtml(s.originalTitle || 'Abrir artículo original')}</div>
+                </div>
+                <span aria-hidden="true">↗</span>
+              </a>
+            `
+              )
+              .join('')}
+          </div>
+        </div>
+      `
+      : '';
 
   const modalBody = document.getElementById('modal-body');
   modalBody.innerHTML = `
-    <div style="margin-bottom:10px;">
-      <span class="verdict-badge verdict-${article.verdict}">${verdict.icon} ${verdict.label}</span>
-    </div>
-    <h2 id="modal-title" class="detail-headline">${escapeHtml(content.headline)}</h2>
-
-    <div class="detail-block">
-      <h3>${lang === 'en' ? 'What happened' : 'Qué ha pasado'}</h3>
-      <p>${escapeHtml(content.whatHappened || content.summary)}</p>
-    </div>
-
-    ${
-      content.whyItMatters
-        ? `
-      <div class="detail-block">
-        <h3>${lang === 'en' ? 'Why it matters' : 'Por qué importa'}</h3>
-        <p>${escapeHtml(content.whyItMatters)}</p>
+    <article class="reader-article">
+      <div class="reader-hero-img">
+        ${renderMediaBlock(article, false)}
       </div>
-    `
-        : ''
-    }
 
-    ${
-      content.perspectives
-        ? `
-      <div class="detail-block">
-        <h3>${lang === 'en' ? 'Both sides & framing' : 'Qué dicen unos y otros'}</h3>
-        <p>${escapeHtml(content.perspectives)}</p>
+      <div class="reader-content">
+        <div class="reader-kicker-row">
+          <span class="kicker">${escapeHtml(cat.short)}</span>
+          <span class="verdict-chip verdict-${escapeAttr(article.verdict)}">${verdict.icon} ${verdict.label}</span>
+        </div>
+
+        <h1 id="reader-headline" class="reader-headline">${escapeHtml(content.headline)}</h1>
+        <p class="reader-standfirst">${escapeHtml(content.summary)}</p>
+
+        <div class="reader-byline">
+          <span>Redacción Pulso · ${article.sources?.length || 1} fuentes contrastadas</span>
+          <span>${article.readMinutes || 2} min de lectura</span>
+        </div>
+
+        <div class="article-prose">
+          ${paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+        </div>
+
+        ${vocabHtml}
+
+        <hr class="reader-divider" />
+
+        <div class="analysis-panel">
+          <h3>Radiografía de sesgo y fiabilidad</h3>
+          <p>${escapeHtml(article.biasAnalysis || 'Información contrastada entre varias fuentes.')}</p>
+          ${renderFullBiasBar(article.biasDistribution)}
+        </div>
+
+        <div class="analysis-panel">
+          <h3>${lang === 'en' ? 'Quick briefing & perspectives' : 'Claves rápidas y posturas'}</h3>
+          <div class="key-points-list">
+            ${
+              content.whatHappened
+                ? `<div class="key-point"><strong>${lang === 'en' ? 'What happened' : 'Qué ha pasado'}</strong><span>${escapeHtml(content.whatHappened)}</span></div>`
+                : ''
+            }
+            ${
+              content.whyItMatters
+                ? `<div class="key-point"><strong>${lang === 'en' ? 'Why it matters' : 'Por qué importa'}</strong><span>${escapeHtml(content.whyItMatters)}</span></div>`
+                : ''
+            }
+            ${
+              content.perspectives
+                ? `<div class="key-point"><strong>${lang === 'en' ? 'Both sides' : 'Qué dicen unos y otros'}</strong><span>${escapeHtml(content.perspectives)}</span></div>`
+                : ''
+            }
+          </div>
+        </div>
+
+        ${sourcesHtml}
+
+        <div class="reader-footer">
+          <button id="toggle-read-detail" class="btn-subtle">Marcar como no leída</button>
+          <button id="close-detail-bottom" class="btn-primary">Volver a Hoy</button>
+        </div>
       </div>
-    `
-        : ''
-    }
-
-    ${vocabHtml}
-
-    <div class="fact-analysis-box">
-      <h3>🔍 Radiografía de sesgo y fiabilidad</h3>
-      <p>${escapeHtml(article.biasAnalysis || 'Información contrastada entre varias fuentes.')}</p>
-      <div style="margin-top:12px;">
-        ${renderBiasBar(article.biasDistribution, article.sources?.length || 0)}
-      </div>
-    </div>
-
-    ${sourcesHtml}
-
-    <div class="detail-footer-actions">
-      <button id="toggle-read-detail" class="btn-ghost">Marcar como no leída</button>
-      <button id="close-detail-bottom" class="btn-secondary">Listo</button>
-    </div>
+    </article>
   `;
+
+  attachImageFallbacks(modalBody);
 
   document.getElementById('toggle-read-detail').addEventListener('click', () => {
     state.readIds.delete(article.id);
@@ -478,7 +640,7 @@ function renderArticleModalContent(article) {
   document.getElementById('close-detail-bottom').addEventListener('click', closeModals);
 }
 
-// ======================== AJUSTES / TU ALGORITMO ========================
+// ======================== AJUSTES ========================
 function renderSettingsControls() {
   applyTheme(state.prefs.theme);
 
@@ -492,7 +654,7 @@ function renderSettingsControls() {
     return `
       <div class="algo-row">
         <div class="algo-row-top">
-          <span>${cat.emoji} ${cat.label}</span>
+          <span>${cat.label}</span>
           <span class="algo-level-label">${LEVEL_LABELS[val]}</span>
         </div>
         <div class="algo-levels">
@@ -516,33 +678,50 @@ function syncModeButtons() {
   });
 }
 
+function selectCategory(catId) {
+  state.activeCategory = catId;
+  document.querySelectorAll('.cat-tab').forEach((t) => {
+    t.classList.toggle('active', t.dataset.cat === catId);
+  });
+  document.querySelectorAll('.tabbar-item[data-tab]').forEach((t) => {
+    t.classList.toggle('active', t.dataset.tab === catId);
+  });
+  renderFeed();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
 // ======================== EVENTOS ========================
 function bindUIEvents() {
-  // Tema rápido
   document.getElementById('theme-toggle').addEventListener('click', cycleThemeQuick);
 
-  // Abrir/cerrar ajustes
   document.getElementById('settings-btn').addEventListener('click', () => {
     renderSettingsControls();
     document.getElementById('settings-modal').classList.remove('hidden');
     document.body.style.overflow = 'hidden';
   });
+
   document.getElementById('settings-close').addEventListener('click', closeModals);
   document.getElementById('modal-close').addEventListener('click', closeModals);
 
-  // Cerrar al tocar el fondo oscuro
-  document.querySelectorAll('.sheet-backdrop').forEach((bg) => {
-    bg.addEventListener('click', (e) => {
-      if (e.target === bg) closeModals();
-    });
+  document.getElementById('settings-modal').addEventListener('click', (e) => {
+    if (e.target.id === 'settings-modal') closeModals();
   });
 
-  // Escape para cerrar
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeModals();
   });
 
-  // Selector de modo 5 min / 15 min
+  // Tamaño de texto en Reader
+  document.getElementById('font-dec').addEventListener('click', () => {
+    applyReaderSize(state.prefs.readerSize - 1);
+    savePrefs();
+  });
+  document.getElementById('font-inc').addEventListener('click', () => {
+    applyReaderSize(state.prefs.readerSize + 1);
+    savePrefs();
+  });
+
+  // Modo 5m / 15m
   document.querySelectorAll('.mode-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.prefs.mode = btn.dataset.mode;
@@ -552,44 +731,42 @@ function bindUIEvents() {
     });
   });
 
-  // Categorías
+  // Tabs superiores
   document.getElementById('category-strip').addEventListener('click', (e) => {
-    const pill = e.target.closest('.cat-pill');
-    if (!pill) return;
-    state.activeCategory = pill.dataset.cat;
-    document.querySelectorAll('.cat-pill').forEach((p) => p.classList.toggle('active', p === pill));
-    renderFeed();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const tab = e.target.closest('.cat-tab');
+    if (tab) selectCategory(tab.dataset.cat);
   });
 
-  // Click en tarjetas y toggle EN/ES dentro de la tarjeta
+  // Tab Bar inferior iOS
+  document.querySelectorAll('.tabbar-item[data-tab]').forEach((btn) => {
+    btn.addEventListener('click', () => selectCategory(btn.dataset.tab));
+  });
+
+  // Clicks en tarjetas y switch EN/ES
   document.getElementById('news-feed').addEventListener('click', (e) => {
     const langBtn = e.target.closest('[data-card-lang]');
     if (langBtn) {
       e.stopPropagation();
-      const id = langBtn.dataset.articleId;
-      state.cardLangOverrides[id] = langBtn.dataset.cardLang;
+      state.cardLangOverrides[langBtn.dataset.articleId] = langBtn.dataset.cardLang;
       renderFeed();
       return;
     }
 
-    const card = e.target.closest('.news-card');
-    if (card) {
-      openArticleModal(card.dataset.articleId);
-    }
+    const card = e.target.closest('[data-article-id]');
+    if (card) openArticleModal(card.dataset.articleId);
   });
 
-  // Toggle EN/ES dentro del modal
+  // Toggle EN/ES en Reader
   document.getElementById('modal-lang-toggle').addEventListener('click', (e) => {
     const btn = e.target.closest('[data-lang]');
     if (!btn || !state.openArticleId) return;
     state.cardLangOverrides[state.openArticleId] = btn.dataset.lang;
     const article = state.edition.articles.find((a) => a.id === state.openArticleId);
-    if (article) renderArticleModalContent(article);
+    if (article) renderReaderContent(article);
     renderFeed();
   });
 
-  // Botones de fin de edición
+  // Cierre de edición
   document.getElementById('mark-all-read-btn').addEventListener('click', () => {
     getFilteredArticles().forEach((a) => state.readIds.add(a.id));
     saveReadIds();
@@ -602,7 +779,7 @@ function bindUIEvents() {
     renderFeed();
   });
 
-  // Controles dentro de Ajustes
+  // Ajustes
   document.getElementById('theme-segmented').addEventListener('click', (e) => {
     const btn = e.target.closest('[data-theme-val]');
     if (!btn) return;
@@ -638,7 +815,7 @@ function closeModals() {
   state.openArticleId = null;
 }
 
-// ======================== UTILIDADES ========================
+// ======================== UTILIDADES Y SEGURIDAD ========================
 function escapeHtml(str = '') {
   return String(str)
     .replaceAll('&', '&amp;')

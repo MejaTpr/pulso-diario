@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Pulso — Edición Diaria</title>
-  <meta name="description" content="Actualidad neutral, análisis de sesgo y tendencias del día en 15 minutos. Sin scroll infinito." />
+  <title>Pulso — Tu Edición Diaria</title>
+  <meta name="description" content="Periódico diario neutral con análisis de sesgo y tendencias en 15 minutos. Sin scroll infinito." />
 
   <!-- PWA & iOS Safari Web App -->
   <link rel="manifest" href="./manifest.json" />
@@ -13,125 +13,150 @@
   <meta name="apple-mobile-web-app-title" content="Pulso" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
-  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
 
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Cabecera fija estilo Apple News -->
-  <header class="app-header">
-    <div class="header-inner">
-      <div class="brand-block">
-        <div class="brand-row">
-          <span class="brand-logo" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-              <rect width="24" height="24" rx="6" fill="currentColor"/>
-              <path d="M5 13h3.2l1.8-5 3 10 2.1-5H19" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </span>
-          <h1 class="brand-title">Pulso</h1>
+  <!-- Cabecera Apple News -->
+  <header class="news-header">
+    <div class="header-top">
+      <div class="masthead">
+        <div class="masthead-brand">
+          <span class="masthead-mark" aria-hidden="true"></span>
+          <h1 class="masthead-title">Pulso</h1>
         </div>
-        <p id="edition-date" class="edition-date">Cargando edición...</p>
+        <p id="edition-date" class="masthead-date">Cargando...</p>
       </div>
 
-      <div class="header-actions">
-        <button id="theme-toggle" class="icon-btn" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+      <div class="header-controls">
+        <div class="mode-pill" role="group" aria-label="Duración">
+          <button class="mode-btn" data-mode="express">5m</button>
+          <button class="mode-btn active" data-mode="full">15m</button>
+        </div>
+        <button id="theme-toggle" class="circle-btn" aria-label="Cambiar tema" title="Claro / Oscuro">
           <span class="theme-icon-light" aria-hidden="true">☀</span>
           <span class="theme-icon-dark" aria-hidden="true">☾</span>
         </button>
-        <button id="settings-btn" class="icon-btn" aria-label="Tu algoritmo y ajustes" title="Tu algoritmo">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="4" y1="21" x2="4" y2="14"></line>
-            <line x1="4" y1="10" x2="4" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="12"></line>
-            <line x1="12" y1="8" x2="12" y2="3"></line>
-            <line x1="20" y1="21" x2="20" y2="16"></line>
-            <line x1="20" y1="12" x2="20" y2="3"></line>
-            <line x1="1" y1="14" x2="7" y2="14"></line>
-            <line x1="9" y1="8" x2="15" y2="8"></line>
-            <line x1="17" y1="16" x2="23" y2="16"></line>
-          </svg>
-        </button>
       </div>
     </div>
 
-    <!-- Barra de progreso diario + selector Exprés/Completa -->
-    <div class="briefing-bar">
-      <div class="briefing-meta">
-        <span id="reading-progress-text">0 de 0 leídas · ~15 min</span>
-        <div class="mode-switch" role="group" aria-label="Duración de lectura">
-          <button class="mode-btn" data-mode="express">5 min</button>
-          <button class="mode-btn active" data-mode="full">15 min</button>
-        </div>
-      </div>
-      <div class="progress-track" aria-hidden="true">
-        <div id="reading-progress-fill" class="progress-fill" style="width: 0%"></div>
-      </div>
-    </div>
-
-    <!-- Píldoras de categorías -->
-    <nav class="category-strip" id="category-strip" aria-label="Categorías">
-      <button class="cat-pill active" data-cat="all">Hoy</button>
-      <button class="cat-pill" data-cat="espana">España</button>
-      <button class="cat-pill" data-cat="internacional">Internacional <span class="pill-sub">EN/ES</span></button>
-      <button class="cat-pill" data-cat="viral">Viral</button>
-      <button class="cat-pill" data-cat="gtavi">GTA VI</button>
-      <button class="cat-pill" data-cat="tecnologia">Tech</button>
-      <button class="cat-pill" data-cat="deportes">Deportes</button>
+    <!-- Categorías horizontales -->
+    <nav class="cat-nav" id="category-strip" aria-label="Secciones">
+      <button class="cat-tab active" data-cat="all">Hoy</button>
+      <button class="cat-tab" data-cat="espana">España</button>
+      <button class="cat-tab" data-cat="internacional">Internacional <span class="tab-badge">EN</span></button>
+      <button class="cat-tab" data-cat="viral">Viral</button>
+      <button class="cat-tab" data-cat="gtavi">GTA VI</button>
+      <button class="cat-tab" data-cat="tecnologia">Tecnología</button>
+      <button class="cat-tab" data-cat="deportes">Deportes</button>
     </nav>
   </header>
 
-  <!-- Contenido principal -->
-  <main class="main-container">
-    <!-- Banner resumen de la edición -->
-    <section id="daily-digest-banner" class="digest-banner hidden">
-      <div class="digest-label">RESUMEN DEL DÍA</div>
-      <p id="daily-digest-text" class="digest-text"></p>
-      <div id="edition-updated" class="digest-updated"></div>
+  <!-- Contenido principal estilo Apple News Today -->
+  <main class="page-wrap">
+    <!-- Encabezado de sección + progreso sutil -->
+    <div class="section-heading-row">
+      <div>
+        <h2 id="section-heading" class="section-heading">Destacadas</h2>
+        <p id="reading-progress-text" class="section-sub">0 de 0 leídas · ~15 min</p>
+      </div>
+      <div class="mini-progress-wrap" aria-hidden="true">
+        <div id="reading-progress-fill" class="mini-progress-fill" style="width:0%"></div>
+      </div>
+    </div>
+
+    <!-- Nota editorial del día -->
+    <section id="daily-digest-banner" class="editorial-brief hidden">
+      <div class="editorial-brief-kicker">EL PULSO DE HOY</div>
+      <p id="daily-digest-text" class="editorial-brief-text"></p>
+      <span id="edition-updated" class="editorial-brief-time"></span>
     </section>
 
-    <!-- Lista de tarjetas -->
-    <section id="news-feed" class="news-feed" aria-live="polite">
-      <div class="skeleton-card"></div>
-      <div class="skeleton-card"></div>
-      <div class="skeleton-card"></div>
+    <!-- Feed editorial con ritmo Apple News (Hero + Grid + Lista compacta) -->
+    <section id="news-feed" class="editorial-feed" aria-live="polite">
+      <div class="skeleton-hero"></div>
+      <div class="skeleton-row"></div>
+      <div class="skeleton-row"></div>
     </section>
 
-    <!-- Tarjeta de cierre Anti-Scroll Infinito -->
-    <section id="finish-card" class="finish-card hidden">
-      <div class="finish-icon" aria-hidden="true">✓</div>
-      <h2 id="finish-title">Ya estás al día</h2>
-      <p id="finish-subtitle">Has visto todo lo importante de hoy sin caer en el scroll infinito. Puedes cerrar Pulso y seguir con tu día.</p>
-      <div class="finish-actions">
-        <button id="mark-all-read-btn" class="btn-secondary">Marcar todo como leído</button>
-        <button id="reset-read-btn" class="btn-ghost hidden">Reiniciar lectura de hoy</button>
+    <!-- Cierre Anti-Scroll Infinito -->
+    <section id="finish-card" class="caught-up-card hidden">
+      <div class="caught-up-badge">✓</div>
+      <h3 id="finish-title">Ya estás al día</h3>
+      <p id="finish-subtitle">Has terminado tu edición diaria sin perder el tiempo en scroll infinito.</p>
+      <div class="caught-up-actions">
+        <button id="mark-all-read-btn" class="btn-primary">Marcar todo leído</button>
+        <button id="reset-read-btn" class="btn-subtle hidden">Reiniciar lectura</button>
       </div>
     </section>
   </main>
 
-  <!-- Modal / Hoja de detalle estilo iOS -->
-  <div id="article-modal" class="sheet-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="sheet-panel">
-      <div class="sheet-handle-bar"><span class="sheet-handle"></span></div>
-      <div class="sheet-header">
-        <span id="modal-category-badge" class="cat-badge"></span>
-        <div class="sheet-header-right">
-          <div id="modal-lang-toggle" class="lang-toggle hidden" role="group" aria-label="Idioma">
-            <button class="lang-btn active" data-lang="en">EN</button>
-            <button class="lang-btn" data-lang="es">ES</button>
-          </div>
-          <button id="modal-close" class="close-circle-btn" aria-label="Cerrar">✕</button>
+  <!-- Tab Bar inferior estilo iOS Apple News -->
+  <nav class="ios-tabbar" aria-label="Navegación rápida">
+    <button class="tabbar-item active" data-tab="all">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/>
+        <path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/>
+      </svg>
+      <span>Hoy</span>
+    </button>
+    <button class="tabbar-item" data-tab="internacional">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+        <path d="M2 12h20"/>
+      </svg>
+      <span>English</span>
+    </button>
+    <button class="tabbar-item" data-tab="gtavi">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="6" y1="11" x2="10" y2="11"/><line x1="8" y1="9" x2="8" y2="13"/>
+        <line x1="15" y1="12" x2="15.01" y2="12"/><line x1="18" y1="10" x2="18.01" y2="10"/>
+        <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/>
+      </svg>
+      <span>GTA VI</span>
+    </button>
+    <button class="tabbar-item" id="settings-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/>
+        <line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/>
+        <line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/>
+        <line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>
+      </svg>
+      <span>Algoritmo</span>
+    </button>
+  </nav>
+
+  <!-- Vista de lectura completa estilo Apple News Reader -->
+  <div id="article-modal" class="reader-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="reader-headline">
+    <div class="reader-topbar">
+      <button id="modal-close" class="reader-back-btn" aria-label="Volver">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+        <span>Hoy</span>
+      </button>
+
+      <div class="reader-topbar-actions">
+        <div id="modal-lang-toggle" class="lang-switch hidden" role="group" aria-label="Idioma">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="es">ES</button>
+        </div>
+        <div class="font-size-controls" aria-label="Tamaño de letra">
+          <button id="font-dec" class="font-btn" title="Reducir texto">A-</button>
+          <button id="font-inc" class="font-btn" title="Aumentar texto">A+</button>
         </div>
       </div>
+    </div>
 
-      <div class="sheet-body" id="modal-body">
-        <!-- Rellenado dinámicamente -->
-      </div>
+    <div class="reader-scroll" id="modal-body">
+      <!-- Rellenado dinámicamente -->
     </div>
   </div>
 
-  <!-- Modal de Ajustes / "Tu Algoritmo" -->
+  <!-- Hoja de Ajustes / "Tu Algoritmo" -->
   <div id="settings-modal" class="sheet-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
     <div class="sheet-panel">
       <div class="sheet-handle-bar"><span class="sheet-handle"></span></div>
@@ -141,7 +166,7 @@
       </div>
 
       <div class="sheet-body">
-        <p class="settings-intro">Tú decides qué entra en tu edición diaria y cuánto peso tiene cada tema. Se guarda solo en tu dispositivo.</p>
+        <p class="settings-intro">Tú decides qué entra en tu periódico diario y con qué peso. Todo se guarda en tu dispositivo.</p>
 
         <div class="settings-section">
           <h3>Apariencia</h3>
@@ -158,22 +183,20 @@
             <button data-intl-lang="en">Inglés primero</button>
             <button data-intl-lang="es">Castellano primero</button>
           </div>
-          <p class="settings-hint">Siempre podrás cambiar entre EN y ES con un toque dentro de cada noticia.</p>
+          <p class="settings-hint">Dentro de cada noticia internacional puedes cambiar entre EN y ES en cualquier momento.</p>
         </div>
 
         <div class="settings-section">
-          <h3>Peso de cada categoría</h3>
-          <div id="algorithm-sliders" class="algo-list">
-            <!-- Generado desde app.js -->
-          </div>
+          <h3>Peso de cada sección</h3>
+          <div id="algorithm-sliders" class="algo-list"></div>
         </div>
 
         <div class="settings-section ios-install-card">
-          <h3>Instalar en tu iPhone</h3>
+          <h3>Anclar en tu iPhone</h3>
           <ol>
             <li>Abre esta web en <strong>Safari</strong>.</li>
-            <li>Toca el botón <strong>Compartir</strong> (cuadrado con flecha hacia arriba).</li>
-            <li>Elige <strong>«Añadir a pantalla de inicio»</strong>.</li>
+            <li>Toca <strong>Compartir</strong> (icono inferior central).</li>
+            <li>Selecciona <strong>«Añadir a pantalla de inicio»</strong>.</li>
           </ol>
         </div>
       </div>

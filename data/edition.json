@@ -1,29 +1,37 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T07:30:00Z",
-  "dailyDigest": "Edición inicial de ejemplo lista para probar Pulso en tu iPhone. Cuando conectes tu API Key gratuita de Gemini en GitHub, este resumen y todas las tarjetas se actualizarán solos cada mañana y cada tarde.",
+  "generatedAt": "2026-11-30T12:00:00Z",
+  "dailyDigest": "Nueva edición editorial estilo Apple News lista para leer como un periódico completo. Ejecuta el workflow en GitHub Actions para cargarla con las fotos y noticias reales de hoy.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "opinativo",
+      "imageUrl": "",
       "biasDistribution": { "left": 2, "center": 1, "right": 2 },
-      "biasAnalysis": "El hecho central (la aprobación del paquete de medidas sobre vivienda y fiscalidad en el Congreso) es real y confirmado por actas oficiales. Sin embargo, los medios de izquierda enfatizan el alivio a inquilinos y los de derecha se centran en el impacto sobre propietarios e inversión. Conviene separar la norma aprobada de las proyecciones partidistas.",
+      "biasAnalysis": "El hecho central (el debate parlamentario sobre vivienda y alquileres de temporada) es real y contrastado. Sin embargo, los medios de izquierda priorizan la protección a los inquilinos mientras los de derecha alertan sobre la caída de oferta e inseguridad jurídica.",
       "es": {
         "headline": "El Congreso debate nuevas medidas de vivienda con fuerte choque entre bloques",
         "summary": "El Gobierno defiende incentivos fiscales para alquileres asequibles mientras la oposición advierte de inseguridad jurídica para pequeños propietarios.",
-        "whatHappened": "Se ha tramitado una nueva batería de medidas centradas en el mercado del alquiler en zonas tensionadas, incluyendo deducciones fiscales condicionadas a mantener precios y cambios en la regulación de alquileres de temporada.",
-        "whyItMatters": "El acceso a la vivienda es la principal preocupación económica de los jóvenes en España y cualquier cambio legal afecta directamente tanto a inquilinos como a ahorradores con pisos en alquiler.",
-        "perspectives": "Los medios progresistas destacan que la medida intenta frenar el abuso del alquiler temporal y proteger el derecho a la vivienda. Los medios conservadores subrayan que limitar precios reduce la oferta disponible y propone en su lugar más suelo y menos impuestos a la construcción."
+        "fullArticle": [
+          "El mercado del alquiler ha vuelto a situarse en el centro de la agenda política española con la tramitación de una nueva batería de medidas destinadas a regular los contratos de temporada y fomentar el alquiler residencial de larga duración en las zonas más tensionadas del país.",
+          "La propuesta impulsada por el Ejecutivo combina incentivos fiscales para los propietarios que mantengan las rentas por debajo de los índices de referencia con un mayor control registral sobre los contratos temporales, una fórmula que sindicatos de inquilinos y varios ayuntamientos señalan como vía de escape frente a los límites de precios.",
+          "Durante el debate en la Cámara Baja, los grupos que respaldan la norma defendieron que la vivienda se ha convertido en el principal factor de desigualdad para menores de 35 años y que sin intervención pública los salarios no pueden competir con la demanda turística o corporativa.",
+          "Desde la oposición y las asociaciones de propietarios, en cambio, se argumentó que cada nueva restricción retrae pisos del mercado tradicional, encarece todavía más las ofertas disponibles y frena la inversión en obra nueva. Proponen como alternativa agilizar licencias, liberar suelo y ofrecer garantías rápidas frente a impagos.",
+          "Más allá del choque parlamentario, el desenlace práctico dependerá en gran medida de cómo las comunidades autónomas —que tienen las competencias en materia de vivienda— apliquen o recurran el nuevo marco durante los próximos meses."
+        ],
+        "whatHappened": "Se debate en el Congreso un paquete de medidas para regular alquileres de temporada e incentivar contratos asequibles.",
+        "whyItMatters": "El precio del alquiler absorbe más del 40 % del salario medio joven en varias capitales españolas.",
+        "perspectives": "La izquierda subraya el derecho a la vivienda y el control del alquiler temporal; la derecha insiste en aumentar la oferta y dar seguridad jurídica al propietario."
       },
       "sources": [
         { "name": "El País", "bias": "left", "url": "https://elpais.com", "originalTitle": "El Gobierno impulsa nuevas medidas para contener los alquileres de temporada" },
         { "name": "elDiario.es", "bias": "left", "url": "https://eldiario.es", "originalTitle": "Claves de la reforma para frenar la fuga hacia el alquiler temporal" },
         { "name": "RTVE", "bias": "center", "url": "https://rtve.es", "originalTitle": "El Congreso debate las nuevas medidas sobre vivienda y alquileres" },
-        { "name": "El Mundo", "bias": "right", "url": "https://elmundo.es", "originalTitle": "Propietarios e inmobiliarias alertan de una nueva caída de oferta tras el decreto" },
+        { "name": "El Mundo", "bias": "right", "url": "https://elmundo.es", "originalTitle": "Propietarios e inmobiliarias alertan de una nueva caída de oferta" },
         { "name": "ABC", "bias": "right", "url": "https://abc.es", "originalTitle": "Choque en el Congreso por el intervencionismo en el mercado del alquiler" }
       ]
     },
@@ -31,27 +39,42 @@
       "id": "intl-1",
       "category": "internacional",
       "importance": 5,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
+      "imageUrl": "",
       "biasDistribution": { "left": 1, "center": 2, "right": 1 },
-      "biasAnalysis": "Hecho contrastado por agencias internacionales (Reuters, BBC) y comunicados oficiales de la Comisión Europea. Las diferencias entre medios están en el tono: prensa financiera anglosajona critica el peso regulatorio, mientras prensa europea destaca la protección al consumidor.",
+      "biasAnalysis": "Hecho contrastado por Reuters y BBC. La diferencia está en el enfoque editorial: la prensa anglosajona de mercado critica el exceso regulatorio, mientras la prensa europea pone el acento en la protección al consumidor.",
       "en": {
         "headline": "EU and US tech giants clash again over AI rules and digital competition",
         "summary": "European regulators are reviewing new compliance reports from major AI firms, sparking a debate over innovation speed versus user safeguards.",
-        "whatHappened": "The European Commission opened a fresh round of assessments under the EU AI Act and Digital Markets Act to verify how leading tech platforms label AI-generated media and handle user data.",
-        "whyItMatters": "Decisions made in Brussels often become the global baseline for how apps like Instagram, YouTube, and AI assistants work on your phone—including what features launch late in Europe.",
-        "perspectives": "US business outlets argue strict compliance rules slow down European startups and delay product rollouts. European center-left outlets contend that clear guardrails prevent monopolies and deepfake abuse."
+        "fullArticle": [
+          "The European Commission has opened a fresh round of compliance assessments targeting the world's largest technology and artificial intelligence companies, testing how strictly Brussels will enforce its landmark digital rules.",
+          "Regulators are examining whether leading platforms properly label AI-generated audio and video, disclose training data summaries, and allow smaller European competitors fair access to their mobile ecosystems.",
+          "Executives from several Silicon Valley firms have warned that overlapping European requirements create legal uncertainty and delay the rollout of new consumer features across EU member states compared with the United States and Asia.",
+          "Supporters of the European framework counter that clear guardrails are essential to curb deepfake manipulation, protect copyright holders, and prevent a handful of corporations from locking down the next generation of software.",
+          "The outcome of these reviews will directly shape which AI assistants, editing tools, and social media protections arrive on European smartphones over the coming year."
+        ],
+        "whatHappened": "Brussels opened new compliance reviews under the EU AI Act and Digital Markets Act for major tech firms.",
+        "whyItMatters": "EU rules determine which AI features launch on time—or get delayed—on phones in Spain and Europe.",
+        "perspectives": "US business press argues heavy regulation slows innovation; European outlets defend strong consumer safeguards."
       },
       "es": {
         "headline": "La UE y las grandes tecnológicas de EE. UU. vuelven a chocar por las reglas de IA",
         "summary": "Los reguladores europeos revisan el cumplimiento de la ley de IA por parte de las grandes plataformas, reabriendo el debate entre innovación y regulación.",
-        "whatHappened": "La Comisión Europea ha iniciado una nueva ronda de evaluaciones bajo la Ley de IA y la Ley de Mercados Digitales para comprobar cómo etiquetan contenido generado por IA y gestionan los datos de usuarios.",
-        "whyItMatters": "Las decisiones de Bruselas suelen marcar el estándar global y afectan directamente a qué funciones de IA llegan antes o después a los móviles en España y Europa.",
-        "perspectives": "La prensa económica estadounidense sostiene que la sobre-regulación frena a las startups y retrasa lanzamientos en Europa. Los medios europeos defienden que poner límites claros evita monopolios y abusos con deepfakes."
+        "fullArticle": [
+          "La Comisión Europea ha abierto una nueva ronda de evaluaciones sobre las mayores compañías tecnológicas y de inteligencia artificial del mundo, poniendo a prueba hasta dónde llegará Bruselas en la aplicación de su marco regulatorio digital.",
+          "Los supervisores están revisando si las principales plataformas etiquetan correctamente los contenidos audiovisuales generados con IA, transparentan resúmenes de sus datos de entrenamiento y permiten competir en igualdad de condiciones a empresas europeas dentro de sus ecosistemas móviles.",
+          "Directivos de varias firmas de Silicon Valley han advertido de que la superposición de normas en Europa genera incertidumbre jurídica y retrasa la llegada de nuevas funciones a los usuarios de la Unión Europea respecto a Estados Unidos o Asia.",
+          "Los defensores del enfoque europeo replican que unas reglas claras son imprescindibles para frenar la manipulación con deepfakes, proteger los derechos de autor y evitar que un puñado de corporaciones monopolice la próxima generación de software.",
+          "El resultado de estas revisiones definirá qué asistentes de IA, herramientas y protecciones digitales llegarán a los teléfonos en España y el resto de Europa durante los próximos meses."
+        ],
+        "whatHappened": "Bruselas revisa el cumplimiento de la Ley de IA y la Ley de Mercados Digitales por parte de las grandes tecnológicas.",
+        "whyItMatters": "Define qué funciones de IA llegan antes o más tarde a tu móvil en Europa.",
+        "perspectives": "La prensa económica de EE. UU. critica la sobrecarga regulatoria; los medios europeos defienden la protección al usuario."
       },
       "vocab": [
-        { "term": "compliance", "meaning": "cumplimiento normativo (seguir las leyes/reglas)" },
+        { "term": "compliance", "meaning": "cumplimiento normativo (seguir las reglas oficiales)" },
         { "term": "guardrails", "meaning": "límites de seguridad / salvaguardas" },
         { "term": "rollout", "meaning": "despliegue o lanzamiento progresivo de un producto" }
       ],
@@ -69,40 +92,53 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
+      "imageUrl": "",
       "biasDistribution": { "left": 0, "center": 3, "right": 0 },
-      "biasAnalysis": "Información basada en resultados financieros oficiales de Take-Two Interactive y medios especializados. Atención: en redes circulan supuestos mapas filtrados y fechas falsas de un tráiler que NO están confirmados por Rockstar.",
+      "biasAnalysis": "Basado en comunicados oficiales de Take-Two y prensa especializada. Los supuestos vídeos de gameplay filtrados que circulan en Reels y TikTok son montajes con IA.",
       "es": {
         "headline": "GTA VI: qué es oficial esta semana y qué rumores virales son falsos",
-        "summary": "Take-Two mantiene el calendario oficial y la comunidad analiza nuevos detalles técnicos, mientras se desmienten filtraciones falsas hechas con IA.",
-        "whatHappened": "En su última actualización a inversores, Take-Two reiteró el estado de desarrollo de Grand Theft Auto VI. Paralelamente, varios clips virales en redes que prometían mostrar gameplay nuevo resultaron ser montajes generados con IA o mods de GTA V.",
-        "whyItMatters": "Es el lanzamiento de entretenimiento más esperado de la década y uno de los temas con más clickbait en redes sociales; separar comunicados oficiales de bulos te ahorra perder tiempo.",
-        "perspectives": "Los medios especializados coinciden en que Rockstar suele anunciar sus tráilers sin previo aviso directo en sus cuentas oficiales, y recomiendan ignorar cuentas anónimas de 'leaks'."
+        "summary": "Take-Two mantiene el calendario oficial mientras los medios especializados desmienten nuevas filtraciones falsas hechas con IA.",
+        "fullArticle": [
+          "En torno a Grand Theft Auto VI conviven dos realidades muy distintas: la comunicación medida al milímetro de Take-Two Interactive y Rockstar Games, y una marea diaria de supuestas filtraciones en redes sociales que buscan acumular millones de visitas rápidas.",
+          "En su última actualización corporativa, Take-Two ha mantenido intacta su hoja de ruta oficial para el título, subrayando que el equipo sigue centrado en el pulido técnico del juego antes de mostrar nuevos materiales promocionales.",
+          "Al mismo tiempo, medios especializados como Vandal, 3DJuegos e IGN han tenido que salir al paso de varios clips virales que circulaban como supuestos fragmentos de gameplay reciente. El análisis cuadro a cuadro confirmó que se trata de vídeos generados con modelos de IA o modificaciones visuales de GTA V.",
+          "Para los jugadores, la regla práctica sigue siendo la misma: Rockstar históricamente publica sus anuncios clave directamente en sus canales oficiales y sin avisos previos a través de cuentas anónimas."
+        ],
+        "whatHappened": "Take-Two mantiene el calendario oficial y se desmienten nuevos clips falsos de gameplay generados con IA.",
+        "whyItMatters": "Te mantiene al día de lo realmente confirmado sobre GTA VI filtrando el clickbait diario.",
+        "perspectives": "Consenso entre medios especializados: confiar solo en comunicaciones directas de Rockstar y Take-Two."
       },
       "sources": [
         { "name": "Vandal", "bias": "center", "url": "https://vandal.elespanol.com", "originalTitle": "GTA 6: repasamos todo lo confirmado oficialmente por Take-Two" },
-        { "name": "3DJuegos", "bias": "center", "url": "https://3djuegos.com", "originalTitle": "Cuidado con los falsos gameplays de GTA VI hechos con IA que circulan en redes" },
-        { "name": "IGN", "bias": "center", "url": "https://ign.com", "originalTitle": "GTA 6 Latest Official Updates and Fact-Checking Recent Rumors" }
+        { "name": "3DJuegos", "bias": "center", "url": "https://3djuegos.com", "originalTitle": "Cuidado con los falsos gameplays de GTA VI hechos con IA" },
+        { "name": "IGN", "bias": "center", "url": "https://ign.com", "originalTitle": "GTA 6 Latest Official Updates and Rumor Check" }
       ]
     },
     {
       "id": "viral-1",
       "category": "viral",
       "importance": 4,
-      "readMinutes": 1,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "viral_sin_confirmar",
+      "imageUrl": "",
       "biasDistribution": { "left": 1, "center": 2, "right": 0 },
-      "biasAnalysis": "Tendencia real en búsquedas de España y redes sociales, pero muchos vídeos cortos exageran las cifras para generar indignación. Los datos contrastados muestran un fenómeno más matizado.",
+      "biasAnalysis": "Tendencia real en búsquedas y medios digitales de España, aunque muchos vídeos cortos exageran los datos para generar impacto.",
       "es": {
-        "headline": "Por qué medio internet en España habla hoy del fenómeno 'anti-algoritmo' y desconexión digital",
-        "summary": "Crece en tendencias el debate sobre abandonar el scroll infinito en vídeo corto y volver a formatos más pausados o apps de lectura diaria.",
-        "whatHappened": "Varios creadores de contenido y artículos virales han puesto de moda compartir capturas de tiempo de pantalla y retos para sustituir TikTok e Instagram Reels por boletines, podcasts o herramientas curadas.",
-        "whyItMatters": "Refleja un cambio cultural real entre usuarios jóvenes cansados del contenido repetitivo generado con IA y el FOMO constante.",
-        "perspectives": "Psicólogos y medios digitales señalan que el problema no es estar informado sino el diseño adictivo del feed infinito; las plataformas defienden sus herramientas de control de tiempo."
+        "headline": "Crece en España la tendencia 'anti-algoritmo' frente a la fatiga del vídeo corto",
+        "summary": "Cada vez más usuarios comparten métodos para sustituir el scroll infinito por boletines diarios y apps cerradas de noticias.",
+        "fullArticle": [
+          "Durante las últimas semanas se ha multiplicado en redes y medios digitales un debate sobre la llamada fatiga del scroll infinito: la sensación de pasar una hora deslizando vídeos cortos y recordar apenas dos o tres piezas realmente útiles.",
+          "Creadores y usuarios están popularizando alternativas más acotadas, desde ediciones diarias de lectura rápida hasta configurar el teléfono en escala de grises o eliminar las aplicaciones de vídeo corto de la pantalla principal.",
+          "Especialistas en comportamiento digital señalan que el problema rara vez es el deseo de estar informado, sino los algoritmos diseñados para maximizar el tiempo de permanencia mediante estímulos rápidos y contenido polarizante."
+        ],
+        "whatHappened": "Se viraliza el debate sobre abandonar el vídeo corto infinito en favor de formatos cerrados de información.",
+        "whyItMatters": "Explica por qué están resurgiendo los formatos tipo periódico diario con principio y fin claros.",
+        "perspectives": "Psicólogos apuntan al diseño adictivo del feed; las plataformas defienden sus controles de tiempo de uso."
       },
       "sources": [
         { "name": "Xataka", "bias": "center", "url": "https://xataka.com", "originalTitle": "La fatiga del scroll infinito: por qué cada vez más gente busca alternativas" },
-        { "name": "20Minutos", "bias": "center", "url": "https://20minutos.es", "originalTitle": "El reto de dejar los vídeos cortos se vuelve tendencia en redes en España" }
+        { "name": "20Minutos", "bias": "center", "url": "https://20minutos.es", "originalTitle": "El reto de dejar los vídeos cortos se vuelve tendencia en España" }
       ]
     },
     {
@@ -112,39 +148,24 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
+      "imageUrl": "",
       "biasDistribution": { "left": 0, "center": 2, "right": 0 },
-      "biasAnalysis": "Noticia técnica contrastada con documentación oficial de los fabricantes. Sin sesgo político, aunque conviene leer las pruebas independientes más allá del marketing de la presentación.",
+      "biasAnalysis": "Información técnica contrastada con pruebas independientes. Sin sesgo político.",
       "es": {
-        "headline": "La nueva generación de modelos de IA rápidos abarata los asistentes personales en el móvil",
-        "summary": "Los modelos ligeros de IA ya permiten resumir información y ejecutar tareas complejas con coste prácticamente cero para usuarios y desarrolladores.",
-        "whatHappened": "Las principales compañías de IA han optimizado sus modelos rápidos ('Flash' y equivalentes locales) reduciendo drásticamente latencia y consumo energético, permitiendo ejecutarlos incluso en capas gratuitas o directamente en el teléfono.",
-        "whyItMatters": "Hace posible que cualquier persona cree sus propias herramientas a medida —como filtros de noticias o asistentes— sin pagar suscripciones mensuales.",
-        "perspectives": "Los analistas destacan el salto en eficiencia, aunque advierten que los modelos pequeños siguen necesitando buenas fuentes externas para no inventar datos."
+        "headline": "Los modelos de IA rápidos democratizan las herramientas personales a coste cero",
+        "summary": "La nueva generación de modelos ligeros permite automatizar resúmenes y filtros diarios sin pagar servidores ni suscripciones.",
+        "fullArticle": [
+          "La carrera de la inteligencia artificial ya no gira únicamente en torno a construir modelos gigantescos cada vez más caros, sino a comprimir gran parte de esa capacidad en versiones rápidas y económicas capaces de responder en menos de un segundo.",
+          "Este salto en eficiencia ha permitido que las principales plataformas mantengan capas gratuitas suficientemente generosas para proyectos personales, desde resúmenes de correo hasta periódicos automatizados a medida.",
+          "Los analistas coinciden en que el reto principal ya no es el precio del cómputo, sino alimentar a estos modelos con fuentes fiables y bien verificadas para evitar errores o inventos."
+        ],
+        "whatHappened": "Los modelos ligeros de IA reducen costes y latencia, permitiendo automatizaciones personales gratuitas.",
+        "whyItMatters": "Hace viable sustituir apps de pago o redes sociales por herramientas propias sin coste mensual.",
+        "perspectives": "Entusiasmo por la eficiencia, con cautela sobre la necesidad de fuentes verificadas."
       },
       "sources": [
         { "name": "Xataka", "bias": "center", "url": "https://xataka.com", "originalTitle": "Los modelos de IA ligeros ya rinden como los gigantes de hace un año" },
         { "name": "The Verge", "bias": "center", "url": "https://theverge.com", "originalTitle": "Why fast, cheap AI models are winning everyday apps" }
-      ]
-    },
-    {
-      "id": "esp-2",
-      "category": "espana",
-      "importance": 4,
-      "readMinutes": 1,
-      "bilingual": false,
-      "verdict": "bulo_desmentido",
-      "biasDistribution": { "left": 1, "center": 2, "right": 0 },
-      "biasAnalysis": "Verificado por Maldita.es y la DGT. El mensaje viral que circula por WhatsApp y Reels mezcla una norma antigua con multas inventadas para conseguir clics.",
-      "es": {
-        "headline": "Bulo viral: no, la DGT no ha aprobado una multa automática de 500 € por llevar el móvil apagado en el bolsillo",
-        "summary": "Circulan varios vídeos virales alarmistas sobre nuevas multas de tráfico que tergiversan la normativa vigente.",
-        "whatHappened": "Durante los últimos días se han viralizado vídeos en redes asegurando que entra en vigor una nueva sanción por llevar el teléfono en el coche aunque no se esté usando. La DGT y verificadores han confirmado que es falso: solo se sanciona sujetarlo o manipularlo al conducir.",
-        "whyItMatters": "Es uno de los formatos de desinformación más frecuentes en redes sociales para generar visitas rápidas a base de miedo.",
-        "perspectives": "Todos los verificadores coinciden en que la normativa de tráfico no ha cambiado en este punto desde la última reforma de la Ley de Tráfico."
-      },
-      "sources": [
-        { "name": "Maldita.es", "bias": "center", "url": "https://maldita.es", "originalTitle": "No, la DGT no multa por llevar el móvil guardado en el coche" },
-        { "name": "Newtral", "bias": "center", "url": "https://newtral.es", "originalTitle": "Qué dice realmente la Ley de Tráfico sobre el uso del móvil" }
       ]
     },
     {
@@ -154,14 +175,19 @@
       "readMinutes": 1,
       "bilingual": false,
       "verdict": "contrastado",
+      "imageUrl": "",
       "biasDistribution": { "left": 0, "center": 2, "right": 0 },
-      "biasAnalysis": "Resumen puramente deportivo basado en resultados oficiales, sin ruido de tertulias ni polémicas arbitrales infladas.",
+      "biasAnalysis": "Resumen deportivo directo basado en resultados oficiales, sin ruido de tertulias.",
       "es": {
-        "headline": "Resumen rápido deportivo: lo imprescindible de la jornada en fútbol y motor",
-        "summary": "Lo justo para no quedarte fuera de la conversación sin tragarte dos horas de tertulia deportiva.",
-        "whatHappened": "La jornada liguera deja la pelea por el liderato muy apretada de cara al cierre de año, mientras los equipos españoles preparan la próxima semana europea y el calendario de motor entra en su recta final.",
-        "whyItMatters": "Un vistazo de 30 segundos te da el contexto básico si el tema sale con amigos o en el trabajo.",
-        "perspectives": "Como has configurado Deportes en nivel 'Poco', Pulso solo te muestra aquí el titular esencial del día."
+        "headline": "Lo imprescindible del día en deporte: fútbol y motor en un minuto",
+        "summary": "Resumen conciso de la jornada para no quedarte fuera de la conversación sin tragar tertulias.",
+        "fullArticle": [
+          "La jornada liguera deja la pelea por los primeros puestos muy apretada de cara al tramo final del año, con los clubes españoles mirando ya a sus próximos compromisos europeos entre semana.",
+          "En el calendario de motor, los equipos ultiman la preparación de las últimas citas de la temporada con varios frentes abiertos en la clasificación de constructores."
+        ],
+        "whatHappened": "Resumen breve de la jornada de fútbol y motor.",
+        "whyItMatters": "Contexto rápido en 30 segundos sin ruido mediático.",
+        "perspectives": "Tienes Deportes en nivel 'Poco', así que solo aparece un resumen breve."
       },
       "sources": [
         { "name": "RTVE Deportes", "bias": "center", "url": "https://rtve.es/deportes", "originalTitle": "Resumen de la jornada deportiva" },

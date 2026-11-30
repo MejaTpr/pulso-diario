@@ -46,6 +46,23 @@ function extractAtomLink(block) {
   return match ? match[1] : extractTag(block, 'link');
 }
 
+function extractImageUrl(block) {
+  const patterns = [
+    /<media:content[^>]+url=["'](https:\/\/[^"']+)["'][^>]*>/i,
+    /<media:thumbnail[^>]+url=["'](https:\/\/[^"']+)["'][^>]*>/i,
+    /<enclosure[^>]+type=["']image\/[^"']+["'][^>]+url=["'](https:\/\/[^"']+)["'][^>]*>/i,
+    /<enclosure[^>]+url=["'](https:\/\/[^"']+)["'][^>]+type=["']image\/[^"']+["'][^>]*>/i,
+    /<img[^>]+src=["'](https:\/\/[^"']+)["'][^>]*>/i
+  ];
+  for (const rx of patterns) {
+    const m = block.match(rx);
+    if (m && m[1] && !/pixel|tracker|avatar|logo|icon|1x1/i.test(m[1])) {
+      return m[1].replace(/&amp;/g, '&');
+    }
+  }
+  return '';
+}
+
 function parseFeedXml(xml, source) {
   const items = [];
   const itemMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
@@ -61,6 +78,7 @@ function parseFeedXml(xml, source) {
       extractTag(block, 'content:encoded') ||
       '';
     const pubDate = extractTag(block, 'pubDate') || extractTag(block, 'updated') || '';
+    const imageUrl = extractImageUrl(block);
 
     if (!title || title.length < 6) continue;
 
@@ -70,8 +88,9 @@ function parseFeedXml(xml, source) {
       bias: source.bias,
       isFactCheck: Boolean(source.isFactCheck),
       title: title.slice(0, 180),
-      snippet: description.slice(0, 260),
+      snippet: description.slice(0, 320),
       url: link || source.url,
+      imageUrl: imageUrl || undefined,
       pubDate
     });
   }
@@ -112,7 +131,8 @@ function buildPrompt(allItems, todayStr) {
       factCheck: item.isFactCheck || undefined,
       title: item.title,
       snippet: item.snippet,
-      url: item.url
+      url: item.url,
+      imageUrl: item.imageUrl
     });
   }
 
@@ -120,47 +140,59 @@ function buildPrompt(allItems, todayStr) {
 
 Fecha de hoy: ${todayStr}.
 
-A continuación tienes titulares reales descargados hoy de distintos medios RSS (cada uno incluye su etiqueta orientativa de espectro editorial: "left", "center", "right", y si es un verificador de bulos).
+A continuación tienes titulares reales descargados hoy de distintos medios RSS (cada uno incluye su etiqueta orientativa de espectro editorial: "left", "center", "right", su imagen si existe, y si es un verificador de bulos).
 
 TU TAREA:
-Crea la edición diaria en JSON estricto seleccionando y agrupando las noticias más relevantes en exactamente estas cantidades aproximadas (total 12 a 15 artículos):
+Crea la edición diaria en JSON estricto seleccionando y agrupando las noticias más relevantes en exactamente estas cantidades aproximadas (total 12 a 14 artículos):
 - "espana": 4 artículos (incluye 1 bulo desmentido si aparece en Maldita/Newtral; agrupa noticias cubiertas por medios de izquierda, centro y derecha para comparar enfoques).
-- "internacional": 3 artículos (IMPORTANTÍSIMO: para esta categoría "bilingual": true, debes redactar tanto "en" en inglés natural periodístico de nivel B2/C1 como "es" en castellano, y añadir un array "vocab" con 3 palabras/expresiones útiles del texto en inglés y su significado en español).
+- "internacional": 3 artículos (IMPORTANTÍSIMO: para esta categoría "bilingual": true, debes redactar tanto "en" en inglés periodístico natural de nivel B2/C1 como "es" en castellano — incluyendo el artículo completo "fullArticle" en ambos idiomas — y añadir un array "vocab" con 3 palabras/expresiones útiles del texto en inglés y su significado en español).
 - "viral": 2 artículos (tendencias reales de internet/Google Trends España/cultura digital, explicando de qué habla todo el mundo sin caer en el sensacionalismo).
 - "gtavi": 2 artículos (prioriza cualquier noticia real sobre GTA VI / Rockstar; si hoy no hay 2 noticias nuevas de GTA VI, completa el segundo con la noticia más importante del día sobre videojuegos).
 - "tecnologia": 2 artículos (IA, gadgets, ciencia/tech relevante).
 - "deportes": 1 artículo (un único resumen muy breve con lo más destacado del día deportivo).
 
+ESTILO PERIODÍSTICO COMPLETO (MUY IMPORTANTE):
+- Además de las claves rápidas ("whatHappened", "whyItMatters", "perspectives"), DEBES redactar "fullArticle" como un array de 4 a 5 párrafos bien escritos, con estilo de periódico serio de toda la vida (narrativa fluida, contexto, datos de las fuentes, impacto y posturas enfrentadas explicadas con rigor). Que el lector sienta que está leyendo una noticia completa y bien escrita, nunca telegráfica ni robótica.
+- No inventes datos ni cifras que no estén en los titulares/extractos; si falta un detalle oficial, dilo con transparencia.
+
 REGLAS DE RIGOR Y NEUTRALIDAD:
-1. Reescribe los titulares para que sean 100% neutrales, informativos y SIN clickbait.
-2. En "biasDistribution", cuenta cuántas fuentes de tu array "sources" son "left", "center" y "right".
-3. En "verdict", usa SOLO uno de estos 4 valores exactos:
-   - "contrastado" (hechos confirmados por múltiples fuentes o datos oficiales)
-   - "opinativo" (noticia real pero con fuerte carga ideológica, polémica o enfoques enfrentados entre izquierda y derecha)
-   - "viral_sin_confirmar" (tendencia de internet, rumor o dato aún por verificar)
-   - "bulo_desmentido" (desinformación o bulo desmentido por verificadores)
-4. En "biasAnalysis", explica en 2-3 frases directas si la información es sólida o si hay sesgo/manipulación/clickbait y cómo la encuadra cada lado.
-5. Usa EXCLUSIVAMENTE URLs y nombres de fuentes que aparezcan en los datos de entrada (no inventes URLs).
+1. Reescribe los titulares para que sean 100% neutrales, elegantes, periodísticos y SIN clickbait.
+2. En "imageUrl", elige la mejor URL de imagen REAL ("imageUrl") de una de las fuentes agrupadas para ese artículo (si ninguna trae imagen, deja ""). NUNCA inventes URLs de imágenes.
+3. En "biasDistribution", cuenta cuántas fuentes de tu array "sources" son "left", "center" y "right".
+4. En "verdict", usa SOLO uno de estos 4 valores exactos:
+   - "contrastado"
+   - "opinativo"
+   - "viral_sin_confirmar"
+   - "bulo_desmentido"
+5. En "biasAnalysis", explica en 2-3 frases directas si la información es sólida o si hay sesgo/manipulación/clickbait y cómo la encuadra cada lado.
+6. Usa EXCLUSIVAMENTE URLs y nombres de fuentes que aparezcan en los datos de entrada.
 
 FORMATO JSON EXACTO DE SALIDA:
 {
   "date": "${todayStr}",
   "generatedAt": "${new Date().toISOString()}",
-  "dailyDigest": "Resumen ejecutivo de 2-3 frases con el pulso general del día.",
+  "dailyDigest": "Resumen ejecutivo de 2 frases con el pulso general del día.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "opinativo",
+      "imageUrl": "https://...",
       "biasDistribution": { "left": 1, "center": 1, "right": 1 },
       "biasAnalysis": "Explicación clara de sesgo, fiabilidad y encuadre.",
       "es": {
-        "headline": "Titular neutral sin clickbait",
-        "summary": "Resumen de 1-2 frases para la tarjeta.",
-        "whatHappened": "Qué ha pasado exactamente (hechos).",
+        "headline": "Titular periodístico neutral y elegante",
+        "summary": "Entradilla de 1-2 frases para la portada.",
+        "fullArticle": [
+          "Primer párrafo periodístico (lead) con el núcleo de la noticia.",
+          "Segundo párrafo con el contexto y los antecedentes clave.",
+          "Tercer párrafo con los detalles y reacciones de las distintas partes.",
+          "Cuarto párrafo con el impacto práctico y qué pasará a continuación."
+        ],
+        "whatHappened": "Resumen breve en 1-2 frases de los hechos.",
         "whyItMatters": "Por qué importa al ciudadano de a pie.",
         "perspectives": "Cómo lo cuenta la izquierda vs la derecha (o distintas posturas)."
       },
@@ -199,7 +231,7 @@ async function callGemini(prompt) {
         body: JSON.stringify({
           contents: [{ role: 'user', parts: [{ text: prompt }] }],
           generationConfig: {
-            temperature: 0.3,
+            temperature: 0.35,
             responseMimeType: 'application/json'
           }
         })
@@ -234,6 +266,16 @@ async function callGemini(prompt) {
 }
 
 // ======================== NORMALIZACIÓN Y GUARDADO ========================
+function sanitizeImageUrl(url) {
+  if (!url || typeof url !== 'string') return '';
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === 'https:' ? parsed.href : '';
+  } catch {
+    return '';
+  }
+}
+
 function normalizeEdition(edition, todayStr) {
   const validVerdicts = new Set(['contrastado', 'opinativo', 'viral_sin_confirmar', 'bulo_desmentido']);
   edition.date = todayStr;
@@ -252,15 +294,16 @@ function normalizeEdition(edition, todayStr) {
       id: art.id || `art-${i + 1}`,
       category: art.category || 'espana',
       importance: Math.min(5, Math.max(1, Number(art.importance) || 3)),
-      readMinutes: Math.min(4, Math.max(1, Number(art.readMinutes) || 1)),
+      readMinutes: Math.min(5, Math.max(1, Number(art.readMinutes) || 2)),
       bilingual: Boolean(art.bilingual && art.en),
       verdict: validVerdicts.has(art.verdict) ? art.verdict : 'contrastado',
+      imageUrl: sanitizeImageUrl(art.imageUrl),
       biasDistribution:
         dist.left + dist.center + dist.right > 0
           ? dist
           : art.biasDistribution || { left: 0, center: 1, right: 0 },
       biasAnalysis: art.biasAnalysis || 'Información recopilada de fuentes públicas.',
-      es: art.es || { headline: 'Sin titular', summary: '' },
+      es: art.es || { headline: 'Sin titular', summary: '', fullArticle: [] },
       ...(art.bilingual && art.en ? { en: art.en } : {}),
       ...(Array.isArray(art.vocab) && art.vocab.length ? { vocab: art.vocab } : {}),
       sources
@@ -273,7 +316,7 @@ function normalizeEdition(edition, todayStr) {
 async function main() {
   const todayStr = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Europe/Madrid'
-  }).format(new Date()); // YYYY-MM-DD en hora de España
+  }).format(new Date());
 
   console.log(`📰 Generando edición de Pulso para ${todayStr}...`);
   const results = await Promise.all(RSS_SOURCES.map(fetchSource));
