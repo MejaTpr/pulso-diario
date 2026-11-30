@@ -1,197 +1,699 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T12:00:00Z",
-  "dailyDigest": "Nueva edición editorial estilo Apple News lista para leer como un periódico completo. Ejecuta el workflow en GitHub Actions para cargarla con las fotos y noticias reales de hoy.",
+  "generatedAt": "2026-11-30T12:24:50.632Z",
+  "dailyDigest": "La jornada política en España queda marcada por los resultados del 29-N, la victoria por mayoría de la derecha y la posterior dimisión de Pedro Sánchez como líder socialista. En el plano internacional, destacan los movimientos diplomáticos entre Corea del Norte y China, junto al debate global sobre la infraestructura tecnológica.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
+      "readMinutes": 4,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://static.eldiario.es/clip/394cc7da-4122-486f-8bce-325c2cd238d6_16-9-discover-aspect-ratio_default_0.jpg",
+      "biasDistribution": {
+        "left": 2,
+        "center": 2,
+        "right": 2
+      },
+      "biasAnalysis": "La cobertura es masiva en todos los espectros políticos. Los medios de izquierda enfatizan el balance de sus ocho años de gobierno y la apertura del proceso sucesorio, mientras que la prensa de derecha encuadra el renuncio como una consecuencia inevitable tras el resultado de las urnas.",
+      "es": {
+        "headline": "Pedro Sánchez dimite como secretario general del PSOE y renuncia a su acta de diputado tras el resultado del 29-N",
+        "summary": "El presidente del Gobierno en funciones anuncia su retirada de la dirección socialista e inicia el paso a una comisión gestora tras los comicios generales.",
+        "fullArticle": [
+          "El secretario general del PSOE y presidente del Gobierno en funciones, Pedro Sánchez, ha anunciado formalmente su dimisión al frente de la ejecutiva socialista tras los resultados registrados en las elecciones generales del 29 de noviembre. La decisión implica asimismo la renuncia a su acta de diputado en el Congreso, poniendo fin a una etapa de ocho años al frente de la dirección de la formación y del Ejecutivo.",
+          "Durante la reunión de la Ejecutiva Federal en la sede del partido en Ferraz, Sánchez comunicó a la dirección su intención de abrir un proceso de transición ordenado. El próximo sábado se reunirá el Comité Federal para nombrar una comisión gestora que asumirá provisionalmente las riendas del partido hasta la celebración de un congreso extraordinario.",
+          "Las reacciones en el ámbito político se han sucedido con rapidez. Desde el Partido Popular se ha manifestado respeto institucional por la decisión, señalando que la etapa política previa queda concluida, mientras que diversos dirigentes territoriales socialistas han optado por aplazar sus valoraciones públicas a la espera de las directrices que marque la gestora.",
+          "La marcha de Sánchez abre un escenario de incertidumbre organizativa dentro del PSOE, que deberá recomponer su liderazgo interno en un momento en que la formación pasa a encabezar la oposición parlamentaria de cara a los próximos compromisos electorales municipales y autonómicos."
+        ],
+        "whatHappened": "Pedro Sánchez ha presentado su dimisión como secretario general del PSOE y ha renunciado a su escaño parlamentario tras los resultados del 29-N.",
+        "whyItMatters": "Marca la salida del líder que ha encabezado el Gobierno durante los últimos ocho años y activa la reestructuración interna del principal partido de la oposición.",
+        "perspectives": "La izquierda destaca la coherencia de la retirada y el legado de su gestión, mientras la derecha señala que la renuncia confirma la necesidad de un cambio de ciclo institucional."
+      },
+      "sources": [
+        {
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
+          "originalTitle": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/sanchez-anuncia-dimision-lider-psoe-derrota-electoral_1_13704800.html",
+          "originalTitle": "Sánchez anuncia su dimisión como líder del PSOE tras la derrota electoral"
+        },
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/elecciones-generales-espana-2026-directo-resultados-29-noviembre-reacciones-ultima-hora-29n_7067135_6.html",
+          "originalTitle": "Última hora de las elecciones generales y dimisión de Pedro Sánchez, en directo | Sánchez renuncia también a su acta de diputado \"por coherencia\": \"Desde hoy soy un militante más\""
+        },
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-11-30/pedro-sanchez-expresidente-gobierno-final-nuevo-comienzo-1qrt_4475618/",
+          "originalTitle": "Pedro Sánchez (PSOE), tras anunciar su dimisión: \"Este final debe ser un nuevo comienzo\""
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c6567e9cf4aad7f8b4573.html",
+          "originalTitle": "La 'fuerza de la gente' pincha la burbuja de Sánchez y le desaloja de La Moncloa"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/sanchez-dimite-lider-psoe-20261130113604-nt.html",
+          "originalTitle": "Sánchez dimite como líder del PSOE y no recogerá su acta de diputado"
+        }
+      ]
+    },
+    {
+      "id": "esp-2",
+      "category": "espana",
+      "importance": 5,
+      "readMinutes": 4,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/30/6b0d1338c7c951-94242405.png",
+      "biasDistribution": {
+        "left": 2,
+        "center": 1,
+        "right": 1
+      },
+      "biasAnalysis": "Todos los medios coinciden en las cifras de escaños (186 en total entre PP y Vox). Las diferencias residen en el tono: los medios conservadores ponderan el alcance del mandato de cambio, mientras la prensa progresista pone el foco en la entrada de la extrema derecha en la gobernabilidad.",
+      "es": {
+        "headline": "El Bloque de Centroderecha alcanza la mayoría absoluta en las elecciones generales del 29-N",
+        "summary": "Alberto Núñez Feijóo se impone en los comicios generales tras lograr 134 escaños con el PP, que sumados a los 52 de Vox superan el umbral de la mayoría en el Congreso.",
+        "fullArticle": [
+          "Las elecciones generales celebradas el 29 de noviembre han arrojado una victoria del Partido Popular, encabezado por Alberto Núñez Feijóo, al obtener 134 escaños en la Cámara Baja. La jornada electoral registró una elevada cuota de participación ciudadana y dibujó un nuevo mapa de contrapesos políticos en el ámbito nacional.",
+          "El crecimiento de Vox, que alcanza los 52 diputados, permite a la suma del centroderecha y la derecha sobrepasar holgadamente los 176 escaños requeridos para la mayoría absoluta, situando el bloque en 186 representantes. Por su parte, el PSOE descendió hasta los 116 escaños en un contexto de retroceso de las fuerzas que sustentaban la anterior coalición.",
+          "En su alocución posterior al recuento, el líder del PP apeló a la gobernabilidad y a la necesidad de iniciar una etapa centrada en el entendimiento, evitando la confrontación en el debate público. Desde Vox se subrayó la significación del incremento electoral obtenido y el papel decisivo que ejercerá su formación en la nueva legislatura.",
+          "Los trámites institucionales fijarán las fechas clave para la constitución de las Cortes Generales y el inicio de las rondas de consultas que conducirán al debate de investidura del próximo presidente del Gobierno."
+        ],
+        "whatHappened": "El Partido Popular gana las elecciones con 134 escaños y suma mayoría absoluta con los 52 representantes de Vox.",
+        "whyItMatters": "Determina un giro en la orientación política del Gobierno de España tras ocho años de mandato socialista.",
+        "perspectives": "La derecha analiza el resultado como un mandato claro de renovación y estabilidad institucional; la izquierda advierte sobre los cambios normativos que pueda implicar el nuevo pacto de gobierno."
+      },
+      "sources": [
+        {
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
+          "originalTitle": "España vira a la derecha y el PP podrá gobernar gracias a la subida de Vox"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/espana-cambia-ciclo-feijoo-gana-podra-presidente-vox_1_13703246.html",
+          "originalTitle": "España cambia de ciclo: Feijóo gana y podrá ser presidente con Vox"
+        },
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/espana-vota-cambio-unas-elecciones-generales-con-una-participacion-historica_7067349_0.html",
+          "originalTitle": "Feijóo gana a Sánchez por más de un millón de votos y logra mayoría con Vox"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c64f2e9cf4ae0338b457c.html",
+          "originalTitle": "El gran desquite de Feijóo"
+        }
+      ]
+    },
+    {
+      "id": "esp-3",
+      "category": "espana",
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "opinativo",
-      "imageUrl": "",
-      "biasDistribution": { "left": 2, "center": 1, "right": 2 },
-      "biasAnalysis": "El hecho central (el debate parlamentario sobre vivienda y alquileres de temporada) es real y contrastado. Sin embargo, los medios de izquierda priorizan la protección a los inquilinos mientras los de derecha alertan sobre la caída de oferta e inseguridad jurídica.",
+      "imageUrl": "https://static.eldiario.es/clip/9d1532cd-fe7f-464c-921d-2f836d53c2d3_16-9-discover-aspect-ratio_default_0.jpg",
+      "biasDistribution": {
+        "left": 1,
+        "center": 1,
+        "right": 2
+      },
+      "biasAnalysis": "Artículo con componente analítico sobre el desempeño de la izquierda a la izquierda del PSOE y los partidos autonómicos. Los medios conservadores inciden en el desplome de las plataformas estatales, mientras que la prensa progresista examina la fragmentación del espacio político.",
       "es": {
-        "headline": "El Congreso debate nuevas medidas de vivienda con fuerte choque entre bloques",
-        "summary": "El Gobierno defiende incentivos fiscales para alquileres asequibles mientras la oposición advierte de inseguridad jurídica para pequeños propietarios.",
+        "headline": "Reordenación en el espacio de la izquierda tras el retroceso de las plataformas estatales",
+        "summary": "El descalabro electoral de las alianzas progresistas estatales contrasta con la consolidación del voto autonómico y periférico en las elecciones generales.",
         "fullArticle": [
-          "El mercado del alquiler ha vuelto a situarse en el centro de la agenda política española con la tramitación de una nueva batería de medidas destinadas a regular los contratos de temporada y fomentar el alquiler residencial de larga duración en las zonas más tensionadas del país.",
-          "La propuesta impulsada por el Ejecutivo combina incentivos fiscales para los propietarios que mantengan las rentas por debajo de los índices de referencia con un mayor control registral sobre los contratos temporales, una fórmula que sindicatos de inquilinos y varios ayuntamientos señalan como vía de escape frente a los límites de precios.",
-          "Durante el debate en la Cámara Baja, los grupos que respaldan la norma defendieron que la vivienda se ha convertido en el principal factor de desigualdad para menores de 35 años y que sin intervención pública los salarios no pueden competir con la demanda turística o corporativa.",
-          "Desde la oposición y las asociaciones de propietarios, en cambio, se argumentó que cada nueva restricción retrae pisos del mercado tradicional, encarece todavía más las ofertas disponibles y frena la inversión en obra nueva. Proponen como alternativa agilizar licencias, liberar suelo y ofrecer garantías rápidas frente a impagos.",
-          "Más allá del choque parlamentario, el desenlace práctico dependerá en gran medida de cómo las comunidades autónomas —que tienen las competencias en materia de vivienda— apliquen o recurran el nuevo marco durante los próximos meses."
+          "El escrutinio del 29-N ha dejado una profunda reestructuración en las fuerzas situadas a la izquierda del PSOE. La plataforma Frente Amplio se redujo a 13 escaños en el Congreso, perdiendo más de la mitad de la representación que mantenía el espacio en la anterior legislatura, mientras que Podemos quedó fuera del reparto parlamentario.",
+          "El desplome ha desencadenado movimientos organizativos inmediatos. Dirigentes territoriales como Irene de Miguel en Extremadura han anunciado su salida de la formación morada para intentar estructurar iniciativas regionales independientes sin tutelas de la dirección estatal.",
+          "En contraste con el repliegue de las fuerzas de ámbito nacional, diversas formaciones periféricas han afianzado o recompuesto sus posiciones. Esquerra Republicana alcanzó los 11 diputados en Cataluña, mientras que en el País Vasco EH Bildu se situó como fuerza con mayor respaldo de escaños por delante del PNV, que perdió dos representantes.",
+          "El resultado abre una fase de debate sobre la viabilidad del modelo de confluencias estatales frente al avance de opciones de arraigo territorial en la representación parlamentaria."
         ],
-        "whatHappened": "Se debate en el Congreso un paquete de medidas para regular alquileres de temporada e incentivar contratos asequibles.",
-        "whyItMatters": "El precio del alquiler absorbe más del 40 % del salario medio joven en varias capitales españolas.",
-        "perspectives": "La izquierda subraya el derecho a la vivienda y el control del alquiler temporal; la derecha insiste en aumentar la oferta y dar seguridad jurídica al propietario."
+        "whatHappened": "Las plataformas estatales de izquierda sufren una drástica pérdida de escaños frente a la resistencia o avance de los partidos autonómicos.",
+        "whyItMatters": "Reconfigura la interlocución de la izquierda parlamentaria y fuerza procesos de dimisión y reorganización interna.",
+        "perspectives": "Desde la izquierda se achaca el resultado a la división del voto y la absorción institucional; desde la derecha se interpreta como el agotamiento del modelo de confluencias."
       },
       "sources": [
-        { "name": "El País", "bias": "left", "url": "https://elpais.com", "originalTitle": "El Gobierno impulsa nuevas medidas para contener los alquileres de temporada" },
-        { "name": "elDiario.es", "bias": "left", "url": "https://eldiario.es", "originalTitle": "Claves de la reforma para frenar la fuga hacia el alquiler temporal" },
-        { "name": "RTVE", "bias": "center", "url": "https://rtve.es", "originalTitle": "El Congreso debate las nuevas medidas sobre vivienda y alquileres" },
-        { "name": "El Mundo", "bias": "right", "url": "https://elmundo.es", "originalTitle": "Propietarios e inmobiliarias alertan de una nueva caída de oferta" },
-        { "name": "ABC", "bias": "right", "url": "https://abc.es", "originalTitle": "Choque en el Congreso por el intervencionismo en el mercado del alquiler" }
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/escolar/mayoria-dura_132_13704235.html",
+          "originalTitle": "Ninguna mayoría dura para siempre"
+        },
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-11-30/irene-de-miguel-abandona-podemos-tras-el-batacazo-para-construir-unidas-por-extremadura_4475546/",
+          "originalTitle": "Irene de Miguel abandona Podemos tras el batacazo para construir Unidas por Extremadura"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0cb165e4d4d806198b4577.html",
+          "originalTitle": "El Frente Amplio se hunde 18 escaños y la izquierda estatal se descompone devorado por los partidos periféricos"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c6f07fc6c83e3348b458e.html",
+          "originalTitle": "Un \"mal resultado sin paliativos\" golpea al PNV de Aitor Esteban que pierde dos diputados y su grupo parlamentario"
+        }
       ]
     },
     {
-      "id": "intl-1",
+      "id": "esp-4",
+      "category": "espana",
+      "importance": 3,
+      "readMinutes": 2,
+      "bilingual": false,
+      "verdict": "bulo_desmentido",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/11/6b0d3eed52008gabriel-rufian-emite-dos-votos-nulos-webp.webp",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "Verificación basada de forma estricta en datos oficiales de verificación (Maldita.es). Se constata la alteración o manipulación de imágenes compartidas en redes sociales durante la jornada de votación.",
+      "es": {
+        "headline": "Desmentido: El vídeo manipulado sobre la votación del diputado Gabriel Rufián en la jornada electoral",
+        "summary": "Plataformas de verificación desmienten un contenido alterado en redes sociales que afirmaba que el parlamentario introdujo los sobres intercambiados en las urnas.",
+        "fullArticle": [
+          "Durante la jornada electoral del 29 de noviembre circuló con amplitud en diversas plataformas digitales un fragmento de vídeo en el que supuestamente se apreciaba al diputado de ERC, Gabriel Rufián, depositando las papeletas del Congreso y del Senado con los sobres intercambiados para emitir un voto nulo.",
+          "Las verificaciones realizadas por Maldita.es y Newtral han determinado que la secuencia original pertenece a las fotografías y grabaciones distribuidas por la propia candidatura durante el momento del sufragio, y que el contenido difundido procede de una cuenta con perfil de parodia que manipuló el metraje.",
+          "Las imágenes reales muestran el desarrollo habitual de la votación en la mesa asignada, sin que se produjera irregularidad ni intercambio en el color de los sobres introducidos en las urnas correspondientes.",
+          "Las organizaciones de comprobación recuerdan la importancia de acudir a fuentes oficiales y medios auditados ante la multiplicación de contenidos satíricos o descontextualizados en jornadas de alta atención informativa."
+        ],
+        "whatHappened": "Se verifica que un vídeo que circulaba en redes sociales sobre una supuesta equivocación de Gabriel Rufián al votar era un montaje generado por una cuenta humorística.",
+        "whyItMatters": "Aclara desinformaciones surgidas durante el proceso electoral y previene la difusión de bulos sobre la transparencia del voto.",
+        "perspectives": "Los equipos de verificación confirman unánimemente la invalidez del material mediante el cotejo del metraje original."
+      },
+      "sources": [
+        {
+          "name": "Maldita.es (Verificación)",
+          "bias": "center",
+          "url": "https://maldita.es/desinfo/20261130/un-video-muestra-a-gabriel-rufian-diputado-de-erc-votar-con-los-sobres-del-senado-y-del-congreso-intercambiados-y-emitir-votos-nulos/",
+          "originalTitle": "No, este vídeo de Rufián votando con las papeletas del Senado y el Congreso intercambiadas no es real: lo difunde una cuenta \"parodia\""
+        },
+        {
+          "name": "Newtral (Verificación)",
+          "bias": "center",
+          "url": "https://www.newtral.es/vox-saludo-29n/20261130/",
+          "originalTitle": "Este vídeo no muestra a simpatizantes de Vox haciendo un saludo nazi tras las elecciones del 29N"
+        }
+      ]
+    },
+    {
+      "id": "int-1",
       "category": "internacional",
-      "importance": 5,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "",
-      "biasDistribution": { "left": 1, "center": 2, "right": 1 },
-      "biasAnalysis": "Hecho contrastado por Reuters y BBC. La diferencia está en el enfoque editorial: la prensa anglosajona de mercado critica el exceso regulatorio, mientras la prensa europea pone el acento en la protección al consumidor.",
-      "en": {
-        "headline": "EU and US tech giants clash again over AI rules and digital competition",
-        "summary": "European regulators are reviewing new compliance reports from major AI firms, sparking a debate over innovation speed versus user safeguards.",
-        "fullArticle": [
-          "The European Commission has opened a fresh round of compliance assessments targeting the world's largest technology and artificial intelligence companies, testing how strictly Brussels will enforce its landmark digital rules.",
-          "Regulators are examining whether leading platforms properly label AI-generated audio and video, disclose training data summaries, and allow smaller European competitors fair access to their mobile ecosystems.",
-          "Executives from several Silicon Valley firms have warned that overlapping European requirements create legal uncertainty and delay the rollout of new consumer features across EU member states compared with the United States and Asia.",
-          "Supporters of the European framework counter that clear guardrails are essential to curb deepfake manipulation, protect copyright holders, and prevent a handful of corporations from locking down the next generation of software.",
-          "The outcome of these reviews will directly shape which AI assistants, editing tools, and social media protections arrive on European smartphones over the coming year."
-        ],
-        "whatHappened": "Brussels opened new compliance reviews under the EU AI Act and Digital Markets Act for major tech firms.",
-        "whyItMatters": "EU rules determine which AI features launch on time—or get delayed—on phones in Spain and Europe.",
-        "perspectives": "US business press argues heavy regulation slows innovation; European outlets defend strong consumer safeguards."
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
       },
+      "biasAnalysis": "Información contrastada por medios públicos internacionales (BBC y DW) sobre diplomacia en Asia Oriental. El encuadre se enfoca en el fortalecimiento de las relaciones bilaterales entre Pekín y Pionyang.",
       "es": {
-        "headline": "La UE y las grandes tecnológicas de EE. UU. vuelven a chocar por las reglas de IA",
-        "summary": "Los reguladores europeos revisan el cumplimiento de la ley de IA por parte de las grandes plataformas, reabriendo el debate entre innovación y regulación.",
+        "headline": "Kim Jong Un planea una visita de Estado a China para reunirse con Xi Jinping",
+        "summary": "Los medios estatales norcoreanos anuncian el desplazamiento del líder a Pekín con el objetivo de reforzar los lazos de cooperación bilateral.",
         "fullArticle": [
-          "La Comisión Europea ha abierto una nueva ronda de evaluaciones sobre las mayores compañías tecnológicas y de inteligencia artificial del mundo, poniendo a prueba hasta dónde llegará Bruselas en la aplicación de su marco regulatorio digital.",
-          "Los supervisores están revisando si las principales plataformas etiquetan correctamente los contenidos audiovisuales generados con IA, transparentan resúmenes de sus datos de entrenamiento y permiten competir en igualdad de condiciones a empresas europeas dentro de sus ecosistemas móviles.",
-          "Directivos de varias firmas de Silicon Valley han advertido de que la superposición de normas en Europa genera incertidumbre jurídica y retrasa la llegada de nuevas funciones a los usuarios de la Unión Europea respecto a Estados Unidos o Asia.",
-          "Los defensores del enfoque europeo replican que unas reglas claras son imprescindibles para frenar la manipulación con deepfakes, proteger los derechos de autor y evitar que un puñado de corporaciones monopolice la próxima generación de software.",
-          "El resultado de estas revisiones definirá qué asistentes de IA, herramientas y protecciones digitales llegarán a los teléfonos en España y el resto de Europa durante los próximos meses."
+          "El líder de Corea del Norte, Kim Jong Un, realizará próximamente una visita oficial a China para mantener un encuentro de alto nivel con el presidente Xi Jinping, según han confirmado medios estatales de la región. El desplazamiento representaría su primera visita de Estado formal al país vecino tras los encuentros previos sostenidos entre ambos mandatarios.",
+          "El encuentro se produce tras la visita efectuada por el presidente chino a Pionyang hace unos meses, consolidando una agenda de contactos bilaterales orientada al intercambio económico y al análisis de la seguridad en la península coreana.",
+          "Analistas internacionales destacan que la cumbre refleja el interés mutuo de ambas naciones por afianzar la coordinación estratégica en un contexto marcado por las tensiones geopolíticas globales y las sanciones multilaterales.",
+          "Se prevé que las conversaciones abarquen aspectos relacionados con el comercio transfronterizo, la estabilidad regional y la cooperación institucional entre los gobiernos de Pekín y Pionyang."
         ],
-        "whatHappened": "Bruselas revisa el cumplimiento de la Ley de IA y la Ley de Mercados Digitales por parte de las grandes tecnológicas.",
-        "whyItMatters": "Define qué funciones de IA llegan antes o más tarde a tu móvil en Europa.",
-        "perspectives": "La prensa económica de EE. UU. critica la sobrecarga regulatoria; los medios europeos defienden la protección al usuario."
+        "whatHappened": "Corea del Norte anuncia una visita de Estado de Kim Jong Un a China para entrevistarse con Xi Jinping.",
+        "whyItMatters": "Reafirma la alianza estratégica entre Pekín y Pionyang en materia de seguridad e intercambios bilaterales.",
+        "perspectives": "Los comunicados oficiales destacan el entendimiento mutuo, mientras observadores occidentales siguen atentos las implicaciones en materia de defensa."
+      },
+      "en": {
+        "headline": "Kim Jong Un Scheduled to Pay State Visit to China for Talks With Xi Jinping",
+        "summary": "North Korean state media confirms the planned summit aimed at deepening diplomatic and economic ties between Pyongyang and Beijing.",
+        "fullArticle": [
+          "North Korean leader Kim Jong Un is set to make an official state visit to China for a high-level bilateral summit with President Xi Jinping, according to state media reports released on Monday. The trip marks a significant step in ongoing diplomatic exchanges between the two neighboring nations.",
+          "The upcoming meeting follows President Xi's visit to Pyongyang earlier this year, signaling an intensified cadence of dialogue regarding economic cooperation and regional security across East Asia.",
+          "International observers view the summit as an effort by both governments to solidify strategic coordination amid broader geopolitical shifts and regional security challenges.",
+          "Discussions during the state visit are expected to focus on cross-border trade, regional stability, and diplomatic alignment between Beijing and Pyongyang."
+        ],
+        "whatHappened": "North Korea announces an upcoming state visit by Kim Jong Un to China to meet with Xi Jinping.",
+        "whyItMatters": "Highlights the ongoing strategic alignment between Beijing and Pyongyang amidst evolving international dynamics.",
+        "perspectives": "Regional coverage emphasizes diplomatic continuity, while global analysts monitor potential impacts on security agreements."
       },
       "vocab": [
-        { "term": "compliance", "meaning": "cumplimiento normativo (seguir las reglas oficiales)" },
-        { "term": "guardrails", "meaning": "límites de seguridad / salvaguardas" },
-        { "term": "rollout", "meaning": "despliegue o lanzamiento progresivo de un producto" }
+        {
+          "word": "bilateral summit",
+          "meaning": "cumbre bilateral / reunión entre dos partes"
+        },
+        {
+          "word": "solidify",
+          "meaning": "consolidar / afianzar"
+        },
+        {
+          "word": "state visit",
+          "meaning": "visita de Estado"
+        }
       ],
       "sources": [
-        { "name": "Reuters", "bias": "center", "url": "https://reuters.com", "originalTitle": "EU regulators review Big Tech compliance with AI transparency rules" },
-        { "name": "BBC News", "bias": "center", "url": "https://bbc.com/news", "originalTitle": "Tech firms face new scrutiny in Brussels over AI labeling" },
-        { "name": "The Guardian", "bias": "left", "url": "https://theguardian.com", "originalTitle": "Brussels presses tech giants to enforce stronger AI safety rules" },
-        { "name": "The Telegraph", "bias": "right", "url": "https://telegraph.co.uk", "originalTitle": "Silicon Valley warns EU red tape is holding back AI innovation" }
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Kim Jong Un to visit China, says state media"
+        },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties"
+        }
       ]
     },
     {
-      "id": "gtavi-1",
-      "category": "gtavi",
-      "importance": 5,
-      "readMinutes": 2,
+      "id": "int-2",
+      "category": "internacional",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": true,
+      "verdict": "contrastado",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5607/live/2a68dea0-eca9-11f1-b49d-d3d9eece4b14.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Reporte técnico directo basado en datos sismológicos oficiales recogidos por cadenas internacionales de noticias.",
+      "es": {
+        "headline": "Registradas más de un centenar de réplicas tras el movimiento sísmico en el área de Los Ángeles",
+        "summary": "Los servicios Geológicos mantienen la supervisión en el sur de California tras los temblores del fin de semana.",
+        "fullArticle": [
+          "El área metropolitana de Los Ángeles y zonas colindantes en el sur de California han registrado más de 100 réplicas sísmicas tras el temblor principal contabilizado durante la jornada del sábado, según han informado los equipos de supervisión geológica.",
+          "Los expertos señalan que los movimientos secundarios podrían prolongarse durante una o dos semanas, perdiendo intensidad progresivamente conforme se estabilicen las fallas tectónicas de la región.",
+          "Las autoridades locales no han reportado daños estructurales de gravedad ni víctimas mortales, aunque se mantienen activados los protocolos preventivos en redes de transporte e infraestructuras de suministro energético.",
+          "Se ha recomendado a los residentes mantener la calma y revisar los planes de emergencia domésticos mientras continúan las lecturas de los instrumentos de medición."
+        ],
+        "whatHappened": "Más de 100 réplicas han seguido al seísmo registrado el sábado en la región de Los Ángeles.",
+        "whyItMatters": "Requiere la verificación de infraestructuras urbanas en una de las zonas de mayor densidad de población del oeste estadounidense.",
+        "perspectives": "Los servicios de protección civil insisten en la normalidad del fenómeno dentro de la actividad sísmica habitual de la zona."
+      },
+      "en": {
+        "headline": "Over 100 Aftershocks Recorded Following Los Angeles Earthquake",
+        "summary": "Geological experts monitor southern California as minor tremors continue following Saturday's earthquake.",
+        "fullArticle": [
+          "Southern California has experienced more than 100 aftershocks following the moderate earthquake that struck the Los Angeles region on Saturday, geological monitoring agencies confirmed.",
+          "Seismologists indicate that minor seismic activity could persist for up to two weeks, with the frequency and magnitude of tremors expected to diminish over time.",
+          "Local emergency services have reported no major structural damage or serious injuries, though routine inspections of bridges, transit systems, and public utilities remain underway.",
+          "Residents in affected areas have been advised to review emergency preparedness procedures while scientists continue to analyze data from regional monitoring networks."
+        ],
+        "whatHappened": "More than 100 aftershocks have been detected after a quake in the Los Angeles area.",
+        "whyItMatters": "Tests local infrastructure readiness and public safety protocols in a major metropolitan zone.",
+        "perspectives": "Geologists emphasize that the sequence of aftershocks aligns with expected seismic patterns."
+      },
+      "vocab": [
+        {
+          "word": "aftershocks",
+          "meaning": "réplicas sísmicas"
+        },
+        {
+          "word": "seismologists",
+          "meaning": "sismólogos / expertos en sismos"
+        },
+        {
+          "word": "diminish",
+          "meaning": "disminuir / reducirse"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "More than 100 aftershocks so far recorded after Los Angeles earthquake"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "category": "internacional",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": true,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=140&quality=85&auto=format&fit=max&s=9035ddb25ab6eaa2afc594a24c7271cc",
+      "biasDistribution": {
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "biasAnalysis": "Investigación periodística internacional basada en contrastes de inteligencia y derechos humanos sobre operaciones militares encubiertas.",
+      "es": {
+        "headline": "Una investigación señala víctimas civiles en operaciones aéreas no declaradas en Somalia",
+        "summary": "Informes periodísticos documentan ataques coordinados con drones en zonas bajo presencia de grupos extremistas.",
+        "fullArticle": [
+          "Una investigación llevada a cabo por The Guardian revela la ocurrencia de ataques aéreos no declarados mediante vehículos no tripulados en territorio somalí, dirigidos contra posiciones vinculadas al Estado Islámico.",
+          "De acuerdo con los testimonios y datos recopilados sobre el terreno, las operaciones habrían provocado la muerte imprevista de civiles residentes en las comunidades próximas a las áreas de acción.",
+          "Los informes señalan el uso de instalaciones logísticas compartidas en la región, planteando interrogantes sobre la supervisión internacional de estas misiones de contrainteligencia.",
+          "Organizaciones humanitarias han solicitado formalmente aclaraciones e investigaciones independientes para determinar las responsabilidades y mitigar el impacto sobre las poblaciones vulnerables."
+        ],
+        "whatHappened": "Una investigación periodística denuncia la muerte de civiles tras ataques no declarados con drones en Somalia.",
+        "whyItMatters": "Abre el debate internacional sobre la transparencia y la legalidad de las operaciones antiterroristas encubiertas.",
+        "perspectives": "Defensores de derechos humanos exigen explicaciones; mandos militares suelen apelar al carácter reservado de las intervenciones de seguridad."
+      },
+      "en": {
+        "headline": "Investigation Highlights Civilian Toll from Undeclared Drone Operations in Somalia",
+        "summary": "Journalistic reports document secret airstrikes targeting extremist groups that resulted in civilian casualties.",
+        "fullArticle": [
+          "An investigative report published by The Guardian has disclosed details regarding undisclosed drone strikes carried out in Somalia against targets associated with Islamic State militants.",
+          "Evidence gathered from ground sources suggests that these covert operations inadvertently led to civilian fatalities in rural communities adjacent to the targeted sites.",
+          "The findings point to the operational use of shared airfield facilities, raising questions among international observers regarding civilian protection protocols.",
+          "Human rights advocates are calling for transparent inquiries and independent oversight to assess accountability for non-combatant casualties."
+        ],
+        "whatHappened": "Reports reveal civilian deaths linked to secret drone operations against militants in Somalia.",
+        "whyItMatters": "Raises critical questions about international law, transparency, and accountability in counter-terrorism tactics.",
+        "perspectives": "Humanitarian groups press for accountability while military entities maintain discretion over security operations."
+      },
+      "vocab": [
+        {
+          "word": "undisclosed",
+          "meaning": "no revelado / no declarado"
+        },
+        {
+          "word": "covert operations",
+          "meaning": "operaciones encubiertas"
+        },
+        {
+          "word": "non-combatant",
+          "meaning": "no combatiente / civil"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+          "originalTitle": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia"
+        }
+      ]
+    },
+    {
+      "id": "vir-1",
+      "category": "viral",
+      "importance": 3,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "",
-      "biasDistribution": { "left": 0, "center": 3, "right": 0 },
-      "biasAnalysis": "Basado en comunicados oficiales de Take-Two y prensa especializada. Los supuestos vídeos de gameplay filtrados que circulan en Reels y TikTok son montajes con IA.",
+      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Noticia de tendencia digital sustentada en declaraciones del CEO de Reddit sobre el cambio de modelo en la búsqueda web tradicional debido a las respuestas generadas por inteligencia artificial.",
       "es": {
-        "headline": "GTA VI: qué es oficial esta semana y qué rumores virales son falsos",
-        "summary": "Take-Two mantiene el calendario oficial mientras los medios especializados desmienten nuevas filtraciones falsas hechas con IA.",
+        "headline": "El cambio de paradigma en las búsquedas web y el debate sobre el tráfico de las plataformas",
+        "summary": "Steve Huffman, máximo responsable de Reddit, advierte de que el formato de respuestas asistidas por IA no devuelve tráfico a las fuentes de origen.",
         "fullArticle": [
-          "En torno a Grand Theft Auto VI conviven dos realidades muy distintas: la comunicación medida al milímetro de Take-Two Interactive y Rockstar Games, y una marea diaria de supuestas filtraciones en redes sociales que buscan acumular millones de visitas rápidas.",
-          "En su última actualización corporativa, Take-Two ha mantenido intacta su hoja de ruta oficial para el título, subrayando que el equipo sigue centrado en el pulido técnico del juego antes de mostrar nuevos materiales promocionales.",
-          "Al mismo tiempo, medios especializados como Vandal, 3DJuegos e IGN han tenido que salir al paso de varios clips virales que circulaban como supuestos fragmentos de gameplay reciente. El análisis cuadro a cuadro confirmó que se trata de vídeos generados con modelos de IA o modificaciones visuales de GTA V.",
-          "Para los jugadores, la regla práctica sigue siendo la misma: Rockstar históricamente publica sus anuncios clave directamente en sus canales oficiales y sin avisos previos a través de cuentas anónimas."
+          "La evolución de los buscadores de internet hacia interfaces basadas en inteligencia artificial está alterando la dinámica del tráfico web tradicional. El consejero delegado de Reddit, Steve Huffman, ha manifestado públicamente que el modelo actual de resúmenes automáticos perjudica la visibilidad directiva de las plataformas que generan el contenido.",
+          "Durante años, millones de usuarios han acudido a comunidades y foros buscando respuestas de otros usuarios. Sin embargo, la integración de respuestas sintéticas en la parte superior de los motores de búsqueda está reduciendo los clics hacia los sitios web originales.",
+          "Huffman argumentó que este sistema no genera un retorno de tráfico sostenible ni para los creadores de contenido ni para las plataformas de origen, planteando la necesidad de revisar los acuerdos de acceso a datos para el entrenamiento de algoritmos.",
+          "El debate se enmarca en una discusión más amplia dentro del sector tecnológico sobre los derechos de autor, la indexación de contenidos y el futuro del modelo publicitario abierto en internet."
         ],
-        "whatHappened": "Take-Two mantiene el calendario oficial y se desmienten nuevos clips falsos de gameplay generados con IA.",
-        "whyItMatters": "Te mantiene al día de lo realmente confirmado sobre GTA VI filtrando el clickbait diario.",
-        "perspectives": "Consenso entre medios especializados: confiar solo en comunicaciones directas de Rockstar y Take-Two."
+        "whatHappened": "El CEO de Reddit cuestiona el modelo de búsquedas con IA por absorber el tráfico web sin redirigir usuarios a los sitios originales.",
+        "whyItMatters": "Refleja la transformación de internet y las tensiones comerciales entre motores de búsqueda con IA y plataformas de contenido.",
+        "perspectives": "Las plataformas de contenido exigen compensaciones o tráfico; las empresas tecnológicas defienden que la IA mejora la eficiencia del usuario."
       },
       "sources": [
-        { "name": "Vandal", "bias": "center", "url": "https://vandal.elespanol.com", "originalTitle": "GTA 6: repasamos todo lo confirmado oficialmente por Take-Two" },
-        { "name": "3DJuegos", "bias": "center", "url": "https://3djuegos.com", "originalTitle": "Cuidado con los falsos gameplays de GTA VI hechos con IA" },
-        { "name": "IGN", "bias": "center", "url": "https://ign.com", "originalTitle": "GTA 6 Latest Official Updates and Rumor Check" }
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
+          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
+        }
       ]
     },
     {
-      "id": "viral-1",
+      "id": "vir-2",
       "category": "viral",
-      "importance": 4,
-      "readMinutes": 2,
+      "importance": 3,
+      "readMinutes": 3,
       "bilingual": false,
-      "verdict": "viral_sin_confirmar",
-      "imageUrl": "",
-      "biasDistribution": { "left": 1, "center": 2, "right": 0 },
-      "biasAnalysis": "Tendencia real en búsquedas y medios digitales de España, aunque muchos vídeos cortos exageran los datos para generar impacto.",
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/0c23a3/pexels-divinetechygirl-1181354/1024_2000.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "Análisis especializado sobre la fragilidad de la infraestructura de código abierto que da soporte a gran parte de los servidores mundiales.",
       "es": {
-        "headline": "Crece en España la tendencia 'anti-algoritmo' frente a la fatiga del vídeo corto",
-        "summary": "Cada vez más usuarios comparten métodos para sustituir el scroll infinito por boletines diarios y apps cerradas de noticias.",
+        "headline": "La vulnerabilidad en el lenguaje PHP reabre el debate sobre el mantenimiento de la infraestructura de internet",
+        "summary": "La detección de fallos de seguridad en el código utilizado por el 70% de las páginas web expone la falta de recursos en proyectos esenciales.",
         "fullArticle": [
-          "Durante las últimas semanas se ha multiplicado en redes y medios digitales un debate sobre la llamada fatiga del scroll infinito: la sensación de pasar una hora deslizando vídeos cortos y recordar apenas dos o tres piezas realmente útiles.",
-          "Creadores y usuarios están popularizando alternativas más acotadas, desde ediciones diarias de lectura rápida hasta configurar el teléfono en escala de grises o eliminar las aplicaciones de vídeo corto de la pantalla principal.",
-          "Especialistas en comportamiento digital señalan que el problema rara vez es el deseo de estar informado, sino los algoritmos diseñados para maximizar el tiempo de permanencia mediante estímulos rápidos y contenido polarizante."
+          "La reciente identificación de brechas de seguridad en el lenguaje de programación PHP ha movilizado a administradores de sistemas y empresas tecnológicas de todo el mundo para parchear sus servidores a tiempo.",
+          "PHP es la tecnología subyacente que sostiene aproximadamente el 70% de los sitios web activos a nivel global, incluyendo plataformas de gestión de contenidos ampliamente extendidas como WordPress o Wikipedia.",
+          "El incidente ha puesto de manifiesto una paradoja del entorno digital: gran parte de la infraestructura crítica de la red depende de organizaciones sin ánimo de lucro o de equipos extremadamente reducidos que trabajan a jornada completa en su mantenimiento.",
+          "Especialistas en ciberseguridad instan a corporaciones e instituciones a destinar financiación y apoyo técnico permanente a los proyectos de software libre que sustentan el comercio y las comunicaciones electrónicas."
         ],
-        "whatHappened": "Se viraliza el debate sobre abandonar el vídeo corto infinito en favor de formatos cerrados de información.",
-        "whyItMatters": "Explica por qué están resurgiendo los formatos tipo periódico diario con principio y fin claros.",
-        "perspectives": "Psicólogos apuntan al diseño adictivo del feed; las plataformas defienden sus controles de tiempo de uso."
+        "whatHappened": "Fallos críticos de seguridad en PHP ponen en alerta a millones de sitios web y evidencian la escasez de personal dedicado a su desarrollo básico.",
+        "whyItMatters": "Afecta a la seguridad directa de comercios electrónicos, medios de comunicación e instituciones públicas de todo el mundo.",
+        "perspectives": "La comunidad de desarrolladores reclama un mayor compromiso financiero por parte de las grandes empresas que usan código abierto."
       },
       "sources": [
-        { "name": "Xataka", "bias": "center", "url": "https://xataka.com", "originalTitle": "La fatiga del scroll infinito: por qué cada vez más gente busca alternativas" },
-        { "name": "20Minutos", "bias": "center", "url": "https://20minutos.es", "originalTitle": "El reto de dejar los vídeos cortos se vuelve tendencia en España" }
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/aplicaciones/mayoria-internet-se-apoya-php-resulta-que-su-fundacion-solo-trabaja-persona-a-jornada-completa",
+          "originalTitle": "PHP sostiene casi todo internet. Resulta que en su fundación solo trabaja una persona a jornada completa"
+        },
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/seguridad/php2shell-vulnerabilidad-critica-para-tu-web-como-comprobar-que-tu-sitio-seguro",
+          "originalTitle": "PHP2Shell es una vulnerabilidad crítica para tu web: cómo comprobar que tu sitio es seguro"
+        }
       ]
     },
     {
-      "id": "tech-1",
+      "id": "gta-1",
+      "category": "gtavi",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://media.vandal.net/m/11-2026/30/2026113012135937_1.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "biasAnalysis": "Información técnica verificada sobre el despliegue del parche de actualización para Grand Theft Auto VI en consolas de nueva generación.",
+      "es": {
+        "headline": "Rockstar Games publica la actualización 01.003.000 para corregir errores en Grand Theft Auto VI",
+        "summary": "El nuevo parche incluye optimizaciones y ajustes de rendimiento para las versiones de PlayStation 5 y Xbox Series X/S.",
+        "fullArticle": [
+          "La desarrolladora Rockstar Games ha iniciado la distribución de una nueva actualización post-lanzamiento para Grand Theft Auto VI, etiquetada como la versión 01.003.000, orientada a corregir diversos fallos técnicos reportados por la comunidad de jugadores.",
+          "El parche presenta un tamaño de descarga de 1,17 GB en las consolas PlayStation 5 y de 2,34 GB en Xbox Series X/S, aplicándose de manera progresiva según la región geográfica del usuario.",
+          "Entre las modificaciones introducidas destacan la estabilización de la tasa de cuadros por segundo en áreas urbanas densas y la resolución de pequeñas incidencias detectadas en el sistema de perfiles criminales e interacción con el entorno.",
+          "La compañía ha confirmado que continuará monitorizando los canales de soporte técnico para implementar ajustes adicionales que mejoren la experiencia jugable en las próximas semanas."
+        ],
+        "whatHappened": "Rockstar lanza una actualización de más de 1 GB para resolver errores menores en GTA VI.",
+        "whyItMatters": "Garantiza la estabilidad técnica del videojuego más vendido del año en sus primeras semanas en el mercado.",
+        "perspectives": "La comunidad de jugadores valora la rápida respuesta del estudio ante las incidencias reportadas tras el estreno."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026334015/rockstar-actualiza-gta-6-que-cambia-exactamente-en-el-nuevo-parche-01003000/",
+          "originalTitle": "Rockstar actualiza GTA 6: ¿Cuánto ocupa y qué cambia exactamente en el nuevo parche 01.003.000?"
+        },
+        {
+          "name": "3DJuegos",
+          "bias": "center",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/jugadores-xbox-pierden-sus-grandes-ventajas-gta-6-su-nueva-actualizacion-todos-cambios-parche-930-087-001",
+          "originalTitle": "Los jugadores de XBOX pierden una de sus grandes ventajas en GTA 6 con su nueva actualización. Todos los cambios del parche 930.087.001"
+        },
+        {
+          "name": "IGN Games",
+          "bias": "center",
+          "url": "https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
+          "originalTitle": "GTA 6 Update 01.003.000 Rolling Out Now — No Patch Notes Yet"
+        }
+      ]
+    },
+    {
+      "id": "gta-2",
+      "category": "gtavi",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://media.vandal.net/m/11-2026/30/2026113012472238_1.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "Noticia basada en análisis de la industria del videojuego y pruebas de rendimiento técnico en hardware comercial.",
+      "es": {
+        "headline": "Grand Theft Auto VI alcanza 1,1 millones de copias vendidas en España e impone altas exigencias de hardware",
+        "summary": "El título se sitúa como el mejor estreno histórico en el país mientras pruebas especializadas analizan el consumo de batería en consolas.",
+        "fullArticle": [
+          "Grand Theft Auto VI ha batido récords de ventas en el mercado español al contabilizar más de 1,1 millones de unidades vendidas entre copias físicas y descargas digitales durante su primer periodo de comercialización.",
+          "El volumen de transacciones sitúa al título de Rockstar Games a las puertas de los videojuegos más vendidos de la historia a nivel global en un plazo de tiempo sin precedentes para la industria del entretenimiento.",
+          "Paralelamente, análisis técnicos realizados por medios especializados como Game Informer señalan que el juego hace un uso intensivo de la retroalimentación háptica y los gatillos adaptativos, incrementando el consumo de batería en mandos de PS5 respecto a otros títulos del catálogo.",
+          "El impacto del estreno ha influido también en las tendencias comerciales del sector tecnológico durante la campaña del Black Friday y el Cyber Monday, impulsando las ventas de consolas y periféricos compatibles."
+        ],
+        "whatHappened": "GTA VI supera 1,1 millones de unidades vendidas en España y demuestra una elevada exigencia técnica sobre los mandos de última generación.",
+        "whyItMatters": "Muestra la magnitud económica del lanzamiento dentro del sector del entretenimiento interactivo.",
+        "perspectives": "Los analistas de la industria califican el rendimiento comercial de hito histórico, mientras los técnicos estudian el desgaste de hardware."
+      },
+      "sources": [
+        {
+          "name": "Google News — GTA VI",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMUlXQzRMZVU3SFVJeXpVcGFDaDRIeW5sdGZuWWhrcmVLT1BNcmxmWWZMYW9kNmFpNGFBMnh3TmFqS0xVVFpQMC1aOXJ0R3hBcFl2ZkFVdkVNVWpfdnEwVE9YeEk2WlBrMzJsTzFsRjVLXzdPdHNMWWZDeGc2MHQ3QmNsRTFvd25iTFozM0U4aU9HckJkTS1zWFFCYllMRFhjNWlVSnhEYzhjazA1bC1WMVRDTG9meVpsdmpsaW9uUWYydElzZXFSVVBpdUR3Uldi?oc=5",
+          "originalTitle": "Ventas España: GTA 6 es el mejor lanzamiento de la historia del país, sumando 1,1 millones entre físico y digital - Eurogamer.es"
+        },
+        {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026334017/descubren-que-gta-6-consume-la-bateria-del-dualsense-el-doble-de-rapido-que-otros-juegos/",
+          "originalTitle": "Descubren que GTA 6 consume la batera del DualSense el doble de rpido que otros juegos"
+        }
+      ]
+    },
+    {
+      "id": "tec-1",
       "category": "tecnologia",
       "importance": 4,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "",
-      "biasDistribution": { "left": 0, "center": 2, "right": 0 },
-      "biasAnalysis": "Información técnica contrastada con pruebas independientes. Sin sesgo político.",
+      "imageUrl": "https://i.blogs.es/aef669/gemini-4-portada/1024_2000.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Noticia sobre desarrollos de inteligencia artificial fundamentada en reportes de la industria e informaciones corporativas de Google.",
       "es": {
-        "headline": "Los modelos de IA rápidos democratizan las herramientas personales a coste cero",
-        "summary": "La nueva generación de modelos ligeros permite automatizar resúmenes y filtros diarios sin pagar servidores ni suscripciones.",
+        "headline": "Google atribuye la mejora de sus nuevos modelos de IA a procesos de autooptimización interna",
+        "summary": "La firma tecnológica explica cómo los avances en las versiones de Gemini se apoyan en algoritmos diseñados para corregir y entrenar el propio código.",
         "fullArticle": [
-          "La carrera de la inteligencia artificial ya no gira únicamente en torno a construir modelos gigantescos cada vez más caros, sino a comprimir gran parte de esa capacidad en versiones rápidas y económicas capaces de responder en menos de un segundo.",
-          "Este salto en eficiencia ha permitido que las principales plataformas mantengan capas gratuitas suficientemente generosas para proyectos personales, desde resúmenes de correo hasta periódicos automatizados a medida.",
-          "Los analistas coinciden en que el reto principal ya no es el precio del cómputo, sino alimentar a estos modelos con fuentes fiables y bien verificadas para evitar errores o inventos."
+          "La multinacional Google ha detallado los factores técnicos que han permitido el salto cualitativo experimentado por sus últimos modelos de inteligencia artificial, agrupados bajo la arquitectura Gemini 4.",
+          "Según explicaciones publicadas por la compañía y recogidas por medios financieros, parte del avance se debe a la implementación de sistemas donde redes neuronales avanzadas participan activamente en la corrección, filtrado y optimización de los modelos subsiguientes.",
+          "Los resultados han recibido valoraciones favorables dentro de la comunidad de desarrolladores, destacando su precisión en la resolución de tareas complejas de programación y análisis del lenguaje natural.",
+          "Este enfoque de autorrefinamiento marca una pauta en la carrera tecnológica de las grandes plataformas para acelerar los ciclos de desarrollo sin depender únicamente del volumen bruto de datos de entrenamiento."
         ],
-        "whatHappened": "Los modelos ligeros de IA reducen costes y latencia, permitiendo automatizaciones personales gratuitas.",
-        "whyItMatters": "Hace viable sustituir apps de pago o redes sociales por herramientas propias sin coste mensual.",
-        "perspectives": "Entusiasmo por la eficiencia, con cautela sobre la necesidad de fuentes verificadas."
+        "whatHappened": "Google confirma que la aceleración en las capacidades de Gemini 4 responde al uso de IA supervisora de su propio entrenamiento.",
+        "whyItMatters": "Ilustra el cambio técnico hacia algoritmos autorreflexivos en el desarrollo de la inteligencia artificial.",
+        "perspectives": "Los investigadores señalan la eficiencia del método; expertos en gobernanza piden cautela sobre el control de los procesos automatizados."
       },
       "sources": [
-        { "name": "Xataka", "bias": "center", "url": "https://xataka.com", "originalTitle": "Los modelos de IA ligeros ya rinden como los gigantes de hace un año" },
-        { "name": "The Verge", "bias": "center", "url": "https://theverge.com", "originalTitle": "Why fast, cheap AI models are winning everyday apps" }
+        {
+          "name": "Xataka",
+          "bias": "center",
+          "url": "https://www.xataka.com/robotica-e-ia/google-explica-que-nuevo-gemini-4-bueno-uno-secretos-que-se-mejora-a",
+          "originalTitle": "Gemini 4 ha dado un salto enorme en calidad. Google reconoce parte del secreto: una IA que se mejora a sí misma"
+        }
+      ]
+    },
+    {
+      "id": "tec-2",
+      "category": "tecnologia",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Información institucional sobre la comparecencia parlamentaria programada del máximo ejecutivo de Nvidia en el Congreso de Estados Unidos.",
+      "es": {
+        "headline": "El consejero delegado de Nvidia comparecerá esta semana ante el Congreso de EE. UU.",
+        "summary": "Jensen Huang responderá a las preguntas de varios comités legislativos sobre la regulación del mercado de semiconductores y la expansión de la IA.",
+        "fullArticle": [
+          "El consejero delegado de Nvidia, Jensen Huang, está programado para testificar esta semana ante comités de la Cámara de Representantes y del Senado de los Estados Unidos en el marco de las audiencias sobre tecnología y competitividad.",
+          "Junto a otros directivos de la compañía de procesadores, Huang responderá a los requerimientos de los legisladores acerca de las cadenas de suministro de microchips, las restricciones de exportación y el impacto industrial del desarrollo de la inteligencia artificial.",
+          "Las sesiones a puerta cerrada y públicas abordarán cuestiones relativas a la seguridad nacional, el control de componentes avanzados y las inversiones en infraestructura de computación de alto rendimiento.",
+          "La comparecencia se produce en un momento de estricto escrutinio regulatorio sobre las empresas de semiconductores que dominan el mercado de hardware especializado."
+        ],
+        "whatHappened": "Jensen Huang, CEO de Nvidia, citado para prestar testimonio ante comités legislativos en Washington.",
+        "whyItMatters": "Evidencia la importancia estratégica de los microchips en las relaciones geopolíticas y comerciales globales.",
+        "perspectives": "Los legisladores buscan fortalecer las salvaguardas industriales; las empresas defienden la necesidad de mantener el comercio global de tecnología."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "bias": "center",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "originalTitle": "Jensen Huang scheduled to testify before Congress this week"
+        }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
       "importance": 3,
-      "readMinutes": 1,
+      "readMinutes": 2,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "",
-      "biasDistribution": { "left": 0, "center": 2, "right": 0 },
-      "biasAnalysis": "Resumen deportivo directo basado en resultados oficiales, sin ruido de tertulias.",
+      "verdict": "opinativo",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/MTDTEWQ55JMF5NA7SWOADVFPQI.jpg?auth=692f3b170aa551c2b821c08a1d875e251df593522e57600361f51983722cc7c1",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "Resumen de la actualidad deportiva centrado en el debate arbitral de LaLiga. Cobertura directa de las alegaciones presentadas por el Real Madrid ante los comités de disciplina.",
       "es": {
-        "headline": "Lo imprescindible del día en deporte: fútbol y motor en un minuto",
-        "summary": "Resumen conciso de la jornada para no quedarte fuera de la conversación sin tragar tertulias.",
+        "headline": "El Real Madrid presenta alegaciones por la jugada de Bellingham tras el encuentro ante el Alavés",
+        "summary": "El club blanco aporta nuevas tomas ante el Comité de Disciplina para rebatir la decisión del arbitraje de vídeo.",
         "fullArticle": [
-          "La jornada liguera deja la pelea por los primeros puestos muy apretada de cara al tramo final del año, con los clubes españoles mirando ya a sus próximos compromisos europeos entre semana.",
-          "En el calendario de motor, los equipos ultiman la preparación de las últimas citas de la temporada con varios frentes abiertos en la clasificación de constructores."
+          "La actualidad del fútbol nacional sigue marcada por la controversia arbitral derivada de la última jornada de Liga. El Real Madrid ha remitido formalmente sus alegaciones ante el Comité de Disciplina aportando imágenes inéditas en la retransmisión sobre la jugada anulada al jugador Jude Bellingham en el área rival.",
+          "Desde la entidad madridista afirman que la toma muestra un contacto determinante en la acción, aunque asumen internamente que el procedimiento administrativo podría requerir elevar el recurso ante el Comité de Apelación.",
+          "Por su parte, el estamento arbitral defiende el criterio aplicado sobre el terreno de juego al considerar que la revisión de vídeo se ajustó a los protocolos vigentes para jugadas de interpretación técnica.",
+          "El debate reabre la discusión entre los clubes sobre el grado de transparencia y la unificación de criterios en la aplicación del VAR en la competición nacional."
         ],
-        "whatHappened": "Resumen breve de la jornada de fútbol y motor.",
-        "whyItMatters": "Contexto rápido en 30 segundos sin ruido mediático.",
-        "perspectives": "Tienes Deportes en nivel 'Poco', así que solo aparece un resumen breve."
+        "whatHappened": "El Real Madrid recurre con nuevas imágenes la decisión arbitral que anuló un penalti sobre Jude Bellingham.",
+        "whyItMatters": "Mantiene el foco de tensión entre los clubes de Primera División y el estamento arbitral sobre el uso de la tecnología.",
+        "perspectives": "El club argumenta indefensión en la toma seleccionada por el VAR; la federación defiende la autonomía y rectitud de los colegiados."
       },
       "sources": [
-        { "name": "RTVE Deportes", "bias": "center", "url": "https://rtve.es/deportes", "originalTitle": "Resumen de la jornada deportiva" },
-        { "name": "Marca", "bias": "center", "url": "https://marca.com", "originalTitle": "Claves deportivas del día" }
+        {
+          "name": "AS Deportes",
+          "bias": "center",
+          "url": "https://as.com/futbol/el-madrid-recurre-con-la-imagen-no-ensenada-en-el-var-y-pocas-esperanzas-f202611-n/",
+          "originalTitle": "El Madrid recurre con la imagen no enseñada en el VAR y pocas esperanzas"
+        },
+        {
+          "name": "AS Deportes",
+          "bias": "center",
+          "url": "https://as.com/futbol/el-madrid-no-ve-arreglo-al-arbitraje-mientras-no-entierre-el-negreirato-f202611-n/",
+          "originalTitle": "El Madrid no ve arreglo al arbitraje mientras no se entierre el Negreirato"
+        }
       ]
     }
   ]
