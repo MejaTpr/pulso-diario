@@ -1,0 +1,11 @@
+{
+  "name": "pulso-diario",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Edición diaria neutral estilo Apple News + Ground News para iPhone (0€/mes en GitHub Pages + Gemini Free)",
+  "scripts": {
+    "generate": "node scripts/generate-edition.mjs",
+    "preview": "npx --yes serve ."
+  }
+}

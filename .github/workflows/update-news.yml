@@ -1,0 +1,37 @@
+name: Actualizar Edición Diaria de Pulso
+
+on:
+  schedule:
+    # 06:30 UTC (07:30 invierno / 08:30 verano en España)
+    - cron: '30 6 * * *'
+    # 18:00 UTC (19:00 invierno / 20:00 verano en España)
+    - cron: '0 18 * * *'
+  workflow_dispatch: # Permite actualizar manualmente con un clic desde GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  update-edition:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Descargar RSS y generar edición con Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/generate-edition.mjs
+
+      - name: Publicar nueva edición en GitHub Pages
+        run: |
+          git config user.name "Pulso Bot"
+          git config user.email "pulso-bot@users.noreply.github.com"
+          git add data/edition.json
+          git diff --staged --quiet || git commit -m "chore: actualizar edición diaria ($(date +'%Y-%m-%d %H:%M UTC'))"
+          git push

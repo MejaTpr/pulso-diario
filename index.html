@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Pulso — Edición Diaria</title>
+  <meta name="description" content="Actualidad neutral, análisis de sesgo y tendencias del día en 15 minutos. Sin scroll infinito." />
+
+  <!-- PWA & iOS Safari Web App -->
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Pulso" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Cabecera fija estilo Apple News -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <div class="brand-row">
+          <span class="brand-logo" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <rect width="24" height="24" rx="6" fill="currentColor"/>
+              <path d="M5 13h3.2l1.8-5 3 10 2.1-5H19" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <h1 class="brand-title">Pulso</h1>
+        </div>
+        <p id="edition-date" class="edition-date">Cargando edición...</p>
+      </div>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+          <span class="theme-icon-light" aria-hidden="true">☀</span>
+          <span class="theme-icon-dark" aria-hidden="true">☾</span>
+        </button>
+        <button id="settings-btn" class="icon-btn" aria-label="Tu algoritmo y ajustes" title="Tu algoritmo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" y1="21" x2="4" y2="14"></line>
+            <line x1="4" y1="10" x2="4" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12" y2="3"></line>
+            <line x1="20" y1="21" x2="20" y2="16"></line>
+            <line x1="20" y1="12" x2="20" y2="3"></line>
+            <line x1="1" y1="14" x2="7" y2="14"></line>
+            <line x1="9" y1="8" x2="15" y2="8"></line>
+            <line x1="17" y1="16" x2="23" y2="16"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Barra de progreso diario + selector Exprés/Completa -->
+    <div class="briefing-bar">
+      <div class="briefing-meta">
+        <span id="reading-progress-text">0 de 0 leídas · ~15 min</span>
+        <div class="mode-switch" role="group" aria-label="Duración de lectura">
+          <button class="mode-btn" data-mode="express">5 min</button>
+          <button class="mode-btn active" data-mode="full">15 min</button>
+        </div>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div id="reading-progress-fill" class="progress-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Píldoras de categorías -->
+    <nav class="category-strip" id="category-strip" aria-label="Categorías">
+      <button class="cat-pill active" data-cat="all">Hoy</button>
+      <button class="cat-pill" data-cat="espana">España</button>
+      <button class="cat-pill" data-cat="internacional">Internacional <span class="pill-sub">EN/ES</span></button>
+      <button class="cat-pill" data-cat="viral">Viral</button>
+      <button class="cat-pill" data-cat="gtavi">GTA VI</button>
+      <button class="cat-pill" data-cat="tecnologia">Tech</button>
+      <button class="cat-pill" data-cat="deportes">Deportes</button>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="main-container">
+    <!-- Banner resumen de la edición -->
+    <section id="daily-digest-banner" class="digest-banner hidden">
+      <div class="digest-label">RESUMEN DEL DÍA</div>
+      <p id="daily-digest-text" class="digest-text"></p>
+      <div id="edition-updated" class="digest-updated"></div>
+    </section>
+
+    <!-- Lista de tarjetas -->
+    <section id="news-feed" class="news-feed" aria-live="polite">
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+      <div class="skeleton-card"></div>
+    </section>
+
+    <!-- Tarjeta de cierre Anti-Scroll Infinito -->
+    <section id="finish-card" class="finish-card hidden">
+      <div class="finish-icon" aria-hidden="true">✓</div>
+      <h2 id="finish-title">Ya estás al día</h2>
+      <p id="finish-subtitle">Has visto todo lo importante de hoy sin caer en el scroll infinito. Puedes cerrar Pulso y seguir con tu día.</p>
+      <div class="finish-actions">
+        <button id="mark-all-read-btn" class="btn-secondary">Marcar todo como leído</button>
+        <button id="reset-read-btn" class="btn-ghost hidden">Reiniciar lectura de hoy</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal / Hoja de detalle estilo iOS -->
+  <div id="article-modal" class="sheet-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="sheet-panel">
+      <div class="sheet-handle-bar"><span class="sheet-handle"></span></div>
+      <div class="sheet-header">
+        <span id="modal-category-badge" class="cat-badge"></span>
+        <div class="sheet-header-right">
+          <div id="modal-lang-toggle" class="lang-toggle hidden" role="group" aria-label="Idioma">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="es">ES</button>
+          </div>
+          <button id="modal-close" class="close-circle-btn" aria-label="Cerrar">✕</button>
+        </div>
+      </div>
+
+      <div class="sheet-body" id="modal-body">
+        <!-- Rellenado dinámicamente -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Ajustes / "Tu Algoritmo" -->
+  <div id="settings-modal" class="sheet-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="sheet-panel">
+      <div class="sheet-handle-bar"><span class="sheet-handle"></span></div>
+      <div class="sheet-header">
+        <h2 id="settings-title" class="sheet-title">Tu Algoritmo</h2>
+        <button id="settings-close" class="close-circle-btn" aria-label="Cerrar ajustes">✕</button>
+      </div>
+
+      <div class="sheet-body">
+        <p class="settings-intro">Tú decides qué entra en tu edición diaria y cuánto peso tiene cada tema. Se guarda solo en tu dispositivo.</p>
+
+        <div class="settings-section">
+          <h3>Apariencia</h3>
+          <div class="segmented-control" id="theme-segmented">
+            <button data-theme-val="auto">Sistema</button>
+            <button data-theme-val="light">Claro</button>
+            <button data-theme-val="dark">Oscuro</button>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <h3>Internacional (Práctica de Inglés)</h3>
+          <div class="segmented-control" id="intl-lang-segmented">
+            <button data-intl-lang="en">Inglés primero</button>
+            <button data-intl-lang="es">Castellano primero</button>
+          </div>
+          <p class="settings-hint">Siempre podrás cambiar entre EN y ES con un toque dentro de cada noticia.</p>
+        </div>
+
+        <div class="settings-section">
+          <h3>Peso de cada categoría</h3>
+          <div id="algorithm-sliders" class="algo-list">
+            <!-- Generado desde app.js -->
+          </div>
+        </div>
+
+        <div class="settings-section ios-install-card">
+          <h3>Instalar en tu iPhone</h3>
+          <ol>
+            <li>Abre esta web en <strong>Safari</strong>.</li>
+            <li>Toca el botón <strong>Compartir</strong> (cuadrado con flecha hacia arriba).</li>
+            <li>Elige <strong>«Añadir a pantalla de inicio»</strong>.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
