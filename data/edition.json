@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T03:20:10.400Z",
-  "dailyDigest": "España afronta el inicio de la transición política tras la salida de Pedro Sánchez y los avances de negociación del PP, mientras el sector tecnológico internacional fija su foco en los debates sobre semiconductores y energía para la IA.",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T08:01:55.497Z",
+  "dailyDigest": "España afronta las consecuencias políticas tras el informe de la UCO sobre Pedro Sánchez y los pactos posteriores al 29N, mientras que en la esfera internacional destacan las advertencias de la OTAN sobre Ucrania y las tensiones en el sector tecnológico global.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,152 +10,164 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/28d9abbb-e3b2-4f51-8f97-a9d912ccb836_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/EFR7UOVLVVGK5O3TUBONPJTDXA.jpg?auth=2ac4762f8c71df4da002eff08717606ab060f9afb6cd07b0d8afc66c243a23e3",
       "biasDistribution": {
         "left": 2,
-        "center": 1,
+        "center": 2,
         "right": 2
       },
-      "biasAnalysis": "Los medios progresistas ponen la atención en la reconstrucción orgánica del PSOE tras la dimisión de Pedro Sánchez, mientras las cabeceras conservadoras inciden en la división interna del partido respecto a los plazos del congreso extraordinario.",
+      "biasAnalysis": "La cobertura refleja una acusada polarización. Los medios de derecha enfatizan la gravedad de las 22 sospechas de la UCO y el posible fin de etapa del presidente en funciones, mientras que los de izquierda cuestionan la solidez probatoria de los indicios e inciden en que el informe se basa en alusiones de terceros. Los de centro se concentran en los plazos judiciales y las implicaciones para la gobernabilidad.",
       "es": {
-        "headline": "El PSOE debate los plazos de su comisión gestora tras la renuncia de Pedro Sánchez",
-        "summary": "Las distintas federaciones del PSOE buscan articular una dirección interina mientras emergen discrepancias sobre si celebrar el congreso extraordinario antes o después de los comicios de mayo.",
+        "headline": "La Guardia Civil remite al juez los indicios sobre la supuesta vinculación de Pedro Sánchez en el 'caso Leire Díez'",
+        "summary": "La Unidad Central Operativa (UCO) de la Guardia Civil ha presentado un informe con 22 indicios ante el juez Pedraz, mientras Anticorrupción ultima el análisis sobre una eventual elevación de la causa al Tribunal Supremo.",
         "fullArticle": [
-          "Tras la confirmación de la dimisión de Pedro Sánchez al frente del PSOE, la ejecutiva socialista ha iniciado las conversaciones para estructurar una comisión gestora que asuma las riendas de la formación en un periodo crítico para la estabilidad orgánica del partido.",
-          "El nombramiento del órgano interino se perfilará en el Comité Federal convocado para este fin de semana, donde nombres como Francina Armengol, Patxi López o Rebeca Torró han resonado en las negociaciones entre federaciones para capitanear la transición política.",
-          "En el seno de la formación se han hecho evidentes dos visiones estratégicas bien diferenciadas sobre la convocatoria del congreso extraordinario. Mientras líderes territoriales como María Chivite defienden la necesidad de celebrar el cónclave lo antes posible para renovar el liderazgo sin frentes abiertos, barones como Emiliano García-Page abogan por posponerlo hasta después de los comicios de mayo.",
-          "Por su parte, la dirección saliente intenta evitar enfrentamientos públicos proponiendo que las discrepancias sobre el calendario se canalicen a través de los órganos internos, con el objetivo prioritario de conservar el capital institucional del partido en las administraciones regionales y locales."
+          "La actualidad política nacional se encuentra marcada por la entrega del informe de la Unidad Central Operativa (UCO) de la Guardia Civil al juez de la Audiencia Nacional Santiago Pedraz. El documento detalla hasta 22 indicios que, a juicio de los investigadores, sugerirían una implicación directa o de conocimiento por parte del presidente del Gobierno en funciones, Pedro Sánchez, en las actividades investigadas en el marco del denominado 'caso Leire Díez'.",
+          "Entre las evidencias aportadas por los agentes destacan mensajes interceptados entre dirigentes socialistas, referencias en conversaciones de terceros y registros informáticos recuperados. La UCO sitúa a Santos Cerdán como un posible nexo de unión en la trama, resaltando la existencia de intercambios de comunicaciones que habían sido previamente eliminados de los dispositivos examinados.",
+          "Pedro Sánchez ha reaccionado con firmeza, calificando las conclusiones del escrito policial de \"absolutamente falsas\" y expresando su \"estupor\" por haber sido objeto de indagaciones que considera carentes de las garantías procesales ordinarias. El presidente en funciones ha asegurado mantener la tranquilidad institucional y niega categóricamente haberse reunido o mantenido contactos con Leire Díez.",
+          "Por su parte, la Fiscalía Anticorrupción ultimará en los próximos días el dictamen que determinará si solicita formalmente la imputación de Sánchez. La condición de aforado del líder del Ejecutivo implica que cualquier actuación penal de este calado requeriría la elevación de una exposición razonada ante el Tribunal Supremo, un trámite cuyos plazos condicionarán de forma paralela el calendario de investidura y la gobernabilidad del país."
         ],
-        "whatHappened": "El PSOE prepara la constitución de una gestora tras la dimisión de Pedro Sánchez y debate los plazos para convocar su congreso extraordinario.",
-        "whyItMatters": "El calendario de la sucesión marcará la estabilidad de la oposición y la fortaleza de las federaciones socialistas ante las próximas citas electorales.",
-        "perspectives": "El sector afín a la ejecutiva saliente busca amortiguar el impacto orgánico, mientras barones autonómicos demandan ritmos diferenciados según sus intereses territoriales."
+        "whatHappened": "La UCO ha remitido un informe al juez Pedraz con 22 indicios sobre la supuesta relación de Pedro Sánchez con la trama investigada, hecho que el presidente en funciones niega tajantemente.",
+        "whyItMatters": "El dictamen de Anticorrupción y una eventual causa en el Tribunal Supremo pueden alterar los plazos de investidura y la reconfiguración del panorama político español.",
+        "perspectives": "La oposición exige responsabilidades inmediatas y ve confirmadas sus sospechas, mientras que el entorno del Gobierno denuncia indefensión y subraya la falta de pruebas directas en el escrito policial."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
-          "originalTitle": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales"
+          "url": "https://elpais.com/espana/2026-12-03/las-22-sospechas-que-la-uco-presenta-y-que-sanchez-califica-de-absolutamente-falsas-supuestas-reuniones-mensajes-de-la-trama-y-referencias-al-one.html",
+          "originalTitle": "Las 22 sospechas que la UCO presenta y que Sánchez califica de “absolutamente falsas”"
         },
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/torro-ofrece-presidir-gestora-psoe-francina-armengol-rechaza_1_13709705.html",
-          "originalTitle": "Varias federaciones del PSOE ofrecen a Francina Armengol presidir la gestora"
+          "url": "https://www.eldiario.es/politica/sanchez-recalca-reunio-leire-diez-informe-uco-apunta-tranquilo_1_13712255.html",
+          "originalTitle": "Sánchez recalca que \"nunca\" se reunió con Leire Díez ante el informe de la UCO"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/chivite-defiende-un-congreso-psoe-antes-posible-para-no-tener-ese-frente-abierto-antes-las-elecciones-mayo_7068088_0.html",
-          "originalTitle": "Chivite defiende un congreso del PSOE \"lo antes posible\" para no tener ese \"frente abierto\" antes de las elecciones de mayo"
+          "url": "https://www.20minutos.es/nacional/los-plazos-formacion-gobierno-feijoo-claves-ante-una-posible-imputacion-pedro-sanchez_7068841_0.html",
+          "originalTitle": "Los plazos de la formación del Gobierno de Feijóo, claves en una posible imputación de Sánchez"
+        },
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-03/sanchez-cloacas-psoe-uco-leire-guardia-civil_4477653/",
+          "originalTitle": "La UCO acabó el informe sobre Sánchez hace un mes"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0eb904e9cf4a71168b456e.html",
-          "originalTitle": "División en el PSOE ya por la fecha para sustituir a Sánchez: Chivite pide acelerar el proceso y Page lo sitúa tras las elecciones de mayo"
+          "url": "https://www.elmundo.es/espana/2026/12/03/6b106385fdddff79198b4579.html",
+          "originalTitle": "La cloaca organizó una \"campaña coordinada\" para publicar información en medios afines"
         },
         {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/sanchismo-maniobra-congreso-rapido-desactive-criticos-psoe-20261202013114-nt.html",
-          "originalTitle": "El sanchismo maniobra para un congreso rápido que desactive a los críticos del PSOE"
+          "url": "https://www.abc.es/espana/andalucia/cloacas-psoe-apodaban-maria-jesus-montero-pelos-20261202180504-nts.html",
+          "originalTitle": "Las cloacas del PSOE apodaban a María Jesús Montero «La pelos»"
         }
       ]
     },
     {
       "id": "esp-2",
       "category": "espana",
-      "importance": 5,
-      "readMinutes": 4,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/01/6b0edacd567379-16868059.webp",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b1087dc482869-47671869.jpeg",
       "biasDistribution": {
         "left": 1,
-        "center": 1,
-        "right": 2
+        "center": 2,
+        "right": 1
       },
-      "biasAnalysis": "La cobertura coincide en los contactos iniciales para el traspaso de poderes. Los medios conservadores destacan la legitimidad mayoritaria del PP, mientras los progresistas subrayan las complejidades de un acuerdo gubernamental con Vox.",
+      "biasAnalysis": "Tratamiento homogéneo sobre la apertura de las negociaciones de investidura y los cambios organizativos en el PSOE. Los análisis difieren en el grado de influencia que se atribuye a Vox en la agenda programática del PP.",
       "es": {
-        "headline": "Feijóo inicia los contactos para el traspaso de poderes mientras sondea pactos para la investidura",
-        "summary": "El equipo del PP establece las primeras vías de comunicación con el Gobierno saliente para abordar asuntos de Estado al tiempo que define el alcance de un pacto con Vox.",
+        "headline": "PP y Vox inician contactos formales para la investidura mientras Francina Armengol asume la gestora del PSOE",
+        "summary": "Alberto Núñez Feijóo arranca las conversaciones de gobernabilidad con la vista puesta en los acuerdos autonómicos, al tiempo que los socialistas configuran su dirección provisional.",
         "fullArticle": [
-          "Alberto Núñez Feijóo ha comenzado a articular el proceso de transición de poderes tras los resultados del 29N, manteniendo contactos preliminares con el Ejecutivo en funciones para coordinar cuestiones estratégicas, como la postura diplomática en la próxima cumbre del Consejo Europeo.",
-          "Desde la dirección del Partido Popular se ha enfatizado el peso representativo de la formación dentro del bloque parlamentario vencedor, apelando a la responsabilidad institucional para garantizar la estabilidad gubernamental ante los retos económicos e internacionales inmediatos.",
-          "Paralelamente, se han iniciado las ponderaciones para estructurar un eventual acuerdo de gobernabilidad con Vox, cuyo liderazgo reclama un mandato firme en la negociación programática mientras diversos dirigentes autonómicos populares señalan las ventajas y condicionantes de integrar o no a la formación en el Consejo de Ministros.",
-          "El traspaso de información ministerial se formalizará mediante interlocutores designados por ambas partes, buscando preservar la continuidad operativa de la administración pública antes de los plazos constitucionales de investidura."
+          "Tras los resultados de las elecciones generales del 29 de noviembre, las fuerzas políticas han comenzado a definir sus movimientos estratégicos. El Partido Popular ha iniciado las conversaciones formales con Vox para articular un acuerdo programático que garantice la investidura de Alberto Núñez Feijóo. Ambos partidos toman como referencia las fórmulas de coalición y pactos parlamentarios desarrolladas previamente en comunidades autónomas como Extremadura o Castilla y León.",
+          "Desde la dirección de Vox, su equipo negociador insiste en que las políticas de contenido social y presupuestario deberán reflejar su programa electoral, mientras que la formación popular busca asegurar la estabilidad legislativa priorizando la rápida aprobación de los Presupuestos Generales del Estado.",
+          "De forma paralela, el Partido Socialista aborda un periodo de reestructuración tras la dimisión de Pedro Sánchez como secretario general. Los barones territoriales han acordado que Francina Armengol presida la comisión gestora encargada de pilotar el partido hasta la celebración de un congreso extraordinario.",
+          "El proceso de sucesión se anticipa complejo, ya que diversas figuras relevantes de la formación han declinado de momento postularse públicamente, a la espera de ajustar las fechas del congreso en función del avance de las negociaciones de investidura en el Congreso de los Diputados."
         ],
-        "whatHappened": "Feijóo inicia los contactos de traspaso con Moncloa y negocia la arquitectura de apoyos parlamentarios para constituir Gobierno.",
-        "whyItMatters": "La velocidad del traspaso y el formato de alianzas determinarán la agenda legislativa y las prioridades del nuevo periodo político.",
-        "perspectives": "El PP remarca su centralidad de votos para fijar condiciones, mientras Vox exige reciprocidad de contenidos e implicación en los acuerdos."
+        "whatHappened": "El PP negocia con Vox las bases de la investidura basándose en pactos regionales, mientras el PSOE designa a Francina Armengol al frente de su gestora.",
+        "whyItMatters": "Define las prioridades del futuro Gobierno central y la estrategia de la principal fuerza de la oposición en el inicio de la nueva legislatura.",
+        "perspectives": "El PP aboga por priorizar la estabilidad presupuestaria, Vox exige compromisos programáticos firmes y el PSOE busca reorganizarse sin generar vacíos de poder."
       },
       "sources": [
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/sanchez-ofrecera-feijoo-equipo-transicion-ministerial-facilitar-aterrizaje-nuevo-gobierno_1_13709087.html",
-          "originalTitle": "Sánchez ofrecerá a Feijóo un equipo de transición ministerial para facilitar el aterrizaje del nuevo Gobierno"
+          "url": "https://www.eldiario.es/politica/armengol-acepta-presidir-gestora-psoe-pilotara-sucesion-pedro-sanchez_1_13710544.html",
+          "originalTitle": "Armengol acepta presidir la gestora del PSOE que pilotará la sucesión de Pedro Sánchez"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/feijoo-promete-gobernar-para-todos-avisa-fuerza-pp-futuro-ejecutivo-tenemos-72-diputados-cambio_7068165_0.html",
-          "originalTitle": "Feijóo promete gobernar \"para todos\" y avisa de la fuerza del PP en el futuro Ejecutivo: \"Tenemos el 72% de diputados del cambio\""
+          "url": "https://www.20minutos.es/nacional/pp-vox-preparan-terreno-para-negociar-feijoo-quiere-presupuestos-para-amarrar-legislatura-abascal-insiste-su-programa_7068856_0.html",
+          "originalTitle": "PP y Vox preparan el terreno para negociar"
         },
         {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0ea62bfdddff2b5b8b458f.html",
-          "originalTitle": "Feijóo promete un \"Gobierno estable\" que borre los \"años oscuros\" del 'sanchismo' y pide \"lealtad\" al Ejecutivo en funciones"
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/estos-son-los-cinco-dirigentes-socialistas-que-ya-se-han-borrado-carrera-por-sucesion-sanchez_7068626_0.html",
+          "originalTitle": "Estos son los cinco dirigentes socialistas que ya se han 'borrado' de la carrera"
         },
         {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/barones-populares-creen-abascal-deberian-entrar-gobierno-20261202013156-nt.html",
-          "originalTitle": "Los barones del PP creen que Vox debe entrar en el Gobierno de Feijóo"
+          "url": "https://www.abc.es/espana/andalucia/exdiputado-psoe-luis-angel-hierro-amortizada-maria-20261203071624-nts.html",
+          "originalTitle": "Voces críticas del PSOE andaluz dan por amortizada a María Jesús Montero"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/RTV0HrW2S9AhVTfDq4dQpkspWtg=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F0ba%2F121%2F32a%2F0ba12132a9b7e0ab4be0e993f96c5a1d.jpg",
+      "verdict": "opinativo",
+      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/02/rufian-feijoo-k6FG-Ro0WFJdzWwY8H8dFMSQh7EO-1200x840@diario_abc.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
-        "right": 1
+        "right": 2
       },
-      "biasAnalysis": "Tratamiento informativo objetivo enfocado en los datos oficiales de rescate marítimo, balances de supervivientes y las advertencias de las organizaciones humanitarias.",
+      "biasAnalysis": "Los medios conservadores destacan la división entre las fuerzas independentistas y nacionalistas tras la pérdida de su peso determinante en la gobernabilidad del Estado, resaltando las discrepancias públicas entre ERC y el PSOE.",
       "es": {
-        "headline": "Un naufragio en la ruta atlántica frente a Mauritania deja más de un centenar de víctimas",
-        "summary": "Una barcaza con destino a las Islas Canarias naufraga cerca de Nuadibú, dejando un elevado saldo de fallecidos y desaparecidos según confirman servicios de emergencia.",
+        "headline": "Las fuerzas parlamentarias minoritarias reajustan sus alianzas tras el mapa político salido del 29N",
+        "summary": "Dirigentes de ERC, Junts y el PNV muestran posturas encontradas ante la posición que debe adoptar el grupo socialista en la investidura de Feijóo.",
         "fullArticle": [
-          "Un trágico naufragio registrado frente a la costa de Nuadibú, Mauritania, se ha cobrado la vida de más de un centenar de personas que intentaban completar la travesía marítima hacia las Islas Canarias.",
-          "La embarcación había zarpado varios días atrás desde la costa senegalesa de Bargny transportando a bordo a entre 300 y 400 migrantes en condiciones de extrema precariedad.",
-          "Efectivos de auxilio y patrulleras mauritanas han logrado rescatar a varias decenas de supervivientes, mientras los servicios de salvamento despliegan tareas de búsqueda ante el elevado número de desaparecidos.",
-          "Las organizaciones de ayuda humanitaria advierten de la sostenida peligrosidad de la ruta atlántica y urgen a reforzar los mecanismos de cooperación e intervención en origen para frenar los accidentes mortales en alta mar."
+          "El nuevo equilibrio parlamentario derivado de las elecciones del 29 de noviembre ha alterado el protagonismo que las formaciones nacionalistas e independentistas han mantenido durante las últimas legislaturas. Formaciones como ERC, Junts y el PNV analizan los escenarios abiertos ante la constitución de las Cortes.",
+          "El portavoz de Esquerra Republicana en el Congreso, Gabriel Rufián, ha rechazado tajantemente las voces que sugieren una abstención del PSOE para facilitar un Gobierno del PP en solitario, defendiendo el valor de la representatividad de las siglas socialistas frente a las opciones de pacto con la derecha.",
+          "Por el contrario, otros sectores del nacionalismo catalán y vasco contemplan con prudencia la opción de que se facilite la investidura del candidato más votado con el fin de atenuar la presencia de Vox en las instituciones ejecutivas.",
+          "En paralelo, agrupaciones de ámbito regional como Compromís, el BNG y Adelante Andalucía entablan contactos para explorar la conformación de grupos parlamentarios propios o alianzas técnicas que les garanticen visibilidad y recursos durante la legislatura que comienza."
         ],
-        "whatHappened": "Una barcaza con cientos de migrantes naufraga frente a Mauritania en la ruta atlántica con destino a Canarias.",
-        "whyItMatters": "Pone de relieve la persistente vulnerabilidad y los riesgos extremos de las rutas migratorias marítimas hacia el sur de Europa.",
-        "perspectives": "Grupos de salvamento centran el foco en la emergencia asistencial mientras las autoridades internacionales analizan las dinámicas de las redes de transporte ilegal."
+        "whatHappened": "Las formaciones regionales e independentistas debaten su estrategia ante el Congreso tras perder la capacidad de arbitraje directo en la investidura.",
+        "whyItMatters": "El comportamiento de estos grupos condicionará la dinámica de oposición y la articulación de bloques en las Cortes Generales.",
+        "perspectives": "Gabriel Rufián exige firmeza al PSOE frente a la derecha, mientras sectores del PNV y Junts valoran escenarios pragmáticos para minimizar el peso de Vox."
       },
       "sources": [
         {
           "name": "El Confidencial",
           "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-01/mueren-100-migrantes-naufragio-mauritania-senegal-ruta-canarias_4476692/",
-          "originalTitle": "Mueren más de 100 migrantes al hundirse una embarcación rumbo a Canarias frente a las costas de Mauritania"
+          "url": "https://www.elconfidencial.com/espana/2026-12-03/el-puzzle-de-compromis-adelante-y-el-bng-para-tener-grupo-en-el-congreso-que-depende-de-feijoo_4477254/",
+          "originalTitle": "El puzzle de Compromís, Adelante y el BNG para tener grupo en el Congreso"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/01/6b0ef90afc6c8394348b459b.html",
-          "originalTitle": "Suben a más de 150 los muertos y desaparecidos en la travesía de una barcaza que había zarpado hace días de Senegal hacia Canarias"
+          "url": "https://www.elmundo.es/cataluna/2026/12/03/6b10634ce9cf4a0b3a8b458e.html",
+          "originalTitle": "El independentismo pierde la llave de la gobernabilidad de España"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/cataluna/gabriel-rufian-contundente-ante-posible-abstencion-psoe-20261202174254-nt.html",
+          "originalTitle": "Gabriel Rufián, contundente ante una posible abstención del PSOE"
         }
       ]
     },
@@ -163,41 +175,41 @@
       "id": "esp-4",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b0ed574d7e4fgabilondo-falso-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b10308869dc7mejorar-fondo-de-foto-62-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Verificación estricta realizada por plataformas independientes que confirman la suplantación de autoría en un texto compartido masivamente en redes tras la jornada electoral.",
+      "biasAnalysis": "Verificación objetiva efectuada por plataformas de fact-checking que desmienten la atribución falsa de vídeos grabados con anterioridad al resultado de las elecciones generales.",
       "es": {
-        "headline": "Desmentido: Iñaki Gabilondo no es el autor del texto viral sobre los resultados de las elecciones del 29N",
-        "summary": "Una carta de opinión atribuida erróneamente al veterano periodista pertenece a un creador de contenido y ha sido desmentida formalmente.",
+        "headline": "Desmentido: Los vídeos virales de desalojos en Ceuta no corresponden a medidas posteriores a las elecciones del 29N",
+        "summary": "Diversas publicaciones en redes sociales atribuyen a un supuesto cambio de gobierno unas imágenes de actuaciones policiales grabadas en septiembre de 2026.",
         "fullArticle": [
-          "Durante las últimas horas se ha difundido masivamente en plataformas digitales y aplicaciones de mensajería un texto de reflexión política sobre el resultado del 29N presentado bajo la autoría del periodista Iñaki Gabilondo.",
-          "Los análisis de verificación ejecutados por Maldita.es y Newtral confirman que el escrito no pertenece al comunicador, sino a una publicación realizada originalmente por el creador de contenido Antonio González Rodríguez.",
-          "El propio Gabilondo ha salido al paso para desmentir categóricamente la autoría del documento, recordando que no es la primera ocasión en que se utiliza falsamente su figura para viralizar opiniones ajenas.",
-          "Los verificadores destacan la necesidad de contrastar la firma y fuente original de las publicaciones virales antes de compartirlas en periodos de alto impacto comunicativo."
+          "En las últimas 48 horas se han difundido de manera masiva en plataformas digitales varios vídeos en los que se observa a efectivos de la Policía Nacional interviniendo en traslados y desalojos de personas migrantes en la ciudad autónoma de Ceuta. Los contenidos virales afirmaban que se trataba de las primeras ejecuciones de deportaciones impulsadas por el resultado electoral del 29N.",
+          "Las verificaciones llevadas a cabo por organismos independientes como Maldita.es y Newtral confirman que las imágenes registradas no guardan relación alguna con el proceso electoral ni con decisiones del ejecutivo en funciones posterior a los comicios.",
+          "Las grabaciones corresponden en realidad a un operativo desarrollado en septiembre de 2026 en el centro de acogida de Los Rosales y en las inmediaciones de la playa del Trampolín, en el marco de actuaciones de gestión migratoria habituales de esa fecha.",
+          "Los verificadores recuerdan la importancia de constatar la fecha de producción de los recursos audiovisuales antes de vinculárseles narrativas desinformativas o de oportunidad política en redes sociales."
         ],
-        "whatHappened": "Plataformas de fact-checking desmienten que un escrito viral sobre las elecciones de noviembre fuera redactado por Iñaki Gabilondo.",
-        "whyItMatters": "Evidencia la velocidad de propagación de atribuciones falsas que buscan utilizar la autoridad de figuras públicas para validar análisis partidistas.",
-        "perspectives": "Las organizaciones independientes de verificación aclaran el origen real del texto para evitar confusiones en la opinión pública."
+        "whatHappened": "Se desmiente que las imágenes de desalojos policiales de migrantes en Ceuta difundidas en redes correspondan a decisiones tomadas tras el 29N.",
+        "whyItMatters": "Evita la instrumentalización de material antiguo para generar bulos de impacto social y político tras unos comicios.",
+        "perspectives": "Las plataformas de fact-checking aclaran el origen cronológico del vídeo frente a intentos de desinformación interesada en redes."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261201/un-texto-de-inaki-gabilondo-sobre-las-elecciones-del-29n-creo-que-las-derechas-politicas-mediaticas-y-economicas-han-conseguido-lo-que-llevaban-anos-persiguing-desgastar-acorralar-y-acabar-con-pedro-sanchez/",
-          "originalTitle": "No, esta carta abierta que reflexiona sobre \"la presión mediática sufrida por Pedro Sánchez\" no está escrita por Iñaki Gabilondo, sino por el creador de contenido Antonio González"
+          "url": "https://maldita.es/desinfo/20261202/este-video-muestra-a-migrantes-siendo-desalojados-de-los-centros-temporales-de-acogida-tras-las-elecciones-generales-del-29n/",
+          "originalTitle": "No, este vídeo no muestra la supuesta deportación de Ceuta a Marruecos de migrantes tras las elecciones del 29N"
         },
         {
           "name": "Newtral (Verificación)",
           "bias": "center",
-          "url": "https://www.newtral.es/texto-inaki-gabilondo-elecciones-29n-falso/20261201/",
-          "originalTitle": "Iñaki Gabilondo desmiente haber escrito este texto sobre la victoria de “las derechas” en las elecciones del 29N"
+          "url": "https://www.newtral.es/policias-arrastrando-migrantes-ceuta/20261202/",
+          "originalTitle": "Las imágenes de policías arrastrando y empujando a migrantes en Ceuta son de septiembre"
         }
       ]
     },
@@ -205,137 +217,131 @@
       "id": "int-1",
       "category": "internacional",
       "importance": 5,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información institucional basada en las declaraciones oficiales y el desarrollo de las audiencias del Comité del Congreso de EE. UU.",
+      "biasAnalysis": "Información diplomática de alcance multinacional reportada con objetividad por la cadena pública británica BBC.",
       "es": {
-        "headline": "El CEO de Nvidia compadece ante el Congreso de EE. UU. por el control de exportación de microchips",
-        "summary": "Jensen Huang responde a las preguntas parlamentarias sobre el cumplimiento de las restricciones de inteligencia artificial y la seguridad de la cadena de suministro.",
+        "headline": "Marco Rubio advierte en la cumbre de la OTAN sobre el riesgo de expansión del conflicto ucraniano",
+        "summary": "El secretario de Estado de EE. UU. señala en Bruselas que las acciones hostiles de Rusia amenazan con desbordar las fronteras aliadas.",
         "fullArticle": [
-          "El consejero delegado de Nvidia, Jensen Huang, se ha presentado ante dos comités del Congreso de Estados Unidos para abordar las dudas sobre la seguridad nacional y los controles de exportación de tecnología de inteligencia artificial hacia China.",
-          "Durante la sesión, los legisladores interrogaron al directivo sobre las medidas de verificación implementadas por la compañía para impedir la filtración o transferencia no autorizada de componentes avanzados a empresas e instituciones chinas.",
-          "Huang negó categóricamente haber facilitado información sensible a agentes o competidores extranjeros, subrayando la plena colaboración de Nvidia con los marcos normativos fijados por el Departamento de Comercio estadounidense.",
-          "El testimonio se produce en un momento de fuerte escrutinio político en Washington sobre el dominio industrial del hardware de computación y los límites geopolíticos del mercado global de semiconductores."
+          "Durante la reunión de ministros de Exteriores de la Alianza Atlántica celebrada en Bruselas, el secretario de Estado estadounidense, Marco Rubio, ha alertado formalmente sobre el peligro de que los enfrentamientos bélicos derivados de la invasión rusa de Ucrania puedan extenderse a territorio de los países miembros de la OTAN.",
+          "Las declaraciones se producen tras una escalada de incursiones con drones y ataques que han afectado a infraestructuras en zonas fronterizas del este de Europa. Rubio enfatizó la necesidad de mantener una postura de disuasión colectiva sólida ante lo que calificó como una dinámica de provocaciones continuadas.",
+          "En la misma jornada, un ataque con aeronaves no tripuladas en Kyiv provocó daños materiales en la sede diplomática de Alemania, evento que provocó una enérgica condena por parte del Gobierno federal alemán y de las autoridades ucranianas.",
+          "Los aliados discuten en la capital belga la aceleración de los envíos de sistemas de defensa aérea y el refuerzo de la vigilancia en el flanco oriental para prevenir incidentes de mayor magnitud que puedan comprometer la seguridad regional."
         ],
-        "whatHappened": "Jensen Huang declara ante el Congreso de EE. UU. en el marco de las investigaciones sobre transferencias tecnológicas y exportaciones de chips de IA.",
-        "whyItMatters": "El resultado del escrutinio legislativo puede endurecer la regulación tecnológica internacional y condicionar el comercio global de hardware estratégico.",
-        "perspectives": "Los reguladores priman la seguridad geopolítica mientras la industria reclama reglas de cumplimiento claras sin asfixiar la competitividad comercial."
+        "whatHappened": "Marco Rubio alertó en la cumbre de la OTAN en Bruselas de que la guerra en Ucrania corre el riesgo de trasladarse a suelo de los países aliados.",
+        "whyItMatters": "Pone de relieve la elevada tensión de seguridad en Europa e incrementa la presión para reforzar la defensa del flanco este de la Alianza.",
+        "perspectives": "Estados Unidos y sus socios atlánticos priorizan la disuasión militar, mientras Moscú acusa a la OTAN de incrementar la beligerancia en la región."
       },
       "en": {
-        "headline": "Nvidia CEO Jensen Huang testifies before US Congress over AI chip export controls",
-        "summary": "Jensen Huang faces questioning from congressional committees regarding compliance with artificial intelligence export regulations and supply chain security.",
+        "headline": "Marco Rubio Warns NATO Allies of Ukraine War Spillover Risks",
+        "summary": "The US Secretary of State addressed foreign ministers in Brussels, pointing out that Russian hostile actions threaten NATO territory.",
         "fullArticle": [
-          "Nvidia Chief Executive Jensen Huang appeared before two US Congressional committees on Capitol Hill to answer questions surrounding national security and export controls on advanced artificial intelligence technology.",
-          "Lawmakers focused their inquiries on the verification mechanisms used by Nvidia to prevent unauthorized transfers of high-performance semiconductor components to foreign entities.",
-          "Huang firmly denied having shared sensitive information with unauthorized parties, emphasizing Nvidia's strict adherence to federal regulatory standards established by the Department of Commerce.",
-          "The hearing highlights growing bipartisan pressure in Washington to safeguard domestic semiconductor innovations amidst escalating technological competition."
+          "Speaking at a high-level NATO summit in Brussels, United States Secretary of State Marco Rubio warned allied foreign ministers that the ongoing war in Ukraine poses an increasing risk of spilling over into neighboring NATO countries.",
+          "The diplomatic warning comes amid mounting concern among European nations following a series of drone incursions and missile strikes near NATO's eastern borders. Rubio stressed that collective defense readiness must remain absolute to deter further escalation.",
+          "Highlighting the volatile situation, diplomatic facilities in Kyiv, including the German embassy, suffered damage during recent Russian aerial strikes, triggering strong condemnation from Western leaders who labelled the acts deliberate intimidation.",
+          "NATO ministers are currently evaluating plans to bolster air defense capabilities along the alliance's eastern perimeter and streamline military aid logistics to sustain Ukraine's defensive positions."
         ],
-        "whatHappened": "Jensen Huang testified before the US Congress addressing oversight on AI chip exports and national security regulations.",
-        "whyItMatters": "Increased congressional scrutiny could lead to tighter international trade restrictions on advanced computing hardware.",
-        "perspectives": "Lawmakers prioritize national security boundaries, whereas technology executives emphasize regulatory compliance and trade continuity."
+        "whatHappened": "US Secretary of State Marco Rubio warned at a NATO meeting in Brussels that the war in Ukraine could expand into alliance member countries.",
+        "whyItMatters": "Underscores worsening security risks in Europe and pressures NATO to strengthen defense infrastructure in Eastern Europe.",
+        "perspectives": "Western allies call for heightened deterrence and defensive support, while the Kremlin criticizes NATO expansionism."
       },
       "vocab": [
         {
-          "word": "scrutiny",
-          "meaning": "Escrutinio o inspección detallada"
+          "word": "spillover",
+          "meaning": "Desbordamiento o extensión indirecta de un conflicto hacia otras áreas."
         },
         {
-          "word": "adherence",
-          "meaning": "Cumplimiento o adscripción a una norma"
+          "word": "deterrence",
+          "meaning": "Disuasión; estrategia para evitar que un adversario tome acciones bélicas."
         },
         {
-          "word": "safeguard",
-          "meaning": "Salvaguardar o proteger"
+          "word": "perimeters",
+          "meaning": "Perímetros o límites exteriores de una zona defendida."
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Rubio warns Ukraine war risks spreading into other countries"
         },
         {
-          "name": "The Verge",
+          "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-          "originalTitle": "Jensen Huang’s congressional gauntlet is just getting started"
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "German embassy in Kyiv damaged as 25 killed in Russian attacks"
         }
       ]
     },
     {
       "id": "int-2",
       "category": "internacional",
-      "importance": 4,
-      "readMinutes": 4,
+      "importance": 3,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/2e98eb287bff2d9e2bb0d1138c2d594217548495/230_1012_4439_3549/master/4439.jpg?width=140&quality=85&auto=format&fit=max&s=fb9f6e8a0af5b4dcfb1a5e44cf780ddf",
       "biasDistribution": {
-        "left": 0,
-        "center": 2,
+        "left": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Reporte fundamentado en informes multilaterales emitidos por agencias de Naciones Unidas y el contraste con la respuesta diplomática oficial de las partes implicadas.",
+      "biasAnalysis": "Noticia sobre política cultural de las artes escénicas en Italia cubierta por el diario británico The Guardian, centrándose en los debates contemporáneos sobre representación y diversidad.",
       "es": {
-        "headline": "La ONU advierte de posibles crímenes de guerra cometidos en el conflicto en Líbano",
-        "summary": "Un informe de la Oficina de Derechos Humanos sostiene que existen indicios fundados sobre violaciones del derecho internacional por las partes beligerantes.",
+        "headline": "La Scala de Milán suprime el uso de 'blackface' en su nueva producción de 'Otello'",
+        "summary": "El prestigioso coliseo lírico italiano rompe con una tradición histórica en la ópera de Verdi de cara a la apertura de la temporada.",
         "fullArticle": [
-          "La Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos ha publicado un informe en el que señala que existen motivos razonables para considerar que se han cometido crímenes de guerra en las hostilidades recientes en Líbano.",
-          "El documento examina el impacto de los bombardeos sobre infraestructuras civiles y las operaciones armadas en zonas urbanas densamente pobladas.",
-          "Las autoridades de Israel han rechazado de forma tajante las conclusiones del organismo multilateral, calificando el informe de sesgado y carente de rigor metodológico.",
-          "El informe insta a la comunidad internacional a activar mecanismos independientes de rendición de cuentas para garantizar la protección de la población civil."
+          "El Teatro alla Scala de Milán ha anunciado formalmente que eliminará el uso de maquillaje oscuro ('blackface') para la caracterización del personaje principal en su próxima producción de 'Otello', obra maestra de Giuseppe Verdi que inaugurará la temporada operística.",
+          "La decisión rompe con una práctica secular en los escenarios italianos y busca adecuar la representación dramática a la sensibilidad artística y social contemporánea, evitando recurrir a elementos de caracterización considerados racistas en el ámbito internacional.",
+          "El cambio de criterio ha reabierto el debate cultural en Italia entre quienes defienden la actualización de los códigos escénicos y aquellos que abogan por el respeto riguroso a las tradiciones historicistas del montaje teatral.",
+          "Desde la dirección artística del teatro se ha señalado que la calidad del elenco vocal y la profundidad psicológica de la interpretación de Verdi deben primar sobre convencionalismos estéticos obsoletos."
         ],
-        "whatHappened": "La ONU alerta en un informe sobre probables violaciones sistemáticas del derecho internacional humanitario durante los combates en Líbano.",
-        "whyItMatters": "Refuerza la presión diplomática internacional para establecer un alto el fuego supervisado y verificar las denuncias sobre abusos a civiles.",
-        "perspectives": "Naciones Unidas urge a investigaciones independientes mientras el Gobierno israelí denuncia parcialidad institucional."
+        "whatHappened": "La Scala de Milán prescindirá del maquillaje de caracterización racial en la representación del rol principal de la ópera Otello.",
+        "whyItMatters": "Refleja la transformación de las instituciones culturales europeas en la revisión de prácticas artísticas tradicionales.",
+        "perspectives": "Defensores de la medida valoran la sensibilidad antirracista, mientras detractores critican la alteración de la tradición operística."
       },
       "en": {
-        "headline": "UN report highlights potential war crimes in Lebanon conflict",
-        "summary": "The United Nations Human Rights Office states there are reasonable grounds to believe breaches of international law occurred during recent military hostilities.",
+        "headline": "Milan’s La Scala to Drop Blackface from Otello for First Time in Its History",
+        "summary": "The famed Italian opera house breaks with historic tradition for its upcoming season-opening Verdi production.",
         "fullArticle": [
-          "The Office of the UN High Commissioner for Human Rights released a comprehensive report indicating reasonable grounds to suspect war crimes were committed during armed engagements in Lebanon.",
-          "The document evaluates the destruction of essential civilian infrastructure and the escalation of military strikes in high-density areas.",
-          "Israeli official representatives rejected the findings, deeming the document structurally biased and factually flawed.",
-          "The United Nations reiterated its call for independent accountability channels to ensure international humanitarian standards are respected."
+          "Milan's historic opera house, La Scala, will break with long-standing tradition by abandoning the use of dark makeup in its upcoming production of Giuseppe Verdi’s 'Otello', scheduled to open the new season.",
+          "The decision marks the first time in the institution’s history that the lead role will not rely on traditional racial makeup, aligning the theater with international standards on theatrical representation and racial sensitivity.",
+          "The move has reignited a broader cultural debate in Italy regarding modern theatrical stagings, contrasting progressive calls for inclusivity against conservative defenses of historical staging practices.",
+          "Artistic management emphasized that the psychological intensity of Verdi’s music and dramatic storytelling does not depend on outdated theatrical conventions."
         ],
-        "whatHappened": "A UN report identified potential international law violations by combatants during military actions in Lebanon.",
-        "whyItMatters": "It intensifies international diplomatic focus on civil protection and legal accountability in active conflict zones.",
-        "perspectives": "UN monitors demand independent scrutiny whereas targeted state authorities dismiss the report as politically motivated."
+        "whatHappened": "La Scala in Milan will stop using dark makeup for the main character in its production of Verdi's Otello.",
+        "whyItMatters": "Highlights how European cultural landmarks are updating historical practices in response to modern diversity standards.",
+        "perspectives": "Supporters champion the end of outdated racial tropes, while traditionalists argue for historical staging authenticity."
       },
       "vocab": [
         {
-          "word": "breaches",
-          "meaning": "Infracciones o vulneraciones"
+          "word": "abandoning",
+          "meaning": "Abandono o renuncia a una práctica habitual."
         },
         {
-          "word": "engagements",
-          "meaning": "Enfrentamientos armados"
+          "word": "reignited",
+          "meaning": "Reavivado o vuelto a encender un debate previo."
         },
         {
-          "word": "scrutiny",
-          "meaning": "Examen o fiscalización rigurosa"
+          "word": "outdated",
+          "meaning": "Obsoleto o anticuado en relación con los tiempos actuales."
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict"
-        },
-        {
-          "name": "DW World",
-          "bias": "center",
-          "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Israel might have committed war crimes in Lebanon — UN"
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+          "originalTitle": "Milan’s La Scala to drop blackface from Otello for first time in its history"
         }
       ]
     },
@@ -346,59 +352,59 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2513/live/d73a67d0-eda2-11f1-99b6-a35a62fa4264.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
+        "left": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Cobertura objetiva basada en declaraciones de las autoridades portuarias y los equipos de auxilio en África Occidental.",
+      "biasAnalysis": "Reportaje especializado en ciberseguridad global publicado por The Guardian, analizando las implicaciones de la IA en la vulnerabilidad de infraestructuras críticas gubernamentales.",
       "es": {
-        "headline": "Más de 220 personas fallecen en un trágico naufragio frente a las costas mauritanas",
-        "summary": "Las autoridades locales confirman la magnitud de la tragedia en la travesía migratoria rumbo al archipiélago canario.",
+        "headline": "Canadá detecta un ciberataque asistido por inteligencia artificial contra sus redes públicas",
+        "summary": "Las autoridades gubernamentales advierten de posibles interrupciones en portales institucionales tras neutralizar una intrusión avanzada.",
         "fullArticle": [
-          "Representantes oficiales en Mauritania han elevado a más de 220 el número de fallecidos tras el vuelco de una embarcación de madera frente a sus costas marítimas.",
-          "La embarcación había registrado fallos de flotabilidad debido al exceso de pasaje en una de las rutas marítimas más arriesgadas del continente.",
-          "Los equipos de salvamento marítimo continúan patrullando la zona costera ante la posibilidad de recuperar más cuerpos o asistir a los pocos supervivientes.",
-          "Este suceso se sitúa entre los naufragios más mortíferos registrados este año en el corredor migratorio del Atlántico hacia Europa."
+          "El Gobierno de Canadá ha emitido una alerta pública tras detectar actividad no autorizada y continuada en sus redes informáticas gubernamentales, ejecutada mediante la utilización de herramientas avanzadas de inteligencia artificial.",
+          "Los expertos del Centro Canadiense de Ciberseguridad confirmaron que las intrusiones tenían como objetivo vulnerar bases de datos gubernamentales y no descartan que algunos portales de servicios al ciudadano deban ser desconectados de forma preventiva.",
+          "Este incidente se encuadra en un aumento global de ciberataques impulsados por modelos de aprendizaje automático capaces de automatizar la búsqueda de fallos de seguridad en infraestructuras críticas a gran escala.",
+          "Las autoridades de Ottawa trabajan en coordinación con agencias internacionales para reforzar los cortafuegos institucionales y mitigar los riesgos derivados de la sofisticación de esta nueva amenaza digital."
         ],
-        "whatHappened": "Las autoridades mauritanas confirman la muerte de más de 220 personas al volcar una embarcación en el Atlántico.",
-        "whyItMatters": "Muestra el drástico incremento de la siniestralidad en las travesías migratorias de larga distancia sin medios de navegación adecuados.",
-        "perspectives": "Las agencias internacionales demandan reforzar el auxilio en mar abierto frente al agravamiento del peligro en las rutas hacia Canarias."
+        "whatHappened": "Las autoridades canadienses han identificado intrusiones informáticas contra infraestructuras del Estado valiéndose de herramientas de IA.",
+        "whyItMatters": "Muestra la creciente sofisticación de los ataques informáticos estatales y la vulnerabilidad de los servicios públicos digitales.",
+        "perspectives": "Los responsables informáticos priorizan el aislamiento de sistemas, mientras expertos piden marcos éticos estrictos sobre el desarrollo de IA defensiva."
       },
       "en": {
-        "headline": "Over 220 migrants die in capsized vessel disaster off Mauritania",
-        "summary": "Local authorities confirm a severe casualties count following a maritime disaster on the Atlantic route to Spain.",
+        "headline": "Canada Warns of AI-Enabled Cyberattack Targeting Public Networks",
+        "summary": "Government officials warn that public websites may experience outages following unauthorized digital intrusions.",
         "fullArticle": [
-          "Mauritanian government officials confirmed that more than 220 people died after a wooden vessel carrying migrants capsized in coastal waters.",
-          "Structural failure and severe overcrowding contributed to the vessel overturning during the treacherous journey toward the Canary Islands.",
-          "Maritime search teams continue patrolling coastal areas in an effort to locate survivors and recover missing passengers.",
-          "The incident represents one of the deadliest single casualties along the Atlantic migration route this year."
+          "The Canadian government has issued an urgent warning after detecting sustained unauthorized access to its official digital networks, executed with the aid of artificial intelligence tools.",
+          "Cybersecurity officials confirmed that the intruders utilized machine-learning algorithms to identify and exploit vulnerabilities across state platforms, warning that several public web services might go offline temporarily for remediation.",
+          "The incident highlights a growing global concern regarding the deployment of AI-driven cyber weapons capable of penetrating complex defense infrastructure rapidly.",
+          "Authorities in Ottawa are collaborating with international intelligence partners to patch systemic vulnerabilities and bolster digital defenses against sophisticated automated threats."
         ],
-        "whatHappened": "A vessel capsized off the coast of Mauritania, resulting in more than 220 reported fatalities.",
-        "whyItMatters": "It underlines the catastrophic risks associated with unseaworthy vessels along Atlantic crossing routes.",
-        "perspectives": "Humanitarian bodies call for emergency search capabilities to alleviate high mortality rates in open water crossings."
+        "whatHappened": "Canada detected unauthorized cyber activity targeting government networks using artificial intelligence.",
+        "whyItMatters": "Demonstrates the escalating risk posed by AI-powered hacking techniques to critical government infrastructure.",
+        "perspectives": "Security agencies stress urgent defensive upgrades, while tech analysts call for international cyber-warfare regulation."
       },
       "vocab": [
         {
-          "word": "overcrowding",
-          "meaning": "Hacinamiento o exceso de aforo"
+          "word": "intrusions",
+          "meaning": "Intrusiones o accesos no autorizados a sistemas informáticos."
         },
         {
-          "word": "treacherous",
-          "meaning": "Peligroso o traicionero"
+          "word": "remediation",
+          "meaning": "Corrección o subsanación de fallos de seguridad."
         },
         {
-          "word": "casualties",
-          "meaning": "Víctimas o fallecidos"
+          "word": "bolster",
+          "meaning": "Reforzar o fortalecer una estructura o medida defensiva."
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "More than 220 migrants die after boat capsizes off Mauritania, official says"
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+          "originalTitle": "Canada warns some public websites may go offline after detecting AI enabled cyber attack"
         }
       ]
     },
@@ -415,32 +421,32 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis técnico sobre la fragilidad del ecosistema de software libre y las vulnerabilidades descubiertas en componentes esenciales de internet.",
+      "biasAnalysis": "Análisis de divulgación tecnológica sobre la fragilidad de la infraestructura de software libre que sostiene la web mundial.",
       "es": {
-        "headline": "La detección de fallos críticos en PHP pone de relieve la vulnerabilidad del software abierto",
-        "summary": "La alerta sobre fallos de seguridad en un lenguaje que sostiene el 70 % de la web reabre el debate sobre el apoyo a sus desarrolladores fundamentales.",
+        "headline": "La crisis de seguridad en PHP reabre la alarma sobre la sostenibilidad técnica de la web",
+        "summary": "A pesar de impulsar cerca del 70% de las páginas de internet, la fundación encargada de mantener el lenguaje PHP cuenta con escaso personal contratado.",
         "fullArticle": [
-          "Esta semana se ha desencadenado una intensa movilización en la comunidad de ciberseguridad tras la localización de vulnerabilidades de alto impacto en PHP, lenguaje de programación tras plataformas como WordPress o Wikipedia.",
-          "Especialistas del sector señalan que, pese a sostener cerca del 70 % de las páginas web en todo el mundo, la fundación encargada de mantener el código central cuenta con recursos humanos extraordinariamente reducidos a jornada completa.",
-          "El hallazgo de la vulnerabilidad denominada PHP2Shell ha obligado a administradores de sistemas a auditar y parchear servidores a marchas forzadas para evitar intrusiones masivas.",
-          "El debate en la industria digital se centra en cómo los gigantes tecnológicos que dependen de estas herramientas abiertas deben comprometerse financieramente con el mantenimiento continuo de la infraestructura de internet."
+          "La detección de fallos críticos de seguridad en el lenguaje de programación PHP ha encendido las alarmas en el sector tecnológico internacional. PHP es el código que sostiene cerca del 70% de las páginas web del planeta, incluyendo plataformas masivas como WordPress o Wikipedia.",
+          "La vulnerabilidad 'PHP2Shell' permite teóricamente la ejecución remota de código en servidores desactualizados. Sin embargo, el aspecto que más sorpresa ha generado en las redes es el descubrimiento de que la fundación que mantiene este pilar del código abierto solo cuenta con un desarrollador a jornada completa.",
+          "Especialistas en ciberseguridad subrayan la paradoja de que infraestructuras digitales multimillonarias dependan del trabajo voluntario de pequeñas comunidades informáticas sin financiación estable.",
+          "Las empresas y administraciones públicas se apresuran a aplicar los parches lanzados de urgencia para evitar ataques automatizados dirigidos a explotar este fallo en la red."
         ],
-        "whatHappened": "Fallos críticos en el lenguaje PHP abren un debate global sobre la escasez de recursos asignados a mantener software básico para la red.",
-        "whyItMatters": "Demuestra cómo la estabilidad digital global depende de proyectos con estructuras organizativas mínimas.",
-        "perspectives": "Expertos en ciberseguridad solicitan que las grandes plataformas inviertan activamente en la sostenibilidad del código abierto."
+        "whatHappened": "Se detectan fallos críticos en PHP, revelando que el lenguaje clave de internet depende de una estructura de mantenimiento mínima.",
+        "whyItMatters": "Pone de manifiesto el riesgo estructural de la red al depender de proyectos de software libre con escasos recursos financieros.",
+        "perspectives": "La comunidad de desarrolladores exige a las corporaciones tecnológicas destinar fondos al sostenimiento del código abierto subyacente."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
           "url": "https://www.xataka.com/aplicaciones/mayoria-internet-se-apoya-php-resulta-que-su-fundacion-solo-trabaja-persona-a-jornada-completa",
-          "originalTitle": "PHP sostiene casi todo internet. Resulta que en su fundación solo trabaja una persona a jornada completa"
+          "originalTitle": "PHP sostiene casi todo internet. Resulta que en su fundación solo trabaja una persona"
         },
         {
           "name": "Xataka Magnet",
           "bias": "center",
           "url": "https://www.xataka.com/seguridad/php2shell-vulnerabilidad-critica-para-tu-web-como-comprobar-que-tu-sitio-seguro",
-          "originalTitle": "PHP2Shell es una vulnerabilidad crítica para tu web: cómo comprobar que tu sitio es seguro"
+          "originalTitle": "PHP2Shell es una vulnerabilidad crítica para tu web"
         }
       ]
     },
@@ -450,123 +456,123 @@
       "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "viral_sin_confirmar",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/01/6b0eb1448dffc5-53557468.jpeg",
+      "verdict": "opinativo",
+      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Revisión sobre un fenómeno viral en TikTok basado en técnicas de edición y actuación que forman parte de una campaña narrativa publicitaria.",
+      "biasAnalysis": "Cobertura sobre el cambio de modelo de negocio en las plataformas de contenidos ante la llegada de la búsqueda por inteligencia artificial.",
       "es": {
-        "headline": "Un perfil viral que afirma viajar desde el año 2055 resulta ser una estrategia de marketing narrativo",
-        "summary": "El proyecto digital 'White Mask' acumula millones de reproducciones con vídeos de entornos urbanos desiertos grabados mediante edición visual.",
+        "headline": "El CEO de Reddit advierte sobre el fin de la web abierta debido al consumo de datos de las IA",
+        "summary": "Steve Huffman afirma que los asistentes conversacionales de búsqueda destruyen el modelo de tráfico hacia las fuentes originales de información.",
         "fullArticle": [
-          "En las últimas semanas se ha popularizado en redes sociales la cuenta de 'White Mask', un perfil cuyo creador afirma comunicarse desde el año 2055 mostrando espacios emblemáticos totalmente desocupados.",
-          "El uso de técnicas de edición de imágenes para borrar peatones y vehículos ha generado especulación entre usuarios de plataformas cortas como TikTok e Instagram.",
-          "Investigaciones sobre la autoría del canal revelan que se trata de un proyecto de ficción planificado en colaboración con marcas comerciales para lanzar una futura serie de entretenimiento.",
-          "El fenómeno subraya cómo la ficción transmedia aprovecha los formatos virales para captar audiencias masivas sin requerir campañas publicitarias convencionales."
+          "El máximo ejecutivo de Reddit, Steve Huffman, ha generado un intenso debate en el sector digital tras declarar que el paradigma de la web abierta tal y como se conocía ha llegado a su fin debido al auge de la inteligencia artificial.",
+          "Huffman señaló que los nuevos motores de búsqueda basados en IA ofrecen respuestas sintetizadas directas sin redirigir visitas hacia los creadores de contenido o los foros donde se generó la información original, eliminando el incentivo económico y de tráfico.",
+          "Como consecuencia, la plataforma ha comenzado a restringir el acceso no remunerado a sus datos para evitar que los grandes modelos de lenguaje entrenen sus sistemas de forma gratuita con la actividad de sus usuarios.",
+          "La posición de Reddit refleja una tendencia creciente entre grandes editores de internet, que buscan blindar su propiedad intelectual frente al avance de los gigantes del sector de la IA."
         ],
-        "whatHappened": "Una popular cuenta viral que aseguraba retransmitir desde el futuro se confirma como una ficción transmedia promocional.",
-        "whyItMatters": "Refleja las variaciones en las estrategias de marketing digital y la rápida adopción de narrativas inmersivas en redes sociales.",
-        "perspectives": "Analistas de redes sociales estudian cómo el entretenimiento de ficción se confunde con la realidad debido a los nuevos formatos de vídeo."
+        "whatHappened": "Steve Huffman (Reddit) critica que las búsquedas mediante IA no devuelven tráfico a las webs y justifica el bloqueo de accesos masivos de datos.",
+        "whyItMatters": "Anticipa una internet más fragmentada y de acceso restringido, donde la información ya no estará abierta libremente a los indexadores.",
+        "perspectives": "Las plataformas defienden su derecho a monetizar sus datos, mientras los desarrolladores de IA argumentan que la restricción perjudica el conocimiento libre."
       },
       "sources": [
         {
-          "name": "20Minutos Tendencias",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/asi-es-white-mask-creador-contenido-que-dice-venir-2055-un-proyecto-narrativo-con-marcas-planes-crear-una-serie_7068112_0.html",
-          "originalTitle": "Así es White Mask, el creador de contenido que dice venir del 2055: un proyecto narrativo con marcas y planes de crear una serie"
+          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
+          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta"
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 5,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/10/104222/grand-theft-auto-vi-2026111815274997_10.jpg",
+      "imageUrl": "https://media.vandal.net/m/10/104222/grand-theft-auto-vi-2026111815274997_8.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Reporte de datos de mercado procedentes de firmas analistas de la industria del videojuego como Circana.",
+      "biasAnalysis": "Cobertura especializada en videojuegos sobre las dinámicas de juego y los hitos comerciales del título de Rockstar Games.",
       "es": {
-        "headline": "GTA VI acapara el 40 % del tiempo total de juego en consolas en su primera semana",
-        "summary": "Los datos de uso en plataformas de última generación ratifican un impacto histórico de consumo durante los primeros días tras el lanzamiento.",
+        "headline": "GTA VI permite completar su modo historia sin cometer bajas virtuales y alcanza récords de ventas",
+        "summary": "Comunidades de jugadores confirman la viabilidad del reto 'pacifista' mientras Rockstar anuncia superar los 32,5 millones de copias vendidas.",
         "fullArticle": [
-          "El esperado lanzamiento de Grand Theft Auto VI ha marcado un registro sin precedentes en la industria del entretenimiento interactivo al concentrar el 40 % del tiempo total dedicado por los usuarios de PlayStation 5 y Xbox Series X/S.",
-          "Las métricas facilitadas por firmas especializadas de análisis ponen de manifiesto una hegemonía del título de Rockstar Games frente al resto del catálogo comercial durante su semana inicial.",
-          "El volumen de datos de red registrado por operadoras de telecomunicaciones también experimentó picos extremos coincidiendo con la precarga y descarga de las actualizaciones de lanzamiento.",
-          "Analistas del sector apuntan a que este nivel de penetración consolidará las ventas del producto durante los próximos trimestres."
+          "El esperado Grand Theft Auto VI continúa acaparando la atención de la industria de los videojuegos. Varios analistas y jugadores han verificado que, por primera vez en la franquicia de Rockstar Games, el título ha sido diseñado de forma que permite completar la campaña principal sin abatir a ningún personaje no jugador.",
+          "Un usuario ha documentado en redes la consecución del reto pacifista aprovechando las mecánicas de sigilo, evasión y resolución no violenta incorporadas en el diseño de misiones de esta entrega.",
+          "En el ámbito comercial, la editora ha confirmado que GTA VI ha superado los 32,5 millones de copias distribuidas en sus primeras semanas de disponibilidad, generando picos de tráfico en las redes de telecomunicaciones durante sus actualizaciones.",
+          "Asimismo, la compañía ha lanzado un nuevo parche de optimización que prepara el título para futuras ampliaciones territoriales en su modalidad multijugador."
         ],
-        "whatHappened": "GTA VI registra récords históricos de horas jugadas al acaparar cuatro de cada diez horas consumidas en consolas de última generación.",
-        "whyItMatters": "Demuestra la capacidad de tracción económica del título y su impacto directo en el consumo global de ocio digital.",
-        "perspectives": "La industria destaca el hito como la mayor concentración de atención de usuarios jamás registrada en un único lanzamiento."
+        "whatHappened": "Jugadores consiguen terminar la historia de GTA VI de forma pacifista y se confirma un récord comercial de 32,5 millones de copias.",
+        "whyItMatters": "Muestra la evolución en la libertad de diseño del juego más costoso del sector y su enorme impacto en la industria del entretenimiento.",
+        "perspectives": "La crítica destaca la flexibilidad de la narrativa interactiva frente al tradicional enfoque de acción violenta de la saga."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026335035/nadie-jugo-a-otra-cosa-gta-6-acaparo-el-40-de-todas-las-horas-en-ps5-y-xbox-en-su-semana-de-estreno/",
-          "originalTitle": "Nadie jugó a otra cosa: GTA 6 acaparó el 40 % de todas las horas en PS5 y Xbox en su semana de estreno"
+          "url": "https://vandal.elespanol.com/noticia/2026336035/gta-6-se-puede-completar-sin-matar-a-nadie-y-ya-hay-un-jugador-que-lo-ha-conseguido/",
+          "originalTitle": "GTA 6 se puede completar sin matar a nadie y ya hay un jugador que lo ha conseguido"
         },
         {
           "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-ha-vendido-mas-de-32-5-millones-copias-gta-6-hay-otra-cifra-que-impresiona-supera-muchos-records-vistos-ahora",
-          "originalTitle": "Rockstar ha vendido más de 32,5 millones de copias de GTA 6, pero hay otra cifra que impresiona y supera muchos récords vistos hasta ahora"
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/estos-mejores-videojuegos-ano-todos-galardonados-premios-3djuegos-lenovo-2026",
+          "originalTitle": "Rockstar ha vendido más de 32,5 millones de copias de GTA 6"
         },
         {
           "name": "IGN Games",
           "bias": "center",
-          "url": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
-          "originalTitle": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations"
+          "url": "https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it",
+          "originalTitle": "Rockstar Games Considered a Third Protagonist for GTA 6"
         }
       ]
     },
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/28409d/proyecto-nuevo-2-/1024_2000.png",
+      "imageUrl": "https://media.vandal.net/m/12-2026/2/202612217231179_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información sobre premios y desempeño de ventas basada en la publicación oficial de listas de la revista TIME y datos financieros del sector.",
+      "biasAnalysis": "Noticia de actualidad en la industria del videojuego sobre anuncios de grandes editoras y reestructuraciones del sector.",
       "es": {
-        "headline": "La revista TIME elige a GTA VI como el mejor videojuego de 2026 tras superar 32 millones de ventas",
-        "summary": "La publicación estadounidense reconoce la producción de Rockstar Games al tiempo que se confirman las cifras de ventas acumuladas.",
+        "headline": "Electronic Arts presenta el primer adelanto oficial del videojuego de 'Iron Man'",
+        "summary": "Motive Studio muestra las primeras imágenes del proyecto mientras el sector analiza las medidas de reorganización de Xbox.",
         "fullArticle": [
-          "La revista TIME ha hecho pública su selección anual de las obras culturales más influyentes de 2026, otorgando a Grand Theft Auto VI la primera posición en la categoría de videojuegos.",
-          "El reconocimiento coincide con los reportes de distribución comercial que elevan a más de 32,5 millones las unidades vendidas en sus primeros días de comercialización en el mercado global.",
-          "El comité evaluador de la publicación destacó la precisión en la recreación del entorno virtual y la profundidad técnica del diseño narrativo del videojuego.",
-          "El galardón anticipa el arranque de la temporada de premios de la industria, con la vista puesta en las votaciones de The Game Awards."
+          "La industria del videojuego vive una jornada intensa de anuncios con la presentación del primer avance en vídeo de 'Marvel’s Iron Man', el título de acción en desarrollo por Motive Studio y editado por Electronic Arts.",
+          "El proyecto, anunciado originalmente en 2022, promete una narrativa para un solo jugador centrada en la figura de Tony Stark y respaldada por el motor gráfico Unreal Engine 5.",
+          "En paralelo, el sector sigue con atención el plan de transformación presentado por la dirección de Xbox, que incluye 12 medidas orientadas a optimizar el rendimiento gráfico y facilitar la llegada de desarrollos de terceros a su ecosistema.",
+          "No obstante, exdesarrolladores de estudios veteranos como id Software han compartido su preocupación por el impacto de los reajustes de plantilla sufridos durante el año en los equipos creativos."
         ],
-        "whatHappened": "TIME sitúa a GTA VI como videojuego del año coincidiendo con el hito comercial de más de 32 millones de copias vendidas.",
-        "whyItMatters": "Subraya el reconocimiento transversal del videojuego como referente cultural y masivo de la industria tecnológica actual.",
-        "perspectives": "Críticos y publicaciones generales alinean su valoración con el éxito de público de la superproducción."
+        "whatHappened": "EA presenta el primer avance de Iron Man mientras Xbox anuncia reformas técnicas para su plataforma tras recortes de personal.",
+        "whyItMatters": "Ilustra el contraste entre las grandes inversiones en franquicias de entretenimiento y las tensiones laborales de la industria.",
+        "perspectives": "Los aficionados reciben con optimismo las novedades técnicas, mientras los colectivos de trabajadores reclaman mayor estabilidad laboral."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026335034/gta-6-es-el-goty-para-la-revista-time-que-selecciona-los-mejores-juegos-del-ano-con-sonadas-ausencias/",
-          "originalTitle": "GTA 6 es el GOTY para la revista Time, que selecciona los mejores juegos del año con sonadas ausencias"
+          "url": "https://vandal.elespanol.com/noticia/2026336032/marvels-iron-man-estrena-su-primer-teaser-y-pone-fecha-al-trailer-completo/",
+          "originalTitle": "El nuevo juego de Iron Man es real y se deja ver por primera vez"
         },
         {
           "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/revista-time-elige-su-goty-2026-no-hay-sorpresas-ganador-muchos-juegazos-se-han-quedado-fuera-top-10",
-          "originalTitle": "La revista TIME elige su GOTY 2026 y no hay sorpresas con el ganador, pero muchos juegazos se han quedado fuera del Top 10"
+          "url": "https://www.3djuegos.com/pc/noticias/videojuegos-mejores-graficos-mayor-rendimiento-xbox-anuncia-12-medidas-para-transformar-su-ecosistema",
+          "originalTitle": "XBOX anuncia 12 medidas para transformar su ecosistema"
         }
       ]
     },
@@ -577,32 +583,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307117838.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Cobertura legislativa que recoge la aprobación del proyecto de ley en la Cámara de Representantes y su justificación industrial.",
+      "biasAnalysis": "Cobertura institucional y tecnológica sobre el escrutinio de los órganos legislativos norteamericanos a las grandes firmas de semiconductores.",
       "es": {
-        "headline": "EE. UU. aprueba un marco de infraestructuras para agilizar el suministro energético de centros de datos para IA",
-        "summary": "La Cámara de Representantes da luz verde a la ley BAAJA con el objetivo de acelerar permisos de proyectos eléctricos requeridos por la alta demanda de la IA.",
+        "headline": "El Congreso de EE. UU. intensifica el escrutinio a la directiva de Nvidia por cuestiones de seguridad nacional",
+        "summary": "Las comparecencias de los ejecutivos de la tecnológica dejan interrogantes sobre el control de las exportaciones de chips de IA a mercados restringidos.",
         "fullArticle": [
-          "El Congreso de los Estados Unidos ha aprobado de forma definitiva la ley sobre asequibilidad energética e infraestructuras, diseñada para acelerar la tramitación de instalaciones de generación y transporte de electricidad.",
-          "La legislación busca responder al incremento en el consumo energético derivado del despliegue masivo de centros de procesamiento para modelos de inteligencia artificial.",
-          "El texto normativo contempla la agilización de permisos ambientales y la modernización de redes de alta tensión para evitar colapsos de suministro en regiones tecnológicas clave.",
-          "La promulgación de la norma facilitará inversiones multimillonarias del sector privado en infraestructuras de energía limpia y térmica de respuesta rápida."
+          "Las comisiones de investigación del Congreso de los Estados Unidos han citado esta semana a la alta dirección de Nvidia para clarificar sus operaciones internacionales y el cumplimiento de las restricciones gubernamentales en la venta de semiconductores avanzados.",
+          "Tras una maratoniana comparecencia del CEO de la firma, Jensen Huang, la intervención de los servicios jurídicos de la compañía ante los legisladores ha elevado la presión parlamentaria sobre la gestión de la tecnológica.",
+          "El centro del debate radica en determinar si los sistemas informáticos de última generación diseñados para el entrenamiento de inteligencia artificial han terminado en manos de competidores estratégicos a través de intermediarios en terceros países.",
+          "Nvidia defiende la legalidad de todas sus transacciones comerciales y asegura cooperar plenamente con las autoridades federales para garantizar la protección de la seguridad tecnológica del país."
         ],
-        "whatHappened": "El Congreso estadounidense aprueba una ley de infraestructuras energéticas centrada en abastecer la creciente demanda de los centros de datos de IA.",
-        "whyItMatters": "Muestra cómo el avance de la inteligencia artificial obliga a reformar las prioridades legislativas de la red eléctrica nacional.",
-        "perspectives": "Sector tecnológico y legisladores celebran la agilización normativa mientras grupos ambientalistas vigilan la dispensación de controles de impacto."
+        "whatHappened": "Ejecutivos de Nvidia prestan declaración ante el Congreso estadounidense por el control de exportaciones de procesadores de IA.",
+        "whyItMatters": "Subraya la creciente geopolítica de los semiconductores y las regulaciones que condicionan el desarrollo global de la inteligencia artificial.",
+        "perspectives": "Los congresistas reclaman mayor transparencia en las ventas internacionales, mientras la empresa defiende el rigor de sus controles internos."
       },
       "sources": [
         {
           "name": "The Verge",
           "bias": "center",
-          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-          "originalTitle": "Congress passed a giant infrastructure bill"
+          "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+          "originalTitle": "Nvidia’s head lawyer just made Jensen Huang look even worse"
+        },
+        {
+          "name": "Xataka",
+          "bias": "center",
+          "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-ha-admitido-infidelidad-no-espionaje-congreso-eeuu-ha-encontrado-otra-grieta-su-relato",
+          "originalTitle": "Jensen Huang ante el Congreso de EEUU"
         }
       ]
     },
@@ -613,32 +625,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/fb1a8e/samsung-corea/1024_2000.jpeg",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis macroeconómico apoyado en los registros del comercio exterior de Corea del Sur e informes industriales de semiconductores.",
+      "biasAnalysis": "Artículo técnico periodístico sobre el lanzamiento de productos de IA por parte de uno de los gigantes del sector tecnológico.",
       "es": {
-        "headline": "La demanda de procesadores de IA convierte a los semiconductores en el principal motor exportador surcoreano",
-        "summary": "Los datos de comercio exterior muestran que las ventas de microchips han superado a todos los sectores industriales del país asiático durante el último mes.",
+        "headline": "Google lanza Gemini 4 Live con respuesta vocal inmediata y análisis de vídeo en tiempo real",
+        "summary": "La nueva versión del modelo conversacional reduce la latencia de respuesta y permite interactuar proactivamente mediante la cámara del dispositivo.",
         "fullArticle": [
-          "El auge global del procesamiento para sistemas de inteligencia artificial ha impulsado a la industria de semiconductores de Corea del Sur a registrar volúmenes récord de exportación.",
-          "En el balance comercial correspondiente al mes de noviembre, los componentes de memoria avanzada de alto ancho de banda superaron al resto de exportaciones tradicionales de la economía del país, incluyendo vehículos y maquinaria pesada.",
-          "Empresas líderes como Samsung y SK Hynix han acelerado la conversión de líneas productivas para atender los pedidos de fabricantes de hardware de IA en América del Norte y Asia.",
-          "El comportamiento del sector confirma que la infraestructura de computación se ha convertido en el pilar estructural del comercio tecnológico internacional."
+          "Google ha presentado oficialmente Gemini 4 Live, la actualización de su modelo de inteligencia artificial de voz que incrementa la velocidad de procesamiento hasta tres veces respecto a la generación previa.",
+          "La principal novedad técnica estriba en la capacidad de la herramienta para mantener conversaciones fluidas en tiempo real e interrumpiéndose de forma natural sin requerir pausas de procesamiento perceptibles.",
+          "Además, la compañía ha desplegado una función de vídeo proactivo que habilita a la IA para interpretar secuencias captadas por la cámara del teléfono o la pantalla del usuario y realizar comentarios contextuales de manera autónoma.",
+          "Este movimiento acentúa la competencia directa con OpenAI en la carrera por dominar las interfaces de voz conversacionales de nueva generación."
         ],
-        "whatHappened": "Los chips de memoria e IA superan al resto de productos en la balanza exportadora de Corea del Sur.",
-        "whyItMatters": "Constata la fuerte reorientación de la producción industrial global hacia las necesidades físicas de la inteligencia artificial.",
-        "perspectives": "Analistas económicos destacan el liderazgo surcoreano en la cadena de suministros clave para centros de procesamiento."
+        "whatHappened": "Google presenta Gemini 4 Live, permitiendo conversaciones de voz ultrarrápidas y análisis proactivo de vídeo en directo.",
+        "whyItMatters": "Transforma la interacción persona-ordenador hacia asistentes de voz capaces de comprender el entorno físico al instante.",
+        "perspectives": "Analistas destacan el avance técnico en latencia, mientras expertos en privacidad advierten sobre el análisis continuo de cámaras en vivo."
       },
       "sources": [
         {
-          "name": "Xataka",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
-          "originalTitle": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos"
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "originalTitle": "Google says its new Gemini 4 voice model is faster — and can speak before you do"
         }
       ]
     },
@@ -649,44 +661,44 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/QAGP6OFLJNMWFDB7VBH6JTD2Q4.jpg?auth=392f5b823bdfe8bc593470a2687014171d900343dba9d877a9e15c2f0c7a65a1",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/4GE5GI5VHVPYVMYFCOAH7HTTKQ.jpg?auth=762123b8c66e1d025ae5bfeef7c6aa98fe7ce4e928ed7b166c2911e9476c4fb5",
       "biasDistribution": {
         "left": 0,
         "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo neutro que compila la actualidad del fútbol nacional y eventos de relevancia en distintas modalidades deportivas.",
+      "biasAnalysis": "Resumen deportivo neutral enfocado en las actuaciones individuales destacadas en la jornada de fútbol y baloncesto profesional.",
       "es": {
-        "headline": "Sorpresas eliminatorias en la Copa del Rey y presión técnica en la zona alta del fútbol español",
-        "summary": "La jornada copera deja eliminaciones imprevistas de equipos de Primera División mientras se intensifica el escrutinio sobre el banquillo del Real Madrid.",
+        "headline": "Resumen deportivo: Lamine Yamal consolida el liderato del Barça y Luka Doncic brilla en la NBA",
+        "summary": "Una gran actuación de la joven estrella azulgrana decide el duelo ante el Atlético de Madrid, mientras el esloveno logra un nuevo triple-doble.",
         "fullArticle": [
-          "La ronda eliminatoria de la Copa del Rey de fútbol ha dejado grandes sorpresas tras las victorias de clubes modestos frente a conjuntos de superior categoría, como la eliminación del Rayo Vallecano ante el CE Europa en la tanda de penaltis o la remontada del Cartagena sobre el Elche.",
-          "En el ámbito del campeonato nacional de Liga, la atención informativa se centra en el duelo del Real Madrid ante la Real Sociedad, marcado por las tensiones internas y la prueba decisiva que afronta la dirección técnica de Xabi Alonso.",
-          "Por otro lado, en la disciplina de motor, Marc Márquez ha valorado sus opciones tras la culminación del campeonato en Valencia centrando el objetivo en la pretemporada.",
-          "Asimismo, en el ámbito paralímpico, la reina Letizia ha participado en una exhibición de boccia en la Zarzuela junto con integrantes de la selección nacional."
+          "El FC Barcelona se afianza en lo más alto de la clasificación de LaLiga tras imponerse en un vibrante encuentro al Atlético de Madrid. La figura determinante del partido fue Lamine Yamal, quien desequilibró el choque con un gol soberbio y una asistencia estratégica para certificar el triunfo culé ante un equipo rojiblanco que vendió cara su derrota estrellando dos balones en los postes.",
+          "En el panorama de la NBA, Luka Doncic protagonizó la noche americana al liderar la victoria de los Lakers en New Orleans mediante un espectacular triple-doble, disipando las dudas de las últimas jornadas sobre su estado físico.",
+          "Por otra parte, en el ámbito del motor, Fernando Alonso no participó en la rueda de prensa previa al Gran Premio de Abu Dhabi por motivos personales, estando confirmada su presencia para la sesión de entrenamientos.",
+          "Finalmente, en la natación internacional, Alex Kornev se proclamó campeón mundial de los 50 metros mariposa nadando bajo bandera neutral."
         ],
-        "whatHappened": "Jornada marcada por eliminaciones en la Copa del Rey y el seguimiento de la actualidad en los banquillos de la Liga.",
-        "whyItMatters": "Define los clasificados para las siguientes rondas del torneo de copa y añade presión competitiva a los equipos de Primera.",
-        "perspectives": "Los clubes modestos celebran los triunfos del formato de partido único mientras los conjuntos favoritos reajustan sus rotaciones."
+        "whatHappened": "Lamine Yamal lidera la victoria del Barça ante el Atlético, Doncic destaca en la NBA y Alonso se ausenta de la previa de la F1.",
+        "whyItMatters": "Mantiene el pulso por el título liguero y deja grandes registros individuales en las ligas internacionales.",
+        "perspectives": "La prensa deportiva ensalza la madurez competitiva de Lamine Yamal como elemento diferencial del Barça en la temporada."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/tension-con-xabi-alonso-f202612-n/",
-          "originalTitle": "Tensión con Xabi Alonso"
+          "url": "https://as.com/futbol/lamine-obra-maestra-en-tres-actos-f202612-n/",
+          "originalTitle": "Lamine, obra maestra en tres actos"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/copa_del_rey/khalid-y-los-penaltis-son-los-rayos-de-luz-de-un-europa-historico-f202612-n/",
-          "originalTitle": "Khalid y los penaltis son los rayos de luz de un Europa histórico"
+          "url": "https://as.com/baloncesto/nba/doncic-dijo-basta-f202612-n/",
+          "originalTitle": "Doncic dijo basta"
         },
         {
           "name": "Marca",
           "bias": "center",
-          "url": "https://www.marca.com/motor/motogp/gp-valencia/2026/11/26/marc-marquez-me-piden-undecimo-quiero-saborear-valencia.html",
-          "originalTitle": "Marc Márquez: \"Me piden ya el undécimo... quiero saborear Valencia\""
+          "url": "https://www.marca.com/motor/formula1/gp-abu-dhabi/2026/12/02/alonso-pierde-tambien-jueves-abu-dhabi.html",
+          "originalTitle": "Alonso no estará el jueves: \"Motivos personales\""
         }
       ]
     }
