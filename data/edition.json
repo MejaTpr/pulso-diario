@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T15:54:56.106Z",
-  "dailyDigest": "El PSOE designa a Francina Armengol para dirigir su gestora y pacta una tregua interna tras la salida de Pedro Sánchez, mientras se inician los primeros contactos institucionales con el PP para el traspaso de poderes. En el plano internacional, la tensión militar se eleva tras el derribo de un caza estadounidense en el estrecho de Ormuz y el nombramiento de Mike Waltz como portavoz de la Casa Blanca.",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T23:42:56.774Z",
+  "dailyDigest": "El PSOE abre su etapa de transición interna con la designación de Francina Armengol al frente de la comisión gestora tras los comicios generales, mientras el Partido Popular inicia los contactos formales para el traspaso de poderes. En el plano internacional, un incidente militar con un caza estadounidense en Ormuz eleva la tensión en Oriente Próximo, al tiempo que la industria tecnológica afronta advertencias sobre vulnerabilidades críticas en la criptografía de la red.",
   "articles": [
     {
       "id": "esp-1",
@@ -12,23 +12,23 @@
       "verdict": "contrastado",
       "imageUrl": "https://static.eldiario.es/clip/dd0645d8-096e-4b45-b7bc-dce7a197484f_16-9-discover-aspect-ratio_default_1157364.jpg",
       "biasDistribution": {
-        "left": 2,
+        "left": 3,
         "center": 1,
-        "right": 2
+        "right": 1
       },
-      "biasAnalysis": "La cobertura es exhaustiva en todo el arco parlamentario. Los medios progresistas destacan el consenso orgánico y la llamada a resistir frente a PP y Vox, mientras los conservadores enfatizan la condición de 'gestora de derrotas' de Armengol y la profunda crisis del ciclo posterior a Sánchez.",
+      "biasAnalysis": "La cobertura del relevo socialista evidencia encuadres divergentes: los medios progresistas enfatizan el esfuerzo de unidad orgánica y contención institucional encarnado por Armengol, mientras la cabecera conservadora incide en el desgaste estructural del partido y el fin de ciclo territorial tras la salida de Pedro Sánchez.",
       "es": {
-        "headline": "El PSOE aprueba por consenso su comisión gestora con Francina Armengol al frente tras la dimisión de Pedro Sánchez",
-        "summary": "El Comité Federal socialista acuerda aplazar el congreso extraordinario para evitar una fractura interna y encomienda la transición a la expresidenta del Congreso.",
+        "headline": "El Comité Federal del PSOE aprueba la gestora de Armengol para articular la sucesión interna",
+        "summary": "La formación socialista respalda con práctica unanimidad una dirección transitoria con el objetivo de calmar tensiones territoriales y decidir el calendario del congreso extraordinario.",
         "fullArticle": [
-          "El Comité Federal del PSOE ha formalizado este sábado la constitución de una comisión gestora que asumirá la dirección transitoria del partido tras la renuncia de Pedro Sánchez, precipitada por la derrota en las elecciones generales del 29 de noviembre. La expresidenta del Congreso de los Diputados, Francina Armengol, ha sido elegida para encabezar este órgano colegiado con el respaldo casi unánime del plenario, registrando únicamente dos abstenciones y ningún voto en contra.",
-          "El pacto interno fraguado en las últimas horas busca conjurar el fantasma de la traumática crisis orgánica de 2017. Para lograrlo, los barones territoriales y las distintas sensibilidades del aparato han acordado aplazar el debate sobre la fecha definitiva del congreso extraordinario, otorgándose un margen de dos semanas antes de decidir si las primarias se celebrarán antes o después de los comicios autonómicos y municipales del próximo mes de mayo.",
-          "Durante su intervención, Francina Armengol ha defendido la necesidad de actuar como 'dique de contención' frente a la futura mayoría parlamentaria de PP y Vox, subrayando que la organización debe centrarse en la reconstrucción de su proyecto político. En el equilibrio de fuerzas interno, la exsecretaria de Organización Rebeca Torró ejercerá como coordinadora de la gestora, garantizando la continuidad operativa del aparato junto a figuras históricas y territoriales como Adriana Lastra.",
-          "Desde las federaciones territoriales, líderes autonómicos como Emiliano García-Page han respaldado públicamente la tregua interna, argumentando que abrir una pugna por el liderazgo a corto plazo solo aceleraría el desgaste electoral. El órgano provisional, integrado por una representación paritaria de todas las federaciones, tendrá como principal cometido ordenar los grupos parlamentarios en las Cortes y blindar la estabilidad del partido hasta la elección del nuevo secretario general."
+          "El Comité Federal del PSOE ratificó este sábado la constitución de una comisión gestora presidida por Francina Armengol, marcando formalmente el inicio de una nueva etapa orgánica tras la salida de Pedro Sánchez de la secretaría general. La votación se saldó con un respaldo prácticamente unánime y apenas dos abstenciones, reflejando el pacto previo alcanzado entre las principales federaciones autonómicas para evitar un enfrentamiento prematuro en un momento de notable debilidad parlamentaria.",
+          "La designación de la expresidenta balear y titular de las Cortes busca amortiguar el impacto de la transición y evitar los traumas de procesos pasados, como el vivido en 2017. Durante su intervención a puerta cerrada, Armengol apeló a la sinceridad y a aparcar las disputas internas, instando a los cuadros socialistas a erigirse en cortafuegos político ante el inminente Ejecutivo de coalición entre el Partido Popular y Vox tras el resultado de los comicios del 29-N.",
+          "El debate nuclear en el seno de la organización radica en el calendario del congreso extraordinario que elegirá al nuevo secretario general. Mientras determinados sectores autonómicos abogan por anticipar la cita orgánica a los meses previos a los comicios municipales y autonómicos de mayo para disponer de un liderazgo legitimado, otros dirigentes prefieren retrasar la contienda para no erosionar a los candidatos territoriales ante las urnas.",
+          "Asimismo, el relevo deja abiertas incógnitas de gran calado en plazas clave como Andalucía, donde distintas sensibilidades internas consideran amortizada la etapa de María Jesús Montero y preparan movimientos alternativos. La dirección transitoria afrontará en las próximas semanas la labor de coordinar la estrategia de oposición en las Cortes mientras se dirimen los futuros equilibrios de poder en el socialismo español."
         ],
-        "whatHappened": "El Comité Federal del PSOE designó a Francina Armengol como presidenta de la gestora provisional tras la renuncia de Pedro Sánchez, posponiendo la convocatoria de primarias.",
-        "whyItMatters": "Determina la línea de oposición de la principal fuerza de la izquierda española y marca los plazos para definir su futuro liderazgo político.",
-        "perspectives": "La dirección saliente y los barones apuestan por la unidad para evitar una batalla campal; la prensa conservadora subraya la debilidad del proyecto tras el revés electoral del 29N."
+        "whatHappened": "El Comité Federal del PSOE ha nombrado a Francina Armengol presidenta de la gestora transitoria para pilotar el partido y consensuar la fecha del congreso extraordinario.",
+        "whyItMatters": "El rumbo que tome el principal partido de la izquierda determinará la estabilidad parlamentaria del próximo ciclo legislativo y la configuración de la oposición.",
+        "perspectives": "Los medios progresistas destacan el consenso y la búsqueda de estabilidad interna; los medios conservadores subrayan la división territorial y describen un partido desorientado tras el liderazgo de Sánchez."
       },
       "sources": [
         {
@@ -36,6 +36,12 @@
           "bias": "left",
           "url": "https://www.eldiario.es/politica/comite-federal-psoe-aprueba-unanimidad-nueva-gestora_1_13718938.html",
           "originalTitle": "El PSOE aprueba su gestora y Armengol promete \"pie en pared\" con PP y Vox: \"La gente nos necesita\""
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/francina-armengol-reunion-comite-federal-intencion-hablar-escuchar-luego-decidir-calendario_1_13719133.html",
+          "originalTitle": "Francina Armengol, dentro del Comité Federal: \"Mi intención es hablar, escuchar y luego decidir juntos el calendario\""
         },
         {
           "name": "El País",
@@ -52,45 +58,45 @@
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/baleares/2026/12/05/6b131814e4d4d8446d8b459b.html",
-          "originalTitle": "Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares"
-        },
-        {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/psoe-dos-semanas-fijar-fecha-relevo-sanchez-20261205155520-nt.html",
-          "originalTitle": "El PSOE se da dos semanas para fijar la fecha del relevo de Sánchez"
+          "url": "https://www.elmundo.es/andalucia/2026/12/06/6b13e0afe85ece4e278b4592.html",
+          "originalTitle": "La marcha de Sánchez echa abajo el manto de silencio en el PSOE andaluz, que da por amortizado el liderazgo de María Jesús Montero: \"Su tiempo ha pasado\""
         }
       ]
     },
     {
       "id": "esp-2",
       "category": "espana",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://images.ecestaticos.com/Am813yYPOD1-pJ_WpPcmE7veuXc=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcbe%2Ff77%2Fc3b%2Fcbef77c3b1441d2e08c63296bcb17854.jpg",
       "biasDistribution": {
         "left": 1,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información contrastada basada en los contactos formales entre los equipos de Moncloa y Génova. El Confidencial resalta las exigencias de transparencia mutuas, mientras elDiario.es detalla el documento de peticiones populares sobre gasto público.",
+      "biasAnalysis": "El proceso de traspaso se narra con notable pulcritud procedimental en ambos espectros, si bien la prensa de centro pone el acento en la pugna por la contención presupuestaria previa a la investidura y la advertencia gubernamental sobre la publicidad de las actas de entrega.",
       "es": {
-        "headline": "Moncloa y el PP abren los contactos para coordinar el traspaso de poderes del Gobierno",
-        "summary": "Los populares reclaman neutralidad institucional y contención en el gasto al Ejecutivo en funciones, mientras el gabinete saliente avisa que publicará los detalles compartidos.",
+        "headline": "PP y Gobierno en funciones inician los contactos para el traspaso de carteras con exigencias de neutralidad",
+        "summary": "El equipo de Feijóo solicita formalmente congelar gastos y nombramientos discrecionales mientras Moncloa garantiza un proceso ordenado e informativo.",
         "fullArticle": [
-          "Los equipos del Gobierno en funciones y de la dirección nacional del Partido Popular han mantenido sus primeros intercambios operativos para estructurar el traspaso de poderes derivado de las elecciones del 29N. La dirigente popular Marta Varela ha contactado con el director de gabinete de la Presidencia, Diego Rubio, para establecer los canales de coordinación técnica y administrativa previos a la sesión de investidura.",
-          "La delegación de Alberto Núñez Feijóo ha trasladado un documento de diez folios en el que solicita formalmente al Ejecutivo cesante el estricto cumplimiento de la neutralidad institucional. En concreto, el PP demanda que el Gobierno se abstenga de contraer compromisos financieros extraordinarios, paralice nombramientos de alta dirección y restrinja su actuación ordinaria a la mera gestión de asuntos de trámite imprescindible.",
-          "Por su parte, desde el Palacio de la Moncloa se ha comunicado que el traspaso se regirá bajo criterios de máxima publicidad. Fuentes gubernamentales han advertido de que harán pública de manera proactiva toda la información, informes económicos y documentación sectorial que sea transferida a los representantes del Partido Popular para garantizar una transición transparente.",
-          "Este proceso se produce en un escenario de interinidad institucional donde todavía deben resolverse los últimos recursos sobre el voto exterior y constituirse las Cortes Generales antes de que el jefe del Estado abra la preceptiva ronda de consultas con los grupos políticos."
+          "Los equipos de enlace del Ejecutivo en funciones y de la dirección nacional del Partido Popular han mantenido sus primeras reuniones formales para diseñar los protocolos del traspaso de poderes tras la victoria de Alberto Núñez Feijóo en las elecciones generales. Las conversaciones se centran en establecer un marco de coordinación técnica que asegure el funcionamiento ordinario de los ministerios sin interferir en las atribuciones del gabinete entrante.",
+          "Desde la sede popular de la calle Génova, los negociadores han remitido un documento con requerimientos específicos solicitando una estricta neutralidad institucional durante este intervalo. En particular, reclaman que el Ejecutivo cesante se abstenga de contraer compromisos de gasto extraordinarios o efectuar relevos en organismos públicos reguladores que condicionen el margen de maniobra de la futura administración.",
+          "Por su parte, el palacio de la Moncloa ha reiterado su disposición a facilitar la transición ministerial mediante reuniones sectoriales y la entrega de memorandos de gestión. Al mismo tiempo, los portavoces gubernamentales han indicado que actuarán con plena transparencia y harán pública la información que se intercambie a lo largo de este procedimiento administrativo.",
+          "La fase previa a la investidura parlamentaria continuará desarrollándose en las próximas semanas en paralelo a la constitución de las nuevas Cortes Generales, en un contexto en el que se descartan medidas excepcionales o indultos gubernamentales en los consejos de ministros de trámite."
         ],
-        "whatHappened": "Comienzan las reuniones preliminares entre el Ejecutivo en funciones y el PP para organizar el cambio de administración tras las elecciones generales.",
-        "whyItMatters": "Asegura el funcionamiento regular del Estado y delimita las decisiones que el Ejecutivo saliente puede adoptar legalmente en funciones.",
-        "perspectives": "El PP exige frenar decisiones presupuestarias clave; Moncloa responde que facilitará los datos exigiendo transparencia total ante la ciudadanía."
+        "whatHappened": "El Partido Popular y el Gobierno en funciones han abierto formalmente el protocolo de traspaso de poderes con peticiones de congelación de compromisos de gasto.",
+        "whyItMatters": "Garantiza la continuidad del funcionamiento estatal y la seguridad jurídica en la transición administrativa previa a la sesión de investidura.",
+        "perspectives": "El PP prioriza limitar las actuaciones del Ejecutivo saliente a la mera gestión ordinaria; el Gobierno reivindica su legitimidad constitucional hasta el nombramiento del nuevo presidente y promete publicidad total de los datos."
       },
       "sources": [
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/psoe-pp-mantener-contactos-transicion-feijoo-preparan-diez-folios-peticiones_1_13719168.html",
+          "originalTitle": "PSOE y PP vuelven a mantener contactos para la transición del poder y los de Feijóo preparan diez folios de peticiones"
+        },
         {
           "name": "El Confidencial",
           "bias": "center",
@@ -98,52 +104,58 @@
           "originalTitle": "Moncloa avisa al PP de que desvelará a los españoles toda la información que comparta en el traspaso de poderes"
         },
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/psoe-pp-mantener-contactos-transicion-feijoo-preparan-diez-folios-peticiones_1_13719168.html",
-          "originalTitle": "PSOE y PP vuelven a mantener contactos para la transición del poder y los de Feijóo preparan diez folios de peticiones"
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-05/pp-pide-neutralidad-gobierno-transicion-1tps_4479465/",
+          "originalTitle": "El PP pide \"neutralidad institucional\" al Gobierno en funciones en su primer contacto para el traspaso de poderes"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/K2wDQyzGYQY0IeCVd8NjPnc9du0=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Faae%2Fa89%2F003%2Faaea89003634bd997d770c3e2c5ce155.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/e032276e-4ba6-4e82-afe8-de6c3e1d3e3b_16-9-discover-aspect-ratio_default_0.jpg",
       "biasDistribution": {
-        "left": 0,
+        "left": 1,
         "center": 1,
         "right": 1
       },
-      "biasAnalysis": "Tratamiento policial riguroso en ambos medios. Se documentan las diligencias de la Comisaría General de Información sobre células nihilistas virtuales sin divergencias ideológicas de encuadre.",
+      "biasAnalysis": "Las fuentes exponen datos oficiales del escrutinio general del censo en el exterior. La discrepancia radica en el peso político que los partidos atribuyen a la pérdida del acta en la pugna por articular grupo parlamentario propio.",
       "es": {
-        "headline": "Prisión para un detenido en Madrid por extorsionar a menores en redes del grupo extremista 'The Com'",
-        "summary": "La Policía Nacional desarticula una célula vinculada a la red cibernética que utilizaba chantajes, agresiones y filtración de datos íntimos para someter a sus víctimas.",
+        "headline": "El escrutinio del voto exterior arrebata al BNG un escaño por A Coruña en beneficio del PSOE",
+        "summary": "El recuento del censo CERA altera el resultado provisional gallego del 29-N pero los nacionalistas afirman que mantendrán sus aspiraciones de grupo en el Congreso.",
         "fullArticle": [
-          "Un juzgado de instrucción ha ordenado el ingreso en prisión provisional de un individuo arrestado en Madrid acusado de liderar una red de extorsión y captación violenta de menores a través de plataformas virtuales. La detención, ejecutada por la Comisaría General de Información de la Policía Nacional, culmina semanas de pesquisas sobre la implantación en España de la red internacional conocida como 'The Com' y su facción 'EsqueleSquad'.",
-          "La investigación se inició tras la denuncia de una de las víctimas, lo que permitió a los especialistas en ciberamenazas rastrear un complejo entramado de coerción psicológica. Los miembros de esta estructura aprovechaban brechas de seguridad o engaños directos para sustraer credenciales y material personal comprometedor, utilizándolo después para someter a menores a situaciones de extrema vulnerabilidad.",
-          "Según los atestados policiales, a los investigados se les atribuyen presuntos delitos de extorsión, agresión sexual, amenazas graves y revelación de secretos. La red exigía a las víctimas la realización de actos humillantes o autolesiones bajo la advertencia de difundir masivamente su información personal entre familiares, centros escolares y redes abiertas.",
-          "Las unidades judiciales mantienen activas las comprobaciones técnicas de los dispositivos incautados durante el registro domiciliario para identificar a otros posibles damnificados y determinar el alcance de los vínculos internacionales del arrestado en foros de filosofía nihilista y radicalización juvenil."
+          "El recuento del voto de los electores residentes ausentes en el extranjero (CERA) ha introducido cambios relevantes en la asignación final de escaños en varias circunscripciones tras las elecciones generales del pasado 29 de noviembre. La variación más destacada ha tenido lugar en la provincia de A Coruña, donde el escrutinio de las sacas exteriores permitió al PSOE arrebatarle el último escaño en disputa al Bloque Nacionalista Galego.",
+          "En dicha demarcación, la candidatura socialista concentró 4.635 sufragios exteriores frente a los 1.580 obtenidos por la formación nacionalista. Esta diferencia neutralizó los 1.619 votos de ventaja con los que el BNG había finalizado el recuento de las mesas físicas la noche electoral, provocando el trasvase aritmético del acta parlamentaria a la delegación del PSdeG-PSOE.",
+          "Pese a la merma en el cómputo final de la delegación gallega, la portavoz nacional del BNG, Ana Pontón, restó trascendencia organizativa a la variación y subrayó el avance global cosechado por su proyecto en estos comicios. La líder nacionalista remarcó que las expectativas de la formación en Madrid para incidir en los debates de investidura y articular una voz territorial sólida permanecen invariables.",
+          "El voto exterior ha supuesto un volumen de participación récord en estos comicios y ha mantenido bajo extrema tensión el reparto de diputados en una decena de provincias, confirmando la creciente capacidad del sufragio de la diáspora para decantar escaños ajustados en circunscripciones medianas."
         ],
-        "whatHappened": "La Policía Nacional encarceló a un presunto captador de menores vinculado a la organización violenta de internet 'The Com'.",
-        "whyItMatters": "Alerta sobre nuevas metodologías transnacionales de acoso telemático y extorsión sistemática dirigidas contra adolescentes.",
-        "perspectives": "Coincidencia judicial y policial en la gravedad de la estructura delictiva digital; el caso pone el foco en los vacíos regulatorios de mensajería cifrada."
+        "whatHappened": "El escrutinio de las papeletas de los españoles en el extranjero transfirió el último diputado de A Coruña del BNG al PSOE.",
+        "whyItMatters": "Modifica la aritmética fina de los bloques parlamentarios de cara a la sesión de investidura y a la constitución de grupos en el Congreso.",
+        "perspectives": "El PSOE celebra la recuperación de representación en Galicia gracias a la movilización exterior; el BNG relativiza el impacto y reivindica la solidez de su proyecto federal."
       },
       "sources": [
         {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/madrid/2026-12-05/detenido-the-com-captacion-menores-1tna-1tps_4479411/",
-          "originalTitle": "Detenido un hombre que captó menores para un grupo violento nihilista llamado 'The Com'"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/galicia/psoe-arrebata-bng-ultimo-diputado-coruna-recuento-voto-cera_1_13718572.html",
+          "originalTitle": "El PSOE le arrebata al BNG el último diputado por A Coruña con el recuento del voto CERA"
         },
         {
-          "name": "ABC",
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/arranca-recuento-voto-los-espanoles-emigrados-los-escanos-10-provincias-vilo-por-cera-mas-abultado-historia_7069031_0.html",
+          "originalTitle": "Arranca el recuento del voto de los españoles emigrados: los escaños de 10 provincias están en vilo por el CERA más abultado de la historia"
+        },
+        {
+          "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.abc.es/espana/extorsion-sombra-ingresa-prision-miembro-esquelesquad-tras-20261205104012-nt.html",
-          "originalTitle": "Extorsión en la sombra: ingresa en prisión un miembro de «EsqueleSquad» tras una investigación sobre redes nihilistas"
+          "url": "https://www.elmundo.es/galicia/2026/12/05/6b1403c8fc6c830a0c8b459f.html",
+          "originalTitle": "Ana Pontón minimiza la pérdida de un escaño del BNG en favor del PSOE tras el voto exterior: \"Nuestras opciones son las mismas\""
         }
       ]
     },
@@ -157,22 +169,22 @@
       "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b12e12ac2421diseno-sin-titulo-1-webp.webp",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Verificación empírica de datos electorales. Maldita.es rastrea el mapa viralizado y comprueba documentalmente que reproduce las elecciones al Parlamento Europeo de 2019, desmintiendo manipulaciones sobre el 29N.",
+      "biasAnalysis": "Verificación estricta de desinformación electoral viralizada en redes. No existe controversia ideológica: se contrasta un gráfico reciclado de 2019 con los datos oficiales actuales del Ministerio del Interior.",
       "es": {
-        "headline": "Desmentido el mapa viral que atribuye falsamente una victoria al PSOE en los comicios del 29N",
-        "summary": "La infografía compartida masivamente en redes sociales como prueba de un supuesto vuelco electoral corresponde en realidad a las elecciones europeas de 2019.",
+        "headline": "Desmentido el mapa viral que atribuía al PSOE la victoria municipal en las generales: corresponde a las europeas de 2019",
+        "summary": "Imágenes difundidas en redes sociales utilizaban gráficos electorales antiguos para cuestionar el mapa municipal derivado del 29-N verificado por el escrutinio oficial.",
         "fullArticle": [
-          "En las últimas 48 horas se ha difundido con intensidad en varias plataformas digitales un gráfico municipal que supuestamente reflejaría 'los verdaderos resultados del 29N', mostrando amplias mayorías del Partido Socialista en prácticamente todo el territorio peninsular. Diferentes publicaciones acompañaban la imagen de afirmaciones descontextualizadas sobre irregularidades en el escrutinio oficial.",
-          "El equipo de verificación de Maldita.es ha acreditado mediante técnicas de búsqueda inversa y análisis de hemeroteca que la imagen no tiene vinculación con las elecciones generales del pasado domingo. Se trata exactamente de una captura del mapa de resultados municipio a municipio publicado originalmente por el diario La Vanguardia en mayo de 2019 con motivo de las elecciones al Parlamento Europeo.",
-          "En aquella convocatoria electoral de 2019, el PSOE venció con más de un 32% de los sufragios, extendiendo su hegemonía en una proporción geográfica que no se corresponde con los resultados de las generales de 2026, donde el Partido Popular obtuvo la primera posición en número de escaños y votos.",
-          "Los verificadores recuerdan la importancia de acudir a las actas oficiales de las juntas electorales provinciales y a la plataforma oficial del Ministerio del Interior antes de compartir mapas interactivos manipulados o recortes carentes de fecha visible en entornos de debate público caldeado."
+          "Durante las últimas jornadas ha circulado en diversas plataformas digitales un mapa interactivo teñido mayoritariamente de rojo en el que se afirmaba presentar los 'verdaderos resultados' de las elecciones generales del 29 de noviembre, sugiriendo un triunfo aplastante del Partido Socialista frente a las cifras difundidas por la administración electoral.",
+          "Las verificaciones realizadas por plataformas independientes como Maldita.es han determinado que la infografía difundida no guarda relación alguna con el proceso electoral recién concluido. Se trata, en realidad, de una captura de pantalla procedente de la cobertura realizada por La Vanguardia en mayo de 2019 con motivo de las elecciones al Parlamento Europeo celebradas aquel año.",
+          "El análisis comparativo de las imágenes revela coincidencias exactas en la distribución geográfica de los distritos y en los marcadores visuales de la infografía original de 2019. El bulo pretendía explotar el desconocimiento de los mapas históricos para alimentar sospechas infundadas sobre la fidelidad del recuento provisional tras los comicios generales.",
+          "Los datos oficiales del 29-N muestran un panorama territorial radicalmente diferente, caracterizado por el predominio del Partido Popular en más de la mitad de las corporaciones locales de España y un avance significativo de Vox en cerca de un millar de municipios, refrendando la falsedad del material viralizado."
         ],
-        "whatHappened": "Maldita.es comprobó que el mapa municipal difundido tras el 29N para alegar fraude electoral es una captura de las elecciones europeas de mayo de 2019.",
-        "whyItMatters": "Frena la difusión de sospechas infundadas sobre la transparencia del sistema electoral español tras el reciente relevo parlamentario.",
-        "perspectives": "Los canales de desinformación intentaron instalar la idea de recuentos fraudulentos; los verificadores demostraron documentalmente el origen antiguo del mapa."
+        "whatHappened": "Plataformas de verificación han demostrado que un mapa viral presentado como prueba de una supuesta victoria socialista municipal es un gráfico de 2019.",
+        "whyItMatters": "Desmontar relatos desinformativos postelectorales protege la confianza de los ciudadanos en los mecanismos del escrutinio democrático.",
+        "perspectives": "La comunidad de verificación técnica alerta sobre intentos sistemáticos de sembrar sospechas mediante descontextualización gráfica tras citas electorales decisivas."
       },
       "sources": [
         {
@@ -180,6 +192,12 @@
           "bias": "center",
           "url": "https://maldita.es/desinfo/20261204/no-este-mapa-no-muestra-los-verdaderos-resultados-de-las-elecciones-del-29n-con-el-psoe-como-ganador-este-las-europeas-de-2019/",
           "originalTitle": "No, este mapa no muestra los “verdaderos resultados” de las elecciones del 29N con el PSOE como ganador: es de las europeas de 2019"
+        },
+        {
+          "name": "Newtral (Verificación)",
+          "bias": "center",
+          "url": "https://www.newtral.es/grupo-parlamentario-congreso-elecciones-generales/20261205/",
+          "originalTitle": "Quién puede formar un grupo parlamentario propio en el Congreso y qué implica para los partidos tener uno"
         }
       ]
     },
@@ -196,45 +214,45 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Tanto la BBC como Deutsche Welle informan con prudencia sobre el incidente militar en Ormuz. No se adelantan conclusiones sobre fuego hostil frente a fallo mecánico, reflejando fielmente las declaraciones oficiales de Washington.",
+      "biasAnalysis": "La cobertura de las agencias y medios internacionales coincide en los hechos básicos del rescate, aunque las declaraciones de la Casa Blanca se mantienen cautas sobre el origen del derribo para no precipitar una escalada militar directa con Irán.",
       "es": {
-        "headline": "Rescatado el piloto de un caza estadounidense derribado cerca del estratégico estrecho de Ormuz",
-        "summary": "El Pentágono investiga si el siniestro del F-16 obedeció a fuego hostil en la zona del golfo Pérsico o a una avería técnica en pleno vuelo de patrulla.",
+        "headline": "Rescatado con vida el piloto de un caza estadounidense siniestrado en el estrecho de Ormuz",
+        "summary": "El incidente del F-16 norteamericano en una de las rutas marítimas más transitadas del planeta eleva la alerta diplomática mientras prosiguen las pesquisas técnicas.",
         "fullArticle": [
-          "Un avión de combate F-16 de las Fuerzas Armadas de Estados Unidos ha caído este sábado en las inmediaciones del estrecho de Ormuz durante una misión de vigilancia en el golfo Pérsico. Equipos de salvamento aeronaval desplegados en la zona lograron localizar y rescatar con éxito al piloto, quien fue trasladado a instalaciones médicas en situación estable.",
-          "El presidente estadounidense, Donald Trump, compareció brevemente ante los medios de comunicación para confirmar el rescate del aviador, señalando que 'se encuentra en magnífico estado de salud' y subrayando que en estos momentos 'nadie sabe con absoluta exactitud qué le ocurrió al aparato'. Las autoridades militares mantienen acordonado el perímetro marítimo para recuperar los restos principales del avión.",
-          "El suceso coincide con un periodo de máxima alerta regional en las aguas del golfo, caracterizado por una persistente fricción con las fuerzas militares iraníes que se prolonga ya durante meses. El Mando Central estadounidense no ha confirmado si el derribo obedeció a baterías antiaéreas enemigas o si fue consecuencia de un fallo catastrófico en la planta propulsora del caza.",
-          "Analistas navales destacan que cualquier incidente cinético en el cuello de botella de Ormuz, por donde transita cerca de una quinta parte del petróleo consumido a escala mundial, incrementa de inmediato las primas de riesgo marítimo y la volatilidad en los mercados energéticos globales."
+          "Un piloto de la Fuerza Aérea de Estados Unidos ha sido rescatado ileso tras estrellarse el caza F-16 que pilotaba sobre las aguas del estrecho de Ormuz, un paso estratégico clave para el transporte internacional de hidrocarburos. El suceso ha movilizado a los equipos de salvamento marítimo en un área sometida a una persistente vigilancia por parte de las armadas aliadas y los cuerpos de defensa de la República Islámica de Irán.",
+          "El presidente estadounidense, Donald Trump, confirmó públicamente que el tripulante se encuentra a salvo y en perfecto estado de salud tras ser evacuado por unidades navales desplegadas en la región. El mandatario evitó vincular de forma taxativa el siniestro a fuego hostil y señaló que los técnicos castrenses continúan investigando las causas del percance antes de extraer conclusiones oficiales.",
+          "La pérdida de la aeronave tiene lugar en un clima de alta tensión regional, cuando las fricciones en las inmediaciones del golfo Pérsico se prolongan desde hace diez meses sin un marco de desescalada diplomática formal. Los mandos de la Quinta Flota estadounidense no han aclarado si el caza sufrió un fallo mecánico catastrófico en vuelo o si fue alcanzado por sistemas defensivos antiaéreos.",
+          "Analistas en política exterior coinciden en que el tratamiento cauto de la información por parte del Pentágono pretende evitar una represalia inmediata que desencadene represalias en las infraestructuras de navegación mercante, cuyo tránsito permanece bajo estricto monitoreo militar."
         ],
-        "whatHappened": "Un caza F-16 estadounidense cayó en el estrecho de Ormuz; el piloto fue rescatado mientras se investigan las causas del derribo.",
-        "whyItMatters": "El estrecho de Ormuz es el paso marítimo energético más sensible del planeta y un error táctico puede desatar una escalada militar de consecuencias impredecibles.",
-        "perspectives": "Washington insiste en que las causas siguen abiertas sin culpar directamente a Teherán por el momento; los mercados de crudo vigilan la seguridad de la navegación."
+        "whatHappened": "Un caza F-16 de las fuerzas armadas estadounidenses se precipitó sobre el estrecho de Ormuz, logrando rescatar con vida a su piloto.",
+        "whyItMatters": "El estrecho concentra gran parte del flujo energético global; cualquier incidente militar eleva el riesgo de confrontación e incrementa la volatilidad del crudo.",
+        "perspectives": "Washington insiste en la cautela investigadora para evitar incidentes directos con Teherán, mientras fuentes regionales observan con inquietud la actividad operativa en la franja marítima."
       },
       "en": {
-        "headline": "US Fighter Jet Pilot Rescued After Aircraft Downed Near Strategic Strait of Hormuz",
-        "summary": "The Pentagon investigates whether an F-16 went down due to hostile anti-aircraft action or mechanical failure during a Persian Gulf patrol.",
+        "headline": "US Fighter Jet Pilot Rescued Alive After Down Incident in the Strait of Hormuz",
+        "summary": "The emergency recovery of an American F-16 pilot over international waters raises security concerns in the strategically sensitive corridor.",
         "fullArticle": [
-          "A United States Air Force F-16 fighter jet went down on Saturday in waters adjacent to the Strait of Hormuz during an operational surveillance flight. Dedicated maritime search and rescue units deployed in the Persian Gulf successfully retrieved the pilot, who was subsequently taken to naval medical facilities in stable physical condition.",
-          "President Donald Trump confirmed the rescue during brief remarks to the press, stating that the pilot is 'in great shape' while adding that military investigators are still establishing the facts, noting that 'nobody knows exactly what happened to the plane'. Naval assets have cordoned off the splashdown quadrant to secure sensitive wreckage and flight recorders.",
-          "The incident unfolds against a backdrop of prolonged, high-stakes military friction surrounding Iranian territorial waters, an adversarial standoff that has technically persisted for ten months. Central Command officials have stopped short of attributing the crash to hostile surface-to-air ordnance, keeping open the possibility of a catastrophic propulsion malfunction.",
-          "Defense and maritime trade experts underscore that tactical miscalculations within the Hormuz chokepoint—conduit for roughly twenty percent of the globe's petroleum shipments—threaten to sharply elevate commercial shipping insurance tariffs and ignite broader regional conflict."
+          "A United States Air Force pilot has been successfully recovered following the crash of an F-16 fighter jet over the waters of the Strait of Hormuz, one of the most critical maritime chokepoints in international commerce. Search and rescue units managed to retrieve the aviator shortly after ejection, navigating a contested maritime corridor subject to intense surveillance by both allied forces and regional naval assets.",
+          "President Donald Trump acknowledged the operation during a press briefing, affirming that the pilot was rescued in stable condition and undergoing routine medical assessment. Addressing reporters, Trump indicated that preliminary reports could not yet confirm whether the loss of the aircraft stemmed from structural mechanical failure or external hostile interception.",
+          "The incident unfolds against a backdrop of prolonged friction across the Persian Gulf, where operational skirmishes and electronic warfare countermeasures have raised tensions over the past ten months. Military representatives from US Central Command underscored that specialized salvage teams are currently working to recover flight data records and debris from the seabed.",
+          "Security analysts emphasize that the administration's cautious public posture is intended to avert premature diplomatic escalation that could rattle maritime energy insurance rates and threaten the free passage of commercial oil tankers operating throughout the corridor."
         ],
-        "whatHappened": "A US F-16 fighter jet crashed in the Strait of Hormuz; the pilot was rescued as defense officials probe the cause.",
-        "whyItMatters": "The Strait of Hormuz is the world's primary energy maritime artery, where military clashes can disrupt global fuel markets.",
-        "perspectives": "US defense officials maintain neutrality regarding the cause until forensic analysis is completed, avoiding immediate military escalation."
+        "whatHappened": "A US F-16 fighter jet crashed in the Strait of Hormuz, with naval search teams safely rescuing the ejected pilot.",
+        "whyItMatters": "The Strait of Hormuz handles roughly a fifth of global petroleum transit, making any military accident a potential trigger for wider conflict.",
+        "perspectives": "Pentagon officials emphasize technical verification before attributing blame, while defense observers note heightened operational strain across Gulf airspace."
       },
       "vocab": [
         {
-          "term": "chokepoint",
-          "definition": "Paso estrecho o punto de estrangulamiento geográfico estratégico para el transporte naval o terrestre."
+          "word": "chokepoint",
+          "meaning": "Punto de estrangulamiento estratégico geográfico o marítimo"
         },
         {
-          "term": "ordnance",
-          "definition": "Munición, proyectiles o armamento militar pesado."
+          "word": "retrieved",
+          "meaning": "Rescatado o recuperado tras un operativo"
         },
         {
-          "term": "splashdown",
-          "definition": "Amerizaje o caída violenta de una aeronave sobre la superficie del mar."
+          "word": "skirmishes",
+          "meaning": "Escaramuzas o enfrentamientos militares menores"
         }
       ],
       "sources": [
@@ -256,54 +274,123 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Relato objetivo en la prensa internacional sobre las sucesivas remodelaciones del gabinete de comunicación de Trump, analizando la trayectoria previa de Waltz en seguridad nacional.",
+      "biasAnalysis": "El tratamiento es eminentemente fáctico, apoyado en despachos diplomáticos de Islamabad, Camberra y Pretoria tras confirmarse la nacionalidad de los trabajadores asesinados en las instalaciones mineras.",
       "es": {
-        "headline": "Donald Trump designa a Mike Waltz como nuevo secretario de prensa de la Casa Blanca",
-        "summary": "El exasesor de Seguridad Nacional y embajador ante la ONU asumirá la portavocía presidencial en enero tras semanas de vacante en el cargo.",
+        "headline": "Ocho muertos, entre ellos tres extranjeros, en un asalto insurgente contra una mina en Pakistán",
+        "summary": "Un comando armado asalta el complejo cuprífero de Reko Diq en Baluchistán antes de ser abatido por efectivos de las fuerzas de seguridad.",
         "fullArticle": [
-          "El presidente electo de Estados Unidos, Donald Trump, ha anunciado la designación de Mike Waltz como nuevo secretario de prensa de la Casa Blanca. Waltz, veterano de las fuerzas especiales y figura muy conocida en el ala dura del Partido Republicano, asumirá el cargo de manera oficial el próximo mes de enero para liderar la estrategia comunicativa del Ejecutivo.",
-          "El puesto de portavoz presidencial se encontraba vacante desde finales de octubre, tras la abrupta y breve estancia de cinco días de Katie Zacharia al frente de la sala de prensa de la Casa Blanca. Trump ha celebrado el nombramiento calificando la portavocía como 'uno de los cargos de mayor prestigio e impacto en cualquier lugar del mundo'.",
-          "Waltz había ejercido previamente como asesor de Seguridad Nacional y ocupado responsabilidades diplomáticas como representante ante Naciones Unidas. Su perfil marca una ruptura con las figuras tradicionales procedentes del periodismo de televisión, apostando en su lugar por un operador político curtido en debates legislativos y comisiones de defensa.",
-          "Su nombramiento se produce tras superar las controversias generadas en meses anteriores por el denominado episodio de 'Signalgate', relativo a las aplicaciones de mensajería cifrada entre colaboradores del equipo republicano, consolidando su estatus en el círculo de máxima confianza de Trump."
+          "Al menos ocho personas fallecieron durante un ataque armado perpetrado por un grupo miliciano contra el enclave del megaproyecto minero de Reko Diq, situado en la provincia sudoccidental paquistaní de Baluchistán. Entre las víctimas mortales confirmadas por las autoridades de Islamabad figuran tres ciudadanos extranjeros: dos de nacionalidad australiana y uno de origen sudafricano, además de cinco empleados locales.",
+          "El asalto se desencadenó cuando un comando fuertemente pertrechado irrumpió en las instalaciones mineras, llegando a retener temporalmente a decenas de técnicos y trabajadores en el perímetro de extracción. El despliegue de las unidades antiterroristas y del ejército paquistaní derivó en un intenso combate con armas de fuego en el que murió un soldado del contingente oficial.",
+          "Las autoridades de seguridad comunicaron el abatimiento de los siete asaltantes tras varias horas de operaciones tácticas para despejar las naves y oficinas del complejo. Baluchistán alberga desde hace décadas una insurgencia separatista que exige una mayor participación económica en la explotación de los ingentes recursos naturales del subsuelo provincial.",
+          "El yacimiento de Reko Diq representa una de las reservas de cobre y oro vírgenes más codiciadas del mundo, canalizando miles de millones de dólares en inversión foránea. Gobiernos y consorcios internacionales han reclamado el refuerzo inmediato de las medidas de protección perimetral para el personal civil asignado a proyectos estratégicos."
         ],
-        "whatHappened": "Donald Trump eligió a Mike Waltz, exasesor de seguridad y embajador ante la ONU, para ser el portavoz oficial de la Casa Blanca a partir de enero.",
-        "whyItMatters": "Define la voz pública y el tono con el que la administración estadounidense afrontará las ruedas de prensa diarias y sus relaciones con la prensa internacional.",
-        "perspectives": "La Casa Blanca resalta su experiencia estratégica y disciplina dialéctica; observadores señalan el perfil inusualmente marcial para una sala de prensa."
+        "whatHappened": "Militantes insurgentes asaltaron un proyecto minero en Baluchistán matando a ocho trabajadores antes de ser neutralizados por fuerzas militares.",
+        "whyItMatters": "Pone de relieve la persistente inseguridad en regiones ricas en recursos minerales y amenaza el flujo de inversión internacional en infraestructuras clave.",
+        "perspectives": "Islamabad reafirma su determinación de proteger los proyectos estratégicos de desarrollo, mientras grupos locales denuncian la falta de beneficios directos para las poblaciones nativas."
       },
       "en": {
-        "headline": "Trump Names Former National Security Adviser Mike Waltz as White House Press Secretary",
-        "summary": "The seasoned Republican lawmaker and former UN envoy will take the podium in January following a period of administrative turnover.",
+        "headline": "Eight Killed, Including Three Foreigners, in Militant Raid on Pakistan Mining Site",
+        "summary": "Armed assailants storm the Reko Diq project in Balochistan before being eliminated in a prolonged confrontation with military forces.",
         "fullArticle": [
-          "United States President Donald Trump has appointed Mike Waltz to serve as the incoming White House Press Secretary. Waltz, a former Green Beret and congressional representative with extensive national security background, is slated to take over the briefing room in January as the chief communicator for the administration.",
-          "The press secretary podium had remained unoccupied following the five-day tenure of Katie Zacharia in late October. In an official release, the president praised Waltz's appointment, characterizing the spokesperson post as 'one of the most prestigious and visible positions anywhere in the world'.",
-          "Waltz's elevation reflects an unconventional choice for White House briefings, shifting away from media-trained public relations figures toward an experienced defense strategist who previously served as national security adviser and ambassadorial envoy to the United Nations.",
-          "Having navigated earlier scrutiny surrounding congressional staff usage of encrypted communications, commonly dubbed 'Signalgate', Waltz has reinforced his standing as one of the president's most steadfast and combative public surrogates on foreign and domestic policy."
+          "At least eight workers, including three foreign nationals, have been confirmed dead following an insurgent assault on the Reko Diq mining venture in Pakistan’s southwestern province of Balochistan. The deceased include two Australian citizens and a South African specialist who were working alongside domestic technical staff when the installation was breached.",
+          "The heavily armed militant cell infiltrated the perimeter of the facility, taking dozens of personnel hostage in an attempt to leverage concessions from federal security authorities. Special forces and military garrisons stationed across the district deployed armored personnel carriers, engaging the assailants in an exchange of fire that also claimed the life of a Pakistani serviceman.",
+          "Provincial security officials later announced that all seven attackers had been neutralized after several hours of clearing operations within the mining enclave. Balochistan has long been plagued by separatist insurgency factions that accuse multinational conglomerates and the federal government of extracting local natural resources without adequate compensation for native communities.",
+          "The Reko Diq deposit encompasses one of the largest undeveloped copper and gold reserves across the globe. Diplomatic missions in Islamabad have urged authorities to reinforce security protocols surrounding international industrial undertakings and safeguard technical staff deployed in high-risk zones."
         ],
-        "whatHappened": "Mike Waltz was appointed as the new White House Press Secretary, ending months of leadership turbulence in the West Wing communications office.",
-        "whyItMatters": "The press secretary establishes the narrative of the US presidency before the global press corps during key geopolitical crises.",
-        "perspectives": "Supporters commend his strategic rigor and discipline; critics question whether a national security hawk will foster open press briefings."
+        "whatHappened": "Seven gunmen attacked the Reko Diq mining hub in Balochistan, killing eight employees before being slain by Pakistani security personnel.",
+        "whyItMatters": "The attack underscores deep security fragilities surrounding multibillion-dollar energy and mineral investments in politically volatile border corridors.",
+        "perspectives": "Pakistani authorities view the incident as an act of economic sabotage, whereas regional security analysts point to longstanding ethnic grievances driving instability."
       },
       "vocab": [
         {
-          "term": "podium",
-          "definition": "Atril o tarima desde la que habla el portavoz ante la sala de prensa."
+          "word": "insurgent",
+          "meaning": "Insurgente, combatiente rebelde en conflicto asimétrico"
         },
         {
-          "term": "tenure",
-          "definition": "Periodo de permanencia o mandato en el ejercicio de un cargo oficial."
+          "word": "breached",
+          "meaning": "Vulnerado, penetrado violentamente (aplicado a un perímetro de seguridad)"
         },
         {
-          "term": "surrogate",
-          "definition": "Portavoz o representante político autorizado que defiende los postulados de un líder en los medios."
+          "word": "grievances",
+          "meaning": "Agravios, quejas profundas históricas o comunitarias"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Three foreigners among eight killed in militant attack on Pakistan mine"
+        },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Pakistan: 3 foreign nationals among 8 killed in mine attack"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "category": "internacional",
+      "importance": 3,
+      "readMinutes": 4,
+      "bilingual": true,
+      "verdict": "contrastado",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "El anuncio del nombramiento se examina desde la perspectiva institucional, remarcando la inestabilidad en el cargo de portavoz de la Casa Blanca y la trayectoria previa de Waltz como asesor militar y diplomático.",
+      "es": {
+        "headline": "Trump designa a Mike Waltz como nuevo secretario de prensa de la Casa Blanca",
+        "summary": "El exasesor de seguridad nacional asume la portavocía presidencial tras semanas de interinidad en la oficina de comunicación gubernamental.",
+        "fullArticle": [
+          "El presidente electo Donald Trump ha anunciado el nombramiento de Mike Waltz como nuevo secretario de prensa de la Casa Blanca, cubriendo un puesto estratégico que se encontraba vacante desde la abrupta salida de Katie Zacharia en octubre. Waltz, quien anteriormente ejerció como asesor de seguridad nacional y representante ante Naciones Unidas, asumirá formalmente sus funciones al inicio del próximo año.",
+          "Al anunciar la decisión, el mandatario estadounidense calificó el cargo de portavoz como una de las posiciones de mayor visibilidad y prestigio del organigrama gubernamental mundial. La elección de un veterano de las fuerzas especiales y exdiputado congresista refleja la intención del ala presidencial de situar a perfiles ideológicamente leales y con experiencia mediática al frente de la sala de prensa.",
+          "La trayectoria de Waltz no ha estado exenta de polémicas en el ámbito administrativo, habiendo figurado en investigaciones periodísticas sobre el uso de canales alternativos de mensajería durante su paso por comisiones legislativas. No obstante, su perfil de línea dura en política exterior y su solvencia en comparecencias televisivas han contado con el respaldo inequívoco del núcleo duro de Mar-a-Lago.",
+          "La designación anticipa un estilo comunicativo agresivo hacia los corresponsales acreditados en Washington, en una etapa en la que la administración estadounidense prevé acelerar sus medidas comerciales proteccionistas y su reconfiguración del servicio exterior."
+        ],
+        "whatHappened": "Donald Trump nombró al exasesor Mike Waltz como portavoz oficial de la Casa Blanca a partir de enero.",
+        "whyItMatters": "El portavoz moldea el mensaje oficial de la primera potencia económica ante los medios globales y coordina las comunicaciones estratégicas presidenciales.",
+        "perspectives": "Los partidarios destacan su firmeza y veteranía parlamentaria; observadores de Washington señalan la continua volatilidad interna en la gestión comunicativa del entorno presidencial."
+      },
+      "en": {
+        "headline": "Trump Taps Former Security Adviser Mike Waltz as White House Press Secretary",
+        "summary": "The seasoned lawmaker and former UN envoy will take command of the presidential briefing room starting this January.",
+        "fullArticle": [
+          "President-elect Donald Trump has selected former National Security Adviser and veteran lawmaker Mike Waltz to serve as White House Press Secretary, ending weeks of turnover within the incoming administration’s communications wing. The position had been effectively open following the brief tenure of Katie Zacharia earlier this autumn.",
+          "Trump heralded the appointment in a statement, describing the press secretary post as one of the most prominent communication duties in global governance. Waltz, a former Green Beret with extensive congressional experience, represents an ideological hardliner well versed in high-stakes television debates and international defense strategy.",
+          "While Waltz’s political history includes scrutiny over messaging practices during congressional oversight duties, his staunch loyalty and command of security issues secured Trump's backing. His transition from security policy to podium speaker indicates a preference for assertive, media-trained surrogates to front the daily press briefings.",
+          "The appointment signals a combative public relations strategy ahead of an ambitious legislative agenda, as the White House prepares to navigate fractious relations with the Washington press corps regarding foreign entanglements and regulatory realignments."
+        ],
+        "whatHappened": "Donald Trump designated former adviser Mike Waltz to head the White House press room starting in January.",
+        "whyItMatters": "The press secretary establishes the narrative tone for federal policy rollouts and interfaces daily with international press organizations.",
+        "perspectives": "Allies applaud his discipline and defense credentials; critics caution that frequent personnel churn underscores chronic volatility in the executive communications shop."
+      },
+      "vocab": [
+        {
+          "word": "heralded",
+          "meaning": "Proclamó solemnemente o presentó con gran reconocimiento"
+        },
+        {
+          "word": "surrogates",
+          "meaning": "Portavoces delegados o sustitutos oficiales autorizados"
+        },
+        {
+          "word": "churn",
+          "meaning": "Rotación constante y acelerada de personal"
         }
       ],
       "sources": [
@@ -322,75 +409,6 @@
       ]
     },
     {
-      "id": "int-3",
-      "category": "internacional",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": true,
-      "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "biasDistribution": {
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "biasAnalysis": "Información contrastada mediante fuentes oficiales pakistaníes y diplomáticas. Los despachos de DW y BBC reportan los hechos sin sensacionalismo ni conclusiones precipitadas sobre la autoría.",
-      "es": {
-        "headline": "Ataque miliciano a un complejo minero en Pakistán deja cinco muertos y varios rehenes extranjeros",
-        "summary": "Un comando armado asalta el yacimiento de Reko Diq en Baluchistán, capturando a trabajadores australianos y sudafricanos.",
-        "fullArticle": [
-          "Al menos cinco personas han perdido la vida este sábado en la provincia pakistaní de Baluchistán tras un asalto armado coordinado contra las instalaciones del proyecto minero de cobre y oro de Reko Diq, una de las mayores reservas minerales del planeta. Durante el combate, el grupo asaltante capturó a un número indeterminado de rehenes, entre los que figuran ciudadanos de Australia y Sudáfrica.",
-          "Fuerzas de seguridad y unidades paramilitares de los Frontier Corps se desplazaron de inmediato a la zona remota del ataque, estableciendo controles en las carreteras colindantes y cortando las rutas de escape hacia zonas montañosas desérticas. Los testimonios iniciales indican que los atacantes emplearon armamento ligero y granadas contra los puestos de vigilancia del perímetro exterior.",
-          "Las autoridades de Camberra y Pretoria han confirmado que se encuentran en contacto permanente con los ministerios de Asuntos Exteriores y del Interior de Pakistán para coordinar labores diplomáticas que faciliten la liberación de sus nacionales sin comprometer su integridad física.",
-          "El yacimiento de Reko Diq ha sido durante años un foco de tensiones separatistas e insurgentes en Baluchistán, donde diversas organizaciones armadas rechazan la adjudicación de concesiones extractivas a consorcios internacionales y exigen mayor autonomía sobre los recursos del territorio."
-        ],
-        "whatHappened": "Cinco guardias e inspectores murieron en un ataque a la mina de Reko Diq en Pakistán, con secuestro de trabajadores extranjeros.",
-        "whyItMatters": "Afecta a la seguridad de inversiones multinacionales estratégicas y reactiva la alarma sobre el terrorismo en rutas mineras asiáticas.",
-        "perspectives": "El gobierno de Pakistán promete mano dura contra los insurgentes locales; los gobiernos afectados priorizan la vía diplomática para salvar a los rehenes."
-      },
-      "en": {
-        "headline": "Militant Attack on Major Pakistani Mining Facility Leaves Five Dead and Foreign Hostages Seized",
-        "summary": "Armed assailants raid the Reko Diq project in Balochistan, taking Australian and South African personnel captive.",
-        "fullArticle": [
-          "At least five individuals have been killed in Pakistan's southwestern Balochistan province following a coordinated militant assault on the Reko Diq copper and gold mining facility. During the firefight, the armed faction abducted several personnel, including Australian and South African expatriate contractors working at the site.",
-          "Pakistani security contingents and Frontier Corps paramilitary teams were dispatched to the remote district to lock down access routes and cut off insurgent corridors leading into rugged mountain terrain. On-site reports indicate the attackers breached perimeter checkpoints using small-arms fire and rocket-propelled munitions.",
-          "Diplomatic officials in Canberra and Pretoria confirmed they are liaising closely with Islamabad's foreign and interior ministries to establish crisis monitoring protocols and negotiate the safe liberation of their citizens.",
-          "The vast Reko Diq development has long stood as a focal point for Baloch nationalist grievances, where local militant factions regularly oppose foreign consortium exploitation of regional natural reserves and demand sovereign control over resource revenues."
-        ],
-        "whatHappened": "A militant attack on the Reko Diq mine in Pakistan left five dead and led to the abduction of foreign personnel.",
-        "whyItMatters": "It destabilizes vital foreign investments in critical mineral supplies and underscores severe regional security risks in South Asia.",
-        "perspectives": "Islamabad launched counter-insurgency sweep operations, while foreign ministries urge caution to safeguard the abducted specialists."
-      },
-      "vocab": [
-        {
-          "term": "expatriate",
-          "definition": "Persona que reside o trabaja temporalmente fuera de su país de origen."
-        },
-        {
-          "term": "liaise",
-          "definition": "Coordinarse o establecer un canal de enlace regular con otra entidad o gobierno."
-        },
-        {
-          "term": "grievances",
-          "definition": "Agravios, motivos de queja o reclamos colectivos frente a una autoridad."
-        }
-      ],
-      "sources": [
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Five killed and foreign hostages seized in militant attack on Pakistan mine"
-        },
-        {
-          "name": "DW World",
-          "bias": "center",
-          "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Pakistan: Militants storm mining project and take foreign hostages"
-        }
-      ]
-    },
-    {
       "id": "vir-1",
       "category": "viral",
       "importance": 4,
@@ -403,19 +421,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Artículo de análisis tecnológico y de cultura digital sobre las declaraciones del consejero delegado de Reddit. Expone con objetividad el cambio en la arquitectura de la web y el impacto de los motores de búsqueda basados en IA.",
+      "biasAnalysis": "Análisis fidedigno sobre la transformación estructural del tráfico en internet motivado por las respuestas sintéticas de inteligencia artificial y la resistencia de las plataformas de foros.",
       "es": {
-        "headline": "El CEO de Reddit advierte del fin de la 'web abierta' ante el avance de las respuestas generadas por IA",
-        "summary": "Steve Huffman afirma que el tráfico web tradicional está desapareciendo y defiende el cierre de foros frente al rastreo sin retorno de los robots de inteligencia artificial.",
+        "headline": "El director ejecutivo de Reddit declara el fin de la web abierta ante el impacto de la IA en el tráfico digital",
+        "summary": "Steve Huffman confirma que los agregadores conversacionales de búsqueda destruyen los flujos tradicionales de visitas hacia comunidades de creadores.",
         "fullArticle": [
-          "Durante más de una década, la fórmula habitual para encontrar una solución rápida a cualquier consulta en Google consistía en escribir la duda y añadir al final la palabra clave 'reddit'. Ese atajo de la comunidad internauta tiene los días contados, según ha confirmado el consejero delegado de la plataforma, Steve Huffman, en una reflexión que describe un cambio estructural en el funcionamiento de la red.",
-          "Huffman ha señalado que el nuevo modelo impulsado por los resúmenes y buscadores de inteligencia artificial no genera tráfico ni para Reddit ni para ningún creador de contenido independiente. Los motores procesan las respuestas y las presentan al usuario sin necesidad de que este cliquee ni visite la página original donde se produjo la conversación humana.",
-          "Esta dinámica ha forzado a plataformas con grandes volúmenes de debate a restringir el acceso a sus API y bloquear rastreadores automatizados que extraen información sin remuneración. Huffman lamenta que el concepto de web abierta e indexable esté siendo reemplazado por silos cerrados donde el valor se concentra exclusivamente en las empresas que entrenan modelos generativos.",
-          "La advertencia ha abierto una intensa conversación en foros tecnológicos de todo el mundo: los usuarios temen la desaparición progresiva de comunidades accesibles, mientras los administradores de sitios web buscan fórmulas económicas para sobrevivir en una internet donde los buscadores tradicionales ya no envían visitas."
+          "Durante más de una década, una de las costumbres más arraigadas entre los usuarios de internet consistía en añadir la palabra 'Reddit' al final de cualquier consulta en Google para hallar respuestas auténticas compartidas por personas reales. Ese atajo cultural, sin embargo, afronta su declive definitivo debido al nuevo modelo de búsqueda dominado por resúmenes generados por inteligencia artificial.",
+          "El consejero delegado de la compañía, Steve Huffman, ha anunciado un giro radical en su política de acceso abierto, argumentando sin tapujos que los motores dotados de inteligencia artificial generativa extraen el conocimiento colectivo sin remitir tráfico de retorno a los foros donde se gestó la conversación. 'El modo de IA no genera tráfico. Ni para nosotros ni para nadie', aseveró el directivo.",
+          "La postura de Reddit refleja una fractura creciente entre los gigantes de la computación sintética y las plataformas comunitarias. Al ofrecer respuestas empaquetadas directamente en la interfaz del buscador, las grandes tecnológicas retienen al internauta en su propio ecosistema, mermando los ingresos publicitarios y las visitas de las fuentes originales.",
+          "Como consecuencia, foros y comunidades especializadas están levantando muros de pago y barreras técnicas mediante el protocolo de exclusión de robots, poniendo fin a la era de la libre indexación y acelerando una progresiva fragmentación de internet en compartimentos estancos."
         ],
-        "whatHappened": "El consejero delegado de Reddit aseguró que los resúmenes de inteligencia artificial devoran el tráfico de internet y justifican cercar los foros.",
-        "whyItMatters": "Afecta a la forma en que los internautas acceden a información cotidiana de calidad generada por humanos y sin muros de pago.",
-        "perspectives": "Las grandes plataformas argumentan que deben proteger su propiedad intelectual; los defensores de la red abierta alertan de una fragmentación privatizada."
+        "whatHappened": "El CEO de Reddit advirtió que la inteligencia artificial está eliminando las visitas a sitios web y anunció restricciones al rastreo no remunerado de contenidos.",
+        "whyItMatters": "Afecta a la forma en que los internautas acceden a opiniones y soluciones independientes, transformando la estructura libre tradicional de la red.",
+        "perspectives": "Las plataformas defienden el cobro por sus datos como cuestión de supervivencia; las firmas de inteligencia artificial sostienen que los resúmenes optimizan la experiencia informativa del usuario."
       },
       "sources": [
         {
@@ -436,22 +454,22 @@
       "imageUrl": "https://i.blogs.es/0c23a3/pexels-divinetechygirl-1181354/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis viral divulgativo sobre ciberseguridad y la fragilidad del software libre que sostiene millones de servicios en la red mundial.",
+      "biasAnalysis": "El enfoque subraya la fragilidad estructural de las tecnologías de código abierto que sostienen portales globales sin suficiente financiación corporativa ni personal dedicado.",
       "es": {
-        "headline": "La alerta de seguridad en PHP destapa la fragilidad del lenguaje que hace funcionar al 70% de internet",
-        "summary": "La detección de dos fallos críticos en el lenguaje de programación de millones de servidores revela que su fundación cuenta con un único empleado a jornada completa.",
+        "headline": "La alerta por fallos críticos en PHP expone la precaria sostenibilidad de los cimientos de internet",
+        "summary": "El lenguaje que mueve cerca del 70% de las páginas web sufre una crisis de seguridad gestionada por una fundación con un único empleado a tiempo completo.",
         "fullArticle": [
-          "Una vulnerabilidad de seguridad bautizada por la comunidad informática como PHP2Shell ha encendido las alarmas de desarrolladores y administradores de sistemas en todo el mundo. El fallo afecta a componentes esenciales de PHP, el veterano lenguaje de código abierto que sirve de base tecnológica a más del 70% de las páginas web operativas, incluyendo plataformas como WordPress, tiendas de comercio electrónico e infraestructuras de la administración pública.",
-          "Sin embargo, lo que más ha llamado la atención de las redes sociales y foros especializados esta semana no ha sido solo el riesgo del exploit, sino la revelación sobre la precaria estructura que mantiene el proyecto: la Fundación PHP cuenta actualmente con un solo trabajador asalariado a jornada completa para coordinar el mantenimiento crítico del lenguaje.",
-          "Investigadores en ciberseguridad han señalado que los nuevos sistemas de inteligencia artificial están acelerando la identificación de antiguos resquicios de código escrito hace décadas, permitiendo a actores maliciosos automatizar ataques contra servidores desactualizados con una rapidez desconocida hasta ahora.",
-          "El debate viral ha devuelto al primer plano la histórica paradoja del ecosistema digital moderno: gigantes tecnológicos que cotizan en miles de millones de dólares dependen para sus ingresos de proyectos de software libre voluntarios sostenidos por un puñado de entusiastas desbordados."
+          "El descubrimiento simultáneo de dos vulnerabilidades graves en el lenguaje de programación PHP ha reactivado una vieja inquietud en la comunidad de la ciberseguridad: la desproporción entre la omnipresencia de ciertas tecnologías fundacionales de internet y los precarios recursos humanos dedicados a su mantenimiento.",
+          "A pesar de sustentar aproximadamente siete de cada diez portales de la red mundial —incluyendo gigantes como WordPress, Wikipedia o plataformas de la administración pública—, la organización sin ánimo de lucro responsable de supervisar y parchear el núcleo de PHP opera con un solo ingeniero contratado a tiempo completo, apoyado por contribuciones voluntarias.",
+          "El fallo bautizado por los analistas como PHP2Shell demostró que herramientas automatizadas de inteligencia artificial pueden identificar métodos para explotar debilidades arquitectónicas conocidas en servidores desactualizados. Esta dinámica obligó a desarrolladores de todo el mundo a una carrera contrarreloj para aplicar correcciones urgentes en servidores empresariales.",
+          "La situación ha devuelto al primer plano el debate sobre la responsabilidad corporativa de las grandes multinacionales que rentabilizan el software libre sin participar activamente en la financiación sostenida de las fundaciones que garantizan su fiabilidad."
         ],
-        "whatHappened": "Fallos críticos en PHP revelaron que el lenguaje del 70% de la web se sostiene con una fundación que solo tiene un empleado a tiempo completo.",
-        "whyItMatters": "Expone que la seguridad de los servicios bancarios, sanitarios e informativos que usamos a diario depende de herramientas comunitarias infrafinanciadas.",
-        "perspectives": "Expertos reclaman que las multinacionales financien con recursos estables los cimientos del software libre antes de que ocurra un colapso mayor."
+        "whatHappened": "Dos graves brechas en PHP encendieron las alarmas de seguridad global y revelaron que su fundación solo cuenta con una persona a jornada completa.",
+        "whyItMatters": "La mayoría de transacciones digitales y sitios de uso diario dependen de una infraestructura de software mantenida por voluntarios con escasos fondos.",
+        "perspectives": "Expertos informáticos reclaman aportaciones directas de la industria tecnológica a las fundaciones 'open source' para evitar colapsos sistémicos en servidores globales."
       },
       "sources": [
         {
@@ -459,6 +477,12 @@
           "bias": "center",
           "url": "https://www.xataka.com/aplicaciones/mayoria-internet-se-apoya-php-resulta-que-su-fundacion-solo-trabaja-persona-a-jornada-completa",
           "originalTitle": "PHP sostiene casi todo internet. Resulta que en su fundación solo trabaja una persona a jornada completa"
+        },
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/seguridad/php2shell-vulnerabilidad-critica-para-tu-web-como-comprobar-que-tu-sitio-seguro",
+          "originalTitle": "PHP2Shell es una vulnerabilidad crítica para tu web: cómo comprobar que tu sitio es seguro"
         }
       ]
     },
@@ -469,38 +493,44 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg",
+      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Información contrastada del sector del videojuego basada en declaraciones oficiales del actor Stephen Root y desgloses de desarrollo técnico de Rockstar.",
+      "biasAnalysis": "Información contrastada a través de métricas de operadores de red y portales especializados en videojuegos que registran el impacto técnico de la precarga y los planes comerciales de Rockstar.",
       "es": {
-        "headline": "El actor de Brian en GTA 6 revela que grabó 15.000 líneas de diálogo para Rockstar Games",
-        "summary": "Stephen Root desvela la titánica magnitud del doblaje en la nueva entrega de la saga, donde cada interacción cotidiana cuenta con múltiples alternativas.",
+        "headline": "GTA 6 bate récords históricos de tráfico de internet con el inicio de su precarga global",
+        "summary": "Los proveedores de telecomunicaciones registran picos de descarga sin precedentes mientras Rockstar confirma que habrá lanzamiento comercial en Steam.",
         "fullArticle": [
-          "El actor estadounidense Stephen Root, galardonado con el premio Emmy y reconocido ahora por la comunidad de jugadores como la voz del personaje Brian Heder en Grand Theft Auto VI, ha ofrecido detalles inéditos sobre las dimensiones de la producción de Rockstar Games. En una entrevista reciente, Root confirmó que grabó más de 15.000 líneas de diálogo exclusivas para dar vida a su papel secundario.",
-          "La desorbitada cifra explica la minuciosidad con la que los guionistas de la compañía han construido la atmósfera del ficticio estado de Leonida. Cada personaje del mapa reacciona no solo a las decisiones del usuario, sino también a parámetros contextuales como el vehículo que conduce, la hora del día o si Jason y Lucía llevan objetos en las manos.",
-          "Especialistas del sector técnico han documentado que esta obsesión por el detalle se extiende a las mecánicas de inmersión: el motor del título almacena hasta tres animaciones corporales distintas para manipular cualquier objeto según las circunstancias del entorno, lo que ha generado elogios unánimes de la crítica.",
-          "El volumen de interpretación acústica de Stephen Root consolida a GTA 6 como una de las obras culturales más colosales de la historia del entretenimiento interactivo, equiparable a docenas de temporadas televisivas grabadas para una sola experiencia de juego."
+          "La apertura de la precarga oficial de Grand Theft Auto VI ha provocado un volumen de tráfico en las infraestructuras de internet comparable a los mayores eventos deportivos mundiales. Operadores de red en Europa y Norteamérica notificaron picos de saturación en sus nodos de fibra durante la descarga de los paquetes de datos procedentes de los servidores de PlayStation y Xbox.",
+          "El colosal tamaño de los archivos de instalación ha puesto a prueba la capacidad de distribución de contenidos digitales, consolidando el título de Rockstar Games como uno de los lanzamientos más determinantes de la historia del ocio interactivo incluso antes de su debut en las tiendas físicas y virtuales.",
+          "De forma paralela, la desarrolladora disipó una de las mayores incógnitas de la comunidad de jugadores de ordenador al confirmar por primera vez que el juego contará con un lanzamiento comercial formal en la plataforma Steam, alejando los temores de una exclusividad permanente en su propio launcher.",
+          "Estimaciones del sector calculan que el videojuego ya ha generado cifras millonarias en preventas, concentrando más del 70% de su tracción inicial en la consola PlayStation 5 y alterando las previsiones económicas de toda la industria del entretenimiento para el cierre del ejercicio."
         ],
-        "whatHappened": "El actor Stephen Root confirmó haber grabado 15.000 líneas de voz para su personaje secundario Brian en GTA 6.",
-        "whyItMatters": "Muestra el estándar sin precedentes en presupuesto y volumen de actuación que Rockstar está imponiendo en el entretenimiento digital.",
-        "perspectives": "La comunidad destaca la riqueza narrativa y reactividad del mundo; observadores señalan el coste casi prohibitivo de producciones de este calibre."
+        "whatHappened": "La descarga previa de GTA 6 tensionó las redes de los proveedores de telecomunicaciones y Rockstar confirmó su llegada a Steam.",
+        "whyItMatters": "Demuestra la enorme escala económica de los videojuegos de gran presupuesto y su capacidad para movilizar infraestructuras tecnológicas críticas.",
+        "perspectives": "Las compañías de telecomunicaciones refuerzan sus planes de contingencia para gestionar el consumo de ancho de banda generado por los grandes títulos de entretenimiento."
       },
       "sources": [
         {
-          "name": "IGN Games",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-          "originalTitle": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6"
+          "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
+          "originalTitle": "Si hay un videojuego que pueda romper internet, ese es GTA VI: su precarga está dejando picos de récord en tráfico"
         },
         {
-          "name": "Vandal",
+          "name": "Google News — GTA VI",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026339010/el-nivel-enfermizo-de-detalle-de-gta-6-rockstar-ha-hecho-3-animaciones-distintas-para-interactuar-con-cada-objeto/",
-          "originalTitle": "El nivel enfermizo de detalle de GTA 6: Rockstar ha hecho 3 animaciones distintas para interactuar con cada objeto"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVRqYmRZcU1IOC1VVDQ0Z1FkVkpYZ3pTeHpxR0tHeEFOYmhvRXNMYkpqM1NGUmZySEFCTVNsM2k0cDliN2R0MnZscUlZWEFUcUNCN3FpVFRlaEczbEJTY1NQLXN3RFVLY0FXc3FoNnB1VHhXUzdTdFd4Szh1alhOZ3pJZFRMbVgyd0RWdUVsQnVGQ3dRZmpVZW9kRnBhWVcyZW12Ui03VHkzWjUwR1HSAbMBQVVfeXFMT1ZHZ1h3MVgzb3RMT3I2OUpXbndHZUN3WjU3d05HbzhobkszT0hwRnBadFZWd0ZCM20zTUt5ZnozTmNrZVU2bHRISHJ5Z0FaRm5LVU9adFhVMUl2NVpOLXZ1YWx6R21USkV3RjhNd240TmJsalF6UVhkYVNnQWZockhvZjQ1N2xORmFCRlZBOHBrbnpJR2drZjY4d0JwbnlDdC1iaXc3ckJhRTNuYU52NFlWTzA?oc=5",
+          "originalTitle": "GTA 6 en PC: Rockstar confirma por primera vez que habrá un 'lanzamiento comercial' en Steam - Vandal"
+        },
+        {
+          "name": "Google News — GTA VI",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeW5UZmtKanFXdU55SlhWQV9nbGFrbEN2UnM0ZGRiaGZwSF9ZYnVyNkNQSTVOQWJHdWxSTFNSejZqWHFSaXQ4Qm5IUzZNNU9iZzlYWS1Bb2dzRW9iSEZncmNuLUc3ZHdBRXpncFNkSlgweU5XZjlvVEZiVkNPOHZDMzlJZzV1dWlSeGlGZl9CMUJFZExiMnpVWkIwSXN4YXRCTUp4NVFTQlV2Mmw4aDEydUhRNWhaT2F6cGJyQ2lBemltdTjSAcgBQVVfeXFMTXBMY2toTlFWcDVlam9DNnJKUXRPdVA5VENDaXE4ZTVDLUQ4Rm5DeGlYekluRHkzaE9vVDBpejBldTJ1aHJXZmlKLXNsY2tRTE1zWVZRMDE1amRURHA4X01VT0tVamFfbk56YTVUTkpkaUVqYzM5Tmx6QTBITlhidmh3RS1RQndWMmlhRjVXVlpudm5COFctMWlCakFzUncxTC1wSV9rS0tnNHN4bHQxMzk4dzB4bmdkVjFEemZxQlpLY1BTQ2V4M0U?oc=5",
+          "originalTitle": "Casi 8 de cada 10 GTA 6 se habrían vendido en PS5: el juego de Rockstar habría generado 5000 millones de dólares - Vandal"
         }
       ]
     },
@@ -511,81 +541,81 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/2/202612216162012_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Crónica financiera y comercial contrastada sobre el rendimiento del título en plataformas de Sony y las expectativas de su versión para ordenadores.",
+      "biasAnalysis": "Cobertura especializada que destaca los avances en diseño técnico e interactividad sin caer en especulaciones de marketing no contrastadas.",
       "es": {
-        "headline": "GTA 6 concentra casi el 80% de sus ventas en PS5 mientras Rockstar confirma su futura llegada a Steam",
-        "summary": "El título de Rockstar supera estimaciones récord de ingresos en consolas al tiempo que el estudio ratifica oficialmente los planes de edición comercial para PC.",
+        "headline": "GTA 6 introduce sistemas de interacción adaptativa con hasta tres animaciones por objeto",
+        "summary": "Nuevos análisis técnicos desvelan la profundidad del motor gráfico en la respuesta contextual de los protagonistas Jason y Lucía.",
         "fullArticle": [
-          "El impacto financiero de Grand Theft Auto VI continúa rompiendo registros en la industria del ocio interactivo. Según estimaciones comerciales de analistas de mercado, aproximadamente ocho de cada diez copias adquiridas durante sus primeros días de comercialización corresponden al ecosistema PlayStation 5, consolidando el dominio del hardware de Sony frente a sus competidores directos.",
-          "El volumen de negocio estimado atribuido al lanzamiento rondaría los 5.000 millones de dólares en ingresos globales brutos, una magnitud que ha llegado a saturar el ancho de banda y la infraestructura de telecomunicaciones de varios países europeos debido a las descargas masivas de los archivos de juego.",
-          "Al mismo tiempo, Rockstar Games ha despejado de manera oficial una de las grandes incógnitas que mantenían en vilo a millones de aficionados: habrá un lanzamiento comercial plenamente adaptado para ordenadores en la plataforma Steam, confirmando por primera vez su hoja de ruta más allá del circuito exclusivo de consolas.",
-          "El anuncio supone un respiro para los usuarios de compatibles, quienes tradicionalmente debían esperar años de incertidumbre para comprobar si las grandes producciones del estudio neoyorquino daban el salto técnico definitivo a PC."
+          "A medida que se desvelan nuevos análisis sobre la versión final de Grand Theft Auto VI, los especialistas de la industria destacan el inusual grado de meticulosidad alcanzado en las físicas e interacciones cotidianas de su mundo abierto, ambientado en el estado de Leonida.",
+          "Entre las innovaciones de ingeniería destaca la incorporación de un sistema adaptativo que dota a cada elemento interactivo de hasta tres animaciones corporales distintas. El motor reproduce un movimiento diferente según si los personajes principales, Jason o Lucía, sostienen otros bultos o armas en las manos, erradicando transiciones bruscas habituales en el medio.",
+          "Asimismo, análisis de diseño revelan que la estructura narrativa ofrece vías imprevistas de resolución, confirmándose misiones de gran escala con desenlaces alternativos e incluso la viabilidad de progresar mediante enfoques de sigilo no letal sin eliminar a adversarios.",
+          "Esta apuesta por la verosimilitud espacial y la densidad mecánica consolida el proyecto como el nuevo referente tecnológico para la presente generación de hardware doméstico."
         ],
-        "whatHappened": "Casi el 80% de las ventas de GTA 6 se registraron en PS5 y Rockstar confirmó por primera vez que el juego se lanzará en Steam.",
-        "whyItMatters": "Confirma la hegemonía de PlayStation en ventas de grandes estrenos y garantiza que la comunidad de PC podrá disfrutar del videojuego.",
-        "perspectives": "Sony celebra el impulso a las ventas de su consola; la comunidad de PC festeja el fin de la incertidumbre sobre la versión para ordenadores."
+        "whatHappened": "Análisis técnicos detallan cómo el motor de GTA 6 adapta las animaciones de interacción según el estado contextual de las manos del protagonista.",
+        "whyItMatters": "Refleja el estándar técnico que exigirá el público a las producciones de gran presupuesto durante la próxima década.",
+        "perspectives": "Los desarrolladores elogian el salto inmersivo; analistas de costes señalan que este nivel de detalle solo resulta viable para estudios con recursos multimillonarios."
       },
       "sources": [
         {
-          "name": "Google News — GTA VI",
+          "name": "Vandal",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeW5UZmtKanFXdU55SlhWQV9nbGFrbEN2UnM0ZGRiaGZwSF9ZYnVyNkNQSTVOQWJHdWxSTFNSejZqWHFSaXQ4Qm5IUzZNNU9iZzlYWS1Bb2dzRW9iSEZncmNuLUc3ZHdBRXpncFNkSlgweU5XZjlvVEZiVkNPOHZDMzlJZzV1dWlSeGlGZl9CMUJFZExiMnpVWkIwSXN4YXRCTUp4NVFTQlV2Mmw4aDEydUhRNWhaT2F6cGJyQ2lBemltdTjSAcgBQVVfeXFMTXBMY2toTlFWcDVlam9DNnJKUXRPdVA5VENDaXE4ZTVDLUQ4Rm5DeGlYekluRHkzaE9vVDBpejBldTJ1aHJXZmlKLXNsY2tRTE1zWVZRMDE1amRURHA4X01VT0tVamFfbk56YTVUTkpkaUVqYzM5Tmx6QTBITlhidmh3RS1RQndWMmlhRjVXVlpudm5COFctMWlCakFzUncxTC1wSV9rS0tnNHN4bHQxMzk4dzB4bmdkVjFEemZxQlpLY1BTQ2V4M0U?oc=5",
-          "originalTitle": "Casi 8 de cada 10 GTA 6 se habrían vendido en PS5: el juego de Rockstar habría generado 5000 millones de dólares - Vandal"
+          "url": "https://vandal.elespanol.com/noticia/2026339010/el-nivel-enfermizo-de-detalle-de-gta-6-rockstar-ha-hecho-3-animaciones-distintas-para-interactuar-con-cada-objeto/",
+          "originalTitle": "El nivel enfermizo de detalle de GTA 6: Rockstar ha hecho 3 animaciones distintas para interactuar con cada objeto"
         },
         {
           "name": "Google News — GTA VI",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVRqYmRZcU1IOC1VVDQ0Z1FkVkpYZ3pTeHpxR0tHeEFOYmhvRXNMYkpqM1NGUmZySEFCTVNsM2k0cDliN2R0MnZscUlZWEFUcUNCN3FpVFRlaEczbEJTY1NQLXN3RFVLY0FXc3FoNnB1VHhXUzdTdFd4Szh1alhOZ3pJZFRMbVgyd0RWdUVsQnVGQ3dRZmpVZW9kRnBhWVcyZW12Ui03VHkzWjUwR1HSAbMBQVVfeXFMT1ZHZ1h3MVgzb3RMT3I2OUpXbndHZUN3WjU3d05HbzhobkszT0hwRnBadFZWd0ZCM20zTUt5ZnozTmNrZVU2bHRISHJ5Z0FaRm5LVU9adFhVMUl2NVpOLXZ1YWx6R21USkV3RjhNd240TmJsalF6UVhkYVNnQWZockhvZjQ1N2xORmFCRlZBOHBrbnpJR2drZjY4d0JwbnlDdC1iaXc3ckJhRTNuYU52NFlWTzA?oc=5",
-          "originalTitle": "GTA 6 en PC: Rockstar confirma por primera vez que habrá un 'lanzamiento comercial' en Steam - Vandal"
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWGt4cVZCRjVvam1xTkxGTnl0alpJNlFFcU8wZ0lTQWZtb0NvTjY4aDRielJCYmgzcW5hMHlzanU5RUZ0QUt3QUMwNl9wZzNKNVoydmllUEJUUmphdmhQazh5dUMxS1RXRV9iT0dNRkh6UXMtQ0wtNXJXSi1haW5qd3lNc0NQMDJvVTNYOVZTLTQ0OWJQRlB4dS1kbjZuZE5lSFY5TzQtNXgybVl6cGxVNlgyQ0tIalhLeV81djlTVkVuVWRPQmU4ZGltTGPSAdIBQVVfeXFMT0g1NHVZaXYzdGZ4dU1XdHd6TUNtYjc1SExrRHBKTHA3OW43N2VIRjlGRU9DY0U3LWEyUWw4ZHNzQTRXUElkTElHWG40TnFXS2FqeHI4Uk8xczFvdEFPaFRYZ3Jta1dtX3FENnEtU1ZrdGZNRENQT1NCcXFoWC1IdWJPekl1Ui1xeHhmWFh1WC1xaDE5X2NzX2RxM0l3bUdTTDVwTHdMa0NwTEFMWFV5VTB5Tkc5WFB5WFgyTE1HNHUxdmU3MW9xWjhaNjZyc2RhR053?oc=5",
+          "originalTitle": "Sí, GTA 6 es el primer juego de la saga que puedes terminar sin matar a nadie y ya hay un jugador que lo ha logrado - Vandal"
         }
       ]
     },
     {
       "id": "tec-1",
       "category": "tecnologia",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia corporativa y geopolítica contrastada sobre la expansión de semiconductores en Estados Unidos, con asistencia de líderes corporativos del sector tecnológico.",
+      "biasAnalysis": "Tratamiento riguroso basado en el comunicado conjunto emitido por los principales laboratorios mundiales de inteligencia artificial sobre criptografía y ciberdefensa.",
       "es": {
-        "headline": "TSMC arranca la construcción de su quinta fábrica de chips avanzados en Arizona",
-        "summary": "El gigante taiwanés de los semiconductores acelera su infraestructura estratégica en EE.UU. arropado por el presidente Donald Trump y los directores de Apple, AMD y Qualcomm.",
+        "headline": "OpenAI y Anthropic alertan de debilidades matemáticas en los estándares de cifrado de internet",
+        "summary": "Ambos gigantes de la inteligencia artificial notifican a agencias de seguridad fallas teóricas en los algoritmos que blindan la privacidad digital.",
         "fullArticle": [
-          "Taiwan Semiconductor Manufacturing Company (TSMC), el mayor fabricante mundial de semiconductores por contrato, ha colocado este viernes la primera piedra de su quinta planta de producción en el estado de Arizona. La ceremonia oficial congregó a las figuras más destacadas de la industria tecnológica estadounidense junto al presidente de Estados Unidos, Donald Trump.",
-          "Entre los asistentes de primera fila se encontraban altos directivos del sector como Tim Cook de Apple, Lisa Su al frente de AMD, Hock Tan de Broadcom y Cristiano Amon de Qualcomm, corporaciones que dependen críticamente del suministro de obleas de última generación para sus procesadores móviles y servidores de inteligencia artificial.",
-          "El complejo industrial de Phoenix representa uno de los proyectos de inversión extranjera directa de mayor envergadura en la historia económica de Estados Unidos, concebido para fabricar nodos litográficos de 3 nanómetros y reducir la dependencia occidental de las factorías ubicadas en el estrecho de Taiwán.",
-          "La iniciativa refleja el consenso bipartidista en Washington sobre la urgencia de relocalizar cadenas de suministro de hardware estratégico, blindando al país frente a posibles interrupciones marítimas en Asia Oriental o crisis comerciales de alcance planetario."
+          "En una inusual declaración coordinada, las compañías punteras en modelos de lenguaje OpenAI y Anthropic han revelado haber detectado de forma independiente vulnerabilidades en las formulaciones matemáticas que sustentan la criptografía moderna de la red.",
+          "Según los informes remitidos confidencialmente al Gobierno de Estados Unidos y a los comités de estandarización digital, estas debilidades no derivan de errores puntuales de programación, sino de propiedades estructurales en los esquemas algebraicos empleados para salvaguardar las comunicaciones comerciales y financieras mundiales.",
+          "La capacidad analítica de los nuevos sistemas avanzados de cómputo permite inferir atajos computacionales que, con el tiempo, podrían comprometer la robustez de claves que antes se consideraban invulnerables frente a ataques de fuerza bruta tradicionales.",
+          "Ambas firmas han instado a los consorcios industriales a acelerar la transición hacia protocolos de criptografía poscuántica para evitar futuros incidentes que expongan datos bancarios o registros de administraciones públicas."
         ],
-        "whatHappened": "TSMC inició las obras de su quinta fábrica de semiconductores en Arizona con la presencia de Donald Trump y los principales líderes de Silicon Valley.",
-        "whyItMatters": "Mitiga los riesgos de desabastecimiento de componentes clave para teléfonos, vehículos e inteligencia artificial si estallan crisis en Asia.",
-        "perspectives": "Washington celebra la reindustrialización tecnológica; fabricantes destacan la proximidad logística pese a los mayores costes laborales de EE.UU."
+        "whatHappened": "OpenAI y Anthropic notificaron debilidades teóricas en la matemática de cifrado que asegura las comunicaciones en internet.",
+        "whyItMatters": "Afecta a la seguridad a largo plazo del comercio electrónico, los servicios de mensajería y la confidencialidad de datos institucionales.",
+        "perspectives": "La comunidad criptográfica agradece la advertencia temprana y demanda acelerar la adopción de algoritmos resistentes a la computación moderna."
       },
       "sources": [
         {
           "name": "The Verge",
           "bias": "center",
-          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-          "originalTitle": "TSMC breaks ground on fifth Arizona chipmaking plant"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "originalTitle": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
         }
       ]
     },
     {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -595,19 +625,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis sobre aviación comercial e innovación en ingeniería aeronáutica. Contrasta el cambio operativo de las aerolíneas transatlánticas con el Airbus A321XLR.",
+      "biasAnalysis": "Crónica industrial centrada en la eficiencia operativa de la aviación comercial, sin sesgos ideológicos apreciables.",
       "es": {
-        "headline": "United Airlines estrena el Airbus A321XLR de un solo pasillo para sus vuelos transatlánticos",
-        "summary": "La aerolínea estadounidense revoluciona las rutas de larga distancia al operar trayectos sobre el océano con aviones estrechos de menor consumo.",
+        "headline": "United Airlines estrena vuelos transatlánticos con el Airbus A321XLR de pasillo único",
+        "summary": "La aerolínea introduce modelos estrechos de largo alcance para abaratar costes en rutas de media demanda que antes requerían aeronaves gigantes.",
         "fullArticle": [
-          "La aviación comercial de largo radio ha cruzado un hito decisivo con la entrada en servicio de los primeros vuelos transatlánticos regulares de United Airlines operados con el Airbus A321XLR. Se trata de un aparato de fuselaje estrecho (narrowbody) y un solo pasillo central, diseñado específicamente para enlazar ciudades secundarias separadas por océanos sin necesidad de llenar los tradicionales aviones gigantes de doble pasillo.",
-          "El modelo del constructor europeo cuenta con un depósito adicional de combustible en el fuselaje trasero que le otorga una autonomía sin precedentes de hasta 8.700 kilómetros, permitiendo conectar urbes de la costa este estadounidense con destinos europeos con un ahorro de carburante de hasta un 30% por asiento respecto a generaciones anteriores.",
-          "Para las compañías aéreas, la adopción del A321XLR supone una drástica reducción del riesgo financiero: pueden abrir conexiones directas durante todo el año entre ciudades de tamaño medio sin depender de la rentabilidad de llenar aeronaves de 300 o 400 plazas.",
-          "El cambio plantea, no obstante, retos en la experiencia del viajero, ya que permanecer más de siete horas a bordo de una cabina de un solo pasillo exige a las aerolíneas un esfuerzo adicional en diseño ergonómico de asientos, presurización ambiental y espacio para el equipaje de mano."
+          "La aviación comercial ha dado un paso de calado en la redefinición de los viajes de larga distancia con la entrada en servicio transatlántico del Airbus A321XLR por parte de United Airlines, conectando aeropuertos secundarios con costes operativos sustancialmente más bajos.",
+          "El aparato, dotado de un único pasillo central, cuenta con depósitos auxiliares diseñados específicamente para otorgar autonomías de vuelo intercontinentales, permitiendo a las compañías operar enlaces que anteriormente resultaban deficitarios con aviones de doble pasillo como el Boeing 777 o el Airbus A350.",
+          "Para los usuarios, el cambio introduce una experiencia de cabina similar a la de las rutas de corto recorrido, si bien las aerolíneas afirman haber rediseñado los asientos y la presurización acústica para garantizar el confort durante vuelos de hasta nueve horas.",
+          "Este movimiento estratégico marca el inicio de una tendencia de descentralización en el tráfico aéreo, facilitando trayectos directos entre ciudades medianas sin necesidad de conectar a través de los tradicionales macroaeropuertos de enlace."
         ],
-        "whatHappened": "United Airlines comenzó a cruzar el Atlántico de forma regular con el Airbus A321XLR de pasillo único.",
-        "whyItMatters": "Permitirá volar de forma directa y más barata entre ciudades medias de Europa y América sin pasar obligatoriamente por los grandes aeropuertos de conexión.",
-        "perspectives": "Las aerolíneas optimizan rentabilidad y huella de carbono; los pasajeros debaten la comodidad de pasar vuelos largos en cabinas estrechas."
+        "whatHappened": "United Airlines inició operaciones transoceánicas regulares utilizando aviones A321XLR de fuselaje estrecho.",
+        "whyItMatters": "Abre la puerta a billetes más accesibles y conexiones directas entre ciudades secundarias sin escalas obligadas.",
+        "perspectives": "Las aerolíneas destacan la sostenibilidad y el ahorro de combustible; asociaciones de viajeros vigilan el impacto en la habitabilidad interior."
       },
       "sources": [
         {
@@ -621,54 +651,48 @@
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://e01-xlk-ue-marca.uecdn.es/files/article_main_microformat/uploads/2026/11/25/6b0618c47ea9b.jpeg",
+      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261205/1246628_220609_video_1200.mp4",
       "biasDistribution": {
         "left": 0,
-        "center": 4,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo neutro que recoge las noticias institucionales y competitivas del fin de semana, encabezadas por la renovación de Valverde y las declaraciones de banquillo en Europa.",
+      "biasAnalysis": "Resumen deportivo neutro que sintetiza la actualidad liguera y continental a partir de las crónicas de los diarios deportivos de referencia.",
       "es": {
-        "headline": "Fede Valverde renueva con el Real Madrid hasta 2031 en una jornada marcada por la Premier League",
-        "summary": "El centrocampista uruguayo extiende su contrato dos años más como capitán blanco, mientras el Chelsea se impone al Liverpool y Simeone busca calmar las aguas en el Atlético.",
+        "headline": "El FC Barcelona consolida su liderato liguero ante el Celta mientras el Manchester City tropieza en la Premier",
+        "summary": "El conjunto de Hansi Flick solventa con éxito sus rotaciones con goles de Gavi, Gordon y Raphinha, ampliando colchón antes de su cita europea.",
         "fullArticle": [
-          "El Real Madrid ha anunciado de forma oficial la ampliación de contrato de Federico Valverde, quien queda vinculado a la entidad del Santiago Bernabéu hasta junio de 2031 tras prolongar dos temporadas más su relación contractual previa, confirmando su rol como líder deportivo y capitán del próximo lustro.",
-          "En el plano internacional, el Chelsea encadenó su segundo triunfo de peso en la Premier League tras vencer con solvencia al Liverpool en Stamford Bridge gracias a los goles de Caicedo, Emegha y Estevão, en un duelo condicionado por la expulsión del delantero 'red' Barcola al filo de la hora de juego.",
-          "En España, el Atlético de Madrid afronta el compromiso liguero frente al Betis buscando pasar página a las recientes declaraciones de Diego Simeone, quien pidió disculpas a la plantilla rojiblanca para cerrar cualquier atisbo de fractura antes de encarar el choque europeo ante el PSV Eindhoven.",
-          "Por su parte, el mundo ciclista ha recibido con preocupación el anuncio de Aurélien Paret-Peintre, quien comenzará un tratamiento de quimioterapia para tratarse de un linfoma diagnosticado recientemente por los servicios médicos de su equipo."
+          "El FC Barcelona afianzó este fin de semana su condición de líder indiscutible del campeonato de Primera División tras superar con solvencia al Celta de Vigo. El técnico Hansi Flick administró minutos pensando en el inminente compromiso continental y su plantilla respondió con contundencia gracias a un tanto de Gavi y las dianas de Gordon y Raphinha, asegurando una renta provisional de nueve puntos al frente de la tabla.",
+          "Por su parte, en Inglaterra, el Manchester City cedió un empate en los instantes finales frente al Brentford tras adelantarse mediante un penalti transformado por Haaland, dejándose dos puntos vitales en la pugna por la Premier League y acusando además la lesión muscular de Mateo Kovacic.",
+          "En la agenda institucional nacional, el Real Madrid blindó el futuro de su centro del campo al formalizar la renovación de Fede Valverde hasta el año 2031, mientras la Federación Española completó el sorteo de la Copa del Rey con los principales favoritos preparados para entrar en liza.",
+          "El ciclismo internacional recibió la noticia del parón médico del galo Aurélien Paret-Peintre por un linfoma, mientras que en atletismo más de 36.000 fondistas toman las calles en una nueva edición multitudinaria del Maratón de Valencia."
         ],
-        "whatHappened": "Fede Valverde extendió su contrato con el Real Madrid hasta 2031 y el Chelsea derrotó al Liverpool en la Premier League.",
-        "whyItMatters": "El Madrid blinda a su referencia en la medular mientras los clubes europeos ajustan sus plantillas antes del parón navideño.",
-        "perspectives": "Satisfacción institucional en el Bernabéu por la renovación a largo plazo de su capitán indiscutible."
+        "whatHappened": "El Barça resolvió con victoria su choque liguero ampliando ventajas y el City encajó un tropiezo antes del duelo continental.",
+        "whyItMatters": "Define el panorama de las ligas principales antes de encarar la fase decisiva de la fase de grupos en torneos europeos.",
+        "perspectives": "La prensa deportiva catalana resalta la profundidad del banquillo azulgrana mientras los medios británicos enfatizan las dudas defensivas del City."
       },
       "sources": [
+        {
+          "name": "AS Deportes",
+          "bias": "center",
+          "url": "https://as.com/futbol/el-barca-rota-y-no-se-nota-f202612-n/",
+          "originalTitle": "El Barça rota y no se nota"
+        },
+        {
+          "name": "AS Deportes",
+          "bias": "center",
+          "url": "https://as.com/futbol/internacional/tropezon-antes-del-barca-f202612-n/",
+          "originalTitle": "Tropezón antes del Barça"
+        },
         {
           "name": "Marca",
           "bias": "center",
           "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/valverde-2031-real-madrid-renueva-capitan-proximo-lustro.html",
           "originalTitle": "Valverde 2031"
-        },
-        {
-          "name": "AS Deportes",
-          "bias": "center",
-          "url": "https://as.com/futbol/internacional/xabi-tiene-tres-monstruos-f202612-n/",
-          "originalTitle": "Xabi tiene tres monstruos"
-        },
-        {
-          "name": "AS Deportes",
-          "bias": "center",
-          "url": "https://as.com/futbol/atletico-resaca-sin-reproches-f202612-n/",
-          "originalTitle": "Atlético: resaca sin reproches"
-        },
-        {
-          "name": "Marca",
-          "bias": "center",
-          "url": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html",
-          "originalTitle": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma"
         }
       ]
     }
