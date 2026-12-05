@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T15:18:22.116Z",
-  "dailyDigest": "La política española afronta intensas maniobras tras los comicios, con la formación de la gestora en el PSOE y negociaciones discretas entre PP y Vox. En el ámbito internacional, destaca el retorno de Edmundo González a Venezuela y la comparecencia parlamentaria del director ejecutivo de Nvidia.",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T00:24:28.032Z",
+  "dailyDigest": "El panorama político español afronta reconfiguraciones clave tras las elecciones generales con la formación de la gestora socialista y las negociaciones entre PP y Vox, mientras el voto exterior altera escaños provinciales. En el ámbito internacional y tecnológico, la geopolítica energética, las tensiones nucleares y el debate en torno a los semiconductores concentran la atención global.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,25 +10,25 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/SC4WOADSFJL3ZJIAYE7UAKSM7I.jpg?auth=57b0dc61fb704acb6a36c8c9d5963af4360bf664c1de733f807f6f27c136626c",
+      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963783412147.jpg",
       "biasDistribution": {
-        "left": 2,
+        "left": 1,
         "center": 1,
-        "right": 1
+        "right": 2
       },
-      "biasAnalysis": "Los medios coinciden en la creación de la gestora socialista tras el cese de Pedro Sánchez, pero difieren en el encuadre: la prensa de izquierda enfatiza el consenso territorial, mientras que los medios de derecha subrayan las profundas fisuras en los barones regionales.",
+      "biasAnalysis": "La cobertura sobre la gestora del PSOE muestra diferencias de enfoque según la línea editorial: medios progresistas destacan el consenso territorial y el perfil orgánico de las figuras elegidas, mientras que la prensa conservadora pone el foco en los vínculos pasados con la dirección saliente y en las polémicas de perfiles concretos como la delegada de Melilla.",
       "es": {
-        "headline": "El PSOE perfila una dirección interina coordinada por Rebeca Torró tras la dimisión de Sánchez",
-        "summary": "Las federaciones territoriales han acordado la estructura de la gestora que asumirá las riendas del partido hasta la celebración del próximo congreso extraordinario.",
+        "headline": "El PSOE perfila una gestora de integración territorial para pilotar el relevo en la dirección",
+        "summary": "Los secretarios autonómicos consensúan una dirección provisional paritaria de 22 miembros encabezada por perfiles veteranos para dirigir la transición del partido.",
         "fullArticle": [
-          "Tras la salida repentina de Pedro Sánchez de la dirección del PSOE, las federaciones territoriales han cerrado una propuesta para conformar el comité interino que asumirá el mando de la formación. El órgano estará compuesto por 22 integrantes y contará con la presidencia institucional de Francina Armengol, mientras que la coordinación ejecutiva recaerá en Rebeca Torró.",
-          "El acuerdo se ha alcanzado tras complejas conversaciones para equilibrar las distintas corrientes del partido. Los líderes autonómicos han abogado por situar a personas de su máxima confianza dentro del equipo, buscando garantizar la estabilidad interna y evitar fricciones operativas de cara a las próximas citas electorales de ámbito local y autonómico.",
-          "Sin embargo, el clima interno dista de ser plenamente homogéneo. Mientras las corrientes afines al equipo saliente defienden que la gestora responde a un procedimiento estatutario modélico de unidad, sectores críticos en federaciones de peso argumentan que la reorganización evidencia tensiones territoriales acumuladas tras los recientes resultados electorales.",
-          "El Comité Federal ratificará este fin de semana la composición definitiva del órgano de transición. La tarea prioritaria de la dirección provisional será fijar el calendario oficial para el congreso extraordinario donde se elegirá a la nueva secretaría general y se redefinirá la línea política de la organización."
+          "El Partido Socialista Obrero Español ha comenzado a articular su transición interna tras los comicios generales del pasado 29 de noviembre. Los secretarios territoriales del partido han elevado a la dirección en funciones una propuesta de consenso para constituir la comisión gestora encargada de administrar la organización y preparar el próximo congreso federal, que ratificará formalmente el Comité Federal.",
+          "La dirección provisional propuesta estará conformada por 22 integrantes —12 mujeres y 10 hombres—, buscando un equilibrio explícito entre las federaciones autonómicas. Entre los nombres más representativos figuran veteranos del aparato orgánico como la vicesecretaria general de la FSA-PSOE, Adriana Lastra, y el alcalde de Mérida, Antonio Rodríguez Osuna, junto a una decena de secretarios de organización y vicesecretarios territoriales.",
+          "El debate interno no está exento de fricciones respecto a los calendarios. Diversos sectores territoriales discrepan sobre la conveniencia de convocar el congreso extraordinario antes de las elecciones autonómicas y municipales de mayo o posponerlo hasta después de los comicios para evitar un desgaste previo de las candidaturas locales. Asimismo, la presencia de perfiles específicos de federaciones periféricas, como la delegada del Gobierno en Melilla, Sabrina Moh, ha generado escrutinio público por parte de la oposición.",
+          "El objetivo principal de la gestora será garantizar la estabilidad institucional y el funcionamiento ordinario del PSOE en un momento de repliegue parlamentario. Su mandato abarcará desde la convocatoria del cónclave de primarias hasta la proclamación del nuevo equipo de liderazgo que definirá la estrategia de oposición en las Cortes Generales."
         ],
-        "whatHappened": "Las federaciones del PSOE pactaron la creación de una gestora de 22 miembros dirigida por Francina Armengol y Rebeca Torró tras la salida de Pedro Sánchez.",
-        "whyItMatters": "Determina el rumbo político de la principal fuerza de la oposición y marca los plazos para la sucesión de su liderazgo interno.",
-        "perspectives": "La izquierda destaca la representatividad y el consenso territorial alcanzado; la derecha señala divisiones internas e incertidumbre sobre la fecha del congreso."
+        "whatHappened": "Las federaciones del PSOE pactaron una gestora interina paritaria de 22 miembros para conducir al partido hacia un congreso extraordinario tras la salida de Pedro Sánchez.",
+        "whyItMatters": "Determinará el rumbo de la oposición política en España y el equilibrio de poder dentro del principal partido de la izquierda.",
+        "perspectives": "Los medios afines al oficialismo resaltan la cohesión territorial alcanzada, mientras los rotativos conservadores destacan las divergencias internas sobre los plazos y cuestionan perfiles controvertidos de la lista."
       },
       "sources": [
         {
@@ -38,22 +38,22 @@
           "originalTitle": "Los líderes territoriales del PSOE proponen a cargos de su total confianza para la gestora que pilotará el partido"
         },
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/torro-eleva-propuesta-gestora-psoe-22-personas-pactada-territorios_1_13716375.html",
-          "originalTitle": "Torró eleva una propuesta de gestora del PSOE de 22 personas pactada con los territorios"
-        },
-        {
-          "name": "El Confidencial",
+          "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-04/gestora-psoe-francina-armengol-1tps_4478755/",
-          "originalTitle": "Torró coordinará la gestora del PSOE presidida por Armengol, con representantes de todas las federaciones"
+          "url": "https://www.20minutos.es/nacional/psoe-se-divide-por-eleccion-lider-estos-son-los-que-quieren-hacerlo-antes-las-urnas-mayo-los-que-prefieren-despues_7069169_0.html",
+          "originalTitle": "El PSOE se divide por la elección de líder: los que quieren hacerlo antes de los comicios de mayo... y los que quieren después"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/03/6b11bd1a21efa08a2b8b4578.html",
-          "originalTitle": "La salida de Sánchez provoca fisuras en el poder de sus barones: afloran divisiones en los territorios"
+          "url": "https://www.elmundo.es/espana/2026/12/04/6b128e8f21efa005248b45b4.html",
+          "originalTitle": "Adriana Lastra estará en la Gestora que pilotará la sucesión de Pedro Sánchez en el PSOE tras haberlo encumbrado como líder"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/psoe-mete-gestora-dirigente-melilla-indujo-voto-20261204113824-nt.html",
+          "originalTitle": "El PSOE mete en la Gestora a la dirigente de Melilla que indujo el voto de los musulmanes a su hermano"
         }
       ]
     },
@@ -67,22 +67,22 @@
       "imageUrl": "https://imagenes.elpais.com/resizer/v2/WIEQDC7R7JFMDFDXAOTZKZVJPI.jpg?auth=7c4e306e475fa502d6bea1af6c65afe98a88e0e85c8f78209b8188f4755460ca",
       "biasDistribution": {
         "left": 1,
-        "center": 0,
-        "right": 2
+        "center": 1,
+        "right": 1
       },
-      "biasAnalysis": "El diálogo de investidura es confirmado por ambas formaciones. Los medios conservadores resaltan la buena sintonía organizativa, mientras que la cabecera progresista critica el celo y el hermetismo con el que se están llevando a cabo las conversaciones.",
+      "biasAnalysis": "Tratamiento informativo polarizado en torno a los pactos de investidura: la prensa conservadora enfatiza la cohesión interna y la disciplina negociadora del bloque mayoritario, mientras los medios progresistas alertan sobre la opacidad y el blindaje comunicativo entre ambas formaciones.",
       "es": {
-        "headline": "PP y Vox inician negociaciones discretas para articular un acuerdo institucional de legislatura",
-        "summary": "Alberto Núñez Feijóo y Santiago Abascal fijan un calendario de trabajo cerrado para pactar un programa de gobierno conjunto.",
+        "headline": "PP y Vox inician negociaciones bajo estricta discreción para estructurar una eventual investidura",
+        "summary": "Alberto Núñez Feijóo y Santiago Abascal acuerdan un esquema de trabajo hermético y una portavocía única de cara a la constitución de las Cortes y la formación de Gobierno.",
         "fullArticle": [
-          "Las direcciones del Partido Popular y Vox han iniciado formalmente las conversaciones destinadas a explorar la investidura y la gobernabilidad tras los comicios generales. Ambos partidos han optado por constituir equipos negociadores reducidos y mantener la reserva sobre las reuniones de trabajo, informando únicamente de las conclusiones concretas que se alcancen.",
-          "El plan diseñado por las cúpulas dirigentes contempla un periodo de diálogo que se prolongará entre cuatro y seis semanas. El objetivo declarado es fijar las bases de un eventual acuerdo programático amplio que trascienda la votación inicial e incluya compromisos sobre las futuras directrices económicas y presupuestarias.",
-          "Fuentes conservadoras destacan la fluidez de los primeros contactos institucionales y la coincidencia en dar estabilidad parlamentaria al país. Por contra, sectores críticos critican el secretismo metodológico adoptado durante la fase previa de negociación entre los dos grupos políticos.",
-          "Se prevé que las conversaciones aborden prioritariamente materias económicas, fiscales y de reestructuración de departamentos administrativos, previa constitución de las Mesas del Congreso de los Diputados y del Senado fijada para las próximas semanas."
+          "El Partido Popular y Vox han abierto los contactos formales para explorar la formación de una mayoría gubernamental tras los resultados de las elecciones generales del 29-N. Los líderes de ambas formaciones, Alberto Núñez Feijóo y Santiago Abascal, han convenido instaurar un mecanismo de trabajo reservado con el fin de evitar interferencias externas y filtraciones durante el proceso.",
+          "El protocolo establecido incluye la preservación de la identidad del equipo negociador y la ausencia de comparecencias públicas sobre las reuniones individuales, limitando las comunicaciones exclusivamente a los documentos o acuerdos programáticos que resulten consensuados. Las direcciones de los dos partidos prevén un calendario de entre cuatro y seis semanas para resolver las conversaciones.",
+          "El primer hito parlamentario ineludible se situará el próximo 23 de diciembre con la sesión constitutiva de las Cortes Generales y la elección de la Mesa del Congreso y del Senado. Ambas formaciones deberán calibrar el reparto de las presidencias y secretarías institucionales antes de formalizar los compromisos relativos a un eventual programa de gobierno conjunto.",
+          "Feijóo congregó esta semana a la cúpula directiva de los populares en Madrid para conjurarse ante los desafíos de la legislatura entrante. La viabilidad del pacto dependerá de armonizar los equilibrios en áreas económicas y sectoriales, al tiempo que ambas fuerzas buscan asegurar la disciplina interna entre sus grupos parlamentarios."
         ],
-        "whatHappened": "PP y Vox comenzaron reuniones bajo estricta reserva para explorar un pacto de legislatura completo tras las elecciones.",
-        "whyItMatters": "Determinará la viabilidad de un nuevo ejecutivo nacional y la orientación de las leyes y presupuestos generales en los próximos años.",
-        "perspectives": "Los partidos firmantes defienden que la confidencialidad evita interferencias; la izquierda advierte sobre pactos opacos lejos del escrutinio público."
+        "whatHappened": "Las direcciones del Partido Popular y de Vox han acordado una metodología de diálogo discreto y sin filtraciones para negociar los términos de una investidura conjunta.",
+        "whyItMatters": "La gobernabilidad del país y la composición de los órganos de gobierno del Congreso dependen de la conclusión favorable o infructuosa de estas conversaciones.",
+        "perspectives": "Desde la izquierda se censura la falta de transparencia del acuerdo a puerta cerrada, mientras que en la derecha se defiende como una vía pragmática para garantizar estabilidad institucional sin desgaste mediático."
       },
       "sources": [
         {
@@ -94,14 +94,14 @@
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html",
-          "originalTitle": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\""
+          "url": "https://www.elmundo.es/espana/2026/12/04/6b12ad48e4d4d84e468b45d7.html",
+          "originalTitle": "Feijóo reúne a la cúpula de Génova en una cena para celebrar el 29-N y \"conjurarse\" de cara a la formación de Gobierno"
         },
         {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
-          "originalTitle": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\""
+          "name": "Newtral (Verificación)",
+          "bias": "center",
+          "url": "https://www.newtral.es/mesa-congreso-diputados-23-diciembre/20261204/",
+          "originalTitle": "Por qué es importante la composición de la Mesa del Congreso el 23 de diciembre y qué tener en cuenta"
         }
       ]
     },
@@ -112,44 +112,50 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/sScDX8Sy5IfsCM3QwCiqkxjnBiI=/0x0:2272x1516/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F82e%2F294%2F792%2F82e2947927d9e888c150b97a90233bd9.jpg",
+      "imageUrl": "https://images.ecestaticos.com/lCpWOt0A1xLbLpLA4HktE-U38HU=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fa62%2F228%2F3be%2Fa622283be21af2da32d96f60d9aa29b6.jpg",
       "biasDistribution": {
-        "left": 2,
-        "center": 1,
-        "right": 0
+        "left": 1,
+        "center": 2,
+        "right": 1
       },
-      "biasAnalysis": "Hecho verificado y confirmado por la propia formación política. El enfoque de la prensa es uniforme respecto al anuncio orgánico de renovación tras la pérdida de peso electoral.",
+      "biasAnalysis": "Noticia puramente electoral y basada en datos oficiales del escrutinio general. Todos los medios coinciden en las cifras de la Junta Electoral, aunque los diarios gallegos y nacionales ponen el énfasis en las implicaciones que el escaño tiene para la representación territorial del nacionalismo frente al bipartidismo.",
       "es": {
-        "headline": "Ione Belarra convoca una asamblea extraordinaria en Podemos y anuncia que dejará la dirección",
-        "summary": "La secretaria general de la formación morada mantendrá sus funciones hasta el congreso fijado para el próximo mes de marzo.",
+        "headline": "El recuento del voto exterior otorga al PSOE el último escaño de A Coruña en detrimento del BNG",
+        "summary": "El escrutinio de las papeletas del censo de residentes ausentes modifica el resultado electoral gallego y consolida el octavo acta socialista en la provincia.",
         "fullArticle": [
-          "Ione Belarra ha anunciado oficialmente la convocatoria de una asamblea ciudadana extraordinaria en Podemos para el próximo mes de marzo, cita en la que formalizará su renuncia al frente de la secretaría general del partido.",
-          "La decisión llega en un contexto de reestructuración interna tras el retroceso de representación electoral sufrido por el espacio político en la última convocatoria a las urnas. La actual dirigente ha manifestado la necesidad de abrir una fase de debate organizativo que permita renovar el liderazgo de la formación.",
-          "Belarra mantendrá sus competencias organizativas hasta la celebración del congreso para coordinar el periodo de transición. Asimismo, ha descartado concurrir como candidata a los comicios de la Comunidad de Madrid, pese al proceso de primarias celebrado previamente.",
-          "La dirección saliente ha instado a la militancia a participar en el proceso de reflexión colectiva con el objetivo de redefinir las prioridades del proyecto político ante el nuevo mapa parlamentario."
+          "El escrutinio general del voto exterior (CERA) correspondiente a las elecciones generales del 29 de noviembre ha introducido modificaciones relevantes en la asignación final de escaños en varias circunscripciones del país. El cambio más significativo se ha producido en la provincia de A Coruña, donde el PSOE ha arrebatado al Bloque Nacionalista Galego (BNG) el último diputado en litigio.",
+          "En el recuento provisional del domingo electoral, el BNG mantenía una ventaja inicial de 1.619 votos sobre la candidatura socialista. No obstante, las juntas electorales provinciales contabilizaron 4.635 sufragios procedentes del extranjero a favor del PSdeG-PSOE, frente a 1.580 para los nacionalistas, volteando el margen de asignación del cociente D'Hondt.",
+          "El recuento del voto de los españoles residentes en el extranjero se ha seguido con especial atención en una decena de provincias donde los márgenes de victoria eran muy ajustados. En contraste con la variación en Galicia, en Almería Vox logró conservar su segundo escaño frente a las expectativas del PP por una estrecha diferencia de apenas trescientas papeletas.",
+          "Con la consolidación de estos datos, se fija definitivamente la composición del hemiciclo de cara a las sesiones de investidura. La pérdida del acta gallega debilita el peso relativo de las minorías territoriales en la negociación parlamentaria y consolida una cifra adicional para el bloque socialista."
         ],
-        "whatHappened": "Ione Belarra anunció que dejará la secretaría general de Podemos e impulsará una asamblea extraordinaria en marzo.",
-        "whyItMatters": "Abre un proceso de redefinición ideológica y orgánica en la izquierda del tablero político español.",
-        "perspectives": "Desde Podemos sostienen que es un paso necesario para iniciar una nueva etapa; analistas externos lo ven como una consecuencia inevitable del desgaste electoral."
+        "whatHappened": "El voto CERA modificó la atribución del escaño número ocho de la provincia de A Coruña, que pasó del BNG al PSdeG-PSOE tras computar las actas del exterior.",
+        "whyItMatters": "Modifica la correlación de fuerzas exacta en el Congreso de los Diputados, aumentando el peso de los socialistas y reduciendo la representación del nacionalismo gallego.",
+        "perspectives": "La información es estrictamente fáctica: los medios reflejan el cómputo final de las actas de las juntas electorales con matices sobre su impacto político en cada bloque."
       },
       "sources": [
         {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
-          "originalTitle": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección"
-        },
-        {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/convoca-congreso-extraordinario-marzo-sustituir-belarra-lider_1_13717107.html",
-          "originalTitle": "Belarra anuncia que dejará el liderazgo de Podemos y convoca un congreso extraordinario en marzo"
+          "url": "https://www.eldiario.es/galicia/psoe-arrebata-bng-ultimo-diputado-coruna-recuento-voto-cera_1_13718572.html",
+          "originalTitle": "El PSOE le arrebata al BNG el último diputado por A Coruña con el recuento del voto CERA"
         },
         {
           "name": "El Confidencial",
           "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-04/belarra-deja-el-liderazgo-de-podemos-y-convoca-una-asamblea-para-renovar-al-partido-en-marzo_4478980/",
-          "originalTitle": "Belarra deja el liderazgo de Podemos y convoca una asamblea para renovar al partido en marzo"
+          "url": "https://www.elconfidencial.com/espana/2026-12-04/psdeg-psoe-arrebata-escano-bng-1tps_4479342/",
+          "originalTitle": "El PSOE arrebata al BNG el último escaño por la provincia de A Coruña gracias al voto CERA"
+        },
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/arranca-recuento-voto-los-espanoles-emigrados-los-escanos-10-provincias-vilo-por-cera-mas-abultado-historia_7069031_0.html",
+          "originalTitle": "Arranca el recuento del voto de los españoles emigrados: los escaños de 10 provincias están en vilo por el CERA más abultado de la historia"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/galicia/voto-cera-psdeg-octavo-diputado-coruna-arrebata-20261204223357-nt.html",
+          "originalTitle": "El voto CERA da al PSdeG el octavo diputado por A Coruña, que le arrebata al BNG"
         }
       ]
     },
@@ -160,27 +166,33 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/H1Mqh9gg-Cartela-Fake-60-1024x576.jpg",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b12e12ac2421diseno-sin-titulo-1-webp.webp",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Verificación formal realizada por la plataforma Newtral. Se desmonta un contenido viral que empleaba metraje antiguo descontextualizado para generar desinformación sobre supuestos altercados posteriores al 29N.",
+      "biasAnalysis": "Verificación rigurosa realizada por plataformas independientes. Desmiente de forma incontestable el empleo descontextualizado de cartografías oficiales antiguas diseñadas para alimentar teorías de fraude o alterar la percepción de los resultados del 29N.",
       "es": {
-        "headline": "Desmentido el contenido engañoso que atribuía altercados migratorios al escenario postelectoral",
-        "summary": "Un vídeo grabado en Palma en octubre se difundió erróneamente en redes sociales enlazándolo con las elecciones de noviembre.",
+        "headline": "Es falso que un mapa viral refleje una victoria oculta del PSOE el 29N: corresponde a las elecciones europeas de 2019",
+        "summary": "Una infografía compartida masivamente en plataformas digitales utiliza la distribución municipal de hace siete años para difundir falsas acusaciones de manipulación electoral.",
         "fullArticle": [
-          "En las últimas horas se ha viralizado en diversas plataformas digitales un fragmento de vídeo en el que se aseguraba la presencia de episodios de persecución a personas migrantes tras la celebración de los recientes comicios generales.",
-          "Las comprobaciones efectuadas por verificadores independientes confirman que las imágenes no guardan relación alguna con la jornada electoral ni con el panorama político posterior. El metraje corresponde en realidad a una operación desarrollada por la Policía Local de Palma contra el comercio ambulante no autorizado el pasado mes de octubre.",
-          "Las grabaciones fueron extraídas de su contexto original y republicadas con descripciones alteradas con el objetivo de distorsionar la percepción pública sobre el clima social y político del país.",
-          "Las plataformas de verificación recuerdan la importancia de constatar la procedencia de los archivos audiovisuales antes de su difusión en redes sociales para evitar la propagación de narrativas desinformativas."
+          "En las últimas jornadas posteriores a las elecciones generales del 29 de noviembre, se ha extendido ampliamente en redes sociales una imagen que supuestamente ilustraba los «verdaderos resultados» de los comicios, mostrando una abrumadora hegemonía del Partido Socialista en la mayor parte de las comarcas y municipios españoles.",
+          "Las publicaciones que acompañaban la imagen aseguraban que los organismos electorales y los medios de comunicación habían ocultado la victoria del PSOE mediante un falseamiento del recuento. Sin embargo, un análisis de verificación visual realizado por Maldita.es y Newtral ha confirmado que la imagen no guarda relación alguna con las recientes elecciones generales.",
+          "El mapa corresponde en realidad a una infografía elaborada por el diario La Vanguardia en mayo de 2019 para detallar los resultados de las elecciones al Parlamento Europeo celebradas en aquella fecha, comicios en los que la formación socialista obtuvo el 32,8% de los votos y venció en una amplia mayoría de localidades.",
+          "Los verificadores advierten de un patrón recurrente de desinformación consistente en reciclar material gráfico descontextualizado para suscitar dudas infundadas sobre la transparencia del sistema electoral. Los resultados oficiales del 29-N, confirmados por el Ministerio del Interior y las juntas electorales, difieren sustancialmente del mapa difundido."
         ],
-        "whatHappened": "Se desmintió un vídeo viral que pretendía vincular una actuación policial de octubre en Palma con supuestos ataques tras el 29N.",
-        "whyItMatters": "Evita la instrumentalización de contenidos manipulados orientados a incrementar la polarización social.",
-        "perspectives": "Los equipos de verificación aclaran el origen real de las imágenes mientras las autoridades piden responsabilidad en el uso de redes."
+        "whatHappened": "Verificadores desmintieron un bulo viral que presentaba un mapa electoral del año 2019 como si fuesen los resultados reales de las generales del 29 de noviembre.",
+        "whyItMatters": "La difusión de bulos electorales erosiona la confianza pública en los procesos democráticos y en la exactitud del escrutinio oficial.",
+        "perspectives": "Las agencias de verificación independientes han desmontado la manipulación mediante comprobación de fuentes y metadatos sin discrepancias metodológicas."
       },
       "sources": [
+        {
+          "name": "Maldita.es (Verificación)",
+          "bias": "center",
+          "url": "https://maldita.es/desinfo/20261204/no-este-mapa-no-muestra-los-verdaderos-resultados-de-las-elecciones-del-29n-con-el-psoe-como-ganador-este-las-europeas-de-2019/",
+          "originalTitle": "No, este mapa no muestra los “verdaderos resultados” de las elecciones del 29N con el PSOE como ganador: es de las europeas de 2019"
+        },
         {
           "name": "Newtral (Verificación)",
           "bias": "center",
@@ -196,60 +208,192 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c08937ba595818c6f7e43dcd9656a78",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 1,
+        "left": 0,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia contrastada por medios internacionales. El retorno tras el exilio en España es tratado como un acontecimiento relevante en la geopolítica de la región.",
+      "biasAnalysis": "Información contrastada a partir de despachos de agencias y declaraciones de las autoridades de emergencia rusas. Los medios occidentales recogen las declaraciones oficiales de 'ausencia de peligro radiológico' pero añaden cautela técnica debido al historial de opacidad en incidentes nucleares rusos.",
       "es": {
-        "headline": "El dirigente opositor Edmundo González regresa a Venezuela tras su etapa en el exilio",
-        "summary": "El candidato opositor vuelve a Caracas dos años después de haber establecido su residencia provisional en España.",
+        "headline": "Cinco muertos en una explosión en un centro de investigación nuclear en Rusia",
+        "summary": "Las autoridades aseguran que los niveles de radiación permanecen inalterados tras el incidente mortal ocurrido en una instalación vinculada al programa armamentístico.",
         "fullArticle": [
-          "El líder opositor venezolano Edmundo González ha retornado a su país tras permanecer más de dos años residiendo en España a raíz del escenario político posterior a las elecciones presidenciales de 2024.",
-          "La llegada de González marca un hito relevante en la dinámica institucional venezolana, al tratarse de una figura reconocida por diversos organismos e interlocutores internacionales durante el contencioso electoral.",
-          "Fuentes diplomáticas confirman que el regreso se ha producido tras gestiones discretas enfocadas en garantizar la seguridad física del dirigente y reabrir canales de diálogo político en el plano interno.",
-          "Organizaciones internacionales se mantienen expectantes ante el impacto que el retorno del líder de la oposición pueda tener en la estabilidad regional y en las conversaciones internacionales vigentes."
+          "Al menos cinco personas han fallecido como consecuencia de un incendio y una posterior explosión registrados en un complejo de investigación y desarrollo de tecnología nuclear en Rusia, según han confirmado los servicios de emergencias y las autoridades estatales del país. El siniestro se produjo en dependencias técnicas vinculadas a la investigación militar avanzada.",
+          "Los equipos de protección civil declararon rápidamente el fin de la alarma operativa, subrayando que las mediciones realizadas en el perímetro de las instalaciones y en las poblaciones colindantes indican una total normalidad radiológica y que «no existe amenaza alguna» para la seguridad o la salud de los habitantes de la región.",
+          "Analistas y observadores internacionales de seguridad nuclear han manifestado cautela ante la escasa información técnica divulgada por Moscú sobre el tipo de ensayo o material implicado en el siniestro. Expertos europeos señalaron que las dimensiones del suceso no son comparables a catástrofes históricas, aunque remarcan la persistencia de interrogantes sobre las normas de seguridad aplicadas.",
+          "El centro afectado desempeña un papel sustantivo en la arquitectura de defensa y en la modernización de los sistemas armamentísticos rusos. La comunidad internacional y los organismos de supervisión siguen de cerca la evolución del incidente ante la falta de acceso directo para inspecciones independientes."
         ],
-        "whatHappened": "Edmundo González finalizó su periodo de exilio en España y regresó a territorio venezolano.",
-        "whyItMatters": "Podría reactivar el diálogo institucional interno y replantear el equilibrio diplomático sobre Venezuela.",
-        "perspectives": "Sectores de la oposición consideran el retorno un paso hacia la representación política directa, mientras observadores evalúan la respuesta de las autoridades de Caracas."
+        "whatHappened": "Una explosión en una instalación rusa de tecnología nuclear dejó un saldo de cinco víctimas mortales, aunque las autoridades sostienen que la radiación está bajo control.",
+        "whyItMatters": "Cualquier siniestro en infraestructuras nucleares de una potencia atómica despierta preocupación internacional sobre la seguridad de sus arsenales y protocolos de contención.",
+        "perspectives": "Moscú circunscribe el hecho a un accidente laboral sin riesgo exterior, mientras analistas y medios europeos exigen mayor transparencia en las mediciones ambientales."
       },
       "en": {
-        "headline": "Venezuelan opposition leader Edmundo González returns home from exile",
-        "summary": "The prominent political figure ends his stay in Spain to re-enter the national diplomatic stage.",
+        "headline": "Five killed in fatal blast at Russian nuclear research facility",
+        "summary": "Officials maintain radiation levels remain normal and dismiss public threats following the deadly incident at a weapons-linked complex.",
         "fullArticle": [
-          "Venezuelan opposition leader Edmundo González has returned to his home country after spending more than two years living in exile in Spain following the disputed 2024 presidential elections.",
-          "González's return represents a significant development in the country's political landscape, as he remains a widely recognized diplomatic voice among international observers and foreign governments.",
-          "Sources close to the negotiations indicate that the return followed careful diplomatic discussions aimed at ensuring safety standards and fostering renewed domestic dialogue.",
-          "International bodies are closely watching the situation to assess how his presence in Caracas might affect regional stability and ongoing international mediation efforts."
+          "At least five individuals have been killed following a fire and subsequent explosion at a nuclear weapons research and development facility in Russia, state emergency management agencies confirmed on Friday. The incident took place inside technical modules dedicated to advanced defense experimentation.",
+          "Emergency authorities moved quickly to issue an all-clear assessment, emphasizing that ambient radiation readings across surrounding communities remained entirely stable and that there was 'no threat whatsoever' to local populations or the wider environment in the aftermath of the deflagration.",
+          "International nuclear safety experts and foreign observers have approached the official Russian statements with calculated reserve. While analysts agree the scale does not mirror historical catastrophes like Chernobyl, critical questions linger regarding the specific nature of the testing being conducted at the time of the malfunction.",
+          "The research center in question serves as an essential pillar of Russia's strategic atomic enterprise. Global monitoring bodies continue to evaluate the limited diagnostic data available, emphasizing the ongoing necessity for transparent reporting around high-risk military technology installations."
         ],
-        "whatHappened": "Edmundo González ended his exile in Spain and returned to Venezuela.",
-        "whyItMatters": "It could reshape domestic opposition efforts and alter international diplomatic engagements.",
-        "perspectives": "Supporters view his return as a step toward renewed political action, while analysts monitor the response from current government authorities."
+        "whatHappened": "An explosion at a nuclear research installation in Russia killed five people, with authorities claiming radiation levels remain unaffected.",
+        "whyItMatters": "Accidents at nuclear defense sites inevitably stoke geopolitical anxieties over containment protocols and operational safety within nuclear-armed nations.",
+        "perspectives": "Russian authorities describe the event as an isolated technical failure with zero environmental footprint, while Western observers urge comprehensive verification."
       },
       "vocab": [
         {
-          "word": "exile",
-          "meaning": "exilio / permanencia fuera del país de origen por razones políticas"
+          "word": "all-clear",
+          "meaning": "señal o aviso que indica el cese del peligro tras una emergencia"
         },
         {
-          "word": "disputed",
-          "meaning": "controvertido / objeto de disputa o alegaciones"
+          "word": "deflagration",
+          "meaning": "combustión súbita con llama y explosión sin onda de choque destructiva masiva"
         },
         {
-          "word": "mediation",
-          "meaning": "mediación / intervención de terceros para facilitar un acuerdo"
+          "word": "calculated reserve",
+          "meaning": "cautela deliberada o distanciamiento prudente ante una afirmación"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Exiled opposition leader Edmundo González returns to Venezuela"
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Five killed in explosion at Russian nuclear centre, officials say"
         },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Russia: What really happened at the nuclear research center blast?"
+        }
+      ]
+    },
+    {
+      "id": "int-2",
+      "category": "internacional",
+      "importance": 4,
+      "readMinutes": 4,
+      "bilingual": true,
+      "verdict": "contrastado",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "Relato objetivo de los debates parlamentarios en Estados Unidos y las declaraciones de Donald Trump respecto al sector tecnológico. Se registran las presiones bipartidistas en el Congreso y las fluctuaciones del mercado bursátil asociadas al gasto de capital en IA.",
+      "es": {
+        "headline": "Trump respalda al consejero delegado de Nvidia tras su comparecencia ante el Congreso estadounidense",
+        "summary": "El mandatario califica los microchips como el arma más determinante del mundo tras el escrutinio de los legisladores sobre el dominio tecnológico de la firma.",
+        "fullArticle": [
+          "El presidente de Estados Unidos, Donald Trump, ha salido en defensa pública de Jensen Huang, consejero delegado de Nvidia, tan solo un día después de que el máximo responsable de la multinacional de microprocesadores se sometiera a un riguroso interrogatorio de dos jornadas ante el Comité de Banca del Senado.",
+          "Durante sus declaraciones ante los medios, Trump sostuvo que de las comparecencias parlamentarias no se desprendía ninguna conducta delictiva y calificó la fabricación de semiconductores como «el arma más poderosa del planeta», argumentando que los líderes tecnológicos estadounidenses deben gozar de protección estratégica para garantizar la supremacía industrial frente a competidores extranjeros.",
+          "Las sesiones en el Congreso se centraron en desgranar la posición casi hegemónica de la corporación en la cadena de suministro de procesadores gráficos para inteligencia artificial, así como en las salvaguardas sobre ventas indirectas a mercados bajo restricciones comerciales. El tono de los senadores reflejó inquietud ante la concentración del sector.",
+          "El debate político ha tenido un eco inmediato en Wall Street, donde las acciones de Nvidia y otros valores tecnológicos vinculados a la inteligencia artificial han experimentado descensos marcados por el temor de los inversores a nuevas regulaciones antimonopolio y a la sostenibilidad del descomunal gasto corporativo en centros de datos."
+        ],
+        "whatHappened": "Donald Trump respaldó públicamente a Jensen Huang tras dos días de interrogatorios del Senado sobre el liderazgo y las prácticas comerciales de Nvidia.",
+        "whyItMatters": "La fabricación y distribución de microchips es el eje central de la batalla geopolítica mundial por el liderazgo en inteligencia artificial y seguridad nacional.",
+        "perspectives": "El gobierno estadounidense aboga por blindar a sus campeones industriales por razones estratégicas, mientras senadores de ambos partidos piden mayor supervisión frente al riesgo de monopolio."
+      },
+      "en": {
+        "headline": "Trump defends Nvidia CEO Jensen Huang following intense Congressional grilling",
+        "summary": "The US president calls advanced microchips the world's most powerful strategic asset following a two-day Senate inquiry into the chipmaker.",
+        "fullArticle": [
+          "US President Donald Trump has publicly defended Nvidia Chief Executive Officer Jensen Huang, following two grueling days of testimony by the tech executive before the Senate Banking Committee regarding the company’s dominant market standing.",
+          "Speaking to reporters, Trump stated that nothing criminal had emerged from the congressional hearings, branding cutting-edge semiconductors as 'the most powerful weapon in the world' and arguing that American industry leaders require robust federal support to safeguard national technological primacy against foreign rivals.",
+          "The Capitol Hill hearings were primarily focused on Nvidia’s near-monopoly on hardware powering artificial intelligence workloads, alongside scrutiny regarding indirect export flows into jurisdictions subject to trade controls. Lawmakers voiced bipartisan concerns over systemic market vulnerability.",
+          "The political spectacle rippled across financial markets, with shares of Nvidia and broader artificial intelligence vendors tumbling amid heightened investor jitteriness over impending regulatory tightening and the capital efficiency of massive AI infrastructure deployments."
+        ],
+        "whatHappened": "Donald Trump offered vocal support to Nvidia chief Jensen Huang following a demanding Senate hearing on the tech firm's strategic dominance.",
+        "whyItMatters": "Semiconductors underpin national security, computing infrastructure, and economic power in the 21st century.",
+        "perspectives": "The executive branch stresses corporate protectionism for competitive deterrence, whereas legislative committees demand regulatory scrutiny against monopolistic practices."
+      },
+      "vocab": [
+        {
+          "word": "grilling",
+          "meaning": "interrogatorio exhaustivo y severo realizado por una comisión u organismo"
+        },
+        {
+          "word": "primacy",
+          "meaning": "supremacía o posición de indiscutible liderazgo en un campo"
+        },
+        {
+          "word": "jitteriness",
+          "meaning": "nerviosismo o volatilidad motivada por la inquietud en los mercados"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress"
+        },
+        {
+          "name": "The Verge",
+          "bias": "center",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "originalTitle": "Trump is flip-flopping on Jensen Huang — or is he?"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "category": "internacional",
+      "importance": 4,
+      "readMinutes": 4,
+      "bilingual": true,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c08937ba595818c6f7e43dcd9656a78",
+      "biasDistribution": {
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "biasAnalysis": "El acontecimiento cuenta con una cobertura directa sobre el terreno de los principales corresponsales internacionales. Se contextualizan con rigor los antecedentes diplomáticos en España y el riesgo legal al que se expone el dirigente al retornar a territorio venezolano.",
+      "es": {
+        "headline": "El líder opositor venezolano Edmundo González regresa a su país tras dos años de exilio en España",
+        "summary": "El candidato que reivindicó la victoria electoral frente a Nicolás Maduro en 2024 pone fin a su estancia diplomática en Madrid y asume el reto político en Caracas.",
+        "fullArticle": [
+          "Edmundo González Urrutia, el diplomático que concurrió como principal abanderado de la coalición opositora en las controvertidas elecciones presidenciales venezolanas de 2024, ha regresado por sorpresa a Caracas tras permanecer más de dos años residiendo en España en calidad de asilado político.",
+          "El retorno se produce en un escenario de elevada tensión institucional. González abandonó Caracas en septiembre de 2024 después de que las autoridades judiciales venezolanas emitieran órdenes de captura en su contra tras su negativa a reconocer los resultados proclamados por el Consejo Nacional Electoral, defendiendo haber obtenido la mayoría de los sufragios según las actas recabadas por la oposición.",
+          "Durante su estancia en territorio español, el dirigente mantuvo una agenda de interlocución con mandatarios europeos y organismos internacionales, insistiendo en la necesidad de articular una transición democrática pacífica. Su vuelta al país reactiva la presión política en el entorno de Miraflores.",
+          "Fuentes diplomáticas internacionales han expresado su inquietud ante la posibilidad de que se ejecuten medidas judiciales o restrictivas contra el líder opositor a su llegada. La oposición venezolana ha hecho un llamamiento a la serenidad de sus bases mientras monitorea las garantías de seguridad física para el veterano dirigente."
+        ],
+        "whatHappened": "Edmundo González retornó a Venezuela poniendo fin a su periodo de exilio político de dos años en España tras las disputadas elecciones presidenciales.",
+        "whyItMatters": "Puede alterar radicalmente el tablero de la confrontación política en Venezuela y la estrategia de interlocución de la comunidad internacional frente a Caracas.",
+        "perspectives": "La oposición celebra el regreso como un acto de valentía democrática, mientras el aparato gubernamental venezolano lo considera un desafío susceptible de derivaciones judiciales."
+      },
+      "en": {
+        "headline": "Venezuelan opposition figure Edmundo González returns from exile in Spain",
+        "summary": "The candidate who claimed victory in the contentious 2024 election lands back in Caracas after two years abroad under diplomatic asylum.",
+        "fullArticle": [
+          "Edmundo González Urrutia, the former diplomat widely backed by international observers as the victor of Venezuela's disputed 2024 presidential election, has unexpectedly returned to the country after spending over two years living in exile in Spain.",
+          "González departed Caracas in late 2024 following an intense government crackdown and judicial arrest warrants prompted by his challenge to the official results certified by the National Electoral Council, which declared incumbent Nicolás Maduro the winner despite conflicting opposition tally sheets.",
+          "Throughout his diplomatic stay in Madrid, González regularly engaged with European leaders and multilateral forums to press for institutional recognition and negotiated democratic guarantees. His unexpected physical presence in Venezuela abruptly shifts the regional political landscape.",
+          "International observers and human rights watchdogs are closely tracking developments in Caracas, warning against any arbitrary detention. Opposition organizations have urged civic vigilance while insisting that the constitutional safety and freedom of their candidate must be rigorously respected."
+        ],
+        "whatHappened": "Edmundo González ended his two-year exile in Madrid to return to Venezuela despite lingering legal threats by state prosecutors.",
+        "whyItMatters": "The presence of the recognized opposition figurehead tests the resilience of the Venezuelan government's political control on the domestic stage.",
+        "perspectives": "Supporters view his arrival as an indispensable step for civic mobilization, whereas state authorities have previously threatened legal enforcement against him."
+      },
+      "vocab": [
+        {
+          "word": "crackdown",
+          "meaning": "medida de fuerza o represión estricta aplicada por las autoridades"
+        },
+        {
+          "word": "tally sheet",
+          "meaning": "acta de votación o escrutinio de una mesa electoral"
+        },
+        {
+          "word": "arbitrary detention",
+          "meaning": "encarcelamiento o privación de libertad que carece de base legal justa"
+        }
+      ],
+      "sources": [
         {
           "name": "The Guardian World",
           "bias": "left",
@@ -259,164 +403,38 @@
       ]
     },
     {
-      "id": "int-2",
-      "category": "internacional",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": true,
-      "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Información económica e institucional verificada. Recoge los debates en el Congreso de EEUU sobre tecnología y seguridad de semiconductores.",
-      "es": {
-        "headline": "Comparecencia de Jensen Huang ante el Congreso estadounidense por el papel estratégico de los chips",
-        "summary": "El consejero delegado de Nvidia responde a las preguntas parlamentarias sobre la cadena de suministro global y la seguridad industrial.",
-        "fullArticle": [
-          "El director ejecutivo de Nvidia, Jensen Huang, se ha presentado ante las comisiones del Congreso de los Estados Unidos para abordar cuestiones clave sobre la cadena global de microprocesadores y semiconductores.",
-          "La sesión de control parlamentario se concentró en la soberanía tecnológica, la protección de componentes avanzados y la regulación de exportaciones hacia competidores económicos globales.",
-          "Durante las intervenciones se pusieron de relieve las discrepancias entre las demandas regulatorias de seguridad nacional y la necesidad de mantener la competitividad de las empresas tecnológicas en mercados internacionales.",
-          "El papel de los chips de última generación continúa siendo considerado un elemento crítico para la infraestructura de inteligencia artificial y la estabilidad económica internacional."
-        ],
-        "whatHappened": "Jensen Huang testificó ante el Congreso de EEUU sobre la política de semiconductores y el mercado de alta tecnología.",
-        "whyItMatters": "La regulación estadounidense sobre semiconductores afecta a la industria global de tecnología e inteligencia artificial.",
-        "perspectives": "Legisladores piden controles estrictos de exportación mientras los líderes de la industria defienden el crecimiento comercial sostenible."
-      },
-      "en": {
-        "headline": "Nvidia CEO Jensen Huang testifies before US Congress on semiconductor strategy",
-        "summary": "Lawmakers question tech executives over microchip supply chains and international trade policies.",
-        "fullArticle": [
-          "Nvidia CEO Jensen Huang appeared before Congressional committees in Washington to answer detailed questions regarding semiconductor supply chains and global technology distribution.",
-          "The legislative hearings focused heavily on technological sovereignty, national security measures, and international trade restrictions on advanced microchips.",
-          "Discussions underscored the tension between regulatory demands for security and the commercial objective of maintaining international leadership in hardware innovation.",
-          "Advanced computing hardware remains at the center of global debates concerning artificial intelligence expansion and economic security."
-        ],
-        "whatHappened": "Nvidia's leader testified in Washington about supply chains and high-tech trade rules.",
-        "whyItMatters": "US technology regulations directly shape the future of global AI infrastructure.",
-        "perspectives": "Lawmakers advocate for tighter oversight, while tech leaders emphasize global market integration."
-      },
-      "vocab": [
-        {
-          "word": "semiconductor",
-          "meaning": "semiconductor / material y chip esencial para componentes electrónicos"
-        },
-        {
-          "word": "hearings",
-          "meaning": "comisiones o audiencias parlamentarias/judiciales"
-        },
-        {
-          "word": "sovereignty",
-          "meaning": "soberanía / capacidad de control e independencia estratégica"
-        }
-      ],
-      "sources": [
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress"
-        }
-      ]
-    },
-    {
-      "id": "int-3",
-      "category": "internacional",
-      "importance": 3,
-      "readMinutes": 3,
-      "bilingual": true,
-      "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Noticia basada en comunicados oficiales emitidos por las autoridades de investigación rusas tras el accidente laboral.",
-      "es": {
-        "headline": "Cinco fallecidos en un accidente laboral en un centro de investigación en Sarov",
-        "summary": "Las autoridades locales afirman que el suceso técnico está controlado y descartan riesgos para el entorno circundante.",
-        "fullArticle": [
-          "Cinco personas han perdido la vida a causa de una explosión accidental producida en las instalaciones de un centro de investigación técnica situado en la localidad de Sarov.",
-          "Según los comunicados oficiales difundidos por los responsables del complejo industrial, la incidencia estuvo vinculada al manejo de materiales explosivos durante trabajos rutinarios.",
-          "Las autoridades de supervisión medioambiental han confirmado que los indicadores de seguridad en la zona se mantienen dentro de los parámetros normales y descartan impactos en la población civil.",
-          "Se ha abierto una investigación para esclarecer los fallos en los protocolos de seguridad que desencadenaron la explosión."
-        ],
-        "whatHappened": "Un accidente con materiales explosivos dejó cinco víctimas mortales en una instalación de investigación técnica en Sarov.",
-        "whyItMatters": "Los accidentes en instalaciones industriales estratégicas activan protocolos estricto de vigilancia y revisión regulatoria.",
-        "perspectives": "Los informes oficiales aseguran la ausencia de riesgo ambiental mientras continúan los peritajes de seguridad."
-      },
-      "en": {
-        "headline": "Five killed in technical accident at Sarov research facility",
-        "summary": "Authorities confirm an industrial incident occurred during routine explosives handling.",
-        "fullArticle": [
-          "Five workers lost their lives following an industrial explosion at a specialized research center located in Sarov, according to official reports.",
-          "Local administrators stated that the incident was caused by an accident during standard explosive material operations within the testing site.",
-          "Environmental monitors confirmed that safety levels in the surrounding area remain strictly within normal baseline operational parameters.",
-          "An official inquiry has been launched to determine the technical failures that led to the breach of safety protocols."
-        ],
-        "whatHappened": "An industrial accident at a Sarov technical center resulted in five fatalities.",
-        "whyItMatters": "It prompts technical reviews of safety procedures within heavy research complexes.",
-        "perspectives": "Official sources confirm the area is safe while safety investigations remain ongoing."
-      },
-      "vocab": [
-        {
-          "word": "facility",
-          "meaning": "instalación / complejo o centro industrial"
-        },
-        {
-          "word": "baseline",
-          "meaning": "parámetro base / nivel de referencia normal"
-        },
-        {
-          "word": "inquiry",
-          "meaning": "investigación oficial o peritaje"
-        }
-      ],
-      "sources": [
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Five killed in explosives accident at Russian nuclear centre, officials say"
-        }
-      ]
-    },
-    {
       "id": "vir-1",
       "category": "viral",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/0c23a3/pexels-divinetechygirl-1181354/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Artículo técnico divulgado en prensa especializada. Analiza la dependencia estructural de la web respecto a proyectos de código abierto sostenidos por pocos mantenedores.",
+      "biasAnalysis": "Artículo de análisis tecnológico y de cultura digital sobre el impacto del scraping de inteligencia artificial en las plataformas comunitarias. Se fundamenta en declaraciones textuales del máximo directivo de Reddit sobre tráfico web.",
       "es": {
-        "headline": "La vulnerabilidad en PHP aviva el debate sobre la fragilidad del soporte del código abierto",
-        "summary": "El lenguaje que respalda gran parte de la web mundial cuenta con un equipo central de mantenimiento extremadamente reducido.",
+        "headline": "El cierre de Reddit a los buscadores marca el retroceso definitivo de la web abierta",
+        "summary": "El director ejecutivo de la plataforma confirma restricciones directas al acceso de motores de búsqueda e inteligencia artificial al no recibir tráfico derivado a cambio.",
         "fullArticle": [
-          "La detección de recientes fallos de seguridad en PHP ha vuelto a situar en el centro de la discusión técnica la escasez de recursos humanos dedicados a la infraestructura digital global.",
-          "Estudios del sector señalan que aproximadamente tres cuartas partes de las páginas web del mundo funcionan sobre este lenguaje de programación, que sostiene desde gestores de contenidos hasta plataformas institucionales.",
-          "A pesar de su uso masivo por parte de corporaciones e instituciones, la fundación que supervisa el desarrollo del código cuenta con una plantilla dedicada extraordinariamente pequeña para abordar parches urgentes.",
-          "Especialistas en ciberseguridad insisten en la necesidad de que el sector privado y las instituciones públicas financien de forma estable la conservación de estas herramientas clave."
+          "Durante más de una década, una de las fórmulas más habituales entre los internautas para resolver problemas cotidianos o dudas técnicas consistía en teclear una búsqueda en Google agregando la palabra «Reddit» al final de la frase. Dicho hábito de navegación digital se encuentra en vías de desaparición.",
+          "Steve Huffman, consejero delegado de Reddit, ha explicado públicamente el repliegue de su plataforma frente a los rastreadores automatizados: «El modo de IA no genera tráfico. Ni para nosotros ni para nadie», sentenció, justificando la política de blindar sus hilos de debate y comentarios tras acuerdos comerciales o cortafuegos de acceso.",
+          "El argumento de la plataforma subraya una transformación económica estructural en internet. Mientras los motores de búsqueda tradicionales devolvían visitas y lectores a los sitios de origen mediante enlaces, los resúmenes generados por inteligencia artificial extraen la respuesta directamente, eliminando el incentivo de los usuarios para pulsar e ingresar en la comunidad.",
+          "El movimiento de Reddit consolida una tendencia de fragmentación de internet, donde foros, diarios y redes sociales erigen barreras contra el scraping generalizado. Para el usuario final, el resultado es una red más compartmentalizada donde encontrar soluciones directas requiere cada vez más aplicaciones cerradas y muros de registro."
         ],
-        "whatHappened": "Fallos de seguridad en PHP ponen de relieve la falta de personal a jornada completa en la fundación que sostiene el código.",
-        "whyItMatters": "Muestra el peligro de que infraestructuras informáticas esenciales dependan de trabajo no remunerado o equipos hiperreducidos.",
-        "perspectives": "Desarrolladores demandan mayor apoyo corporativo a los proyectos de código abierto básicos para la economía digital."
+        "whatHappened": "Reddit restringe el acceso de rastreadores y sistemas de IA a sus foros alegando que estas tecnologías no aportan tráfico de vuelta a sus comunidades.",
+        "whyItMatters": "Modifica la manera en que millones de personas buscan información contrastada en internet, empujando la red hacia ecosistemas cerrados.",
+        "perspectives": "Las plataformas defienden la propiedad intelectual de sus comunidades y su viabilidad económica, mientras los defensores de la web abierta alertan del fin de la libre circulación del conocimiento."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/aplicaciones/mayoria-internet-se-apoya-php-resulta-que-su-fundacion-solo-trabaja-persona-a-jornada-completa",
-          "originalTitle": "PHP sostiene casi todo internet. Resulta que en su fundación solo trabaja una persona a jornada completa"
+          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
+          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
         }
       ]
     },
@@ -426,75 +444,81 @@
       "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "viral_sin_confirmar",
-      "imageUrl": "https://i.blogs.es/d621f3/m-0024_s._makarevich/1024_2000.jpeg",
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/0c23a3/pexels-divinetechygirl-1181354/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia basada en análisis de trayectorias marítimas internacionales. Las sospechas sobre actividades de inteligencia se basan en datos de posicionamiento de buques, sin confirmación militar explícita.",
+      "biasAnalysis": "Tema que se convirtió en debate viral técnico en foros de desarrolladores y redes tras la detección de vulnerabilidades críticas. Refleja fielmente la disparidad entre la enorme infraestructura montada sobre PHP y sus reducidos recursos de mantenimiento formal.",
       "es": {
-        "headline": "Detectan el paso continuado de embarcaciones sobre zonas de cables submarinos en el Atlántico",
-        "summary": "Informes de tráfico marítimo documentan más de 500 maniobras de pesqueros cerca de infraestructuras críticas de telecomunicación.",
+        "headline": "La vulnerabilidad que recuerda que el 70% de internet se sostiene sobre cimientos frágiles",
+        "summary": "El descubrimiento de dos fallos críticos en PHP expone la dependencia mundial de un lenguaje mantenido por una fundación con un único empleado a tiempo completo.",
         "fullArticle": [
-          "Registros de navegación satelital han puesto de manifiesto la presencia reiterada de barcos pesqueros sobre áreas donde discurren cables submarinos de transporte de datos en el océano Atlántico.",
-          "Las rutas seguidas por estas embarcaciones muestran movimientos lentos e intermitentes que no coinciden con las dinámicas habituales de las labores de pesca comercial en alta mar.",
-          "Analistas en seguridad de infraestructuras recuerdan que la inmensa mayoría del tráfico global de datos transcurre a través de estas conexiones físicas en el lecho marino.",
-          "Aunque no se han constatado daños directos en la red de comunicaciones, diversas agencias de supervisión han incrementado el seguimiento de la zona para evitar incidentes."
+          "El descubrimiento esta semana de dos vulnerabilidades de alta gravedad en el lenguaje de programación PHP ha reactivado una conversación recurrente en comunidades tecnológicas de todo el mundo: la extrema fragilidad de la infraestructura que sostiene la red global.",
+          "PHP continúa siendo el motor invisible de cerca del 70% de las páginas web operativas en el planeta, alimentando desde el gestor de contenidos WordPress hasta plataformas institucionales de administraciones públicas, comercios electrónicos y portales como Wikipedia. Pese a este rol vertebral, la fundación encargada de su desarrollo y supervisión cuenta con un único empleado dedicado a tiempo completo.",
+          "Las alertas recientes, denominadas en círculos de ciberseguridad como fallos críticos susceptibles de explotación mediante herramientas automatizadas, han forzado una carrera global de administradores de sistemas para parchear servidores antes de que actores maliciosos aprovechen las brechas.",
+          "El debate viral no radica únicamente en el código, sino en el modelo de sostenibilidad del software libre. Millones de compañías multinacionales rentabilizan herramientas comunitarias sin contribuir proporcionalmente al mantenimiento de los cimientos técnicos de los que depende su propia operativa."
         ],
-        "whatHappened": "Informes de navegación registraron maniobras inusuales de pesqueros sobre cables clave de datos submarinos.",
-        "whyItMatters": "Los cables submarinos son esenciales para el funcionamiento de internet y la conectividad financiera global.",
-        "perspectives": "Expertos marítimos piden estrechar el control de rutas mientras la industria apela a reforzar la vigilancia de las redes."
+        "whatHappened": "Alertas de seguridad críticas en PHP encendieron las alarmas de la industria al recordarse que casi todo el código que mueve la web depende de recursos humanos ínfimos.",
+        "whyItMatters": "La seguridad de miles de millones de operaciones diarias, tiendas y portales depende de tecnologías mantenidas altruistamente.",
+        "perspectives": "Expertos en informática reclaman inversión corporativa directa en infraestructuras de código abierto para evitar un colapso sistémico de ciberseguridad."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/magnet/17-pesqueros-rusos-han-merodeado-500-veces-cerca-cables-submarinos-criticos-sospecha-que-no-pescaban",
-          "originalTitle": "17 pesqueros rusos han merodeado más de 500 veces cerca de cables submarinos críticos. La sospecha es que no pescaban"
+          "url": "https://www.xataka.com/aplicaciones/mayoria-internet-se-apoya-php-resulta-que-su-fundacion-solo-trabaja-persona-a-jornada-completa",
+          "originalTitle": "PHP sostiene casi todo internet. Resulta que en su fundación solo trabaja una persona a jornada completa"
+        },
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/seguridad/php2shell-vulnerabilidad-critica-para-tu-web-como-comprobar-que-tu-sitio-seguro",
+          "originalTitle": "PHP2Shell es una vulnerabilidad crítica para tu web: cómo comprobar que tu sitio es seguro"
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/11/19/early-weapons1-1795092418085.jpg",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información extraída de entrevistas oficiales a la directiva de Rockstar Games e impresiones directas de la prensa especializada.",
+      "biasAnalysis": "Noticia contrastada a través de las declaraciones corporativas de Rockstar Games y distribuidores digitales. La prensa de entretenimiento especializada cubre ampliamente los récords comerciales del videojuego y los detalles sobre su llegada al ordenador.",
       "es": {
-        "headline": "Rockstar Games explica la integración de la gestión económica en la narrativa de GTA VI",
-        "summary": "El equipo directivo del título detalla cómo la obtención de recursos económicos condicionará de forma orgánica el progreso del juego.",
+        "headline": "Rockstar confirma la llegada comercial de Grand Theft Auto VI a la plataforma Steam en PC",
+        "summary": "La editora ratifica por primera vez el canal de lanzamiento para ordenadores tras superar los 32,5 millones de copias vendidas en consolas de última generación.",
         "fullArticle": [
-          "En declaraciones recogidas por medios especializados, la dirección de desarrollo de Rockstar Games ha ofrecido nuevos detalles sobre el peso de la economía interna en la experiencia jugable de Grand Theft Auto VI.",
-          "A diferencia de entregas anteriores de la saga, la acumulación y gestión del dinero no funcionará solo como una recompensa posterior, sino como un eje narrativo motivacional directo para los protagonistas.",
-          "Las decisiones financieras de los jugadores dentro de Vice City tendrán repercusiones operativas en el acceso a vehículos, equipamiento y refugios, exigiendo planificar con mayor rigor cada golpe.",
-          "Publicaciones de videojuegos han destacado la complejidad del sistema, que busca dotar de mayor realismo y coherencia al universo interactivo del título."
+          "Rockstar Games ha confirmado de manera oficial que Grand Theft Auto VI contará con un estreno comercial directo en la plataforma Steam para su versión de PC, despejando meses de especulaciones entre la comunidad de jugadores sobre un hipotético periodo de exclusividad cerrado en su propia tienda digital.",
+          "El anuncio coincide con la consolidación de las cifras récord de ventas cosechadas por la obra en sus primeras semanas en PlayStation 5 y Xbox Series. Según los informes de mercado, el título ha sobrepasado con holgura los 32,5 millones de copias comercializadas, marcando un hito histórico de facturación en la industria del ocio audiovisual.",
+          "La magnitud del fenómeno ha tenido repercusiones tangibles en la infraestructura de redes globales. Durante la fase de precarga e instalación de los archivos iniciales, diversas operadoras de telecomunicaciones internacionales reportaron picos históricos de tráfico en servidores asociados a las descargas del juego.",
+          "Para los jugadores de PC, la ratificación de Steam representa una garantía de compatibilidad y soporte técnico estándar en catálogo abierto, si bien el estudio no ha precisado aún el día exacto de salida para compatibles, manteniendo los plazos habituales de optimización gráfica que caracterizan sus producciones."
         ],
-        "whatHappened": "Rockstar detalló cómo el dinero y la economía serán piezas centrales en el progreso narrativo de GTA VI.",
-        "whyItMatters": "Muestra la evolución del diseño de juegos de mundo abierto y las dinámicas que guiarán el título más esperado de la industria.",
-        "perspectives": "La crítica especializada valora positivamente la mayor exigencia jugable frente a la abundancia de recursos de títulos pasados."
+        "whatHappened": "Rockstar Games oficializó que la versión para PC de Grand Theft Auto VI se distribuirá en Steam tras registrar ventas superiores a los 32 millones de copias en consolas.",
+        "whyItMatters": "Es el producto cultural de mayor impacto comercial del año y define los estándares tecnológicos y de distribución de la industria global del videojuego.",
+        "perspectives": "La comunidad de compatibles celebra no tener trabas exclusivas de cliente, mientras los analistas destacan el músculo financiero sostenido de la franquicia."
       },
       "sources": [
         {
-          "name": "IGN Games",
+          "name": "Google News — GTA VI",
           "bias": "center",
-          "url": "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
-          "originalTitle": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVRqYmRZcU1IOC1VVDQ0Z1FkVkpYZ3pTeHpxR0tHeEFOYmhvRXNMYkpqM1NGUmZySEFCTVNsM2k0cDliN2R0MnZscUlZWEFUcUNCN3FpVFRlaEczbEJTY1NQLXN3RFVLY0FXc3FoNnB1VHhXUzdTdFd4Szh1alhOZ3pJZFRMbVgyd0RWdUVsQnVGQ3dRZmpVZW9kRnBhWVcyZW12Ui03VHkzWjUwR1HSAbMBQVVfeXFMT1ZHZ1h3MVgzb3RMT3I2OUpXbndHZUN3WjU3d05HbzhobkszT0hwRnBadFZWd0ZCM20zTUt5ZnozTmNrZVU2bHRISHJ5Z0FaRm5LVU9adFhVMUl2NVpOLXZ1YWx6R21USkV3RjhNd240TmJsalF6UVhkYVNnQWZockhvZjQ1N2xORmFCRlZBOHBrbnpJR2drZjY4d0JwbnlDdC1iaXc3ckJhRTNuYU52NFlWTzA?oc=5",
+          "originalTitle": "GTA 6 en PC: Rockstar confirma por primera vez que habrá un 'lanzamiento comercial' en Steam - Vandal"
         },
         {
-          "name": "3DJuegos",
+          "name": "IGN Games",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/todo-que-puedes-perder-capitulo-2-gta-6",
-          "originalTitle": "Todo lo que puedes perder en el Capítulo 2 de GTA 6"
+          "url": "https://www.ign.com/articles/gta-6-pc-release-date",
+          "originalTitle": "GTA 6 PC Release Date: Everything We Know So Far"
         }
       ]
     },
@@ -505,74 +529,74 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/4/202612417565217_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia contrastada por datos de mercado e impresiones de desarrolladores del sector del videojuego.",
+      "biasAnalysis": "Información oficial proporcionada por el estudio Insomniac Games a través de notas de parche. Cobertura unánime y descriptiva en los principales portales de noticias especializadas en consolas.",
       "es": {
-        "headline": "Desarrolladores de la industria señalan a GTA VI como el nuevo referente técnico del sector",
-        "summary": "Estudios internacionales analizan el salto gráfico e interactivo logrado por Rockstar Games como estándar tecnológico.",
+        "headline": "Insomniac Games amplía Marvel's Wolverine con una actualización sorpresa en PlayStation 5",
+        "summary": "El título de acción de Sony incorpora de forma gratuita nuevas variantes de combate, modalidades jugables y optimizaciones de rendimiento.",
         "fullArticle": [
-          "Diversos desarrolladores de la industria del videojuego han compartido sus valoraciones sobre el impacto técnico que supone la llegada de GTA VI a la generación actual de hardware.",
-          "Integrantes de estudios independientes y de grandes editoras destacan el nivel de detalle en la densidad de las multitudes, las físicas de fluidos y los sistemas de iluminación simulados en tiempo real.",
-          "Analistas del mercado apuntan a que los datos de ventas en plataformas de última generación consolidan el proyecto como un hito comercial con ingresos multimillonarios en sus primeros días.",
-          "El título fija una nueva referencia para las producciones de gran presupuesto de los próximos años en la industria del entretenimiento digital."
+          "Insomniac Games y PlayStation han publicado una actualización sustancial e imprevista para Marvel's Wolverine, el título de acción exclusivo de PlayStation 5 que llegó a los escaparates a finales del pasado mes de septiembre.",
+          "El parche, distribuido de forma gratuita a todos los usuarios, añade modalidades inéditas de desafío, afinamientos en la respuesta de combate cuerpo a cuerpo y opciones avanzadas de personalización para la experiencia en solitario de Lobezno.",
+          "La actualización llega en un momento de notable dinamismo para la consola de Sony, que encara la recta final del año con una fuerte demanda de catálogo tras sortear las tensiones de suministro de hardware que marcaron el primer tramo de la generación.",
+          "Los analistas del sector destacan que el soporte continuo poslanzamiento de los grandes desarrollos exclusivos busca afianzar la retención de los usuarios en el ecosistema PlayStation de cara a las campañas navideñas y a los premios de la industria."
         ],
-        "whatHappened": "Creadores de videojuegos coinciden en que el nivel de detalle técnico de GTA VI establece un nuevo listón industrial.",
-        "whyItMatters": "Refleja el estado del arte en desarrollo de software interactivo y la capacidad de las consolas de nueva generación.",
-        "perspectives": "Desarrolladores reconocen la complejidad del logro técnico mientras analistas subrayan el alcance histórico de sus ventas."
+        "whatHappened": "Insomniac Games lanzó una actualización gratuita de gran calibre para Marvel's Wolverine en PS5 con modos extra y mecánicas de combate pulidas.",
+        "whyItMatters": "Refuerza el valor de uno de los grandes exclusivos del año para la comunidad de PlayStation 5 sin coste adicional.",
+        "perspectives": "Críticos y jugadores valoran positivamente la prontitud del parche para pulir detalles de rejugabilidad señalados tras el estreno inicial."
       },
       "sources": [
         {
-          "name": "IGN Games",
+          "name": "Vandal",
           "bias": "center",
-          "url": "https://www.ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
-          "originalTitle": "'This Is the New Benchmark for All of Us' — Video Game Developers Explain Why GTA 6 Is So Special"
+          "url": "https://vandal.elespanol.com/noticia/2026338040/marvels-wolverine-se-actualiza-con-importantes-mejoras-en-contenido-modos-y-gameplay/",
+          "originalTitle": "Marvel's Wolverine se actualiza con importantes mejoras en contenido, modos y gameplay"
         },
         {
-          "name": "Google News — GTA VI",
+          "name": "3DJuegos",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeW5UZmtKanFXdU55SlhWQV9nbGFrbEN2UnM0ZGRiaGZwSF9ZYnVyNkNQSTVOQWJHdWxSTFNSejZqWHFSaXQ4Qm5IUzZNNU9iZzlYWS1Bb2dzRW9iSEZncmNuLUc3ZHdBRXpncFNkSlgweU5XZjlvVEZiVkNPOHZDMzlJZzV1dWlSeGlGZl9CMUJFZExiMnpVWkIwSXN4YXRCTUp4NVFTQlV2Mmw4aDEydUhRNWhaT2F6cGJyQ2lBemltdTjSAcgBQVVfeXFMTXBMY2toTlFWcDVlam9DNnJKUXRPdVA5VENDaXE4ZTVDLUQ4Rm5DeGlYekluRHkzaE9vVDBpejBldTJ1aHJXZmlKLXNsY2tRTE1zWVZRMDE1amRURHA4X01VT0tVamFfbk56YTVUTkpkaUVqYzM5Tmx6QTBITlhidmh3RS1RQndWMmlhRjVXVlpudm5COFctMWlCakFzUncxTC1wSV9rS0tnNHN4bHQxMzk4dzB4bmdkVjFEemZxQlpLY1BTQ2V4M0U?oc=5",
-          "originalTitle": "Casi 8 de cada 10 GTA 6 se habrían vendido en PS5: el juego de Rockstar habría generado 5000 millones de dólares - Vandal"
+          "url": "https://www.3djuegos.com/juegos/marvels-wolverine/noticias/marvel-s-wolverine-no-ha-dicho-su-ultima-palabra-exclusivo-ps5-da-sorpresa-nuevos-modos-juego-opciones-combate-novedades",
+          "originalTitle": "Marvel's Wolverine no ha dicho su última palabra. El exclusivo de PS5 da la sorpresa con nuevos modos de juego, opciones de combate y más novedades"
         }
       ]
     },
     {
       "id": "tec-1",
       "category": "tecnologia",
-      "importance": 4,
-      "readMinutes": 3,
+      "importance": 5,
+      "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia corporativa y tecnológica confirmada mediante la notificación oficial de brecha de seguridad remitida por la empresa a los usuarios.",
+      "biasAnalysis": "Cobertura institucional y económica objetiva del acto inaugural en Arizona. Se destacan tanto las enormes inversiones en semiconductores como los retos logísticos y geopolíticos de relocalizar la fabricación puntera.",
       "es": {
-        "headline": "DoorDash notifica una brecha de datos impulsada por herramientas de automatización con IA",
-        "summary": "La firma de reparto confirma el acceso no autorizado a información de contacto tras sufrir un ciberataque especializado.",
+        "headline": "TSMC inicia las obras de su quinta fábrica de chips avanzados en Arizona",
+        "summary": "El gigante taiwanés refuerza la producción de semiconductores en Estados Unidos con el respaldo de las principales tecnológicas y la cúpula gubernamental.",
         "fullArticle": [
-          "La plataforma de servicios de reparto DoorDash ha emitido una comunicación pública advirtiendo de un incidente de seguridad que ha expuesto datos de contacto e direcciones de parte de sus clientes.",
-          "Según ha detallado la empresa, los atacantes emplearon herramientas automatizadas basadas en inteligencia artificial para sortear los controles de acceso e identificar vulnerabilidades en la red.",
-          "La compañía asegura haber cerrado los puntos de filtración e iniciado el aviso directo a los usuarios cuyas credenciales o direcciones se vieron comprometidas durante la intrusión informáticas.",
-          "El suceso reaviva las alarmas en el sector tecnológico ante el uso creciente de algoritmos de automatización empleados para ejecutar ciberataques a gran escala."
+          "Taiwan Semiconductor Manufacturing Company (TSMC), la compañía líder indiscutible en la fabricación mundial de obleas de semiconductores, ha celebrado la colocación de la primera piedra de su quinta planta de producción en el estado de Arizona.",
+          "El acto inaugural contó con la presencia de altos dirigentes políticos estadounidenses y de los principales directivos de la industria tecnológica, entre ellos la consejera delegada de AMD, Lisa Su; el director de Broadcom, Hock Tan; Cristiano Amon al frente de Qualcomm y el expresidente ejecutivo de Apple, Tim Cook.",
+          "La instalación forma parte de la estrategia multilateral impulsada por Washington para reubicar la cadena de suministro de microelectrónica crítica en suelo norteamericano, minimizando la vulnerabilidad frente a eventuales tensiones geopolíticas en el estrecho de Taiwán.",
+          "Las nuevas líneas de producción estarán orientadas a nodos litográficos de última generación, indispensables para centros de datos de inteligencia artificial y computación de alto rendimiento, si bien la industria afronta todavía el desafío de equiparar los costes operativos con respecto a las fábricas asiáticas."
         ],
-        "whatHappened": "DoorDash sufrió una filtración de datos de usuarios ejecutada con herramientas automatizadas de IA.",
-        "whyItMatters": "Evidencia cómo las nuevas herramientas de inteligencia artificial están siendo aplicadas por atacantes informáticos para superar barreras defensivas.",
-        "perspectives": "Expertos en ciberseguridad urgen a las empresas a actualizar sus mecanismos de protección ante amenazas automatizadas."
+        "whatHappened": "TSMC comenzó la construcción de su quinta instalación de chips en Arizona arropada por los gigantes de la tecnología estadounidense.",
+        "whyItMatters": "La soberanía sobre los componentes electrónicos determina la seguridad nacional y la autonomía frente a posibles crisis comerciales globales.",
+        "perspectives": "Los fabricantes estadounidenses aplauden la proximidad de suministro, mientras analistas económicos señalan los elevados costes laborales y subsidios que exige sostener esta producción local."
       },
       "sources": [
         {
           "name": "The Verge",
           "bias": "center",
-          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-          "originalTitle": "DoorDash systems were hacked using ‘automated AI tools’"
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "originalTitle": "TSMC breaks ground on fifth Arizona chipmaking plant"
         }
       ]
     },
@@ -583,32 +607,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/175cdf/pexels-distelapparath-3044470/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/2112b2/meta-y-la-ue/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de análisis ambiental e industrial basada en la planificación técnica del Plan General de Residuos Radiactivos estatal.",
+      "biasAnalysis": "Información regulatoria basada en pliegos de cargos e investigaciones de la Comisión Europea. Enfoque neutral sobre las obligaciones de las plataformas digitales frente a la protección del consumidor.",
       "es": {
-        "headline": "España avanza en la gestión temporal de residuos nucleares mientras define la solución definitiva",
-        "summary": "Los depósitos temporales centralizados garantizan el almacenamiento de las centrales, a la espera del almacén geológico profundo.",
+        "headline": "La Comisión Europea acusa a Meta de insuficiente protección contra los anuncios fraudulentos",
+        "summary": "Bruselas abre un procedimiento sancionador al considerar que Facebook e Instagram no aplican filtros eficaces para frenar estafas comerciales.",
         "fullArticle": [
-          "El calendario del apagón nuclear paulatino en España mantiene abierto el desafío técnico del almacenamiento seguro de los residuos radiactivos de alta actividad generados por los reactores.",
-          "La planificación actual contempla la utilización de depósitos temporales individualizados y centralizados en las propias instalaciones de las centrales para gestionar el material durante las próximas décadas.",
-          "No obstante, el consenso de la Unión Europea y de los organismos reguladores señala que la única solución técnica definitiva a largo plazo es la construcción de un Almacén Geológico Profundo (AGP).",
-          "Las autoridades energéticas continúan evaluando los criterios geológicos e institucionales necesarios para seleccionar la ubicación final de la infraestructura subterránea permanentes."
+          "La Comisión Europea ha formalizado un pliego de cargos contra Meta por considerar que sus principales plataformas sociales, Facebook e Instagram, incumplen las obligaciones legales de custodia sobre los contenidos comerciales patrocinados que muestran a sus usuarios.",
+          "De acuerdo con los reguladores comunitarios en el marco de la Ley de Servicios Digitales (DSA), la compañía no estaría destinando los recursos técnicos ni de verificación humana necesarios para detectar y retirar con celeridad anuncios engañosos o directas estafas financieras que suplantan a entidades reconocidas.",
+          "Bruselas sostiene que los sistemas algorítmicos de recomendación publicitaria de la tecnológica facilitan en la práctica la exposición continuada de perfiles vulnerables a engaños económicos orquestados por organizaciones fraudulentas.",
+          "Meta se expone a sanciones económicas multimillonarias si no presenta planes de remediación que acrediten un filtrado preventivo más estricto en la admisión de anunciantes y campañas promocionales en territorio de la Unión Europea."
         ],
-        "whatHappened": "España tiene resuelto el depósito temporal de residuos nucleares pero aún debe consensuar el emplazamiento subterráneo permanente.",
-        "whyItMatters": "La gestión segura de los desechos radiactivos es indispensable para culminar el cierre ordenado de las centrales nucleares.",
-        "perspectives": "Técnicos avalan la seguridad de la solución temporal mientras grupos ambientalistas exigen acelerar el emplazamiento definitivo."
+        "whatHappened": "Bruselas incoó un expediente a Meta por no frenar eficazmente los fraudes y timos publicitarios en Facebook e Instagram.",
+        "whyItMatters": "Afecta a la seguridad económica de millones de ciudadanos que navegan a diario por redes sociales y pueden ser víctimas de fraudes financieros.",
+        "perspectives": "La Unión Europea exige responsabilidad activa a las plataformas por sus ingresos publicitarios, mientras las tecnológicas alegan la dificultad técnica de moderar millones de campañas en tiempo real."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/energia/espana-sabe-donde-guardara-sus-residuos-nucleares-durante-decadas-que-todavia-no-sabe-donde-enterrarlos-para-siempre",
-          "originalTitle": "España ya sabe dónde guardará sus residuos nucleares durante décadas. Lo que todavía no sabe es dónde enterrarlos para siempre"
+          "url": "https://www.xataka.com/legislacion-y-derechos/bruselas-acusa-a-meta-no-proteger-a-usuarios-facebook-e-instagram-frente-a-anuncios-fraudulentos",
+          "originalTitle": "Bruselas acusa a Meta de no proteger a los usuarios de Facebook e Instagram frente a los anuncios fraudulentos"
         }
       ]
     },
@@ -619,38 +643,43 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/JA74CXJLARLDFMID6PBSLXZNUA.jpg?auth=f4842093c836d71caca304e43dd45f4f2ddb0142765cefe1927f947919276639",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/4DEMNXX23NDF7GTIJLFMYQLYFU.jpg?auth=f14aa679c85fd1261ee52739a9f3894b09f844c71a9fbdfce0ef1b1db7613005",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Noticia deportiva institucional y de competición confirmada por la Real Federación Española de Fútbol y el Real Madrid C.F.",
+      "biasAnalysis": "Resumen conciso y estrictamente informativo de las novedades deportivas más relevantes de la jornada, basado en fuentes de información de prensa deportiva nacional.",
       "es": {
-        "headline": "Sorteados los dieciseisavos de la Copa del Rey y sellada la renovación de Fede Valverde hasta 2031",
-        "summary": "Los grandes de LaLiga conocen a sus primeros rivales coperos en una jornada marcada también por el acuerdo a largo plazo del capitán uruguayo.",
+        "headline": "Resumen deportivo: El Real Madrid descarta la salida invernal de Endrick y la selección femenina golea a Venezuela",
+        "summary": "La dirección blanca ratifica la permanencia del brasileño en plantilla mientras el fútbol femenino español sella una exhibición en Riazor.",
         "fullArticle": [
-          "El sorteo de los dieciseisavos de final de la Copa del Rey ha deparado los emparejamientos iniciales para los equipos participantes en la Supercopa de España. El Real Madrid se medirá al Real Ávila, el FC Barcelona visitará al Real Zaragoza y el Atlético de Madrid jugará frente al Arosa en eliminatorias a partido único a mediados de diciembre.",
-          "En el plano corporativo del club blanco, el Real Madrid ha oficializado la ampliación de contrato de Fede Valverde hasta el año 2031. El centrocampista y capitán uruguayo consolida así su vinculación con la entidad para el próximo lustro.",
-          "La jornada deportiva se completa con los entrenamientos libres de Fórmula 1 en el cierre del campeonato mundial, donde Norris y Verstappen marcaron los mejores registros del viernes.",
-          "Los clubes de todas las categorías inician ya la preparación específica para los cruces del torneo del KO antes del parón navideño."
+          "La actualidad deportiva de las últimas horas deja certezas en los despachos del fútbol de élite y buenas sensaciones sobre el terreno de juego. En el Real Madrid se ha descartado cualquier posibilidad de cesión o salida en el mercado de enero para el delantero Endrick, a quien el cuerpo técnico considera una pieza con minutos garantizados de cara al tramo decisivo de la temporada.",
+          "Por su parte, la selección española femenina continuó con su ritmo arrollador al superar con holgura a Venezuela en un amistoso disputado en el estadio de Riazor, con doblete de Claudia Pina y tanto tempranero de Eva Navarro.",
+          "En el plano institucional del club blanco, la entidad selló además la ampliación contractual del centrocampista uruguayo Fede Valverde hasta 2031, blindando a uno de sus capitanes de cara al próximo lustro."
         ],
-        "whatHappened": "Quedaron definidos los cruces de Copa del Rey y se confirmó la renovación de Fede Valverde hasta 2031.",
-        "whyItMatters": "Fija la hoja de ruta competitiva de la Copa del Rey para los modestos y asegura la columna vertebral del Real Madrid.",
-        "perspectives": "Los equipos modestos celebran la taquilla e ilusión deportiva mientras los grandes gestionan las rotaciones del calendario."
+        "whatHappened": "El Real Madrid aseguró la continuidad de Endrick y la renovación de Valverde, mientras la selección femenina goleó a Venezuela.",
+        "whyItMatters": "Aporta certidumbre a la planificación deportiva blanca de cara a la segunda mitad de la temporada y mantiene la hegemonía del fútbol internacional español.",
+        "perspectives": "La prensa deportiva unifica criterios en torno al acierto de mantener al atacante brasileño en el esquema competitivo del primer equipo."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/al-real-avila-le-cae-el-gordo-f202612-n/",
-          "originalTitle": "Al Real Ávila le cae el Gordo"
+          "url": "https://as.com/futbol/primera/endrick-ya-sabe-que-no-hay-opcion-a-su-salida-en-enero-del-real-madrid-f202612-n/",
+          "originalTitle": "Endrick ya sabe que no hay opción a su salida en enero del Real Madrid"
         },
         {
           "name": "Marca",
           "bias": "center",
           "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/valverde-2031-real-madrid-renueva-capitan-proximo-lustro.html",
           "originalTitle": "Valverde 2031"
+        },
+        {
+          "name": "AS Deportes",
+          "bias": "center",
+          "url": "https://as.com/futbol/femenino/de-vendaval-en-vendaval-f202612-n/",
+          "originalTitle": "De vendaval en vendaval"
         }
       ]
     }
