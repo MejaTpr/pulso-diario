@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T16:00:20.035Z",
-  "dailyDigest": "La política española afronta las negociaciones de investidura y la reestructuración del PSOE tras las elecciones del 29N en una jornada marcada por hitos internacionales en seguridad y avances tecnológicos en inteligencia artificial.",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T23:50:37.241Z",
+  "dailyDigest": "La política española aborda la transición tras las elecciones generales con las negociaciones entre PP y Vox y la reestructuración interna del PSOE. En el plano internacional destacan las elecciones presidenciales en Gambia y los cambios en el liderazgo legislativo estadounidense.",
   "articles": [
     {
       "id": "esp-1",
@@ -13,22 +13,22 @@
       "imageUrl": "https://static.eldiario.es/clip/a3703a81-07dd-432c-935c-1a02d94bd149_16-9-discover-aspect-ratio_default_0.jpg",
       "biasDistribution": {
         "left": 1,
-        "center": 1,
+        "center": 0,
         "right": 2
       },
-      "biasAnalysis": "La negociación de investidura tras el 29N es abordada con matices opuestos: los medios de izquierda destacan la amenaza de contrarreformas sociales, mientras la derecha enfatiza la necesidad de estabilidad y la cautela ante las cuentas públicas salientes.",
+      "biasAnalysis": "La cobertura del pacto entre PP y Vox refleja visiones dispares: la prensa progresista alerta de retrocesos en derechos consolidados, mientras la conservadora enfatiza la estabilidad institucional y la celeridad para formar gabinete.",
       "es": {
-        "headline": "PP y Vox avanzan en un pacto de gobierno tras las elecciones generales del 29N",
-        "summary": "Alberto Núñez Feijóo prioriza un acuerdo programático con Vox antes de Nochebuena para encarar la investidura en el inicio del nuevo año.",
+        "headline": "PP y Vox aceleran las negociaciones programáticas con la meta de cerrar un pacto de investidura antes de Navidad",
+        "summary": "Alberto Núñez Feijóo y Santiago Abascal designan a sus comisiones negociadoras para encauzar un futuro Gobierno de coalición.",
         "fullArticle": [
-          "Tras la celebración de las elecciones generales del pasado 29 de noviembre, las negociaciones entre el Partido Popular y Vox han entrado en una fase decisiva. Alberto Núñez Feijóo ha manifestado públicamente su intención de cerrar un acuerdo de bases programáticas antes de Nochebuena, fijando como horizonte temporal para la investidura la primera quincena del mes de enero de 2027.",
-          "El líder de los populares defiende que un Ejecutivo de coalición aporta una mayor estabilidad formal al nuevo ciclo político, aunque reconoce las dificultades inherentes a conjugar dos culturas políticas distintas. Las conversaciones actuales se centran en articular las prioridades legislativas, posponiendo el reparto de áreas ministeriales hasta la constitución formal de las Cortes Generales prevista para el 23 de diciembre.",
-          "Desde el entorno conservador se insiste en actuar con cautela sobre la situación de las finanzas públicas que heredará la nueva administración. Al mismo tiempo, diversos sectores sociales y formaciones de la oposición advierten sobre los riesgos de revisión en materia de libertades y avances sociales logrados durante la anterior legislatura.",
-          "La jornada institucional del Día de la Constitución ha servido de escenario informal para evidenciar el cambio de ciclo. En los pasillos del Congreso, el presidente en funciones, Pedro Sánchez, trasladó a Feijóo la voluntad de llevar a cabo una transición de poderes modélica y sin sobresaltos institucionales."
+          "El presidente del Partido Popular, Alberto Núñez Feijóo, ha trasladado su intención de cerrar un acuerdo programático con Vox antes de Nochebuena tras el resultado de las elecciones generales del 29 de noviembre. Ambas formaciones ya han designado a sus equipos de trabajo para encauzar una fórmula que permita articular la gobernabilidad en el Congreso de los Diputados.",
+          "Feijóo ha subrayado que una fórmula de coalición aportaría teóricamente mayor solidez parlamentaria a la legislatura, si bien ha reconocido la complejidad de coordinar dos culturas políticas distintas. Desde la dirección popular recuerdan que ostentan el 72% de los escaños del bloque conservador, pauta sobre la que pretenden fijar las prioridades del futuro Ejecutivo.",
+          "Por su parte, Vox ha mostrado disposición a respaldar la investidura de Feijóo para evitar el bloqueo institucional, manteniendo cautela sobre el alcance definitivo del reparto de responsabilidades. Dirigentes del PP han empezado a perfilar quinielas basadas en perfiles con experiencia de gestión, mientras que en Vox insisten en que el acuerdo deba plasmarse primero sobre compromisos programáticos verificables.",
+          "El avance de las conversaciones ha generado inmediata respuesta desde las filas de la izquierda parlamentaria, que advierte de eventuales revisiones en normativas sociales y medioambientales aprobadas en las dos últimas legislaturas. Las reuniones entre las delegaciones continuarán de forma discreta a lo largo de los próximos días para definir el calendario formal de la sesión de investidura."
         ],
-        "whatHappened": "El PP acelera las negociaciones con Vox para definir la investidura de Feijóo tras las elecciones del 29N.",
-        "whyItMatters": "Determinará la estructura del nuevo Ejecutivo español y las prioridades legislativas del próximo mandato.",
-        "perspectives": "La izquierda alerta contra posibles recortes de derechos sociales; la derecha prioriza la estabilidad presupuestaria y gubernamental."
+        "whatHappened": "Feijóo y Abascal negocian un programa común de investidura con la previsión de sellar un acuerdo antes de las fiestas navideñas.",
+        "whyItMatters": "Define la orientación legislativa, económica y social que tomará el nuevo Gobierno central tras el 29N.",
+        "perspectives": "elDiario.es destaca el riesgo de contrarreformas en derechos sociales, mientras El Mundo y ABC inciden en la necesidad de dotar al país de un Gobierno estable y previsible."
       },
       "sources": [
         {
@@ -38,51 +38,45 @@
           "originalTitle": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: \"Espero que sí\""
         },
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/arranca-recuento-voto-los-espanoles-emigrados-los-escanos-10-provincias-vilo-por-cera-mas-abultado-historia_7069031_0.html",
-          "originalTitle": "Arranca el recuento del voto de los españoles emigrados: los escaños de 10 provincias están en vilo por el CERA más abultado de la historia"
-        },
-        {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/06/6b143ea6e4d4d8fc4b8b4588.html",
-          "originalTitle": "Feijóo alerta a la cúpula del PP sobre la herencia económica que se va a encontrar: \"No sabemos lo que hay\""
+          "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
+          "originalTitle": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP"
         },
         {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/feijoo-prioriza-coalicion-vox-asume-investidura-despues-20261206141923-nt.html",
-          "originalTitle": "Feijóo prioriza la coalición con Vox y asume que la investidura será después de Reyes"
+          "url": "https://www.abc.es/espana/puzzle-feijoo-20261206011605-nt.html",
+          "originalTitle": "Los nombres que maneja Feijóo para su Gobierno: núcleo duro y experiencia en gestión"
         }
       ]
     },
     {
       "id": "esp-2",
       "category": "espana",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "opinativo",
       "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b11a14768c470-28735618.jpeg",
       "biasDistribution": {
         "left": 1,
-        "center": 2,
+        "center": 1,
         "right": 1
       },
-      "biasAnalysis": "La crisis interna socialista genera lecturas divergentes. Los sectores afines reclaman unidad y tiempos calmados para no dañar las opciones municipales, mientras que la oposición interpreta la división como una descomposición acelerada.",
+      "biasAnalysis": "El proceso sucesorio socialista es presentado como un ejercicio de responsabilidad orgánica por cabeceras afines al PSOE, mientras otros medios subrayan la fragmentación interna entre partidarios de precipitar o aplazar el congreso extraordinario.",
       "es": {
-        "headline": "El PSOE abre el debate sobre el calendario para elegir al sucesor de Pedro Sánchez",
-        "summary": "El Comité Federal aplaza la fijación de fechas mientras conviven dos posturas: adelantar la sucesión o postergarla tras los comicios autonómicos y municipales.",
+        "headline": "El PSOE pospone la batalla por el calendario de su congreso extraordinario para mantener la cohesión interna",
+        "summary": "Los barones territoriales aplazan el debate de las fechas a la espera de que la gestora organice el paso a la oposición parlamentaria.",
         "fullArticle": [
-          "El Partido Socialista ha iniciado una compleja fase de transición interna tras el anuncio de retirada de Pedro Sánchez. Aunque el Comité Federal proyectó una imagen pública de cohesión en torno a la presidencia del órgano, en los pasillos se intensifica el debate sobre los tiempos del Congreso Extraordinario que elegirá a la nueva directiva.",
-          "Existen dos corrientes principales en la dirección del partido. Por un lado, varios líderes territoriales abogan por aplazar el proceso congresual hasta después de las elecciones autonómicas y municipales de mayo de 2027, argumentando que una disputa interna previa eclipsaría las campañas locales y debilitaría el poder regional.",
-          "Por otro lado, sectores que reclaman un relevo rápido defienden que el PSOE no puede acudir a una cita electoral decisiva con una gestora provisional y sin un liderazgo consolidado capaz de hacer oposición firme al futuro Gobierno de coalición conservador.",
-          "La comisión gestora nombrada para pilotar la transición se reunirá en los próximos días para designar a los portavoces parlamentarios y elevar una propuesta definitiva sobre la fecha del congreso, en un intento de evitar cierres en falso."
+          "El Comité Federal del PSOE ha exhibido una imagen de unidad en torno a Francina Armengol, acordando no abrir de forma inmediata el debate sobre la fecha exacta del congreso extraordinario que elegirá al sucesor de Pedro Sánchez al frente de la secretaría general. La dirección y los secretarios territoriales han optado por aplazar una disputa que amenazaba con tensar el partido.",
+          "Las sensibilidades internas se debaten entre dos posturas principales: celebrar el cónclave cuanto antes para estrenar liderazgo frente a la nueva mayoría conservadora, o retrasarlo hasta después de las elecciones municipales y autonómicas de mayo para no exponer a los candidatos territoriales a un relevo traumático.",
+          "La reunión formal de la Gestora, prevista para los próximos días, tendrá entre sus primeras tareas la elección de los portavoces de los grupos parlamentarios en el Congreso y el Senado. Diferentes sectores orgánicos han advertido de que cualquier salida en falso podría lastrar las posibilidades del partido en los próximos compromisos electorales.",
+          "El relevo marca el final del ciclo encabezado por Pedro Sánchez tras los comicios del 29N. En sus intervenciones públicas, los dirigentes han llamado a mantener las filas cerradas y a evitar fracturas que comprometan el papel del PSOE como principal fuerza de la oposición."
         ],
-        "whatHappened": "El PSOE debate la fecha del congreso extraordinario para suceder a Pedro Sánchez en la secretaría general.",
-        "whyItMatters": "Definirá el liderazgo de la principal fuerza de oposición en España de cara al ciclo electoral de 2027.",
-        "perspectives": "Una parte del partido exige un congreso inmediato; los barones territoriales prefieren esperar a que pasen las municipales de mayo."
+        "whatHappened": "El PSOE aplaza la fijación del congreso extraordinario para elegir nuevo líder y prioriza nombrar a sus portavoces parlamentarios.",
+        "whyItMatters": "La fecha del relevo condiciona la estrategia de la oposición y el rendimiento del partido en los comicios autonómicos de 2027.",
+        "perspectives": "El País pone el acento en la imagen de armonía y contención de los barones, mientras 20Minutos y El Mundo señalan la división táctica entre distintas federaciones."
       },
       "sources": [
         {
@@ -96,12 +90,6 @@
           "bias": "center",
           "url": "https://www.20minutos.es/nacional/psoe-se-divide-por-eleccion-lider-estos-son-los-que-quieren-hacerlo-antes-las-urnas-mayo-los-que-prefieren-despues_7069169_0.html",
           "originalTitle": "El PSOE se divide por la elección de líder: los que quieren hacerlo antes de los comicios de mayo... y los que quieren después"
-        },
-        {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-06/sanchez-despedida-estabilidad-psoe-roto_4479648/",
-          "originalTitle": "Sánchez empieza a despedirse: reivindica un legado de \"estabilidad\" mientras se alegra en privado por no dejar \"un PSOE roto\""
         },
         {
           "name": "El Mundo",
@@ -118,44 +106,44 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/30/6b0cc840ac06b9-12003626.jpeg",
+      "imageUrl": "https://images.ecestaticos.com/Pnllq_Ksj4VWOHwZ39VUgLx1Ivs=/0x0:2272x1512/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff01%2F410%2Ffde%2Ff01410fdeab3071908917d75c3b1ade7.jpg",
       "biasDistribution": {
-        "left": 2,
+        "left": 1,
         "center": 1,
-        "right": 0
+        "right": 1
       },
-      "biasAnalysis": "Noticia sobre procedimientos judiciales y policiales. Los medios de izquierda enfatizan el cuestionamiento a la UCO y las garantías procesales del aforamiento, mientras que el enfoque de centro analiza las decisiones técnicas del juzgado.",
+      "biasAnalysis": "El balance de legislatura ofrecido en el Día de la Constitución es evaluado positivamente por medios progresistas y centros institucionales, mientras la prensa conservadora destaca el balance legislativo interrumpido.",
       "es": {
-        "headline": "La Fiscalía y el juzgado analizan los indicios de la UCO sobre los aforamientos institucionales",
-        "summary": "El instructor tomará declaración a cargos clave en enero antes de evaluar si existen indicios suficientes para acudir al Tribunal Supremo.",
+        "headline": "Armengol se despide de la presidencia del Congreso felicitando a la nueva mayoría parlamentaria",
+        "summary": "El acto conmemorativo del Día de la Constitución marca el traspaso institucional tras el término de la XV Legislatura.",
         "fullArticle": [
-          "El desarrollo de las investigaciones llevadas a cabo por la Unidad Central Operativa (UCO) de la Guardia Civil atraviesa un momento determinante. El juez instructor del caso ha programado una ronda de declaraciones para el mes de enero en la que citará a figuras relevantes de la trama instruida.",
-          "La condición de aforado del presidente del Gobierno en funciones impide su investigación directa por parte de los juzgados ordinarios. Por ello, la Fiscalía y el magistrado mantienen un criterio de prudencia extrema, exigiendo indicios sólidos y contrastados antes de valorar la remisión de ninguna exposición motivada a la Sala de lo Penal del Tribunal Supremo.",
-          "Desde el Partido Socialista se han elevado críticas hacia determinados atestados policiales, calificando la investigación de desproporcionada. En contraste, los investigadores sostienen la solidez de las pesquisas recabadas durante los últimos meses de diligencias.",
-          "El escenario judicial se mantendrá reservado hasta que se completen las comparecencias presenciales de los principales acusados a comienzos de año, momento en el que el juzgado decidirá el alcance procesal del expediente."
+          "Durante el acto conmemorativo del 48º aniversario de la Constitución española en la Cámara Baja, la presidenta saliente del Congreso, Francina Armengol, ha dirigido su último discurso institucional en el que felicitó expresamente a la nueva mayoría surgida de las elecciones del 29 de noviembre.",
+          "Armengol hizo balance de una etapa parlamentaria en la que se aprobaron ochenta iniciativas legislativas y dos modificaciones de la Carta Magna. Asimismo, aprovechó su intervención para defender la incorporación de las lenguas cooficiales a los debates plenarios como reflejo de la pluralidad territorial del Estado.",
+          "La jornada sirvió también de escenario para el encuentro entre el presidente del Gobierno en funciones, Pedro Sánchez, y Alberto Núñez Feijóo. Sánchez garantizó un traspaso de poderes ejemplar y planteó mantener una reunión formal en los próximos días para ordenar la transición administrativa.",
+          "El acto contó con la presencia de representantes institucionales y líderes parlamentarios, con ausencias notables como la de la cúpula de Vox. Con este homenaje concluyen los actos oficiales de una legislatura marcada por la alta polarización política y el cambio de ciclo ratificado en las urnas."
         ],
-        "whatHappened": "El juzgado programa declaraciones para enero antes de determinar si eleva actuaciones al Tribunal Supremo.",
-        "whyItMatters": "Define los límites legales y las garantías procedimentales en las investigaciones judiciales que afectan a altos cargos aforados.",
-        "perspectives": "El PSOE cuestiona la imparcialidad de los informes policiales; el ámbito judicial insiste en requerir indicios probatorios para cualquier imputación."
+        "whatHappened": "La presidenta del Congreso realiza su balance institucional en el Día de la Constitución y felicita a la nueva mayoría parlamentaria.",
+        "whyItMatters": "Formaliza el traspaso entre la legislatura saliente y las fuerzas políticas que asumirán el control parlamentario en las próximas semanas.",
+        "perspectives": "elDiario.es destaca el llamamiento de Armengol contra la exclusión política, mientras El Confidencial y El Mundo analizan el encuentro entre Sánchez y Feijóo con balance crítico del periodo."
       },
       "sources": [
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/coronel-antonio-balas-investigador-ofendido_1_13718181.html",
-          "originalTitle": "Coronel Antonio Balas, el investigador ofendido"
+          "url": "https://www.eldiario.es/politica/armengol-despide-presidenta-congreso-no-hay-democracia-sostenga-rechazo-exclusion_1_13720005.html",
+          "originalTitle": "Armengol se despide como presidenta del Congreso: \"No hay democracia que se sostenga con el rechazo y la exclusión\""
         },
         {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-06/el-psoe-se-revuelve-contra-la-uco-quieren-destruirnos-pero-tenemos-150-anos.html",
-          "originalTitle": "El PSOE se revuelve contra la UCO: “Quieren destruirnos. Pero tenemos 150 años”"
-        },
-        {
-          "name": "20Minutos Nacional",
+          "name": "El Confidencial",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/los-equilibrios-las-fiscales-juez-aforamiento-les-impide-investigar-sanchez-ir-supremo-exige-indicios-solidos_7069413_0.html",
-          "originalTitle": "Los equilibrios de fiscales y juez: el aforamiento les impide investigar a Sánchez e ir al Supremo exige \"indicios sólidos\""
+          "url": "https://www.elconfidencial.com/espana/2026-12-06/armengol-defiende-el-legado-de-sanchez-y-las-lenguas-cooficiales-en-el-congreso_4479590/",
+          "originalTitle": "Armengol defiende el legado de Sánchez y las lenguas cooficiales en el Congreso: \"El Congreso debe reflejar la realidad de un país\""
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/06/6b15283fe4d4d813728b4578.html",
+          "originalTitle": "Armengol felicita a la \"nueva mayoría parlamentaria\" y aboga por \"cerrar las brechas por las que se escapan la paz y la justicia\""
         }
       ]
     },
@@ -163,7 +151,7 @@
       "id": "esp-4",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
       "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b12e12ac2421diseno-sin-titulo-1-webp.webp",
@@ -172,19 +160,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Bulo electoral identificado y desmontado por verificadores independientes. Se atribuye falsamente a los comicios del 29N de 2026 un mapa de las elecciones europeas de 2019 para desinformar sobre el mapa autonómico real.",
+      "biasAnalysis": "Verificación basada en contraste de hemeroteca e infografía electoral que refuta de manera tajante una narrativa desinformativa en plataformas digitales.",
       "es": {
-        "headline": "Desmentido: El mapa electoral viral que otorga la victoria al PSOE corresponde a 2019 y no al 29N",
-        "summary": "Maldita.es confirma que la imagen difundida en redes sociales tras las generales no refleja los resultados de 2026 sino el escrutinio de las europeas de hace siete años.",
+        "headline": "Desmentido el mapa viral que atribuía al PSOE la victoria en los comicios generales del 29N",
+        "summary": "Una infografía compartida masivamente en redes sociales corresponde en realidad a los resultados de las elecciones europeas de 2019.",
         "fullArticle": [
-          "En los días posteriores a las elecciones generales del 29 de noviembre de 2026, ha circulado masivamente en redes sociales y canales de mensajería un gráfico municipal que muestra una amplia dominación de color rojo en el mapa de España, presentado falsamente como el \"verdadero resultado\" del 29N.",
-          "La investigación realizada por el equipo de verificación de Maldita.es ha demostrado mediante la comparación de metadatos y publicaciones periodísticas originales que la imagen corresponde en realidad a una cobertura gráfica de La Vanguardia sobre las elecciones al Parlamento Europeo celebradas en mayo de 2019.",
-          "La distribución del voto en las recientes elecciones de 2026 muestra una configuración sensiblemente distinta en la mayoría de provincias y municipios, por lo que la difusión del gráfico antiguo constituye un intento deliberado de manipulación informativa.",
-          "Los verificadores recuerdan la importancia de acudir a las fuentes oficiales de escrutinio del Ministerio del Interior antes de dar credibilidad a capturas descontextualizadas en plataformas digitales."
+          "En los días posteriores a los comicios del 29 de noviembre, se ha viralizado en redes sociales un mapa municipal que supuestamente demostraba una victoria aplastante del PSOE en la mayoría de provincias españolas, sugiriendo alteraciones en los datos oficiales comunicados por el Ministerio del Interior.",
+          "El equipo de verificación de Maldita.es ha comprobado que la imagen difundida no pertenece al escrutinio del 29N, sino que reproduce un mapa elaborado por el diario La Vanguardia con motivo de las elecciones al Parlamento Europeo celebradas en mayo de 2019.",
+          "Las publicaciones manipuladas recortaban los títulos originales y la fecha para hacer creer a los usuarios que se trataba de un recuento alternativo o silenciado por los medios de comunicación.",
+          "Los verificadores recuerdan que los datos oficiales del 29N están publicados de forma transparente municipio por municipio y que el uso de materiales electorales antiguos fuera de contexto es una técnica recurrente para alimentar sospechas infundadas sobre la limpieza democrática."
         ],
-        "whatHappened": "Se desmiente un contenido viral que utilizaba un mapa de 2019 para falsear los datos del escrutinio del 29N.",
-        "whyItMatters": "Alerta a la ciudadanía frente a la desinformación postelectoral y el uso de imágenes manipuladas en redes.",
-        "perspectives": "Verificación técnica imparcial sin sesgo partidista."
+        "whatHappened": "Maldita.es desmiente una infografía electoral viral que presentaba datos de las elecciones europeas de 2019 como si fuesen del 29N.",
+        "whyItMatters": "Protege la confianza ciudadana en la transparencia del proceso electoral frente a bulos desestabilizadores.",
+        "perspectives": "La verificación técnica e incontestable evidencia la tergiversación deliberada de archivos gráficos antiguos para generar desinformación."
       },
       "sources": [
         {
@@ -198,69 +186,75 @@
     {
       "id": "int-1",
       "category": "internacional",
-      "importance": 5,
+      "importance": 4,
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg",
       "biasDistribution": {
-        "left": 0,
+        "left": 1,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información bélica y de seguridad internacional reportada por agencias públicas globales con rigor de datos y verificación de bajas civiles y militares.",
+      "biasAnalysis": "Medios de servicio público internacional reportan el resultado electoral oficial con datos coincidentes, incidiendo en los retos de gobernabilidad y la preocupación social por la inflación.",
       "es": {
-        "headline": "Ataque armado en una mina de Baluchistán deja ocho muertos, entre ellos tres extranjeros",
-        "summary": "Fuerzas de seguridad paquistaníes abatieron a los siete asaltantes tras un intenso tiroteo en el complejo minero de Reko Diq.",
+        "headline": "Adama Barrow asegura un tercer mandato presidencial en Gambia tras un estrecho recuento",
+        "summary": "El mandatario en funciones supera a su histórico rival Ousainu Darboe en unas elecciones marcadas por el descontento ante la inflación.",
         "fullArticle": [
-          "Un violento ataque cometido por milicianos armados contra el yacimiento minero de Reko Diq, situado en la provincia de Baluchistán, al suroeste de Pakistán, se ha cobrado la vida de al menos ocho personas, según han confirmado las autoridades locales y fuerzas de seguridad.",
-          "Entre las víctimas mortales se encuentran tres ciudadanos extranjeros —un nacional australiano y dos sudafricanos— además de cinco trabajadores locales y un efectivo del ejército paquistaní que cayó durante el posterior enfrentamiento a tiros con los agresores.",
-          "Los atacantes irrumpieron en las instalaciones tomando a docenas de empleados como rehenes. La rápida intervención de las unidades antiterroristas permitió abatir a los siete miembros del comando insurgente y liberar al resto del personal atrapado en el complejo extraction.",
-          "El proyecto de Reko Diq es una de las reservas de cobre y oro no desarrolladas más grandes del mundo. La provincia de Baluchistán sufre desde hace años las acciones de grupos separatistas que atentan frecuentemente contra infraestructuras estratégicas y trabajadores extranjeros."
+          "El presidente de Gambia, Adama Barrow, ha resultado reelegido para un tercer mandato consecutivo tras imponerse por un estrecho margen en las elecciones presidenciales celebradas este fin de semana, según confirmaron los resultados oficiales emitidos por la Comisión Electoral Independiente.",
+          "Barrow superó a su principal contrincante y antiguo vicepresidente, Ousainu Darboe, en una contienda reñida donde la participación se mantuvo elevada. Las jornadas previas estuvieron marcadas por debates intensos en torno al encarecimiento del coste de la vida y la inestabilidad en el suministro eléctrico nacional.",
+          "El proceso electoral volvió a utilizar el tradicional sistema gambiano de votación con canicas de vidrio depositadas en tambores metálicos, un método instaurado en la época colonial para asegurar la transparencia entre votantes alfabetizados y no alfabetizados.",
+          "Tras confirmarse la victoria, los observadores internacionales destacaron el desarrollo pacífico de la votación, al tiempo que la oposición estudia los márgenes finales en varios distritos urbanos antes de resolver si presentará impugnaciones ante la justicia."
         ],
-        "whatHappened": "Militantes insurgentes atacaron la mina de Reko Diq en Pakistán, provocando ocho muertes antes de ser neutralizados.",
-        "whyItMatters": "Evidencia la fragilidad de la seguridad en regiones clave de extracción minera internacional.",
-        "perspectives": "Cobertura institucional centrada en los hechos bélicos y los balances de víctimas."
+        "whatHappened": "Adama Barrow vence a Ousainu Darboe y logra su tercer mandato presidencial en Gambia.",
+        "whyItMatters": "Asegura la continuidad del gobierno en un país clave para la estabilidad democrática de África Occidental.",
+        "perspectives": "Tanto BBC como DW y The Guardian ofrecen un relato equilibrado centrado en la viabilidad económica y la limpieza del sistema electoral."
       },
       "en": {
-        "headline": "Militant Attack on Pakistani Mine Leaves Eight Dead, Including Three Foreign Nationals",
-        "summary": "Pakistani security forces neutralized seven gunmen following a hostage situation at the Reko Diq mining site.",
+        "headline": "Gambian President Adama Barrow Secures Third Term Following Tight Election",
+        "summary": "Incumbent leader edges past veteran challenger Ousainu Darboe amid public concern over rising consumer prices and infrastructure challenges.",
         "fullArticle": [
-          "A deadly assault by armed insurgents on the Reko Diq mining project in the southwestern province of Balochistan, Pakistan, has resulted in at least eight fatalities, official security sources confirmed on Sunday.",
-          "The casualties include three foreign nationals—one Australian and two South Africans—alongside five local workers. A Pakistani soldier was also killed during the ensuing firefight with the attackers.",
-          "Militants infiltrated the heavily guarded facility early in the morning, holding dozens of mining staff hostage. Special counter-terrorism units launched a tactical operation, successfully eliminating all seven gunmen and rescuing the remaining captives.",
-          "The Reko Diq site holds one of the world's largest undeveloped copper and gold deposits. Balochistan has long experienced low-level insurgency from separatist groups targeting state infrastructure and foreign investors."
+          "Gambian President Adama Barrow has secured a third consecutive term in office after narrowly winning the weekend's presidential election, according to official tallies published by the country's electoral commission.",
+          "Barrow edged past his long-standing opponent and former vice-president Ousainu Darboe in an exceptionally tight race. The campaign had been dominated by mounting voter anxiety over double-digit inflation and frequent disruptions to the national electrical grid.",
+          "Voters across the West African nation cast their ballots using the country's unique marble-drop system, dropping glass spheres into colour-coded metal drums—a mechanism designed during the twentieth century to eliminate fraud and ensure accessibility for all citizens.",
+          "International observer missions commended the calm atmosphere throughout voting day, while opposition factions examined precinct margins in metropolitan centres before announcing whether they will pursue formal legal challenges."
         ],
-        "whatHappened": "Insurgents attacked a major mine in Balochistan, killing eight individuals before security forces killed all seven attackers.",
-        "whyItMatters": "Highlights security vulnerabilities facing major multinational industrial investments in unstable regions.",
-        "perspectives": "Fact-based international reporting relying on official military and police statements."
+        "whatHappened": "President Adama Barrow won re-election for a third term following a closely contested national ballot in The Gambia.",
+        "whyItMatters": "The outcome preserves executive continuity in a critical coastal state within a politically volatile West African corridor.",
+        "perspectives": "International news outlets broadly align on the credibility of the outcome while highlighting pressing cost-of-living grievances."
       },
       "vocab": [
         {
-          "word": "insurgents",
-          "meaning": "Insurgentes o rebeldes armados"
+          "term": "incumbent",
+          "meaning": "gobernante o cargo en funciones"
         },
         {
-          "word": "firefight",
-          "meaning": "Tiroteo o enfrentamiento armado"
+          "term": "tallies",
+          "meaning": "recuentos o cómputos oficiales"
         },
         {
-          "word": "captives",
-          "meaning": "Rehenes o personas secuestradas"
+          "term": "precinct",
+          "meaning": "distrito o colegio electoral"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Three foreigners among eight killed in militant attack on Pakistan mine"
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Gambian president wins third term in tight election"
         },
         {
           "name": "DW World",
           "bias": "center",
-          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Pakistan: 3 foreign nationals among 8 killed in mine attack"
+          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Barrow seeking third term in Gambia's presidential election"
+        },
+        {
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+          "originalTitle": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process"
         }
       ]
     },
@@ -271,133 +265,163 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/2927bda3936aef3cb13feb7f94e4beae2022d4e5/726_0_2774_2219/master/2774.jpg?width=140&quality=85&auto=format&fit=max&s=5b793c73b26162838344a374437108bc",
-      "biasDistribution": {
-        "left": 1,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Reportaje cultural y político sobre el peculiar sistema de votación en Gambia. Enfoque respetuoso con el patrimonio institucional del país africano.",
-      "es": {
-        "headline": "Gambia vota en sus elecciones presidenciales mediante su histórico sistema de canicas",
-        "summary": "El mandatario Adama Barrow busca un tercer mandato en unos comicios marcados por la inflación y los cortes de suministro eléctrico.",
-        "fullArticle": [
-          "Los ciudadanos de Gambia acuden este fin de semana a las urnas para elegir a su próximo presidente mediante un procedimiento electoral único en el mundo: en lugar de papeletas de papel, los votantes introducen canicas de cristal en bidones metálicos asignados a cada candidato.",
-          "Este peculiar método, introducido durante la época colonial en 1965 para garantizar la participación de personas analfabetas, perdura por su elevada transparencia y por el distintivo sonido que emite cada canica al caer dentro del contenedor.",
-          "En el terreno político, las encuestas sitúan como favorito al actual presidente Adama Barrow, quien opta a un tercer mandato consecutivo al frente del Ejecutivo gambiano.",
-          "Sin embargo, el descontento social generado por el encarecimiento del coste de la vida y la inestabilidad en la red eléctrica nacional ha reforzado el discurso de la oposición en los distritos urbanos."
-        ],
-        "whatHappened": "Gambia celebra elecciones presidenciales utilizando su sistema tradicional de votación con canicas de vidrio.",
-        "whyItMatters": "Muestra la pervivencia de métodos de democracia directa participativa adaptados al contexto histórico del país.",
-        "perspectives": "Crónica equilibrada entre el colorido del proceso electoral y los retos económicos del país."
-      },
-      "en": {
-        "headline": "Gambia Holds Presidential Election Using Unique Marble Voting System",
-        "summary": "Incumbent Adama Barrow seeks a third term as voters drop glass marbles into metal drums across the nation.",
-        "fullArticle": [
-          "Gambian citizens are casting their votes in the national presidential election using a voting system unique to the West African nation: dropping glass marbles into color-coded metal drums.",
-          "First introduced in 1965 to enable full democratic participation regardless of literacy levels, the system has endured due to its operational simplicity and high public trust, as a bell inside each drum chimes when a marble is inserted.",
-          "Political polls suggest that incumbent President Adama Barrow is well positioned to secure a third term in office, relying on support from rural constituencies.",
-          "Nevertheless, opposition candidates have gained momentum in urban areas by focusing their campaigns on rising food inflation and persistent electrical power outages."
-        ],
-        "whatHappened": "Voters in Gambia participate in presidential elections using their traditional marble-based voting method.",
-        "whyItMatters": "Demonstrates an effective historical voting model designed to maximize democratic inclusion.",
-        "perspectives": "Observational reporting highlighting constitutional standards and civic engagement."
-      },
-      "vocab": [
-        {
-          "word": "literacy",
-          "meaning": "Alfabetización o capacidad de leer y escribir"
-        },
-        {
-          "word": "chimes",
-          "meaning": "Suena o repica (un timbre o campana)"
-        },
-        {
-          "word": "outages",
-          "meaning": "Cortes o interrupciones del suministro eléctrico"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-          "originalTitle": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process"
-        },
-        {
-          "name": "DW World",
-          "bias": "center",
-          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Barrow seeking third term in Gambia's presidential election"
-        }
-      ]
-    },
-    {
-      "id": "int-3",
-      "category": "internacional",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": true,
-      "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia judicial y militar en EE. UU.Tratamiento objetivo de un hito penal militar sin sesgo partidista.",
+      "biasAnalysis": "Noticia de cobertura parlamentaria factual en Washington, centrada en las declaraciones de retiro del dirigente demócrata y el relevo generacional en el Senado.",
       "es": {
-        "headline": "Las Fuerzas Armadas de EE. UU. ejecutan a un condenado por fusilamiento por primera vez desde 1961",
-        "summary": "La sentencia contra el autor del tiroteo en la base de Fort Hood concluye tras más de una década de litigios en los tribunales federales.",
+        "headline": "Chuck Schumer anuncia que no buscará la reelección en el Senado de EE. UU. en 2028",
+        "summary": "El histórico dirigente demócrata de Nueva York adelanta que cederá el testigo tras más de medio siglo en cargos de representación pública.",
         "fullArticle": [
-          "El ejército de los Estados Unidos ha llevado a cabo la ejecución mediante pelotón de fusilamiento del condenado por el atentado perpetrado en la base militar de Fort Hood, poniendo fin a un dilatado proceso legal que se extendía desde hacía más de quince años.",
-          "Se trata de la primera ejecución realizada por la justicia militar estadounidense desde el año 1961, tras agotarse todas las apelaciones interpuestas por la defensa ante el Tribunal Supremo y las distintas instancias judiciales de la jurisdicción federal.",
-          "El caso reabrió en su día un intenso debate ético y legal sobre el uso de la pena capital en la justicia militar, así como sobre los métodos aplicados para dar cumplimiento a las sentencias de muerte.",
-          "Portavoces del Departamento de Defensa confirmaron que la ejecución se llevó a cabo respetando los protocolos estrictos fijados por el código militar y sin que se registraran incidentes en el recinto penitenciario."
+          "El veterano líder de los demócratas en el Senado de Estados Unidos, Chuck Schumer, ha comunicado oficialmente que no se presentará a la reelección cuando termine su actual mandato en 2028, poniendo fecha de caducidad a una de las trayectorias políticas más influyentes de Washington.",
+          "Schumer, quien obtuvo por primera vez un acta pública en 1974 y lleva en la Cámara Alta desde 1998, manifestó que ha llegado el momento de ceder el testigo a una nueva hornada de representantes dentro del Partido Demócrata.",
+          "El anuncio desata movimientos prematuros en la política estatal de Nueva York y en el aparato federal del partido, donde varios legisladores aspiran a posicionarse para la sucesión del liderazgo parlamentario en los próximos ciclos electorales.",
+          "Su decisión se produce en un contexto de intenso debate interno entre las filas demócratas sobre la necesidad de facilitar la renovación generacional en la cúspide de las instituciones federales."
         ],
-        "whatHappened": "El ejército estadounidense ejecuta por fusilamiento al responsable del ataque a la base de Fort Hood.",
-        "whyItMatters": "Marca la primera aplicación de la pena de muerte por parte de la justicia militar de EE. UU. en 65 años.",
-        "perspectives": "Cobertura institucional basada en la resolución de los recursos judiciales interpuestos."
+        "whatHappened": "El líder demócrata Chuck Schumer comunica que no competirá por un nuevo mandato en las legislativas de 2028.",
+        "whyItMatters": "Abre el tablero de sucesión en el liderazgo del Senado y estimula el relevo generacional en el Congreso estadounidense.",
+        "perspectives": "La información es recibida como un paso previsible ante el debate de longevidad en la cúpula de ambos partidos estadounidenses."
       },
       "en": {
-        "headline": "US Military Carries Out First Execution Since 1961 by Firing Squad",
-        "summary": "The death sentence for the Fort Hood base attacker was executed following years of legal appeals in federal courts.",
+        "headline": "Democratic Leader Chuck Schumer Announces He Will Not Seek Re-election in 2028",
+        "summary": "The seasoned New York lawmaker confirms plans to step aside after a congressional career that spanned five decades.",
         "fullArticle": [
-          "The United States military has executed the perpetrator of the Fort Hood base shooting by firing squad, marking the conclusion of a high-profile legal battle lasting over a decade.",
-          "This action represents the first military execution carried out by US armed forces since 1961, coming after the Supreme Court rejected a final motion for stay of execution submitted by defense attorneys.",
-          "The proceeding has reignited national discussions concerning the application of capital punishment within the military justice framework and the legal standards governing execution methods.",
-          "Department of Defense officials confirmed that the sentence was carried out in accordance with established military protocols at the federal correctional facility without complication."
+          "Long-time Senate Democratic leader Chuck Schumer has formally declared that he will not pursue re-election when his term expires in 2028, initiating the sunset of an era in Capitol Hill leadership.",
+          "Schumer, who began his career in public office back in 1974 and entered the upper legislative chamber in 1998, explained his choice by remarking that the time had come to pass the baton to a rising cohort of Democratic lawmakers.",
+          "The veteran politician's announcement is poised to trigger early campaigning for his Senate seat in New York, while setting off strategic maneuvering within his party to identify future floor leadership.",
+          "The development aligns with a broader debate among American voters and party strategists regarding generational turnover among senior federal policymakers."
         ],
-        "whatHappened": "The US military executed the Fort Hood shooter, marking its first execution in decades.",
-        "whyItMatters": "Sets a milestone legal precedent regarding military capital punishment in modern United States history.",
-        "perspectives": "Standard journalistic account focusing on court proceedings and official Pentagon notifications."
+        "whatHappened": "Senator Chuck Schumer decided against running for another Senate term in the 2028 elections.",
+        "whyItMatters": "It initiates an orderly succession battle for the Senate Democratic leadership and a prestigious New York seat.",
+        "perspectives": "Observers view the move as a timely response to voter appetite for younger voices in national politics."
       },
       "vocab": [
         {
-          "word": "firing squad",
-          "meaning": "Pelotón de fusilamiento"
+          "term": "pass the baton",
+          "meaning": "ceder el testigo o el relevo"
         },
         {
-          "word": "appeals",
-          "meaning": "Recursos de apelación judicial"
+          "term": "cohort",
+          "meaning": "generación o grupo afín"
         },
         {
-          "word": "stay of execution",
-          "meaning": "Suspensión cautelar de una ejecución"
+          "term": "maneuvering",
+          "meaning": "maniobras o movimientos tácticos"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "US military executes Fort Hood attacker by firing squad"
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "category": "internacional",
+      "importance": 3,
+      "readMinutes": 3,
+      "bilingual": true,
+      "verdict": "contrastado",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Tratamiento informativo objetivo de una medida administrativa iraní, detallando las restricciones añadidas impuestas por el régimen a las libertades individuales.",
+      "es": {
+        "headline": "Irán autoriza a las mujeres a conducir motocicletas bajo la condición del uso estricto del hiyab",
+        "summary": "Las autoridades de Teherán ponen en marcha un programa de licencias femeninas condicionado a inspecciones policiales de vestimenta.",
+        "fullArticle": [
+          "Las autoridades de la República Islámica de Irán han anunciado la apertura de un cauce oficial para que las mujeres puedan obtener el permiso de conducir motocicletas, una demanda histórica rechazada durante décadas por los estamentos religiosos.",
+          "No obstante, la policía y los organismos reguladores han establecido condiciones estrictas: la validez del permiso estará vinculada al cumplimiento inquebrantable del código de vestimenta islámico, exigiendo el uso obligatorio del hiyab en la vía pública.",
+          "Organizaciones cívicas y defensores de los derechos civiles han acogido la modificación con reservas, advirtiendo de que la norma podría convertirse en un mecanismo adicional de vigilancia y sanción policial.",
+          "El anuncio se enmarca en las presiones sociales y protestas populares que el país ha experimentado en los últimos años respecto al control estatal sobre la vida cotidiana de las mujeres."
+        ],
+        "whatHappened": "Irán habilita los permisos de moto para mujeres siempre que acaten los controles policiales sobre el velo obligatorio.",
+        "whyItMatters": "Refleja las tensiones entre las demandas de apertura civil y las restricciones impuestas por el sistema teocrático en Teherán.",
+        "perspectives": "Fuentes oficiales presentan la medida como un avance funcional de movilidad, mientras activistas critican las cláusulas disciplinarias asociadas."
+      },
+      "en": {
+        "headline": "Iran Permits Women to Ride Motorcycles Subject to Mandatory Hijab Compliance",
+        "summary": "Tehran launches a motorcycle licensing initiative for female motorists under stringent police oversight regarding dress codes.",
+        "fullArticle": [
+          "Iranian authorities have rolled out an administrative program granting women the right to obtain motorcycle driving licenses, ending years of legal ambiguity and bureaucratic bans.",
+          "The policy change, however, is coupled with rigid conditions imposed by the police force: applicants and riders must strictly observe mandatory Islamic dress codes, including wearing the headscarf at all times.",
+          "Civil society advocates and human rights observers have responded with deep skepticism, cautioning that licensing checkpoints could easily be weaponized as tools for public harassment.",
+          "The regulatory shift comes against a backdrop of prolonged citizen-led protests demanding bodily autonomy and fundamental civil liberties across urban centers in Iran."
+        ],
+        "whatHappened": "Iranian law enforcement introduced motorcycle driving permits for women under strict compulsory hijab requirements.",
+        "whyItMatters": "The rule highlights ongoing government efforts to balance civic pressure with theological control over daily public life.",
+        "perspectives": "Authorities emphasize standard transport modernization, whereas rights groups describe it as conditional liberty under tight surveillance."
+      },
+      "vocab": [
+        {
+          "term": "stringent",
+          "meaning": "estricto o riguroso"
+        },
+        {
+          "term": "weaponized",
+          "meaning": "utilizado como arma o instrumento de presión"
+        },
+        {
+          "term": "backdrop",
+          "meaning": "telón de fondo o contexto histórico"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Iran says women can ride motorcycles - but only if they wear a hijab"
         }
       ]
     },
     {
       "id": "vir-1",
+      "category": "viral",
+      "importance": 3,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Crónica de cultura tecnológica y economía digital basada en declaraciones públicas del responsable ejecutivo de una de las mayores plataformas de la red.",
+      "es": {
+        "headline": "El consejero delegado de Reddit cuestiona el impacto del tráfico derivado de la inteligencia artificial",
+        "summary": "Steve Huffman afirma que las respuestas sintetizadas por IA no generan visitas ni ingresos para los creadores originales de contenido.",
+        "fullArticle": [
+          "Durante años, millones de usuarios en todo el mundo recurrieron al atajo de añadir la palabra clave 'reddit' a sus búsquedas en Google para dar con experiencias reales y soluciones verificadas por personas comunes a problemas cotidianos.",
+          "El director ejecutivo de la plataforma, Steve Huffman, ha alertado de que ese ecosistema tradicional de navegación abierta está perdiendo viabilidad debido al auge de los agregadores y resúmenes generados por inteligencia artificial.",
+          "Huffman argumentó que los nuevos motores de búsqueda basados en modelos lingüísticos proporcionan respuestas elaboradas directamente al usuario sin remitir tráfico de retorno a los foros o webs de las que han extraído el conocimiento.",
+          "El debate reabre la disputa sobre la sostenibilidad de los espacios comunitarios en la red y la urgencia de establecer acuerdos compensatorios o barreras técnicas que impidan el raspado indiscriminado de datos sin contraprestación."
+        ],
+        "whatHappened": "El CEO de Reddit afirma que el modo de navegación basado en IA drena el tráfico de las comunidades online sin generar visitas de vuelta.",
+        "whyItMatters": "Afecta a la forma en que los internautas buscan y acceden a la información fiable producida por otros usuarios en internet.",
+        "perspectives": "La dirección de la plataforma defiende proteger sus contenidos frente al rastreo de las grandes tecnológicas que monetizan respuestas directas."
+      },
+      "sources": [
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
+          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
+        }
+      ]
+    },
+    {
+      "id": "vir-2",
       "category": "viral",
       "importance": 3,
       "readMinutes": 3,
@@ -409,19 +433,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis sobre la historia y misterio de Cicada 3301 en la cultura de internet. Enfoque divultagivo y tecnológico impecable.",
+      "biasAnalysis": "Reportaje retrospectivo sobre un fenómeno de criptografía colectiva en la red, expuesto desde el rigor documental sin derivar en especulación conspirativa.",
       "es": {
-        "headline": "Cicada 3301: catorce años del enigma criptográfico indescifrable que fascinó a internet",
-        "summary": "El famoso acertijo publicado en 4chan en 2012 sigue manteniendo ocultos la identidad y el propósito de sus creadores.",
+        "headline": "Cicada 3301 continúa siendo el misterio criptográfico más intrincado de la historia de internet",
+        "summary": "A catorce años del primer acertijo anónimo en 4chan, la autoría del rompecabezas global sigue sin desvelarse formalmente.",
         "fullArticle": [
-          "En enero de 2012 apareció en los foros de 4chan una enigmática imagen en blanco y negro firmada por una organización anónima denominada 'Cicada 3301'. El mensaje invitaba a los usuarios a resolver una serie de complejos enigmas criptográficos para reclutar a 'individuos altamente inteligentes'.",
-          "A lo largo de más de una década, la prueba llevó a miles de programadores y entusiastas a descifrar esteganografía, textos medievales, poesía antigua y claves físicas ocultas en varias ciudades del mundo.",
-          "Catorce años después del primer aviso, el último tramo del desafío —un manuscrito cifrado conocido como Liber Primus— permanece incompleto sin que nadie haya logrado desentrañar la totalidad del código.",
-          "El fenómeno sigue siendo considerado el puzzle más sofisticado de la historia de la red, oscilando entre teorías sobre agencias de inteligencia, grupos de ciberseguridad o un elaborado experimento artístico."
+          "En enero de 2012, una publicación firmada por una misteriosa organización denominada Cicada 3301 apareció en los foros de 4chan con una invitación singular: reclutar a personas de inteligencia sobresaliente a través de una serie de retos de esteganografía y matemáticas avanzadas.",
+          "Más de una década después, los investigadores de seguridad informática y entusiastas del cifrado siguen debatiendo sobre quién estuvo realmente detrás de una infraestructura que involucró coordenadas físicas en varios continentes.",
+          "Pese a que algunos participantes llegaron a fases avanzadas y mantuvieron correspondencia cifrada con la entidad, el único rastro verificable que permanece es una clave PGP asociada que cesó sus mensajes tras advertir contra imitadores.",
+          "El fenómeno se mantiene como una referencia ineludible de la cultura digital, evidenciando los límites entre la colaboración comunitaria en la red y la fascinación por el anonimato total."
         ],
-        "whatHappened": "Revisión histórica de Cicada 3301, el enigma de internet que sigue sin resolverse catorce años después.",
-        "whyItMatters": "Representa un hito fundamental en la cultura digital y en el interés popular por la criptografía.",
-        "perspectives": "Divulgación tecnológica neutral sobre fenómenos virales de culto."
+        "whatHappened": "Un análisis examina por qué el enigma de Cicada 3301 sigue fascinando a la red catorce años después de su inicio.",
+        "whyItMatters": "Ilustra el funcionamiento de la criptografía moderna y la cultura de seguridad y privacidad en las comunidades digitales pioneras.",
+        "perspectives": "Expertos técnicos coinciden en la elegancia de su diseño matemático, mientras descartan teorías conspirativas sobre agencias de inteligencia."
       },
       "sources": [
         {
@@ -433,110 +457,80 @@
       ]
     },
     {
-      "id": "vir-2",
-      "category": "viral",
-      "importance": 3,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/0c23a3/pexels-divinetechygirl-1181354/1024_2000.jpeg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Reportaje especializado en desarrollo de software que expone la paradoja de la infraestructura web global sostenida por proyectos con recursos mínimos.",
-      "es": {
-        "headline": "La paradoja de PHP: el lenguaje que sostiene el 70% de la web mundial depende de un solo desarrollador a tiempo completo",
-        "summary": "Dos recientes fallos de seguridad recuerdan la extrema vulnerabilidad de la infraestructura digital libre ante la falta de recursos dedicados.",
-        "fullArticle": [
-          "Aproximadamente el 70% de los sitios web de todo el planeta, incluyendo plataformas masivas como WordPress o Wikipedia, funcionan sobre el lenguaje de programación PHP. Sin embargo, la fundación que vela por su desarrollo solo cuenta con una persona contratada a jornada completa.",
-          "La detección esta semana de la vulnerabilidad crítica bautizada como 'PHP2Shell' ha obligado a miles de administradores de sistemas a parchear de urgencia sus servidores para evitar accesos no autorizados a bases de datos sensibles.",
-          "Esta situación ha reabierto la alarma en la comunidad tecnológica sobre la sostenibilidad del software libre de código abierto ('open source'), del que dependen gigantes comerciales multinacionales sin aportar una financiación proporcional a su mantenimiento.",
-          "Expertos en ciberseguridad urgen a las grandes corporaciones y gobiernos a invertir fondos en la supervisión del código base para evitar colapsos masivos en la infraestructura de internet."
-        ],
-        "whatHappened": "Se revela la precariedad de mantenimiento del lenguaje PHP tras detectarse graves brechas de seguridad.",
-        "whyItMatters": "Demuestra la extrema fragilidad de la red global al apoyarse en proyectos de código abierto escasos de personal.",
-        "perspectives": "Análisis técnico riguroso enfocado en la ciberseguridad mundial."
-      },
-      "sources": [
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/aplicaciones/mayoria-internet-se-apoya-php-resulta-que-su-fundacion-solo-trabaja-persona-a-jornada-completa",
-          "originalTitle": "PHP sostiene casi todo internet. Resulta que en su fundación solo trabaja una persona a jornada completa"
-        }
-      ]
-    },
-    {
       "id": "gta-1",
       "category": "gtavi",
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/2/202612216162012_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/1/202612116461430_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información técnica sobre el desarrollo del esperado videojuego GTA VI basada en detalles oficiales aportados por Rockstar Games.",
+      "biasAnalysis": "Análisis de mecánicas jugables a partir de declaraciones de desarrollo y diseño técnico, sin valoraciones sesgadas.",
       "es": {
-        "headline": "Rockstar revela un nivel insólito de detalle en GTA VI con tres animaciones únicas por objeto",
-        "summary": "La interacción de los personajes jugables cambiará según lo que lleven en las manos, fijando un nuevo estándar técnico en la industria.",
+        "headline": "Rockstar detalla el funcionamiento de las consecuencias delictivas en el diseño jugable de GTA 6",
+        "summary": "El nuevo sistema de perfil criminal limita los actos caóticos indiscriminados y premia la planificación en Leonida.",
         "fullArticle": [
-          "Rockstar Games continúa desgranando aspectos técnicos de Grand Theft Auto VI que prometen transformar la inmersión en los videojuegos de mundo abierto. La compañía ha confirmado que ha diseñado hasta tres animaciones distintas para cada objeto interactivo del mapa.",
-          "De este modo, los protagonistas, Jason y Lucía, ejecutarán movimientos totalmente diferentes para coger, mover o utilizar un objeto en función de si tienen las manos libres o si sostienen algún elemento secundario como un teléfono móvil o un arma.",
-          "Esta complejidad en el motor gráfico busca erradicar los errores habituales de superposición de objetos ('clipping') que suelen darse en títulos de gran extensión, garantizando un fotorrealismo fluido durante la exploración.",
-          "La industria del videojuego aguarda con expectación la llegada del título a las consolas de última generación, previéndose que bata récords históricos tanto de ventas como de tráfico en las redes de descarga."
+          "Rockstar Games ha ofrecido explicaciones detalladas sobre el sistema de perfil criminal implementado en Grand Theft Auto VI, una mecánica diseñada para dotar de mayor trascendencia a los delitos que los usuarios cometen por el mapa de Leonida.",
+          "A diferencia de entregas anteriores de la saga, donde la huida de la policía reiniciaba por completo la notoriedad del personaje, en este nuevo título las fuerzas del orden y los ciudadanos conservan memoria de comportamientos violentos continuados.",
+          "El equipo creativo ha señalado que la inspiración proviene de la experiencia acumulada en Red Dead Redemption 2, adaptada al entorno contemporáneo y a las tecnologías de vigilancia presentes en la recreación digital de Florida.",
+          "Esta decisión ha despertado opiniones encontradas en la comunidad: mientras algunos elogian la inmersión y el desafío táctico, otros echan de menos la libertad desinhibida característica de los capítulos precedentes."
         ],
-        "whatHappened": "Rockstar Games detalla el sistema de triple animación por objeto diseñado para el mundo abierto de GTA VI.",
-        "whyItMatters": "Establece una nueva referencia en la complejidad de desarrollo de videojuegos de gran presupuesto.",
-        "perspectives": "Periodismo especializado en tecnología de entretenimiento digital."
+        "whatHappened": "Rockstar Games explica cómo el sistema de consecuencias penales modifica el estilo de juego en GTA 6.",
+        "whyItMatters": "Modifica la fórmula clásica de la franquicia hacia una experiencia con mayor profundidad narrativa y repercusiones lógicas.",
+        "perspectives": "Desarrolladores argumentan la búsqueda de madurez técnica y realismo, frente a jugadores nostálgicos del estilo arcade."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026339010/el-nivel-enfermizo-de-detalle-de-gta-6-rockstar-ha-hecho-3-animaciones-distintas-para-interactuar-con-cada-objeto/",
-          "originalTitle": "El nivel enfermizo de detalle de GTA 6: Rockstar ha hecho 3 animaciones distintas para interactuar con cada objeto"
+          "url": "https://vandal.elespanol.com/noticia/2026340007/ya-no-hay-caos-gratis-en-gta-6-rockstar-explica-por-que-tus-crimenes-y-violencia-ahora-tienen-consecuencias/",
+          "originalTitle": "Ya no hay caos gratis en GTA 6: Rockstar explica por qu tus crmenes y violencia ahora tienen consecuencias"
+        },
+        {
+          "name": "Google News — GTA VI",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYTdnZkZaQ0VmRlVXTTBnNmNublVwTTZaaU1QTV80S0JKRGgxODJtRnpqendQMzlETzJoVHhPN0RKN2Y3c0lYN1ZCeGo1Rk8wY0tlQmJnWUJFTGFkS1pzajBLWTY5MmpzYXFCTjl4VC1KVkdzWXJtcTRjVVdtTUdRVHFab2lac01wTF9MTEV2VjRzZUN6RWlXWG52bTZJSllodDZIT01wTUtZbFNtV0FfcnZWeGdSRFhPNTJwMFhDaEt6VHRLeHMtTDRQd1JKTWh5Ui1QdXhCMWlRMGNVRlljdDlhc2R2Q1VGOFV0VNIB8gFBVV95cUxQQmRoVXVUWkVrcXA1bGVyVnlkRGU5N1lBNVVDRzhrc2U0ZmNYMFZMai1kNk5pajg4X3c3NTdfQXY5U2NrdDM0YnJoaUtPNHBWMm1sTnZXTWpLRWU4VFhLRGF6NTRBek9yRlFLY1ZCWE9IcGRjalRhYmc2MTdhMnNuZUJvUEhVZFNlaFY1NVlCOEFJOGRqOU04dklNNVBsWmtFM0NPei1fY0IzZWRPMWhNdks1SkRYMGc2MnBYUktOT1FGMW9WeUJnd2NfWXlCMWY2ZDZ1d050QmMzak11MU53Tl8zblhUVjZ4aUtfd21oTjQ5Zw?oc=5",
+          "originalTitle": "Ya no hay caos gratis en GTA 6: Rockstar explica por qué tus crímenes y violencia ahora tienen consecuencias - Vandal"
         }
       ]
     },
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/4e7827/proyecto-nuevo-19-/1024_2000.jpeg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/1/20261211732773_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia curiosa de la actualidad deportiva y de entretenimiento sobre el impacto social de GTA VI en vestuarios profesionales.",
+      "biasAnalysis": "Noticia de tono cultural y de diseño de videojuegos que aborda el grado de detalle gráfico y documental alcanzado en la producción.",
       "es": {
-        "headline": "El impacto de GTA VI llega al deporte de élite: Flick pide a sus jugadores que controlen las horas de juego",
-        "summary": "El entrenador del FC Barcelona ironiza sobre la pasión de la plantilla por el nuevo título de Rockstar para proteger su descanso nocturno.",
+        "headline": "GTA 6 recrea un defecto lumínico real en las calles del estado de Florida",
+        "summary": "Las farolas de tono morado en Leonida replican un fallo de fabricación real en los diodos LED del alumbrado público estadounidense.",
         "fullArticle": [
-          "La fiebre generada por la llegada de Grand Theft Auto VI trasciende el ámbito estricto de los videojuegos y se ha instalado de lleno en los vestuarios del fútbol profesional de máxima categoría.",
-          "Preguntado en rueda de prensa sobre las aficiones de sus futbolistas jóvenes en sus horas libres, el técnico del FC Barcelona, Hansi Flick, aludió con tono distendido al fenómeno de Rockstar pidiendo a sus pupilos que mantengan el sentido común.",
-          "\"Espero que no jueguen por la noche y respeten las horas de sueño previas a las jornadas de entrenamiento\", declaró el técnico alemán ante los medios de comunicación.",
-          "El título se ha convertido en un tema recurrente entre deportistas de primer nivel mundial, reflejando el alcance cultural masivo de esta superproducción de entretenimiento."
+          "Desde el desembarco de Grand Theft Auto VI en el mercado el pasado noviembre, los usuarios continúan localizando particularidades gráficas que demuestran el exhaustivo trabajo de documentación llevado a cabo por los diseñadores de Rockstar.",
+          "Uno de los hallazgos más comentados en foros especializados es la presencia de farolas de color violeta en determinadas avenidas de Leonida, un detalle que inicialmente se interpretó como una decisión artística o un fallo de renderizado.",
+          "Sin embargo, el motivo responde a una situación verídica: en diversas ciudades de Florida se instalaron hace años lotes defectuosos de luminarias LED cuyo recubrimiento fosforescente se degradó rápidamente, dejando al descubierto una luz ultravioleta morada.",
+          "La integración intencionada de este defecto en el juego evidencia el nivel de atención al detalle que el estudio ha impreso a su mundo abierto, trasladando estampas hiperrealistas de la geografía urbana de Estados Unidos."
         ],
-        "whatHappened": "Hansi Flick bromea en rueda de prensa sobre las horas que dedican sus jugadores a GTA VI.",
-        "whyItMatters": "Muestra la penetración transversal del lanzamiento en la cultura popular global y el deporte profesional.",
-        "perspectives": "Crónica de actualidad ligera sin sesgo ideológico."
+        "whatHappened": "Jugadores descubren que las farolas moradas de GTA 6 recrean un problema técnico real del alumbrado de Florida.",
+        "whyItMatters": "Ilustra el grado de fidelidad técnica y contextual que la industria del videojuego destina a sus grandes producciones.",
+        "perspectives": "Comentaristas tecnológicos alaban la fidelidad ambiental frente a quienes lo atribuyeron inicialmente a errores de programación gráfica."
       },
       "sources": [
         {
-          "name": "3DJuegos",
+          "name": "Vandal",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/hansi-flick-61-anos-entrenador-barca-fiebre-sus-jugadores-gta-6-espero-que-no-jueguen-noche",
-          "originalTitle": "Hansi Flick (61 años), entrenador del Barça, sobre la fiebre de sus jugadores por GTA 6: \"Espero que no jueguen por la noche\""
+          "url": "https://vandal.elespanol.com/noticia/2026340011/el-curioso-detalle-de-gta-6-tiene-farolas-moradas-por-culpa-de-una-chapuza-real-en-las-calles-de-florida/",
+          "originalTitle": "El curioso detalle de GTA 6: tiene farolas moradas por culpa de una chapuza real en las calles de Florida"
         }
       ]
     },
@@ -547,32 +541,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/b9745e/portada/1024_2000.jpeg",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis sobre la competencia geoestratégica en inteligencia artificial entre firmas estadounidenses y desarrolladores asiáticos.",
+      "biasAnalysis": "Noticia sobre propiedad intelectual y plataformas digitales, informada a partir de las decisiones corporativas de YouTube sobre derechos de autor.",
       "es": {
-        "headline": "OpenAI y Anthropic desaceleran sus modelos de IA por seguridad mientras China acelera el ritmo",
-        "summary": "Las dos firmas estadounidenses imponen pausas de verificación en sus arquitecturas más potentes para prevenir riesgos de pérdida de control.",
+        "headline": "YouTube retira la monetización de la música creada íntegramente mediante inteligencia artificial",
+        "summary": "La plataforma sigue los pasos de otros servicios de streaming y estrena herramientas para detectar imitaciones de voz de artistas.",
         "fullArticle": [
-          "Los máximos ejecutivos de OpenAI y Anthropic han reiterado públicamente su decisión de moderar voluntariamente la velocidad de despliegue de sus modelos de inteligencia artificial de nueva generación por motivos de ciberseguridad.",
-          "Ambas compañías argumentan que es imprescindible evaluar con precisión las capacidades de automejora recursiva antes de lanzar al mercado algoritmos más complejos que puedan escapar a la supervisión humana.",
-          "Esta postura de cautela contrasta con la estrategia de los gigantes tecnológicos chinos, que continúan acelerando sus programas de desarrollo y lanzando modelos de código abierto sin las mismas restricciones preventivas.",
-          "Analistas del sector advierten del dilema geopolítico que supone esta brecha, ya que la autorregulación en Occidente podría transferir el liderazgo tecnológico global al bloque asiático en los próximos años."
+          "YouTube ha decidido retirar la monetización a todas aquellas pistas y producciones musicales generadas de forma íntegra mediante inteligencia artificial en su plataforma, reordenando los fondos de reparto destinados a los creadores.",
+          "La medida se suma a iniciativas similares adoptadas recientemente por plataformas como Deezer y Tidal, orientadas a proteger los ingresos de compositores e intérpretes humanos frente a la proliferación de contenidos sintéticos.",
+          "Junto a esta restricción económica, la compañía tecnológica ha lanzado una nueva herramienta de detección biométrica diseñada para identificar y denunciar automáticamente a canales que clonan la voz o identidad de cantantes reconocidos.",
+          "La industria fonográfica ha valorado positivamente la decisión como un paso crucial para regular el impacto de los algoritmos generativos sobre los derechos de autor y el ecosistema creativo profesional."
         ],
-        "whatHappened": "OpenAI y Anthropic frenan sus despliegues de IA por seguridad mientras los competidores chinos mantienen el ritmo.",
-        "whyItMatters": "Plantea un debate clave entre la seguridad ética de los algoritmos y la competitividad económica global.",
-        "perspectives": "Periodismo tecnológico con enfoque económico y geopolítico."
+        "whatHappened": "YouTube elimina los ingresos publicitarios para pistas generadas al 100% con IA e introduce detección contra imitaciones de voz.",
+        "whyItMatters": "Marca un precedente relevante para la protección laboral y económica de compositores y cantantes ante la avalancha de música automatizada.",
+        "perspectives": "La industria musical tradicional aplaude el freno al contenido automatizado, mientras desarrolladores de IA reclaman un marco de licencia justo."
       },
       "sources": [
         {
-          "name": "Xataka",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
-          "originalTitle": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "originalTitle": "YouTube is demonetizing AI music"
         }
       ]
     },
@@ -583,68 +577,74 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre ciberseguridad y criptografía respaldada por comunicados de agencias de investigación independientes y empresas del sector.",
+      "biasAnalysis": "Cobertura basada en análisis del sector tecnológico sobre la hoja de ruta de software de Apple en el ámbito de los asistentes inteligentes.",
       "es": {
-        "headline": "OpenAI y Anthropic detectan debilidades en los algoritmos de cifrado de la red",
-        "summary": "El hallazgo conjunto identifica vulnerabilidades matemáticas en las estructuras que protegen las comunicaciones bancarias y privadas en internet.",
+        "headline": "Apple proyecta una tienda específica de agentes inteligentes integrada en su ecosistema",
+        "summary": "La compañía trabaja en una plataforma para facilitar la interacción de Siri con asistentes de terceros especializados en tareas complejas.",
         "fullArticle": [
-          "En un comunicado conjunto poco habitual, los equipos de investigación de OpenAI y Anthropic han revelado haber identificado fallos estructurales en los modelos matemáticos que sustentan la criptografía tradicional de internet.",
-          "Las debilidades halladas no dependen de errores de programación específicos, sino de limitaciones en las fórmulas matemáticas utilizadas para proteger desde transacciones bancarias hasta correos electrónicos institucionales.",
-          "Ambas organizaciones confirmaron haber notificado el hallazgo de forma inmediata a las autoridades de ciberseguridad del Gobierno de Estados Unidos y a agencias internacionales para coordinar su parcheo.",
-          "El descubrimiento subraya el papel emergente que están desempeñando los modelos avanzados de inteligencia artificial como herramientas para auditar la seguridad digital global."
+          "Los planes de Apple para transformar su asistente de voz Siri en una entidad autónoma capaz de ejecutar acciones complejas contemplan la creación de un espacio propio dentro de la App Store dedicado a agentes de software.",
+          "Informaciones del sector apuntan a que los usuarios podrán contratar e instalar agentes desarrollados por terceras empresas, permitiendo a los dispositivos realizar compras, gestionar trámites o coordinar calendarios entre diferentes aplicaciones de forma fluida.",
+          "Esta estrategia permitiría a la firma de Cupertino capitalizar el desarrollo externo de inteligencia artificial aplicada, aplicando un modelo de comisiones y verificación de seguridad análogo al de su tradicional tienda de aplicaciones.",
+          "El proyecto se encuentra en fase de desarrollo y representaría el salto cualitativo de los asistentes desde meros sistemas de respuesta verbal hacia herramientas de automatización personal."
         ],
-        "whatHappened": "OpenAI y Anthropic alertan de debilidades matemáticas en los estándares criptográficos de internet.",
-        "whyItMatters": "Obligará a renovar protocolos de seguridad digital global para proteger datos sensibles frente a futuros ataques.",
-        "perspectives": "Información técnica verificada de alcance de la ciberseguridad global."
+        "whatHappened": "Apple estudia crear un escaparate de agentes de IA dentro de su ecosistema para ampliar las capacidades resolutivas de Siri.",
+        "whyItMatters": "Transformaría los dispositivos móviles en plataformas activas de automatización personal y redefiniría el negocio del software móvil.",
+        "perspectives": "Analistas destacan la ventaja competitiva del ecosistema cerrado de Apple, a la vez que reguladores observan con atención su control del mercado."
       },
       "sources": [
         {
           "name": "The Verge",
           "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "originalTitle": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "originalTitle": "Apple could build an App Store for AI agents"
         }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/JMIX4ABVGZCPFDSMH44S4EXLYY.jpg?auth=5e54cb04ab44805f37323da795e9b842b76540fede8b41928817b06354111328",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/GKOTN5SBIJMD7AU7ACBZG4MKQA.jpg?auth=680dbfaad4f54c0c80c11d5d83d31504308201671d8564d0447e1cc1ee568024",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Crónica deportiva sobre el final de temporada del automovilismo internacional sin contenido polémico.",
+      "biasAnalysis": "Crónica deportiva neutral y descriptiva sobre un encuentro histórico de Primera División con once goles en el marcador.",
       "es": {
-        "headline": "Max Verstappen se impone en un trepidante Gran Premio de Abu Dabi de Fórmula 1",
-        "summary": "El piloto neerlandés firma una exhibición con adelantamientos sobre Piastri y Norris para coronar el cierre del campeonato.",
+        "headline": "El Real Betis se impone al Atlético de Madrid por 5-6 en un partido histórico con once goles",
+        "summary": "Los verdiblancos vencen en el Metropolitano en el minuto 99 tras continuas alternativas en el marcador de la jornada 15.",
         "fullArticle": [
-          "Max Verstappen culminó la temporada de Fórmula 1 con una victoria épica en el Gran Premio de Abu Dabi. El piloto de Red Bull protagonizó una magistral remontada tras realizar adelantamientos decisivos sobre los McLaren de Oscar Piastri y Lando Norris en las fases finales de la carrera.",
-          "La actuación del neerlandés volvió a demostrar su dominio táctico en la gestión de neumáticos y en los momentos de mayor presión sobre el trazado de Yas Marina.",
-          "Por su parte, los pilotos españoles no tuvieron la mejor de las jornadas: Carlos Sainz concluyó en la 14ª posición tras sufrir problemas de ritmo, mientras que Fernando Alonso finalizó 16º mermado por deficiencias mecánicas.",
-          "Con este resultado, la escudería Red Bull cierra el año mostrando destellos de su mejor versión de cara al importante cambio reglamentario que afrontará la categoría en próximas campañas."
+          "El Atlético de Madrid y el Real Betis protagonizaron en el estadio Metropolitano uno de los encuentros más extraordinarios de la historia reciente de LaLiga EA Sports, saldado con un triunfo visitante por 5-6 en el tiempo añadido.",
+          "El conjunto colchonero se adelantó inicialmente con un 2-0 favorable, pero los béticos voltearon el resultado en apenas dieciséis minutos hasta alcanzar un 2-4 provisional. El Atlético logró rehacerse y empatar, desatando un intercambio continuo de tantos.",
+          "En el tramo final, Parrot devolvió las tablas y Abde anotó el definitivo sexto gol verdiblanco en el minuto 99, cerrando una cuenta anotadora casi sin precedentes en la competición nacional.",
+          "El resultado frena en seco las aspiraciones ligueras del equipo de Diego Simeone en la decimoquinta jornada del campeonato y afianza al Real Betis en la lucha por las posiciones europeas."
         ],
-        "whatHappened": "Max Verstappen gana la última prueba del año en Abu Dabi tras una gran exhibición de adelantamientos.",
-        "whyItMatters": "Pone fin al campeonato mundial de Fórmula 1 con una demostración de superioridad del vigente campeón.",
-        "perspectives": "Resumen deportivo neutro de la jornada automovilística."
+        "whatHappened": "El Betis derrota 5-6 al Atlético de Madrid en el Metropolitano con un gol en el minuto 99 tras once tantos.",
+        "whyItMatters": "Es uno de los partidos con más goles del fútbol español contemporáneo y modifica los puestos altos de la clasificación.",
+        "perspectives": "La prensa deportiva nacional califica el duelo de 'oda al fútbol' y de choque memorable por su constante ritmo ofensivo."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/motor/formula_1/obra-maestra-de-una-leyenda-f202612-n/",
-          "originalTitle": "Obra maestra de una leyenda"
+          "url": "https://as.com/futbol/primera/un-partido-para-la-historia-f202612-n/",
+          "originalTitle": "Un partido para la historia"
+        },
+        {
+          "name": "AS Deportes",
+          "bias": "center",
+          "url": "https://as.com/futbol/gano-el-betis-en-la-oda-al-futbol-f202612-n/",
+          "originalTitle": "Ganó el Betis en la oda al fútbol"
         }
       ]
     }
