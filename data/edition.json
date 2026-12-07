@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-06T23:50:37.241Z",
-  "dailyDigest": "La política española aborda la transición tras las elecciones generales con las negociaciones entre PP y Vox y la reestructuración interna del PSOE. En el plano internacional destacan las elecciones presidenciales en Gambia y los cambios en el liderazgo legislativo estadounidense.",
+  "generatedAt": "2026-12-07T20:03:07.592Z",
+  "dailyDigest": "La política española afronta una tensa fase de traspaso de poderes tras la publicación de los requerimientos de la oposición y el balance de mandatos. En la escena global, destacan los pactos políticos en Oriente Próximo y la reestructuración corporativa en las tecnológicas globales.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,92 +10,92 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/a3703a81-07dd-432c-935c-1a02d94bd149_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/YT43PRWWSJCCJA3HUAMJU27FMA.jpg?auth=306eaeb83daa8c5a1d06d0c48d1aabee2cf9ab72822c700adf21b1285902f15a",
       "biasDistribution": {
-        "left": 1,
-        "center": 0,
-        "right": 2
+        "left": 2,
+        "center": 1,
+        "right": 1
       },
-      "biasAnalysis": "La cobertura del pacto entre PP y Vox refleja visiones dispares: la prensa progresista alerta de retrocesos en derechos consolidados, mientras la conservadora enfatiza la estabilidad institucional y la celeridad para formar gabinete.",
+      "biasAnalysis": "La información central sobre las peticiones de traspaso de poderes es homogénea en datos, pero el enfoque varía notablemente: la prensa de derecha enfatiza el rigor y la exigencia de transparencia del PP, mientras que la cabecera de izquierda califica de insidiosas las peticiones y resalta la respuesta legal del Ejecutivo saliente.",
       "es": {
-        "headline": "PP y Vox aceleran las negociaciones programáticas con la meta de cerrar un pacto de investidura antes de Navidad",
-        "summary": "Alberto Núñez Feijóo y Santiago Abascal designan a sus comisiones negociadoras para encauzar un futuro Gobierno de coalición.",
+        "headline": "El Gobierno en funciones y el Partido Popular se enzarzan por el protocolo del traspaso de poderes",
+        "summary": "El PP remite un documento con 93 exigencias para supervisar los acuerdos de las últimas semanas de mandato, mientras La Moncloa replica que no aceptará condicionantes fuera de la ley.",
         "fullArticle": [
-          "El presidente del Partido Popular, Alberto Núñez Feijóo, ha trasladado su intención de cerrar un acuerdo programático con Vox antes de Nochebuena tras el resultado de las elecciones generales del 29 de noviembre. Ambas formaciones ya han designado a sus equipos de trabajo para encauzar una fórmula que permita articular la gobernabilidad en el Congreso de los Diputados.",
-          "Feijóo ha subrayado que una fórmula de coalición aportaría teóricamente mayor solidez parlamentaria a la legislatura, si bien ha reconocido la complejidad de coordinar dos culturas políticas distintas. Desde la dirección popular recuerdan que ostentan el 72% de los escaños del bloque conservador, pauta sobre la que pretenden fijar las prioridades del futuro Ejecutivo.",
-          "Por su parte, Vox ha mostrado disposición a respaldar la investidura de Feijóo para evitar el bloqueo institucional, manteniendo cautela sobre el alcance definitivo del reparto de responsabilidades. Dirigentes del PP han empezado a perfilar quinielas basadas en perfiles con experiencia de gestión, mientras que en Vox insisten en que el acuerdo deba plasmarse primero sobre compromisos programáticos verificables.",
-          "El avance de las conversaciones ha generado inmediata respuesta desde las filas de la izquierda parlamentaria, que advierte de eventuales revisiones en normativas sociales y medioambientales aprobadas en las dos últimas legislaturas. Las reuniones entre las delegaciones continuarán de forma discreta a lo largo de los próximos días para definir el calendario formal de la sesión de investidura."
+          "El proceso de traspaso de poderes tras los comicios generales ha entrado en una fase de abierta tirantez institucional. El Partido Popular ha presentado formalmente un documento articulado en ocho bloques que recoge un total de 93 exigencias dirigidas al Ejecutivo en funciones, solicitando acceso previo al orden del día del Consejo de Ministros, el frenazo en la concesión de indultos y un desglose pormenorizado del estado de las cuentas públicas de cara al próximo ejercicio.",
+          "Desde la dirección de la formación conservadora justifican la iniciativa como un ejercicio de responsabilidad democrática y auditoría preventiva. Argumentan que resulta indispensable garantizar la máxima transparencia en la transición para evitar compromisos presupuestarios de última hora o decisiones discrecionales que puedan atar las manos del futuro Gabinete.",
+          "Por su parte, la representación gubernamental ha respondido con dureza, tildando algunas de las peticiones de irrealizables e incompatibles con el marco normativo vigente. Fuentes de La Moncloa recuerdan que las competencias de un Gobierno en funciones se encuentran perfectamente tasadas por la legislación y anuncian la elaboración de un dossier propio con los expedientes abiertos y la información relevante que se entregará según los cauces ordinarios.",
+          "El choque metodológico refleja el clima de polarización tras el recuento electoral, en un contexto donde los pactos de gobernabilidad continúan negociándose. Mientras se fijan las fechas para las sesiones parlamentarias decisivas, la gestión del calendario de transición institucional se perfila como el primer examen de fortaleza de la nueva mayoría en las Cortes."
         ],
-        "whatHappened": "Feijóo y Abascal negocian un programa común de investidura con la previsión de sellar un acuerdo antes de las fiestas navideñas.",
-        "whyItMatters": "Define la orientación legislativa, económica y social que tomará el nuevo Gobierno central tras el 29N.",
-        "perspectives": "elDiario.es destaca el riesgo de contrarreformas en derechos sociales, mientras El Mundo y ABC inciden en la necesidad de dotar al país de un Gobierno estable y previsible."
+        "whatHappened": "El PP envió un documento con 93 peticiones al Gobierno saliente para supervisar la transición, a lo que el Ejecutivo en funciones respondió que solo actuará según la legalidad vigente.",
+        "whyItMatters": "El traspaso de carteras condiciona las decisiones económicas y normativas urgentes de las próximas semanas antes de la investidura.",
+        "perspectives": "Los medios de espectro conservador destacan la exigencia de control presupuestario; la prensa progresista remarca la firmeza del Ejecutivo frente a lo que califica de extralimitación del PP."
       },
       "sources": [
         {
-          "name": "elDiario.es",
+          "name": "El País",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html",
-          "originalTitle": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: \"Espero que sí\""
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
+          "originalTitle": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros"
         },
         {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
-          "originalTitle": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/gobierno-funciones-responde-pp-no-aceptara-exigencias-ilegales-insidiosas-traspaso-poderes_1_13720973.html",
+          "originalTitle": "El Gobierno en funciones responde al PP que no aceptará exigencias “ilegales o insidiosas” para el traspaso de poderes"
+        },
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/feijoo-aprieta-para-que-vox-entre-gobierno-acelera-con-abascal-un-pacto-programa-para-cerrarlo-este-mes_7070362_0.html",
+          "originalTitle": "Feijóo aprieta para que Vox entre en el Gobierno y acelera con Abascal un pacto de programa"
         },
         {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/puzzle-feijoo-20261206011605-nt.html",
-          "originalTitle": "Los nombres que maneja Feijóo para su Gobierno: núcleo duro y experiencia en gestión"
+          "url": "https://www.abc.es/espana/pp-publica-documento-integro-exigencias-traspaso-poderes-20261207132008-nt.html",
+          "originalTitle": "El PP publica el documento íntegro con sus 93 exigencias para el traspaso de poderes tras acusar a Moncloa de filtrarlo"
         }
       ]
     },
     {
       "id": "esp-2",
       "category": "espana",
-      "importance": 5,
-      "readMinutes": 4,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b11a14768c470-28735618.jpeg",
+      "verdict": "contrastado",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/EPAKRDGQRFCEDAH6UG57HU5IPU.jpg?auth=88c9d8f6781cd8939280029728bcb05c2ebe1d6e6cfa5748e12db144094f6382",
       "biasDistribution": {
-        "left": 1,
-        "center": 1,
-        "right": 1
+        "left": 2,
+        "center": 0,
+        "right": 0
       },
-      "biasAnalysis": "El proceso sucesorio socialista es presentado como un ejercicio de responsabilidad orgánica por cabeceras afines al PSOE, mientras otros medios subrayan la fragmentación interna entre partidarios de precipitar o aplazar el congreso extraordinario.",
+      "biasAnalysis": "Noticia objetiva confirmada sobre la trayectoria institucional de Fernando Grande-Marlaska al rechazar la condición de parlamentario para reintegrarse a la judicatura.",
       "es": {
-        "headline": "El PSOE pospone la batalla por el calendario de su congreso extraordinario para mantener la cohesión interna",
-        "summary": "Los barones territoriales aplazan el debate de las fechas a la espera de que la gestora organice el paso a la oposición parlamentaria.",
+        "headline": "Grande-Marlaska renuncia a su acta de diputado para reincorporarse a la carrera judicial",
+        "summary": "El ministro del Interior en funciones no tomará posesión en el Congreso y quedará adscrito formalmente al Tribunal Supremo sin ejercer tareas jurisdiccionales durante dos años.",
         "fullArticle": [
-          "El Comité Federal del PSOE ha exhibido una imagen de unidad en torno a Francina Armengol, acordando no abrir de forma inmediata el debate sobre la fecha exacta del congreso extraordinario que elegirá al sucesor de Pedro Sánchez al frente de la secretaría general. La dirección y los secretarios territoriales han optado por aplazar una disputa que amenazaba con tensar el partido.",
-          "Las sensibilidades internas se debaten entre dos posturas principales: celebrar el cónclave cuanto antes para estrenar liderazgo frente a la nueva mayoría conservadora, o retrasarlo hasta después de las elecciones municipales y autonómicas de mayo para no exponer a los candidatos territoriales a un relevo traumático.",
-          "La reunión formal de la Gestora, prevista para los próximos días, tendrá entre sus primeras tareas la elección de los portavoces de los grupos parlamentarios en el Congreso y el Senado. Diferentes sectores orgánicos han advertido de que cualquier salida en falso podría lastrar las posibilidades del partido en los próximos compromisos electorales.",
-          "El relevo marca el final del ciclo encabezado por Pedro Sánchez tras los comicios del 29N. En sus intervenciones públicas, los dirigentes han llamado a mantener las filas cerradas y a evitar fracturas que comprometan el papel del PSOE como principal fuerza de la oposición."
+          "El titular del Ministerio del Interior en funciones, Fernando Grande-Marlaska, ha comunicado su decisión de no recoger el acta de diputado obtenida en los pasados comicios generales, confirmando su retorno a la carrera judicial tras varios años al frente de la cartera gubernamental.",
+          "Conforme a los preceptos legales vigentes para los magistrados que han ocupado responsabilidades ejecutivas de alto nivel, Grande-Marlaska pasará los próximos dos años adscrito administrativamente a la Presidencia del Tribunal Supremo, periodo durante el cual no podrá formar parte de salas ni dictar resoluciones de carácter jurisdiccional.",
+          "Superado dicho plazo estatutario de incompatibilidad, el magistrado quedará habilitado para solicitar su reincorporación plena a su plaza de origen en la Audiencia Nacional, estamento en el que desarrolló la parte más destacada de su trayectoria antes de dar el salto a la política institucional.",
+          "La renuncia al escaño permitirá la entrada en la Cámara Baja de la siguiente integrante de la lista electoral de su grupo, en el marco de la reorganización parlamentaria de la oposición de cara a la legislatura entrante."
         ],
-        "whatHappened": "El PSOE aplaza la fijación del congreso extraordinario para elegir nuevo líder y prioriza nombrar a sus portavoces parlamentarios.",
-        "whyItMatters": "La fecha del relevo condiciona la estrategia de la oposición y el rendimiento del partido en los comicios autonómicos de 2027.",
-        "perspectives": "El País pone el acento en la imagen de armonía y contención de los barones, mientras 20Minutos y El Mundo señalan la división táctica entre distintas federaciones."
+        "whatHappened": "Fernando Grande-Marlaska renuncia al acta parlamentaria para reingresar en el estamento judicial bajo el régimen de incompatibilidades marcado por ley.",
+        "whyItMatters": "Muestra el repliegue de figuras clave del Ejecutivo saliente hacia sus profesiones de origen antes de la conformación de la nueva Cámara.",
+        "perspectives": "La cobertura se enfoca en el procedimiento administrativo del Poder Judicial y el ajuste de las listas electorales en el Congreso."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/el-psoe-inicia-su-rearme-con-una-imagen-de-armonia-alrededor-de-armengol.html",
-          "originalTitle": "El PSOE inicia su rearme con una imagen de armonía alrededor de Armengol"
+          "url": "https://elpais.com/espana/2026-12-07/marlaska-renuncia-a-recoger-el-acta-de-diputado-y-volvera-a-la-carrera-judicial.html",
+          "originalTitle": "Marlaska renuncia a recoger el acta de diputado y volverá a la carrera judicial"
         },
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/psoe-se-divide-por-eleccion-lider-estos-son-los-que-quieren-hacerlo-antes-las-urnas-mayo-los-que-prefieren-despues_7069169_0.html",
-          "originalTitle": "El PSOE se divide por la elección de líder: los que quieren hacerlo antes de los comicios de mayo... y los que quieren después"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html",
-          "originalTitle": "El PSOE aceptará la fecha para la sucesión de Sánchez que decida la Gestora: \"No puede haber un cierre en falso\""
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/marlaska-no-recogera-acta-diputado-incorporara-tribunal-supremo_1_13721139.html",
+          "originalTitle": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo"
         }
       ]
     },
@@ -105,45 +105,39 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/Pnllq_Ksj4VWOHwZ39VUgLx1Ivs=/0x0:2272x1512/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff01%2F410%2Ffde%2Ff01410fdeab3071908917d75c3b1ade7.jpg",
+      "verdict": "opinativo",
+      "imageUrl": "https://static.eldiario.es/clip/dfc01b73-d8f8-4967-97f9-c726dba9f438_16-9-discover-aspect-ratio_default_0.jpg",
       "biasDistribution": {
         "left": 1,
         "center": 1,
-        "right": 1
+        "right": 0
       },
-      "biasAnalysis": "El balance de legislatura ofrecido en el Día de la Constitución es evaluado positivamente por medios progresistas y centros institucionales, mientras la prensa conservadora destaca el balance legislativo interrumpido.",
+      "biasAnalysis": "Noticia marcada por la estrategia jurídica postelectoral. Se abordan las iniciativas parlamentarias anunciadas tras la conclusión del recuento del voto exterior.",
       "es": {
-        "headline": "Armengol se despide de la presidencia del Congreso felicitando a la nueva mayoría parlamentaria",
-        "summary": "El acto conmemorativo del Día de la Constitución marca el traspaso institucional tras el término de la XV Legislatura.",
+        "headline": "PP y Vox anuncian iniciativas judiciales e impulsarán una comisión sobre las votaciones en Melilla",
+        "summary": "Las dos formaciones cuestionan el escrutinio en la ciudad autónoma y promoverán la revisión del procedimiento electoral tras el recuento definitivo.",
         "fullArticle": [
-          "Durante el acto conmemorativo del 48º aniversario de la Constitución española en la Cámara Baja, la presidenta saliente del Congreso, Francina Armengol, ha dirigido su último discurso institucional en el que felicitó expresamente a la nueva mayoría surgida de las elecciones del 29 de noviembre.",
-          "Armengol hizo balance de una etapa parlamentaria en la que se aprobaron ochenta iniciativas legislativas y dos modificaciones de la Carta Magna. Asimismo, aprovechó su intervención para defender la incorporación de las lenguas cooficiales a los debates plenarios como reflejo de la pluralidad territorial del Estado.",
-          "La jornada sirvió también de escenario para el encuentro entre el presidente del Gobierno en funciones, Pedro Sánchez, y Alberto Núñez Feijóo. Sánchez garantizó un traspaso de poderes ejemplar y planteó mantener una reunión formal en los próximos días para ordenar la transición administrativa.",
-          "El acto contó con la presencia de representantes institucionales y líderes parlamentarios, con ausencias notables como la de la cúpula de Vox. Con este homenaje concluyen los actos oficiales de una legislatura marcada por la alta polarización política y el cambio de ciclo ratificado en las urnas."
+          "El cierre del recuento general de los comicios, incluyendo el desglose del censo de residentes en el extranjero, ha desencadenado una reacción coordinada entre el Partido Popular y Vox en relación con los resultados registrados en Melilla.",
+          "Ambas organizaciones políticas han manifestado su intención de interponer recursos formales ante las juntas electorales e instar la creación de una comisión de investigación parlamentaria en el Congreso para auditar pormenorizadamente los flujos de sufragio y la custodia de votos en el territorio norteafricano.",
+          "Desde las filas del PSOE defienden la plena validez de los sufragios, atribuyendo la distribución final de los escaños a la movilización ciudadana local y desestimando las denuncias por considerarlas una táctica para erosionar la legitimidad del procedimiento.",
+          "El procedimiento administrativo prevé que las denuncias sigan la vía de recurso contencioso-electoral antes de la constitución formal de las Cortes, mientras los organismos de verificación electoral recuerdan la solidez de las garantías del sistema español."
         ],
-        "whatHappened": "La presidenta del Congreso realiza su balance institucional en el Día de la Constitución y felicita a la nueva mayoría parlamentaria.",
-        "whyItMatters": "Formaliza el traspaso entre la legislatura saliente y las fuerzas políticas que asumirán el control parlamentario en las próximas semanas.",
-        "perspectives": "elDiario.es destaca el llamamiento de Armengol contra la exclusión política, mientras El Confidencial y El Mundo analizan el encuentro entre Sánchez y Feijóo con balance crítico del periodo."
+        "whatHappened": "PP y Vox impulsan acciones de impugnación e investigación parlamentaria sobre las votaciones en la ciudad autónoma de Melilla.",
+        "whyItMatters": "Afecta a la tensión institucional posterior al recuento y abre debate sobre las garantías del escrutinio.",
+        "perspectives": "La oposición pone el acento en sospechas de irregularidades locales, mientras que el partido gobernante en funciones sostiene que se trata de acusaciones sin fundamento técnico."
       },
       "sources": [
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/armengol-despide-presidenta-congreso-no-hay-democracia-sostenga-rechazo-exclusion_1_13720005.html",
-          "originalTitle": "Armengol se despide como presidenta del Congreso: \"No hay democracia que se sostenga con el rechazo y la exclusión\""
+          "url": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html",
+          "originalTitle": "PP y Vox impugnarán el resultado en Melilla y crearán una comisión de investigación electoral"
         },
         {
-          "name": "El Confidencial",
+          "name": "Newtral (Verificación)",
           "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-06/armengol-defiende-el-legado-de-sanchez-y-las-lenguas-cooficiales-en-el-congreso_4479590/",
-          "originalTitle": "Armengol defiende el legado de Sánchez y las lenguas cooficiales en el Congreso: \"El Congreso debe reflejar la realidad de un país\""
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/06/6b15283fe4d4d813728b4578.html",
-          "originalTitle": "Armengol felicita a la \"nueva mayoría parlamentaria\" y aboga por \"cerrar las brechas por las que se escapan la paz y la justicia\""
+          "url": "https://www.newtral.es/comision-investigacion-sistema-electoral/20261207/",
+          "originalTitle": "PP y Vox pactan crear una comisión de investigación sobre el sistema electoral"
         }
       ]
     },
@@ -151,110 +145,104 @@
       "id": "esp-4",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b12e12ac2421diseno-sin-titulo-1-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b12dd12b54d7mejorar-fondo-de-foto-1-webp.webp",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Verificación basada en contraste de hemeroteca e infografía electoral que refuta de manera tajante una narrativa desinformativa en plataformas digitales.",
+      "biasAnalysis": "Verificación estricta de hecho desmintiendo metraje descontextualizado difundido tras las elecciones generales para alterar la percepción pública sobre movilizaciones sociales.",
       "es": {
-        "headline": "Desmentido el mapa viral que atribuía al PSOE la victoria en los comicios generales del 29N",
-        "summary": "Una infografía compartida masivamente en redes sociales corresponde en realidad a los resultados de las elecciones europeas de 2019.",
+        "headline": "Desmentido el vídeo viral sobre supuestos despliegues o celebraciones masivas post-electorales",
+        "summary": "Los verificadores confirman que las imágenes circuladas en redes sociales tras las elecciones de 2026 corresponden a manifestaciones de años anteriores.",
         "fullArticle": [
-          "En los días posteriores a los comicios del 29 de noviembre, se ha viralizado en redes sociales un mapa municipal que supuestamente demostraba una victoria aplastante del PSOE en la mayoría de provincias españolas, sugiriendo alteraciones en los datos oficiales comunicados por el Ministerio del Interior.",
-          "El equipo de verificación de Maldita.es ha comprobado que la imagen difundida no pertenece al escrutinio del 29N, sino que reproduce un mapa elaborado por el diario La Vanguardia con motivo de las elecciones al Parlamento Europeo celebradas en mayo de 2019.",
-          "Las publicaciones manipuladas recortaban los títulos originales y la fecha para hacer creer a los usuarios que se trataba de un recuento alternativo o silenciado por los medios de comunicación.",
-          "Los verificadores recuerdan que los datos oficiales del 29N están publicados de forma transparente municipio por municipio y que el uso de materiales electorales antiguos fuera de contexto es una técnica recurrente para alimentar sospechas infundadas sobre la limpieza democrática."
+          "Durante las últimas horas han circulado en diversas redes sociales y plataformas de mensajería instantánea vídeos de gran difusión que aseguraban mostrar grandes aglomeraciones ciudadanas o supuestos movimientos de la Legión tras las recientes elecciones del 29N.",
+          "Las unidades de verificación periodística como Maldita.es y Newtral han rastreado el origen del metraje mediante búsqueda inversa de fotogramas, demostrando fehacientemente que el contenido no tiene ninguna relación con la actualidad electoral de 2026.",
+          "En el caso de los vídeos de concentración masiva, las secuencias originales fueron grabadas en el año 2019, mientras que los clips referidos a despliegues militares en el norte de África corresponden a actos ordinarios celebrados en agosto.",
+          "Las organizaciones de verificación reiteran la importancia de comprobar la fecha y la procedencia de las imágenes virales antes de compartirlas, especialmente en periodos de alta sensibilidad política e informativa."
         ],
-        "whatHappened": "Maldita.es desmiente una infografía electoral viral que presentaba datos de las elecciones europeas de 2019 como si fuesen del 29N.",
-        "whyItMatters": "Protege la confianza ciudadana en la transparencia del proceso electoral frente a bulos desestabilizadores.",
-        "perspectives": "La verificación técnica e incontestable evidencia la tergiversación deliberada de archivos gráficos antiguos para generar desinformación."
+        "whatHappened": "Las plataformas de fact-checking desmintieron vídeos virales atribuidos erróneamente a celebraciones o movimientos militares posteriores a las elecciones del 29N.",
+        "whyItMatters": "La manipulación de contexto audiovisual busca generar desinformación y alterar el clima de opinión pública tras los comicios.",
+        "perspectives": "Los equipos independientes de análisis forense digital coinciden en la falsedad del encuadre temporal de los vídeos."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261204/no-este-mapa-no-muestra-los-verdaderos-resultados-de-las-elecciones-del-29n-con-el-psoe-como-ganador-este-las-europeas-de-2019/",
-          "originalTitle": "No, este mapa no muestra los “verdaderos resultados” de las elecciones del 29N con el PSOE como ganador: es de las europeas de 2019"
+          "url": "https://maldita.es/desinfo/20261204/video-muestra-a-miles-de-personas-celebrando-la-victoria-de-la-derecha-solo-con-banderas-de-espana/",
+          "originalTitle": "No, este vídeo no muestra a miles de personas \"sin banderas palestinas\" y con banderas de España \"en la celebración del triunfo de la derecha\" en 2026: se grabó en 2019"
+        },
+        {
+          "name": "Newtral (Verificación)",
+          "bias": "center",
+          "url": "https://www.newtral.es/legion-ceuta/20261207/",
+          "originalTitle": "La Legión no ha llegado a Ceuta tras las elecciones del 29N: es un vídeo de agosto"
         }
       ]
     },
     {
       "id": "int-1",
       "category": "internacional",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 2,
+        "left": 0,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Medios de servicio público internacional reportan el resultado electoral oficial con datos coincidentes, incidiendo en los retos de gobernabilidad y la preocupación social por la inflación.",
+      "biasAnalysis": "Reportaje político de la BBC sobre las complejas negociaciones parlamentarias en la Knesset israelí.",
       "es": {
-        "headline": "Adama Barrow asegura un tercer mandato presidencial en Gambia tras un estrecho recuento",
-        "summary": "El mandatario en funciones supera a su histórico rival Ousainu Darboe en unas elecciones marcadas por el descontento ante la inflación.",
+        "headline": "Eisenkot mantiene negociaciones cruzadas para conformar un gobierno de coalición en Israel",
+        "summary": "El dirigente político busca recabar los apoyos parlamentarios necesarios de cara a una votación de confianza determinante en los próximos días.",
         "fullArticle": [
-          "El presidente de Gambia, Adama Barrow, ha resultado reelegido para un tercer mandato consecutivo tras imponerse por un estrecho margen en las elecciones presidenciales celebradas este fin de semana, según confirmaron los resultados oficiales emitidos por la Comisión Electoral Independiente.",
-          "Barrow superó a su principal contrincante y antiguo vicepresidente, Ousainu Darboe, en una contienda reñida donde la participación se mantuvo elevada. Las jornadas previas estuvieron marcadas por debates intensos en torno al encarecimiento del coste de la vida y la inestabilidad en el suministro eléctrico nacional.",
-          "El proceso electoral volvió a utilizar el tradicional sistema gambiano de votación con canicas de vidrio depositadas en tambores metálicos, un método instaurado en la época colonial para asegurar la transparencia entre votantes alfabetizados y no alfabetizados.",
-          "Tras confirmarse la victoria, los observadores internacionales destacaron el desarrollo pacífico de la votación, al tiempo que la oposición estudia los márgenes finales en varios distritos urbanos antes de resolver si presentará impugnaciones ante la justicia."
+          "El panorama político israelí afronta un momento decisivo con el avance de las negociaciones encabezadas por Gadi Eisenkot para articular una alternativa parlamentaria sólida. Los contactos se han intensificado con antiguos socios de coalición de Benjamin Netanyahu para confeccionar un acuerdo mayoritario.",
+          "La iniciativa plantea un notable desafío estratégico dentro del fragmentado hemiciclo. La propuesta de Eisenkot requerirá la ratificación expresa en un voto de confianza previsto para la presente semana, donde los márgenes de apoyo se anticipan extremadamente ajustados.",
+          "Analistas internacionales destacan que el eventual éxito de esta maniobra marcaría un giro significativo en la gobernabilidad del país, tras un prolongado periodo de volatilidad política y fuertes tensiones en la cúpula de seguridad.",
+          "Los equipos negociadores continúan perfilando el reparto de carteras ministeriales y las líneas maestras en política exterior y de seguridad interior para amarrar la estabilidad del proyecto."
         ],
-        "whatHappened": "Adama Barrow vence a Ousainu Darboe y logra su tercer mandato presidencial en Gambia.",
-        "whyItMatters": "Asegura la continuidad del gobierno en un país clave para la estabilidad democrática de África Occidental.",
-        "perspectives": "Tanto BBC como DW y The Guardian ofrecen un relato equilibrado centrado en la viabilidad económica y la limpieza del sistema electoral."
+        "whatHappened": "Gadi Eisenkot negocia a varias bandas para cerrar una mayoría parlamentaria que desbanque a Netanyahu.",
+        "whyItMatters": "El resultado determina la estabilidad política interna y la orientación estratégica de Israel en la región.",
+        "perspectives": "Los analistas consideran la maniobra como una apuesta de alto riesgo político dependiente del respaldo de facciones minoritarias."
       },
       "en": {
-        "headline": "Gambian President Adama Barrow Secures Third Term Following Tight Election",
-        "summary": "Incumbent leader edges past veteran challenger Ousainu Darboe amid public concern over rising consumer prices and infrastructure challenges.",
+        "headline": "Eisenkot in Talks to Broaden Coalition Ahead of Crucial Israeli Confidence Vote",
+        "summary": "Political negotiations intensify as Gadi Eisenkot seeks parliamentary support to form a new governing majority.",
         "fullArticle": [
-          "Gambian President Adama Barrow has secured a third consecutive term in office after narrowly winning the weekend's presidential election, according to official tallies published by the country's electoral commission.",
-          "Barrow edged past his long-standing opponent and former vice-president Ousainu Darboe in an exceptionally tight race. The campaign had been dominated by mounting voter anxiety over double-digit inflation and frequent disruptions to the national electrical grid.",
-          "Voters across the West African nation cast their ballots using the country's unique marble-drop system, dropping glass spheres into colour-coded metal drums—a mechanism designed during the twentieth century to eliminate fraud and ensure accessibility for all citizens.",
-          "International observer missions commended the calm atmosphere throughout voting day, while opposition factions examined precinct margins in metropolitan centres before announcing whether they will pursue formal legal challenges."
+          "Israel's political landscape faces a critical turning point as Gadi Eisenkot conducts intensive negotiations to assemble a viable parliamentary coalition. Discussions have focused on securing support from former partners of Benjamin Netanyahu's previous alignment.",
+          "The strategic move presents a major test within a highly divided parliament. Eisenkot's proposed administration must pass a precarious vote of confidence within the coming days, where vote margins are expected to be razor-thin.",
+          "International observers point out that a successful coalition deal would represent a landmark shift in the country's governance following months of heightened internal political friction and security concerns.",
+          "Negotiating teams are working to finalize ministerial allocations and key policy frameworks to ensure long-term stability ahead of the formal parliamentary session."
         ],
-        "whatHappened": "President Adama Barrow won re-election for a third term following a closely contested national ballot in The Gambia.",
-        "whyItMatters": "The outcome preserves executive continuity in a critical coastal state within a politically volatile West African corridor.",
-        "perspectives": "International news outlets broadly align on the credibility of the outcome while highlighting pressing cost-of-living grievances."
+        "whatHappened": "Gadi Eisenkot is negotiating with multiple parliamentary factions to build a coalition government.",
+        "whyItMatters": "The outcome will reshape Israel's domestic policy and regional strategic posture.",
+        "perspectives": "Political analysts describe the move as a high-stakes gamble relying on delicate cross-party compromises."
       },
       "vocab": [
         {
-          "term": "incumbent",
-          "meaning": "gobernante o cargo en funciones"
+          "word": "coalition",
+          "meaning": "coalición / alianza política entre partidos"
         },
         {
-          "term": "tallies",
-          "meaning": "recuentos o cómputos oficiales"
+          "word": "precarious",
+          "meaning": "precario / inestable / incierto"
         },
         {
-          "term": "precinct",
-          "meaning": "distrito o colegio electoral"
+          "word": "confidence vote",
+          "meaning": "moción o voto de confianza parlamentario"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Gambian president wins third term in tight election"
-        },
-        {
-          "name": "DW World",
-          "bias": "center",
-          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Barrow seeking third term in Gambia's presidential election"
-        },
-        {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-          "originalTitle": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process"
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM"
         }
       ]
     },
@@ -265,129 +253,129 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de cobertura parlamentaria factual en Washington, centrada en las declaraciones de retiro del dirigente demócrata y el relevo generacional en el Senado.",
+      "biasAnalysis": "Información financiera y corporativa verificada sobre Nvidia emitida por medios económicos globales.",
       "es": {
-        "headline": "Chuck Schumer anuncia que no buscará la reelección en el Senado de EE. UU. en 2028",
-        "summary": "El histórico dirigente demócrata de Nueva York adelanta que cederá el testigo tras más de medio siglo en cargos de representación pública.",
+        "headline": "Nvidia registra caídas en bolsa tras aplazar la presentación de sus estados financieros",
+        "summary": "El fabricante de semiconductores vincula la demora a auditorías internas provocadas por vulneraciones de normas corporativas de su alta dirección.",
         "fullArticle": [
-          "El veterano líder de los demócratas en el Senado de Estados Unidos, Chuck Schumer, ha comunicado oficialmente que no se presentará a la reelección cuando termine su actual mandato en 2028, poniendo fecha de caducidad a una de las trayectorias políticas más influyentes de Washington.",
-          "Schumer, quien obtuvo por primera vez un acta pública en 1974 y lleva en la Cámara Alta desde 1998, manifestó que ha llegado el momento de ceder el testigo a una nueva hornada de representantes dentro del Partido Demócrata.",
-          "El anuncio desata movimientos prematuros en la política estatal de Nueva York y en el aparato federal del partido, donde varios legisladores aspiran a posicionarse para la sucesión del liderazgo parlamentario en los próximos ciclos electorales.",
-          "Su decisión se produce en un contexto de intenso debate interno entre las filas demócratas sobre la necesidad de facilitar la renovación generacional en la cúspide de las instituciones federales."
+          "Las acciones del gigante tecnológico Nvidia experimentaron un retroceso bursátil tras confirmarse el aplazamiento en la entrega de sus documentos contables oficiales ante los organismos reguladores del mercado de valores.",
+          "Según ha detallado la propia compañía en un comunicado, la postergación responde a la necesidad de completar evaluaciones internas detalladas tras detectar fallos de control y violaciones del código de conducta vinculados a la alta gerencia.",
+          "Los mercados bursátiles han reaccionado con cautela ante el anuncio, en un momento en que la firma ostenta una posición de liderazgo absoluto en el suministro de chips para inteligencia artificial a escala global.",
+          "Analistas financieros recalcan que, si bien la demanda operativa de la empresa se mantiene sólida, la incertidumbre en materia de gobernanza corporativa suele tensionar las valoraciones a corto plazo."
         ],
-        "whatHappened": "El líder demócrata Chuck Schumer comunica que no competirá por un nuevo mandato en las legislativas de 2028.",
-        "whyItMatters": "Abre el tablero de sucesión en el liderazgo del Senado y estimula el relevo generacional en el Congreso estadounidense.",
-        "perspectives": "La información es recibida como un paso previsible ante el debate de longevidad en la cúpula de ambos partidos estadounidenses."
+        "whatHappened": "Nvidia pospone la presentación de sus resultados financieros por investigaciones internas de conducta corporativa, provocando caídas en su cotización.",
+        "whyItMatters": "Al ser la empresa clave en hardware de inteligencia artificial, cualquier duda de gobernanza impacta en todo el sector tecnológico.",
+        "perspectives": "Los inversores muestran prudencia temporal a la espera de los informes de auditoría definitivos."
       },
       "en": {
-        "headline": "Democratic Leader Chuck Schumer Announces He Will Not Seek Re-election in 2028",
-        "summary": "The seasoned New York lawmaker confirms plans to step aside after a congressional career that spanned five decades.",
+        "headline": "Nvidia Shares Drop Further Amid Financial Filing Delays and Internal Governance Review",
+        "summary": "The semiconductor leader postpones regulatory filings to complete internal compliance audits.",
         "fullArticle": [
-          "Long-time Senate Democratic leader Chuck Schumer has formally declared that he will not pursue re-election when his term expires in 2028, initiating the sunset of an era in Capitol Hill leadership.",
-          "Schumer, who began his career in public office back in 1974 and entered the upper legislative chamber in 1998, explained his choice by remarking that the time had come to pass the baton to a rising cohort of Democratic lawmakers.",
-          "The veteran politician's announcement is poised to trigger early campaigning for his Senate seat in New York, while setting off strategic maneuvering within his party to identify future floor leadership.",
-          "The development aligns with a broader debate among American voters and party strategists regarding generational turnover among senior federal policymakers."
+          "Shares of semiconductor powerhouse Nvidia experienced further losses following the company's announcement of a delay in submitting its official financial filings to market regulators.",
+          "The company indicated that the filing extension is required to complete comprehensive internal reviews regarding compliance weaknesses and policy violations involving executive conduct.",
+          "Financial markets reacted with immediate caution, as Nvidia currently holds a dominant market share in supplying hardware infrastructure for global artificial intelligence systems.",
+          "Industry analysts noted that while underlying commercial demand remains strong, regulatory and governance uncertainty temporarily weighs on market sentiment."
         ],
-        "whatHappened": "Senator Chuck Schumer decided against running for another Senate term in the 2028 elections.",
-        "whyItMatters": "It initiates an orderly succession battle for the Senate Democratic leadership and a prestigious New York seat.",
-        "perspectives": "Observers view the move as a timely response to voter appetite for younger voices in national politics."
+        "whatHappened": "Nvidia delayed its financial regulatory filings due to internal policy compliance audits.",
+        "whyItMatters": "As a central player in global tech infrastructure, governance issues directly impact financial market confidence.",
+        "perspectives": "Market specialists urge attention to the final compliance report before assessing long-term impact."
       },
       "vocab": [
         {
-          "term": "pass the baton",
-          "meaning": "ceder el testigo o el relevo"
+          "word": "semiconductor",
+          "meaning": "semiconductor / microchip"
         },
         {
-          "term": "cohort",
-          "meaning": "generación o grupo afín"
+          "word": "filing",
+          "meaning": "presentación de documentos oficiales o contables"
         },
         {
-          "term": "maneuvering",
-          "meaning": "maniobras o movimientos tácticos"
+          "word": "governance",
+          "meaning": "gobernanza / gestión corporativa"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028"
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Nvidia shares fall further as Huang's affair delays financial filing"
         }
       ]
     },
     {
       "id": "int-3",
       "category": "internacional",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=102aec952785424068c68a70ba4dfd01",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
+        "left": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Tratamiento informativo objetivo de una medida administrativa iraní, detallando las restricciones añadidas impuestas por el régimen a las libertades individuales.",
+      "biasAnalysis": "Análisis diplomático de The Guardian sobre los reequilibrios en la política exterior de Oriente Próximo y las candidaturas en la ONU.",
       "es": {
-        "headline": "Irán autoriza a las mujeres a conducir motocicletas bajo la condición del uso estricto del hiyab",
-        "summary": "Las autoridades de Teherán ponen en marcha un programa de licencias femeninas condicionado a inspecciones policiales de vestimenta.",
+        "headline": "Emiratos Árabes Unidos se retira de la alianza diplomática sobre Sudán",
+        "summary": "Abu Dabi abandona el formato diplomático regional con la intención de proyectar un perfil neutral y respaldar la candidatura a la Secretaría General de la ONU.",
         "fullArticle": [
-          "Las autoridades de la República Islámica de Irán han anunciado la apertura de un cauce oficial para que las mujeres puedan obtener el permiso de conducir motocicletas, una demanda histórica rechazada durante décadas por los estamentos religiosos.",
-          "No obstante, la policía y los organismos reguladores han establecido condiciones estrictas: la validez del permiso estará vinculada al cumplimiento inquebrantable del código de vestimenta islámico, exigiendo el uso obligatorio del hiyab en la vía pública.",
-          "Organizaciones cívicas y defensores de los derechos civiles han acogido la modificación con reservas, advirtiendo de que la norma podría convertirse en un mecanismo adicional de vigilancia y sanción policial.",
-          "El anuncio se enmarca en las presiones sociales y protestas populares que el país ha experimentado en los últimos años respecto al control estatal sobre la vida cotidiana de las mujeres."
+          "En un movimiento de notable calado diplomático, los Emiratos Árabes Unidos han anunciado su salida de la alianza diplomática dedicada al seguimiento de la crisis de Sudán.",
+          "Fuentes diplomáticas señalan que esta maniobra busca demostrar ante los organismos multilaterales el compromiso del país con los procesos de alto el fuego y la facilitación del diálogo civil.",
+          "Asimismo, el repliegue coincide con los esfuerzos de la diplomacia emiratí para allanar el camino a sus candidaturas para altos cargos en las Naciones Unidas, buscando desbloquear posibles reservas de potencias europeas con derecho a veto.",
+          "El cambio de posicionamiento reconfigura las dinámicas de mediación internacional en una zona afectada por severas crisis humanitarias."
         ],
-        "whatHappened": "Irán habilita los permisos de moto para mujeres siempre que acaten los controles policiales sobre el velo obligatorio.",
-        "whyItMatters": "Refleja las tensiones entre las demandas de apertura civil y las restricciones impuestas por el sistema teocrático en Teherán.",
-        "perspectives": "Fuentes oficiales presentan la medida como un avance funcional de movilidad, mientras activistas critican las cláusulas disciplinarias asociadas."
+        "whatHappened": "Emiratos Árabes Unidos se retira del bloque diplomático de mediación sobre Sudán.",
+        "whyItMatters": "Modifica los contrapesos diplomáticos en el cuerno de África y afecta al cabildeo para puestos directivos en Naciones Unidas.",
+        "perspectives": "Observadores occidentales señalan la combinación de diplomacia humanitaria e intereses en la diplomacia multilateral."
       },
       "en": {
-        "headline": "Iran Permits Women to Ride Motorcycles Subject to Mandatory Hijab Compliance",
-        "summary": "Tehran launches a motorcycle licensing initiative for female motorists under stringent police oversight regarding dress codes.",
+        "headline": "UAE Withdraws From Sudan Diplomatic Alliance Seeking Broader Multilateral Support",
+        "summary": "Abu Dhabi exits the regional Quad framework to emphasize neutrality and support UN leadership ambitions.",
         "fullArticle": [
-          "Iranian authorities have rolled out an administrative program granting women the right to obtain motorcycle driving licenses, ending years of legal ambiguity and bureaucratic bans.",
-          "The policy change, however, is coupled with rigid conditions imposed by the police force: applicants and riders must strictly observe mandatory Islamic dress codes, including wearing the headscarf at all times.",
-          "Civil society advocates and human rights observers have responded with deep skepticism, cautioning that licensing checkpoints could easily be weaponized as tools for public harassment.",
-          "The regulatory shift comes against a backdrop of prolonged citizen-led protests demanding bodily autonomy and fundamental civil liberties across urban centers in Iran."
+          "In a significant diplomatic shift, the United Arab Emirates has formally withdrawn from the international coalition focused on the conflict in Sudan.",
+          "Diplomatic sources suggest the initiative aims to underscore Abu Dhabi's commitment to unconditional ceasefires and civilian governance in the region.",
+          "The decision also aligns with strategic efforts to secure international support for diplomatic candidates in high-level United Nations appointments.",
+          "The strategic exit alters the balance of mediation efforts across East Africa amid ongoing international peace initiatives."
         ],
-        "whatHappened": "Iranian law enforcement introduced motorcycle driving permits for women under strict compulsory hijab requirements.",
-        "whyItMatters": "The rule highlights ongoing government efforts to balance civic pressure with theological control over daily public life.",
-        "perspectives": "Authorities emphasize standard transport modernization, whereas rights groups describe it as conditional liberty under tight surveillance."
+        "whatHappened": "The UAE has withdrawn from the international Quad coalition on Sudan.",
+        "whyItMatters": "Reshapes diplomatic mediation strategies and influences upcoming UN leadership talks.",
+        "perspectives": "Diplomatic analysts view the step as a strategic realignment ahead of multilateral decisions."
       },
       "vocab": [
         {
-          "term": "stringent",
-          "meaning": "estricto o riguroso"
+          "word": "withdrawal",
+          "meaning": "retirada / salida formal"
         },
         {
-          "term": "weaponized",
-          "meaning": "utilizado como arma o instrumento de presión"
+          "word": "ceasefire",
+          "meaning": "alto el fuego"
         },
         {
-          "term": "backdrop",
-          "meaning": "telón de fondo o contexto histórico"
+          "word": "mediation",
+          "meaning": "mediación diplomática"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Iran says women can ride motorcycles - but only if they wear a hijab"
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+          "originalTitle": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -397,19 +385,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Crónica de cultura tecnológica y economía digital basada en declaraciones públicas del responsable ejecutivo de una de las mayores plataformas de la red.",
+      "biasAnalysis": "Análisis especializado sobre las dinámicas de tráfico en la red y las restricciones impuestas por plataformas comunitarias a los motores de búsqueda sintéticos.",
       "es": {
-        "headline": "El consejero delegado de Reddit cuestiona el impacto del tráfico derivado de la inteligencia artificial",
-        "summary": "Steve Huffman afirma que las respuestas sintetizadas por IA no generan visitas ni ingresos para los creadores originales de contenido.",
+        "headline": "El fin de la web abierta: las grandes plataformas bloquean el acceso a los motores de IA",
+        "summary": "Reddit confirma restricciones de acceso a sus hilos debido a que los resúmenes generados por inteligencia artificial no retornan tráfico a las comunidades.",
         "fullArticle": [
-          "Durante años, millones de usuarios en todo el mundo recurrieron al atajo de añadir la palabra clave 'reddit' a sus búsquedas en Google para dar con experiencias reales y soluciones verificadas por personas comunes a problemas cotidianos.",
-          "El director ejecutivo de la plataforma, Steve Huffman, ha alertado de que ese ecosistema tradicional de navegación abierta está perdiendo viabilidad debido al auge de los agregadores y resúmenes generados por inteligencia artificial.",
-          "Huffman argumentó que los nuevos motores de búsqueda basados en modelos lingüísticos proporcionan respuestas elaboradas directamente al usuario sin remitir tráfico de retorno a los foros o webs de las que han extraído el conocimiento.",
-          "El debate reabre la disputa sobre la sostenibilidad de los espacios comunitarios en la red y la urgencia de establecer acuerdos compensatorios o barreras técnicas que impidan el raspado indiscriminado de datos sin contraprestación."
+          "Durante más de una década, la búsqueda de soluciones técnicas o consultas cotidianas en internet pasaba por añadir el sufijo de comunidades especializadas como Reddit a los motores tradicionales para encontrar respuestas elaboradas por usuarios reales.",
+          "Sin embargo, el consejero delegado de la plataforma, Steve Huffman, ha ratificado la imposición de barreras de acceso directo a los raspados de datos utilizados por modelos de inteligencia artificial generativa. La directiva sostiene que estas herramientas extraen la información sin derivar tráfico ni visitas de vuelta a los creadores originales.",
+          "El movimiento pone de relieve una transformación estructural en la red de redes: la transición desde un modelo abierto de indexación hacia ecosistemas cerrados donde el contenido requiera autenticación previa o acuerdos comerciales directos.",
+          "Especialistas en cultura digital advierten de que este cierre progresivo limita la visibilidad de foros comunitarios y altera profundamente la forma en que los internautas acceden al conocimiento compartido."
         ],
-        "whatHappened": "El CEO de Reddit afirma que el modo de navegación basado en IA drena el tráfico de las comunidades online sin generar visitas de vuelta.",
-        "whyItMatters": "Afecta a la forma en que los internautas buscan y acceden a la información fiable producida por otros usuarios en internet.",
-        "perspectives": "La dirección de la plataforma defiende proteger sus contenidos frente al rastreo de las grandes tecnológicas que monetizan respuestas directas."
+        "whatHappened": "Reddit restringe la extracción de datos a motores de IA argumentando la pérdida de tráfico directo hacia sus foros.",
+        "whyItMatters": "Modifica la forma tradicional de buscar información verificada por comunidades de usuarios en internet.",
+        "perspectives": "Las tecnológicas defienden la protección de sus bases de datos frente al consumo automatizado sin compensación de audiencia."
       },
       "sources": [
         {
@@ -424,77 +412,77 @@
       "id": "vir-2",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/93ae75/descarga-4-/1024_2000.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b1013efd14318-11436604.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reportaje retrospectivo sobre un fenómeno de criptografía colectiva en la red, expuesto desde el rigor documental sin derivar en especulación conspirativa.",
+      "biasAnalysis": "Noticia sobre tendencias tecnológicas de consumo y aplicaciones virales surgidas en torno al resumen musical anual.",
       "es": {
-        "headline": "Cicada 3301 continúa siendo el misterio criptográfico más intrincado de la historia de internet",
-        "summary": "A catorce años del primer acertijo anónimo en 4chan, la autoría del rompecabezas global sigue sin desvelarse formalmente.",
+        "headline": "Desarrollan una herramienta web para localizar a tu 'gemelo musical' exacto",
+        "summary": "Una aplicación independiente aprovecha las métricas del resumen de fin de año de Spotify para conectar a usuarios con hábitos de escucha idénticos.",
         "fullArticle": [
-          "En enero de 2012, una publicación firmada por una misteriosa organización denominada Cicada 3301 apareció en los foros de 4chan con una invitación singular: reclutar a personas de inteligencia sobresaliente a través de una serie de retos de esteganografía y matemáticas avanzadas.",
-          "Más de una década después, los investigadores de seguridad informática y entusiastas del cifrado siguen debatiendo sobre quién estuvo realmente detrás de una infraestructura que involucró coordenadas físicas en varios continentes.",
-          "Pese a que algunos participantes llegaron a fases avanzadas y mantuvieron correspondencia cifrada con la entidad, el único rastro verificable que permanece es una clave PGP asociada que cesó sus mensajes tras advertir contra imitadores.",
-          "El fenómeno se mantiene como una referencia ineludible de la cultura digital, evidenciando los límites entre la colaboración comunitaria en la red y la fascinación por el anonimato total."
+          "A raíz de la difusión de las estadísticas de consumo musical de fin de año en las plataformas de reproducción en streaming, un desarrollador informático ha creado una web orientada a conectar a personas con patrones de reproducción afines.",
+          "El sistema analiza las variables del historial de escucha y la distribución de géneros para emparejar a los usuarios con lo que denomina su 'gemelo musical', una persona en cualquier parte del mundo con preferencias casi idénticas.",
+          "La propuesta ha cobrado rápido impulso en redes sociales, donde miles de internautas comparten sus coincidencias y listas de reproducción compartidas.",
+          "El fenómeno refleja el elevado interés por las funciones de personalización e interacción social asociadas a los datos de consumo de entretenimiento digital."
         ],
-        "whatHappened": "Un análisis examina por qué el enigma de Cicada 3301 sigue fascinando a la red catorce años después de su inicio.",
-        "whyItMatters": "Ilustra el funcionamiento de la criptografía moderna y la cultura de seguridad y privacidad en las comunidades digitales pioneras.",
-        "perspectives": "Expertos técnicos coinciden en la elegancia de su diseño matemático, mientras descartan teorías conspirativas sobre agencias de inteligencia."
+        "whatHappened": "Se crea un sitio web para conectar a usuarios de plataformas de audio con gustos musicales equivalentes.",
+        "whyItMatters": "Ilustra el impacto social y la viralidad de las herramientas analíticas de entretenimiento.",
+        "perspectives": "La comunidad de desarrolladores destaca la creatividad en el aprovechamiento de datos públicos de perfil."
       },
       "sources": [
         {
-          "name": "Xataka Magnet",
+          "name": "20Minutos Tendencias",
           "bias": "center",
-          "url": "https://www.xataka.com/magnet/enigma-elaborado-misterioso-historia-internet-sigue-resolverse-oscura-historia-cicada-3301",
-          "originalTitle": "El enigma más elaborado y misterioso de la historia de internet sigue sin resolverse: la oscura historia de Cicada 3301"
+          "url": "https://www.20minutos.es/gonzoo/un-ingeniero-crea-una-pagina-web-para-encontrar-tu-verdadero-gemelo-musical-spotify-es-una-persona-concreta_7070592_0.html",
+          "originalTitle": "Un ingeniero crea una página web para encontrar a tu verdadero gemelo musical de Spotify: \"Es una persona concreta\""
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/1/202612116461430_1.jpg",
+      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis de mecánicas jugables a partir de declaraciones de desarrollo y diseño técnico, sin valoraciones sesgadas.",
+      "biasAnalysis": "Cobertura técnica y cultural sobre la expectación mundial ante la precarga y preservación histórica del videojuego GTA VI.",
       "es": {
-        "headline": "Rockstar detalla el funcionamiento de las consecuencias delictivas en el diseño jugable de GTA 6",
-        "summary": "El nuevo sistema de perfil criminal limita los actos caóticos indiscriminados y premia la planificación en Leonida.",
+        "headline": "La precarga de GTA VI genera picos históricos de tráfico y su desarrollo ingresa en la Biblioteca Nacional de Francia",
+        "summary": "La descarga previa del título desborda el ancho de banda global mientras la institución gala archiva material inédito de su creación.",
         "fullArticle": [
-          "Rockstar Games ha ofrecido explicaciones detalladas sobre el sistema de perfil criminal implementado en Grand Theft Auto VI, una mecánica diseñada para dotar de mayor trascendencia a los delitos que los usuarios cometen por el mapa de Leonida.",
-          "A diferencia de entregas anteriores de la saga, donde la huida de la policía reiniciaba por completo la notoriedad del personaje, en este nuevo título las fuerzas del orden y los ciudadanos conservan memoria de comportamientos violentos continuados.",
-          "El equipo creativo ha señalado que la inspiración proviene de la experiencia acumulada en Red Dead Redemption 2, adaptada al entorno contemporáneo y a las tecnologías de vigilancia presentes en la recreación digital de Florida.",
-          "Esta decisión ha despertado opiniones encontradas en la comunidad: mientras algunos elogian la inmersión y el desafío táctico, otros echan de menos la libertad desinhibida característica de los capítulos precedentes."
+          "El inminente lanzamiento de Grand Theft Auto VI ha comenzado a hacerse notar en la infraestructura de las telecomunicaciones globales. La apertura del periodo de precarga digital en consolas ha provocado picos sin precedentes en el consumo de datos registrado por los operadores de red.",
+          "En paralelo a la dimensión técnica, la obra de Rockstar Games ha marcado un hito en el reconocimiento institucional del videojuego. La Bibliothèque nationale de France ha anunciado la incorporación de material inédito sobre el desarrollo de la entrega a su fondo documental permanente.",
+          "De este modo, el título pasa a compartir archivo de conservación con destacadas figuras de la literatura y las artes francesas, reconociendo el valor patrimonial del diseño de mundos virtuales.",
+          "La industria del entretenimiento califica el estreno como el evento mediático de mayor calado del último quinquenio en el sector interactivo."
         ],
-        "whatHappened": "Rockstar Games explica cómo el sistema de consecuencias penales modifica el estilo de juego en GTA 6.",
-        "whyItMatters": "Modifica la fórmula clásica de la franquicia hacia una experiencia con mayor profundidad narrativa y repercusiones lógicas.",
-        "perspectives": "Desarrolladores argumentan la búsqueda de madurez técnica y realismo, frente a jugadores nostálgicos del estilo arcade."
+        "whatHappened": "La precarga masiva de GTA VI bate récords de descarga de datos y su documentación pasa a custodiarse en la Biblioteca Nacional de Francia.",
+        "whyItMatters": "Muestra el impacto del sector del videojuego tanto en redes de comunicación como en la preservación cultural de alto nivel.",
+        "perspectives": "Expertos técnicos resaltan la capacidad de adaptación de las redes mientras historiadores valoran el archivo institucional del software."
       },
       "sources": [
         {
-          "name": "Vandal",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026340007/ya-no-hay-caos-gratis-en-gta-6-rockstar-explica-por-que-tus-crimenes-y-violencia-ahora-tienen-consecuencias/",
-          "originalTitle": "Ya no hay caos gratis en GTA 6: Rockstar explica por qu tus crmenes y violencia ahora tienen consecuencias"
+          "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
+          "originalTitle": "Si hay un videojuego que pueda romper internet, ese es GTA VI: su precarga está dejando picos de récord en tráfico"
         },
         {
-          "name": "Google News — GTA VI",
+          "name": "3DJuegos",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYTdnZkZaQ0VmRlVXTTBnNmNublVwTTZaaU1QTV80S0JKRGgxODJtRnpqendQMzlETzJoVHhPN0RKN2Y3c0lYN1ZCeGo1Rk8wY0tlQmJnWUJFTGFkS1pzajBLWTY5MmpzYXFCTjl4VC1KVkdzWXJtcTRjVVdtTUdRVHFab2lac01wTF9MTEV2VjRzZUN6RWlXWG52bTZJSllodDZIT01wTUtZbFNtV0FfcnZWeGdSRFhPNTJwMFhDaEt6VHRLeHMtTDRQd1JKTWh5Ui1QdXhCMWlRMGNVRlljdDlhc2R2Q1VGOFV0VNIB8gFBVV95cUxQQmRoVXVUWkVrcXA1bGVyVnlkRGU5N1lBNVVDRzhrc2U0ZmNYMFZMai1kNk5pajg4X3c3NTdfQXY5U2NrdDM0YnJoaUtPNHBWMm1sTnZXTWpLRWU4VFhLRGF6NTRBek9yRlFLY1ZCWE9IcGRjalRhYmc2MTdhMnNuZUJvUEhVZFNlaFY1NVlCOEFJOGRqOU04dklNNVBsWmtFM0NPei1fY0IzZWRPMWhNdks1SkRYMGc2MnBYUktOT1FGMW9WeUJnd2NfWXlCMWY2ZDZ1d050QmMzak11MU53Tl8zblhUVjZ4aUtfd21oTjQ5Zw?oc=5",
-          "originalTitle": "Ya no hay caos gratis en GTA 6: Rockstar explica por qué tus crímenes y violencia ahora tienen consecuencias - Vandal"
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-sera-recordado-hasta-el-fin-de-los-dias-y-ya-comparte-sitio-junto-a-algunos-de-los-escritores-mas-importantes-de-la-historia",
+          "originalTitle": "GTA 6 será recordado hasta el fin de los días y ya comparte sitio junto a algunos de los escritores más importantes de la historia"
         }
       ]
     },
@@ -505,32 +493,44 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/1/20261211732773_1.jpg",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/07/fortnite-infinite-ai-1796663079953.png",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Noticia de tono cultural y de diseño de videojuegos que aborda el grado de detalle gráfico y documental alcanzado en la producción.",
+      "biasAnalysis": "Reportaje especializado sobre el uso de la inteligencia artificial generativa en el desarrollo de videojuegos y la respuesta de creadores y usuarios.",
       "es": {
-        "headline": "GTA 6 recrea un defecto lumínico real en las calles del estado de Florida",
-        "summary": "Las farolas de tono morado en Leonida replican un fallo de fabricación real en los diodos LED del alumbrado público estadounidense.",
+        "headline": "Crece el debate en la industria del videojuego por el empleo de IA generativa en grandes títulos",
+        "summary": "Estudios destacados defienden la integración de algoritmos de automatización mientras usuarios y creativos exigen salvaguardas artísticas.",
         "fullArticle": [
-          "Desde el desembarco de Grand Theft Auto VI en el mercado el pasado noviembre, los usuarios continúan localizando particularidades gráficas que demuestran el exhaustivo trabajo de documentación llevado a cabo por los diseñadores de Rockstar.",
-          "Uno de los hallazgos más comentados en foros especializados es la presencia de farolas de color violeta en determinadas avenidas de Leonida, un detalle que inicialmente se interpretó como una decisión artística o un fallo de renderizado.",
-          "Sin embargo, el motivo responde a una situación verídica: en diversas ciudades de Florida se instalaron hace años lotes defectuosos de luminarias LED cuyo recubrimiento fosforescente se degradó rápidamente, dejando al descubierto una luz ultravioleta morada.",
-          "La integración intencionada de este defecto en el juego evidencia el nivel de atención al detalle que el estudio ha impreso a su mundo abierto, trasladando estampas hiperrealistas de la geografía urbana de Estados Unidos."
+          "La adopción de herramientas de inteligencia artificial en la fase de producción de videojuegos se ha convertido en el centro de un intenso debate ético y técnico dentro del sector del entretenimiento digital.",
+          "Responsables de grandes firmas de desarrollo han reafirmado públicamente su apuesta por estas tecnologías para agilizar procesos de diseño gráfico y redacción de contenidos secundarios, a pesar de los recelos expresados por sectores de la comunidad de jugadores.",
+          "Asimismo, casos recientes en los que se admitió el uso de modelos generativos en la localización o redacción de expansiones han derivado en compromisos para reescribir textos con personal humano tras las quejas de los usuarios.",
+          "La controversia refleja la tensión entre la optimización de costes de producción en superproducciones y la defensa del trabajo creativo tradicional."
         ],
-        "whatHappened": "Jugadores descubren que las farolas moradas de GTA 6 recrean un problema técnico real del alumbrado de Florida.",
-        "whyItMatters": "Ilustra el grado de fidelidad técnica y contextual que la industria del videojuego destina a sus grandes producciones.",
-        "perspectives": "Comentaristas tecnológicos alaban la fidelidad ambiental frente a quienes lo atribuyeron inicialmente a errores de programación gráfica."
+        "whatHappened": "Las grandes editoras de videojuegos reafirman el uso de IA en desarrollo mientras surgen protestas de usuarios por la calidad estética y laboral.",
+        "whyItMatters": "Define el modelo de producción futuro en una de las industrias creativas de mayor facturación del mundo.",
+        "perspectives": "Los ejecutivos ven la IA como una herramienta imprescindible de escala, mientras los creativos demandan límites para proteger el talento humano."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026340011/el-curioso-detalle-de-gta-6-tiene-farolas-moradas-por-culpa-de-una-chapuza-real-en-las-calles-de-florida/",
-          "originalTitle": "El curioso detalle de GTA 6: tiene farolas moradas por culpa de una chapuza real en las calles de Florida"
+          "url": "https://vandal.elespanol.com/noticia/2026341022/el-jefe-de-epic-games-defiende-el-uso-de-ia-en-fortnite-pese-a-las-criticas-de-los-jugadores-vamos-con-todo/",
+          "originalTitle": "El jefe de Epic Games defiende el uso de IA en Fortnite pese a las críticas de los jugadores: 'Vamos con todo'"
+        },
+        {
+          "name": "IGN Games",
+          "bias": "center",
+          "url": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+          "originalTitle": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify"
+        },
+        {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026341018/el-director-de-crusader-kings-3-admite-haber-usado-ia-para-escribir-su-ultimo-dlc-y-promete-rehacer-los-textos/",
+          "originalTitle": "El director de Crusader Kings 3 admite haber usado IA para escribir su último DLC y promete rehacer los textos"
         }
       ]
     },
@@ -541,68 +541,68 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://i.blogs.es/6ab703/harmony/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre propiedad intelectual y plataformas digitales, informada a partir de las decisiones corporativas de YouTube sobre derechos de autor.",
+      "biasAnalysis": "Análisis tecnológico riguroso sobre la independencia operativa del ecosistema de software chino frente a las plataformas de Estados Unidos.",
       "es": {
-        "headline": "YouTube retira la monetización de la música creada íntegramente mediante inteligencia artificial",
-        "summary": "La plataforma sigue los pasos de otros servicios de streaming y estrena herramientas para detectar imitaciones de voz de artistas.",
+        "headline": "Huawei alcanza los 100 millones de dispositivos con su propio sistema operativo sin Android ni iOS",
+        "summary": "La tecnológica china consolida el despliegue de HarmonyOS independiente y afronta el reto de ampliar la compatibilidad global de aplicaciones.",
         "fullArticle": [
-          "YouTube ha decidido retirar la monetización a todas aquellas pistas y producciones musicales generadas de forma íntegra mediante inteligencia artificial en su plataforma, reordenando los fondos de reparto destinados a los creadores.",
-          "La medida se suma a iniciativas similares adoptadas recientemente por plataformas como Deezer y Tidal, orientadas a proteger los ingresos de compositores e intérpretes humanos frente a la proliferación de contenidos sintéticos.",
-          "Junto a esta restricción económica, la compañía tecnológica ha lanzado una nueva herramienta de detección biométrica diseñada para identificar y denunciar automáticamente a canales que clonan la voz o identidad de cantantes reconocidos.",
-          "La industria fonográfica ha valorado positivamente la decisión como un paso crucial para regular el impacto de los algoritmos generativos sobre los derechos de autor y el ecosistema creativo profesional."
+          "Siete años después de las restricciones comerciales internacionales que limitaron su acceso a las licencias de software estadounidenses, Huawei ha alcanzado la cifra de 100 millones de dispositivos funcionando de manera exclusiva bajo su propio sistema operativo.",
+          "El hito confirma la capacidad del fabricante para estructurar un ecosistema de software autosuficiente dentro del mercado asiático, rompiendo el duopolio histórico ejercido por Android e iOS.",
+          "Sin embargo, los responsables de la compañía señalan que la siguiente fase del proyecto entraña la mayor dificultad técnica: convencer a los desarrolladores internacionales para adaptar masivamente sus aplicaciones a la nueva arquitectura sin depender de emuladores.",
+          "El avance es seguido de cerca por el sector de la telefonía móvil como caso de estudio sobre resiliencia tecnológica e independencia de infraestructuras críticas."
         ],
-        "whatHappened": "YouTube elimina los ingresos publicitarios para pistas generadas al 100% con IA e introduce detección contra imitaciones de voz.",
-        "whyItMatters": "Marca un precedente relevante para la protección laboral y económica de compositores y cantantes ante la avalancha de música automatizada.",
-        "perspectives": "La industria musical tradicional aplaude el freno al contenido automatizado, mientras desarrolladores de IA reclaman un marco de licencia justo."
+        "whatHappened": "Huawei alcanza 100 millones de equipos activos con su sistema operativo propietario desacoplado de las plataformas norteamericanas.",
+        "whyItMatters": "Demuestra la viabilidad de una tercera plataforma móvil a gran escala ante bloqueos comerciales.",
+        "perspectives": "Analistas destacan el éxito de implantación local en China, pero advierten del reto que supone la expansión en mercados occidentales."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-          "originalTitle": "YouTube is demonetizing AI music"
+          "url": "https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil",
+          "originalTitle": "Huawei ya tiene 100 millones de dispositivos sin Android ni iOS: ahora viene verdaderamente lo difícil"
         }
       ]
     },
     {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura basada en análisis del sector tecnológico sobre la hoja de ruta de software de Apple en el ámbito de los asistentes inteligentes.",
+      "biasAnalysis": "Noticia sobre acuerdos de estándares industriales en el ecosistema de desarrollo de software e inteligencia artificial.",
       "es": {
-        "headline": "Apple proyecta una tienda específica de agentes inteligentes integrada en su ecosistema",
-        "summary": "La compañía trabaja en una plataforma para facilitar la interacción de Siri con asistentes de terceros especializados en tareas complejas.",
+        "headline": "Nvidia, Microsoft y OpenAI acuerdan un estándar de interoperabilidad para agentes de inteligencia artificial",
+        "summary": "Las grandes tecnológicas se alían para fijar protocolos comunes que permitan a los asistentes virtuales compartir competencias entre plataformas.",
         "fullArticle": [
-          "Los planes de Apple para transformar su asistente de voz Siri en una entidad autónoma capaz de ejecutar acciones complejas contemplan la creación de un espacio propio dentro de la App Store dedicado a agentes de software.",
-          "Informaciones del sector apuntan a que los usuarios podrán contratar e instalar agentes desarrollados por terceras empresas, permitiendo a los dispositivos realizar compras, gestionar trámites o coordinar calendarios entre diferentes aplicaciones de forma fluida.",
-          "Esta estrategia permitiría a la firma de Cupertino capitalizar el desarrollo externo de inteligencia artificial aplicada, aplicando un modelo de comisiones y verificación de seguridad análogo al de su tradicional tienda de aplicaciones.",
-          "El proyecto se encuentra en fase de desarrollo y representaría el salto cualitativo de los asistentes desde meros sistemas de respuesta verbal hacia herramientas de automatización personal."
+          "Las principales corporaciones del sector de la inteligencia artificial —incluyendo a Nvidia, Microsoft, OpenAI y Notion— han anunciado una alianza estratégica para adoptar estándares universales de compatibilidad entre agentes autónomos.",
+          "Bajo la denominación de 'Interoperable Context', el acuerdo establece las bases técnicas para que los asistentes virtuales y modelos lingüísticos puedan intercambiar herramientas, extensiones e instrucciones de forma fluida a través de diferentes sistemas operativos.",
+          "Hasta el momento, los agentes inteligentes funcionaban en entornos cerrados, obligando a los usuarios a duplicar integraciones para cada software corporativo.",
+          "Los promotores de la iniciativa afirman que la estandarización acelerará el despliegue de soluciones de automatización en entornos empresariales y de productividad."
         ],
-        "whatHappened": "Apple estudia crear un escaparate de agentes de IA dentro de su ecosistema para ampliar las capacidades resolutivas de Siri.",
-        "whyItMatters": "Transformaría los dispositivos móviles en plataformas activas de automatización personal y redefiniría el negocio del software móvil.",
-        "perspectives": "Analistas destacan la ventaja competitiva del ecosistema cerrado de Apple, a la vez que reguladores observan con atención su control del mercado."
+        "whatHappened": "Nvidia, Microsoft y OpenAI impulsan el estándar 'Interoperable Context' para interconectar agentes de IA entre distintas aplicaciones.",
+        "whyItMatters": "Permitirá que los asistentes inteligentes trabajen conjuntamente sin importar qué empresa haya desarrollado la aplicación.",
+        "perspectives": "La industria celebra la iniciativa para evitar la fragmentación de ecosistemas en la era del software autónomo."
       },
       "sources": [
         {
           "name": "The Verge",
           "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-          "originalTitle": "Apple could build an App Store for AI agents"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "originalTitle": "Nvidia, Microsoft, and OpenAI team up to connect AI agents"
         }
       ]
     },
@@ -613,38 +613,32 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/GKOTN5SBIJMD7AU7ACBZG4MKQA.jpg?auth=680dbfaad4f54c0c80c11d5d83d31504308201671d8564d0447e1cc1ee568024",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/PKA2WY2GAVCEXJZLBOJ3CXX3UY.jpg?auth=2e2817bb245c3968594428f69b6df954a1cb4b8de86a60ce2af9ae4d21963946",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Crónica deportiva neutral y descriptiva sobre un encuentro histórico de Primera División con once goles en el marcador.",
+      "biasAnalysis": "Crónica deportiva sobre la clasificación de la Selección Española Sub-17 a semifinales del Mundial.",
       "es": {
-        "headline": "El Real Betis se impone al Atlético de Madrid por 5-6 en un partido histórico con once goles",
-        "summary": "Los verdiblancos vencen en el Metropolitano en el minuto 99 tras continuas alternativas en el marcador de la jornada 15.",
+        "headline": "España alcanza las semifinales del Mundial Sub-17 tras vencer a Argentina en la tanda de penaltis",
+        "summary": "Una sobresaliente actuación del guardameta Ponce, que detuvo dos lanzamientos decisivos, clasifica a la Selección Española en la cita planetaria.",
         "fullArticle": [
-          "El Atlético de Madrid y el Real Betis protagonizaron en el estadio Metropolitano uno de los encuentros más extraordinarios de la historia reciente de LaLiga EA Sports, saldado con un triunfo visitante por 5-6 en el tiempo añadido.",
-          "El conjunto colchonero se adelantó inicialmente con un 2-0 favorable, pero los béticos voltearon el resultado en apenas dieciséis minutos hasta alcanzar un 2-4 provisional. El Atlético logró rehacerse y empatar, desatando un intercambio continuo de tantos.",
-          "En el tramo final, Parrot devolvió las tablas y Abde anotó el definitivo sexto gol verdiblanco en el minuto 99, cerrando una cuenta anotadora casi sin precedentes en la competición nacional.",
-          "El resultado frena en seco las aspiraciones ligueras del equipo de Diego Simeone en la decimoquinta jornada del campeonato y afianza al Real Betis en la lucha por las posiciones europeas."
+          "La Selección Española de fútbol Sub-17 ha sellado su clasificación para las semifinales del Campeonato del Mundo tras superar un agónico duelo de cuartos de final frente al combinado de Argentina.",
+          "Tras finalizar el tiempo reglamentario con empate en el marcador, el encuentro se resolvió en una tanda de penaltis donde emergió la figura del guardameta Ponce, quien detuvo dos penas máximas para certificar el triunfo de la plantilla nacional.",
+          "El combinado español mantiene intactas sus opciones de conquistar el único título mundial de categorías inferiores que aún no figura en sus vitrinas oficiales.",
+          "El cuerpo técnico ha destacado la entereza psicológica del grupo en momentos de alta presión y ya prepara el cruce de semifinales que se disputará esta semana."
         ],
-        "whatHappened": "El Betis derrota 5-6 al Atlético de Madrid en el Metropolitano con un gol en el minuto 99 tras once tantos.",
-        "whyItMatters": "Es uno de los partidos con más goles del fútbol español contemporáneo y modifica los puestos altos de la clasificación.",
-        "perspectives": "La prensa deportiva nacional califica el duelo de 'oda al fútbol' y de choque memorable por su constante ritmo ofensivo."
+        "whatHappened": "España Sub-17 elimina a Argentina en penaltis con dos paradas clave de su portero y accede a semifinales del Mundial.",
+        "whyItMatters": "El equipo se sitúa a dos partidos de lograr el único trofeo de selecciones que le resta al fútbol español.",
+        "perspectives": "La prensa deportiva ensalza el talento defensivo y la templanza de la plantilla juvenil."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/un-partido-para-la-historia-f202612-n/",
-          "originalTitle": "Un partido para la historia"
-        },
-        {
-          "name": "AS Deportes",
-          "bias": "center",
-          "url": "https://as.com/futbol/gano-el-betis-en-la-oda-al-futbol-f202612-n/",
-          "originalTitle": "Ganó el Betis en la oda al fútbol"
+          "url": "https://as.com/futbol/seleccion/ponce-mete-a-espana-en-semifinales-f202612-n/",
+          "originalTitle": "Ponce mete a España en semifinales"
         }
       ]
     }
