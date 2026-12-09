@@ -1,10 +1,58 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T19:02:09.791Z",
-  "dailyDigest": "España vive un clima de tensión institucional durante el traspaso de poderes, mientras la política europea observa con cautela el ascenso de la ultraderecha en Alemania. En el ámbito tecnológico, la seguridad de la IA y el lanzamiento de GTA VI dominan la conversación global.",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T03:07:42.524Z",
+  "dailyDigest": "El panorama político español afronta un tenso traspaso de poderes tras los comicios del 29N mientras se desmienten desinformaciones sintéticas sobre líderes políticos. En el plano internacional, la ultraderecha alemana alcanza su primer gobierno regional en Sajonia-Anhalt y el sector tecnológico vigila de cerca la regulación de la inteligencia artificial.",
   "articles": [
     {
       "id": "esp-1",
+      "category": "espana",
+      "importance": 5,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "bulo_desmentido",
+      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/TWITTER-17-1024x576.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "biasAnalysis": "La verificación técnica de Newtral desmonta de forma concluyente una imagen manipulada con herramientas generativas tras el reciente arresto policial de Miñanco. Los medios de centro y derecha reportan objetivamente las diligencias penales contra el histórico narco, mientras las redes sociales amplificaron el montaje para generar desgaste partidista.",
+      "es": {
+        "headline": "Desmentida la imagen generada con inteligencia artificial de Feijóo junto a Sito Miñanco",
+        "summary": "Una supuesta fotografía que mostraba al líder del Partido Popular con el narcotraficante gallego resulta ser un montaje sintético viralizado tras el último arresto del capo.",
+        "fullArticle": [
+          "Una imagen viralizada en las últimas horas en diversas plataformas digitales pretendía mostrar al presidente del Partido Popular, Alberto Núñez Feijóo, departiendo en actitud distendida junto al histórico narcotraficante gallego José Ramón Prado Bugallo, conocido como 'Sito Miñanco'. La difusión del contenido coincidió de forma directa con la reciente detención de este último en Galicia, en el marco de una vasta operación contra el tráfico de sustancias ilícitas.",
+          "El análisis técnico y forense realizado por verificadores independientes, entre ellos Newtral, ha determinado categóricamente que la instantánea no corresponde a un documento real, sino a una creación sintética elaborada mediante herramientas de inteligencia artificial generativa. Diversas inconsistencias morfológicas en las extremidades, fallos de iluminación y artefactos en el fondo de la imagen evidencian su manufactura digital.",
+          "El origen de este montaje se produce al calor de la repercusión judicial del caso Miñanco, quien recientemente ha reingresado en prisión provisional sin fianza imputado por un delito contra la salud pública, tras ser interceptado con un alijo de más de cinco toneladas de cocaína en A Guarda. Este contexto fue aprovechado por perfiles anónimos para reactivar la controversia sobre los vínculos de figuras públicas en Galicia durante las décadas pasadas.",
+          "Los expertos en desinformación alertan sobre la sofisticación creciente del contenido manipulado con IA en los periodos de transición política y recomiendan a los ciudadanos acudir siempre a fuentes contrastadas antes de redifundir documentos visuales de procedencia dudosa."
+        ],
+        "whatHappened": "Verificadores confirman que la foto viral de Alberto Núñez Feijóo junto a Sito Miñanco es una falsificación creada mediante inteligencia artificial.",
+        "whyItMatters": "El uso de 'deepfakes' visuales en plena coyuntura política busca erosionar la credibilidad institucional y desinformar al electorado con acusaciones infundadas.",
+        "perspectives": "Los verificadores señalan la falsedad técnica irrefutable del documento, mientras la crónica judicial centra el foco estrictamente en la investigación penal contra la red de narcotráfico."
+      },
+      "sources": [
+        {
+          "name": "Newtral (Verificación)",
+          "bias": "center",
+          "url": "https://www.newtral.es/foto-feijoo-sito-minanco-es-ia/20261208/",
+          "originalTitle": "La foto de Feijóo junto al ‘narco’ Sito Miñanco es falsa: está generada con IA"
+        },
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-08/prision-sin-fianza-sito-minanco-operacion-cambados-cocaina_4480263/",
+          "originalTitle": "La jueza decreta el ingreso en prisión sin fianza del narcotraficante Sito Miñanco por un \"delito grave contra la salud pública\""
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/07/6b16f152fc6c8382248b4578.html",
+          "originalTitle": "Sito Miñanco, de vuelta al narco tras recurrir su sentencia a 17 años de cárcel: \"No me arrepiento de nada\""
+        }
+      ]
+    },
+    {
+      "id": "esp-2",
       "category": "espana",
       "importance": 5,
       "readMinutes": 4,
@@ -16,158 +64,128 @@
         "center": 1,
         "right": 1
       },
-      "biasAnalysis": "La noticia está ampliamente cubierta. Los medios de izquierda enfatizan la desconfianza institucional, mientras que los de derecha se centran en las exigencias de Feijóo para limitar la acción del Gobierno saliente.",
+      "biasAnalysis": "La cobertura refleja una clara polarización editorial: la prensa progresista acusa al PP de extralimitarse y debilitar las instituciones en funciones, mientras la prensa conservadora respalda la exigencia de frenar medidas de gracia polémicas antes del relevo ministerial.",
       "es": {
-        "headline": "Tensión institucional en el inicio del traspaso de poderes entre el Gobierno y el PP",
-        "summary": "El Partido Popular y el PSOE intercambian críticas por las condiciones del relevo gubernamental tras las elecciones del 29N.",
+        "headline": "Tensión entre el PP y el Gobierno en funciones por el protocolo de traspaso de poderes",
+        "summary": "Génova remite una lista de 93 requerimientos a La Moncloa, entre los que figura evitar medidas de gracia de última hora, lo que ha provocado una dura respuesta del Ejecutivo saliente.",
         "fullArticle": [
-          "El proceso de traspaso de poderes en España ha comenzado con un notable choque de posturas entre el Ejecutivo en funciones y el Partido Popular. Alberto Núñez Feijóo ha remitido una lista de 93 peticiones a la Moncloa, entre las que destaca la exigencia de evitar indultos de última hora, específicamente mencionando al Fiscal General, García Ortiz. Esta maniobra ha sido calificada por el Gobierno saliente como una injerencia que excede las competencias legales del partido ganador.",
-          "Desde el Palacio de la Moncloa se asegura que el traspaso será 'ejemplar' y que se está trabajando en un dossier exhaustivo con todos los expedientes en curso. Sin embargo, han rechazado de plano lo que consideran exigencias 'insidiosas' por parte de los populares, recordando que el artículo 21 de la Ley del Gobierno ya regula las limitaciones de un Ejecutivo en funciones sin necesidad de acuerdos privados adicionales.",
-          "Por su parte, el Partido Popular, en alianza con Vox, ha anunciado su intención de impulsar una comisión de investigación en el Congreso sobre el sistema electoral. Esta decisión busca analizar el proceso de escrutinio y el voto CERA, alimentando un debate sobre la transparencia del sistema que ha generado malestar en las filas socialistas y en diversos sectores institucionales.",
-          "Analistas políticos coinciden en que este inicio de legislatura está marcado por una profunda desconfianza mutua. Mientras el bloque conservador busca blindar su futura gestión limitando la capacidad de maniobra del PSOE en sus últimos días, los socialistas denuncian un intento de deslegitimación de las instituciones que podría condicionar la estabilidad política de los próximos meses."
+          "El proceso de transición institucional tras las elecciones generales del 29 de noviembre ha encendido un agrio enfrentamiento entre el Partido Popular y el Gobierno en funciones. La dirección de los populares remitió a La Moncloa un documento con 93 exigencias específicas para coordinar el traspaso de carteras, entre las que destaca la petición expresa de no aprobar indultos polémicos en sus últimas semanas.",
+          "Desde el Ejecutivo en funciones se ha respondido con severidad a estas demandas, calificándolas de injerencias improcedentes e insidiosas que van más allá del marco regulador del artículo 21 de la Ley del Gobierno. Fuentes gubernamentales aseguran que los distintos ministerios llevan días elaborando con discreción y pulcritud los dossiers correspondientes para garantizar una transferencia técnica intachable.",
+          "Por su parte, el equipo de Alberto Núñez Feijóo defiende que la amplitud de sus requerimientos responde a la necesidad de preservar la transparencia y evitar decisiones administrativas irreversibles en sectores clave de la administración pública antes de que el nuevo parlamento tome posesión de sus funciones.",
+          "Este choque protocolario coincide además con las iniciativas acordadas entre el PP y Vox en el Congreso para abrir comisiones sobre los procesos electorales recientes, un movimiento que los partidos del bloque saliente interpretan como una estrategia de desgaste y desconfianza institucional antes de iniciar el mandato."
         ],
-        "whatHappened": "PP y PSOE discrepan sobre las condiciones del traspaso de poderes, con el PP pidiendo límites a los indultos y el Gobierno defendiendo su legalidad.",
-        "whyItMatters": "Un traspaso de poderes conflictivo puede retrasar la toma de decisiones críticas y aumentar la polarización política en el país.",
-        "perspectives": "La izquierda ve una amenaza a la normalidad democrática; la derecha ve una necesidad de control ante un gobierno que consideran 'agotado'."
+        "whatHappened": "El Partido Popular envió una relación de 93 peticiones para condicionar el traspaso de poderes con el Ejecutivo en funciones, provocando el rechazo de Moncloa.",
+        "whyItMatters": "Un traspaso de poderes conflictivo afecta a la continuidad de la gestión del Estado y a la estabilidad institucional en vísperas de la constitución de las nuevas Cortes.",
+        "perspectives": "Desde la izquierda se censura la actitud del PP como una vulneración de las competencias legales de un gobierno en funciones; desde la derecha se justifica la fiscalización para evitar resoluciones discrecionales de última hora."
       },
       "sources": [
         {
-          "name": "20Minutos",
+          "name": "20Minutos Nacional",
           "bias": "center",
           "url": "https://www.20minutos.es/nacional/pp-psoe-chocan-por-traspaso-poderes-intentar-feijoo-evitar-indulto-garcia-ortiz_7070582_0.html",
           "originalTitle": "PP y PSOE chocan por el traspaso de poderes al intentar Feijóo evitar el indulto a García Ortiz"
         },
         {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-08/la-legislatura-empieza-sembrando-desconfianza-institucional.html",
-          "originalTitle": "La legislatura empieza sembrando desconfianza institucional"
-        },
-        {
           "name": "El Mundo",
           "bias": "right",
           "url": "https://www.elmundo.es/espana/2026/12/07/6b169801fc6c83ea768b456d.html",
-          "originalTitle": "El Gobierno en funciones replica al PP que no aceptará exigencias 'ilegales o insidiosas'"
-        }
-      ]
-    },
-    {
-      "id": "esp-2",
-      "category": "espana",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/gUAPmvb4JyZReCvOzl6QMIC1gdY=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb88%2Fb14%2F3ab%2Fb88b143aba78d9f1ce0f03d115a37a21.jpg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 1
-      },
-      "biasAnalysis": "Información basada en hechos judiciales. Los medios de derecha subrayan la reincidencia del narco y los fallos del sistema que le permitieron estar en libertad.",
-      "es": {
-        "headline": "Prisión sin fianza para Sito Miñanco tras su última detención en Galicia",
-        "summary": "La jueza aprecia riesgo de fuga y reiteración delictiva tras la incautación de cinco toneladas de cocaína.",
-        "fullArticle": [
-          "José Ramón Prado Bugallo, conocido como Sito Miñanco, ha regresado a prisión provisional por orden del Tribunal de Instancia de Cambados. El histórico narcotraficante gallego fue arrestado en A Guarda en el marco de una operación que permitió la incautación de más de cinco toneladas de cocaína. La jueza encargada del caso ha decretado su ingreso en prisión sin fianza, citando la extrema gravedad del delito contra la salud pública.",
-          "La detención se produjo mientras Miñanco se encontraba en libertad a la espera de que se resolviera un recurso contra una sentencia previa de 17 años de cárcel. Los investigadores sospechan que el capo utilizaba su libertad condicional para coordinar nuevas operaciones de narcotráfico a gran escala, posiblemente en colaboración con organizaciones criminales del Este de Europa.",
-          "Durante su traslado a los juzgados, Miñanco mantuvo una actitud desafiante, llegando a declarar ante los medios que no se arrepentía de sus actos. Este nuevo arresto pone de manifiesto las dificultades del sistema judicial para mantener bajo control a figuras de alto perfil del narcotráfico que aprovechan los resquicios legales y los retrasos en las sentencias definitivas.",
-          "La operación, liderada por la Policía Nacional, continúa abierta y no se descartan nuevas detenciones en las próximas horas. El foco se centra ahora en rastrear la red de blanqueo de capitales que permitía a la organización financiar estos alijos millonarios y mantener una infraestructura logística capaz de burlar los controles costeros."
-        ],
-        "whatHappened": "Sito Miñanco ha sido enviado a prisión sin fianza tras ser interceptado con un alijo de cinco toneladas de cocaína en Galicia.",
-        "whyItMatters": "Representa un golpe importante al narcotráfico en España y reabre el debate sobre los beneficios penitenciarios para delincuentes reincidentes.",
-        "perspectives": "La policía destaca el éxito de la operación; sectores jurídicos debaten sobre la lentitud de los recursos judiciales que permiten la libertad de estos capos."
-      },
-      "sources": [
-        {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-08/prision-sin-fianza-sito-minanco-operacion-cambados-cocaina_4480263/",
-          "originalTitle": "La jueza decreta el ingreso en prisión sin fianza del narcotraficante Sito Miñanco"
+          "originalTitle": "El Gobierno en funciones replica al PP que no aceptará exigencias \"ilegales o insidiosas\" y que hará un traspaso de poderes \"ejemplar\""
         },
         {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/galicia/prision-minanco-delito-extrema-gravedad-salud-publica-20261208183646-nt.html",
-          "originalTitle": "Prisión para Miñanco por un delito «de extrema gravedad» contra la salud pública"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/opinion/zona-critica/perder-ganar_129_13721266.html",
+          "originalTitle": "Saber perder y saber ganar"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
-      "verdict": "bulo_desmentido",
-      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/TWITTER-17-1024x576.jpg",
+      "verdict": "contrastado",
+      "imageUrl": "https://static.eldiario.es/clip/7d4ce543-dac9-4aad-9bb3-572902addd66_16-9-discover-aspect-ratio_default_0_x2501y883.jpg",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
+        "left": 2,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Verificación técnica objetiva realizada por Newtral. Se confirma el uso de herramientas de IA para manipular la opinión pública.",
+      "biasAnalysis": "Los análisis de la prensa progresista destacan las contradicciones ideológicas y estratégicas que afronta Vox al negociar con el PP frente al sector empresarial, prestando especial atención al coste electoral que históricamente asumen los socios minoritarios de gobierno.",
       "es": {
-        "headline": "Desmentida la imagen viral de Feijóo junto al narcotraficante Sito Miñanco",
-        "summary": "Expertos confirman que la fotografía que circula en redes sociales ha sido generada mediante inteligencia artificial.",
+        "headline": "Las discrepancias migratorias con la patronal complican la entente entre el PP y Vox",
+        "summary": "Las críticas de Santiago Abascal a las contrataciones en origen por parte de las empresas abren una brecha entre las exigencias de Vox y la agenda económica tradicional de la derecha.",
         "fullArticle": [
-          "En las últimas horas, una supuesta fotografía de Alberto Núñez Feijóo junto a Sito Miñanco ha inundado las redes sociales, coincidiendo con la reciente detención del narcotraficante. Sin embargo, verificadores de datos han confirmado que la imagen es completamente falsa y ha sido creada utilizando herramientas avanzadas de generación por inteligencia artificial.",
-          "El análisis técnico revela inconsistencias típicas de la IA, como deformaciones en las manos de los sujetos y un fondo con texturas irreales que no corresponden a ninguna localización física identificable. Además, no existe registro alguno de este encuentro en archivos periodísticos ni en las agendas oficiales de los implicados en las fechas sugeridas.",
-          "Este tipo de contenidos manipulados suelen viralizarse en momentos de alta tensión política para erosionar la imagen de líderes públicos. En este caso, el bulo intenta reactivar polémicas pasadas sobre el entorno del líder del PP, aprovechando la actualidad judicial de Miñanco para dotar de verosimilitud a una mentira fabricada.",
-          "Las autoridades y expertos en ciberseguridad recomiendan a los ciudadanos verificar la fuente de las imágenes antes de compartirlas, especialmente aquellas que carecen de autoría clara o que aparecen exclusivamente en perfiles anónimos de redes sociales."
+          "Las negociaciones para articular mayorías parlamentarias y eventuales pactos entre el Partido Popular y Vox han encontrado su primer obstáculo de calado en materia económica y laboral. Las duras declaraciones de los dirigentes de Vox contra la patronal CEOE, a la que acusan de promover la importación de mano de obra barata, han tensionado las relaciones con los interlocutores empresariales.",
+          "El empresariado, encabezado por Antonio Garamendi, había adoptado una postura pragmática tras los comicios generales, pero ha marcado distancias firmes ante lo que califica de derivas populistas contrarias a las necesidades reales de contratación en sectores como el agrario, la hostelería o la construcción.",
+          "Analistas políticos recuerdan la denominada 'ley del pez grande', una dinámica recurrente en los ejecutivos de coalición europeos y autonómicos donde el socio júnior suele sufrir un desgaste electoral considerable frente al partido mayoritario, lo que empuja a formaciones como Vox a endurecer su discurso para preservar su identidad ante su electorado más joven.",
+          "El equilibrio entre garantizar la estabilidad de las inversiones y contentar los postulados soberanistas en política migratoria y laboral representará una prueba crucial durante las conversaciones formales previas a la constitución de los órganos de gobierno."
         ],
-        "whatHappened": "Una foto de Feijóo con Sito Miñanco se hizo viral, pero es un montaje creado con inteligencia artificial.",
-        "whyItMatters": "Muestra el peligro de la desinformación y cómo la IA puede usarse para manipular el debate político en tiempo real.",
-        "perspectives": "Los verificadores alertan sobre la sofisticación de los bulos; los partidos políticos piden mayor regulación contra las 'fake news'."
+        "whatHappened": "Vox mantiene una línea dura contra la patronal por la gestión de la mano de obra extranjera, dificultando las negociaciones programáticas de la derecha.",
+        "whyItMatters": "El modelo laboral y la seguridad jurídica para la contratación de trabajadores afectan de manera inmediata a la competitividad de las empresas y al empleo en España.",
+        "perspectives": "Vox sostiene que defiende el salario de los trabajadores nacionales frente al dumping salarial, mientras la patronal y sectores moderados advierten sobre la escasez crítica de mano de obra en sectores esenciales."
       },
       "sources": [
         {
-          "name": "Newtral",
-          "bias": "center",
-          "url": "https://www.newtral.es/foto-feijoo-sito-minanco-es-ia/20261208/",
-          "originalTitle": "La foto de Feijóo junto al ‘narco’ Sito Miñanco es falsa: está generada con IA"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/ataques-vox-patronal-contratacion-inmigrantes-primer-escollo-entendimiento-pp_1_13716364.html",
+          "originalTitle": "Los ataques de Vox a la patronal por la contratación de inmigrantes, primer escollo para un entendimiento con el PP"
+        },
+        {
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/el-pez-grande-se-come-al-chico-la-regla-de-los-gobiernos-de-coalicion-que-ahora-amenaza-a-vox.html",
+          "originalTitle": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox"
         }
       ]
     },
     {
       "id": "esp-4",
       "category": "espana",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "opinativo",
-      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/07/1521003440-RPbuY245tHaLgu3iXs4dYQL-1200x840@diario_abc.JPG",
+      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/1521250131-RWAt8Ez6cYdFtiEh3ozQ5FL-1200x840@diario_abc.JPG",
       "biasDistribution": {
         "left": 1,
         "center": 0,
-        "right": 1
+        "right": 2
       },
-      "biasAnalysis": "Análisis de estrategia política. El País enfoca el riesgo para Vox, mientras que ABC se centra en la fragmentación de la izquierda.",
+      "biasAnalysis": "El debate sucesorio en el PSOE suscita lecturas encontradas: las fuentes veteranas socialistas y la prensa de centro-derecha señalan el agotamiento del modelo personalista de Pedro Sánchez, mientras se discute la oportunidad de situar por primera vez a una mujer al frente de la organización.",
       "es": {
-        "headline": "Los desafíos de las coaliciones: el desgaste de los socios minoritarios tras el 29N",
-        "summary": "Tanto Vox como el Frente Amplio enfrentan crisis internas y fugas de apoyos tras los resultados electorales.",
+        "headline": "El PSOE inicia un periodo de introspección interna y debate sobre su futuro liderazgo",
+        "summary": "Voces históricas y dirigentes territoriales reclaman una rápida adaptación al papel de oposición parlamentaria y abordan la renovación orgánica del partido.",
         "fullArticle": [
-          "La política española post-29N está revelando una tendencia común en los gobiernos de coalición: el desgaste severo de los socios júnior. Vox, a pesar de su papel clave para la formación de un bloque de derecha, se enfrenta al dilema de cómo mantener su discurso antisistema mientras gestiona carteras ministeriales, una situación que históricamente ha beneficiado al partido mayoritario, en este caso el PP.",
-          "En el otro espectro, el Frente Amplio (la coalición a la izquierda del PSOE) muestra signos de resquebrajamiento. Los resultados electorales han provocado la fuga de socios regionalistas que consideran que la marca nacional ha diluido sus reivindicaciones locales. Las prisas en la campaña y las diferencias ideológicas internas han pasado factura a un espacio que no ha logrado movilizar a su electorado tradicional.",
-          "Expertos señalan que la 'regla del pez grande' está más vigente que nunca. Los partidos mayoritarios tienden a capitalizar los éxitos de la gestión, mientras que los socios menores cargan con el desgaste de las decisiones polémicas. Esto obliga a Vox y al Frente Amplio a buscar estrategias de diferenciación agresivas que, a menudo, generan inestabilidad dentro de las propias coaliciones.",
-          "El futuro de estas formaciones dependerá de su capacidad para adaptarse a un nuevo rol. Para Vox, el reto es no aparecer como una simple 'muleta' del PP; para el Frente Amplio, la tarea urgente es reconstruir una unidad que parece perdida tras el fracaso de Sumar en la legislatura anterior."
+          "El resultado electoral del 29 de noviembre ha acelerado los debates internos dentro del Partido Socialista Obrero Español respecto al modelo organizativo y las estrategias que deben guiar a la formación en los próximos años desde los bancos de la oposición.",
+          "Declaraciones de veteranos dirigentes, como el expresidente andaluz Manuel Chaves o el exministro Jordi Sevilla, coinciden en la conveniencia de reconstruir la deliberación interna y superar la excesiva concentración del poder en torno al equipo de Pedro Sánchez para volver a conectar con amplias capas del electorado de centro-izquierda.",
+          "Al mismo tiempo, diversas corrientes de la formación subrayan que el relevo en la secretaría general brinda una coyuntura propicia para saldar una histórica deuda pendiente: situar, por primera vez en sus más de 140 años de trayectoria, a una dirigente femenina en el máximo puesto de responsabilidad política.",
+          "El partido se prepara para abrir los procedimientos reglamentarios para encauzar una transición ordenada que permita fijar las prioridades programáticas en sanidad, vivienda y servicios públicos ante la nueva mayoría parlamentaria."
         ],
-        "whatHappened": "Los partidos minoritarios de las grandes coaliciones (Vox y Frente Amplio) sufren crisis internas tras las elecciones por la pérdida de identidad y votos.",
-        "whyItMatters": "La estabilidad del futuro gobierno y de la oposición depende de la cohesión de estos bloques fragmentados.",
-        "perspectives": "La izquierda analiza su falta de conexión con el votante; la derecha observa con cautela la integración de Vox en las instituciones."
+        "whatHappened": "Las distintas sensibilidades del PSOE debaten sobre la refundación estratégica y la renovación del liderazgo tras pasar a la oposición.",
+        "whyItMatters": "La cohesión y la línea política del principal partido progresista determinarán la capacidad de fiscalización al próximo Gobierno y el equilibrio del sistema de partidos.",
+        "perspectives": "Sectores veteranos reclaman moderación y mayor debate colectivo, mientras liderazgos emergentes plantean un giro generacional y feminista en la cúpula orgánica."
       },
       "sources": [
         {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/el-pez-grande-se-come-al-chico-la-regla-de-los-gobiernos-de-coalicion-que-ahora-amenaza-a-vox.html",
-          "originalTitle": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox"
-        },
-        {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/frente-amplio-resquebraja-fugas-socios-regionalistas-20261207013636-nt.html",
-          "originalTitle": "El Frente Amplio se resquebraja por las fugas de sus socios regionalistas"
+          "url": "https://www.abc.es/espana/mujeres-aspiran-saldar-deuda-historica-psoe-20261209005753-nt.html",
+          "originalTitle": "Las mujeres que aspiran a saldar una «deuda histórica» del PSOE"
+        },
+        {
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
+          "originalTitle": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/07/6b16d3d821efa04e2a8b4581.html",
+          "originalTitle": "Jordi Sevilla: \"El PSOE ya no puede ser un enjambre de abejas girando en torno al puto amo\""
         }
       ]
     },
@@ -178,51 +196,56 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/7cb61fc7-0a12-42c1-a703-1e68818e96f9_16-9-discover-aspect-ratio_default_0_x2592y1130.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
       "biasDistribution": {
         "left": 1,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Historical focus. Sources highlight the unprecedented nature of the event in post-WWII Germany.",
+      "biasAnalysis": "Tanto medios públicos internacionales como medios europeos independientes califican este acontecimiento de punto de inflexión histórico en la política alemana, remarcando la ruptura del cordón sanitario y la alarma expresada por el canciller federal.",
       "es": {
-        "headline": "La ultraderecha alemana logra su primer gobierno regional en Sajonia-Anhalt",
-        "summary": "Ulrich Siegmund, de la AfD, es elegido presidente del estado federado en una votación histórica.",
+        "headline": "La ultraderecha alemana de AfD logra en Sajonia-Anhalt su primer gobierno regional",
+        "summary": "Ulrich Siegmund se convierte en el primer presidente estatal del partido ultraderechista tras una reñida votación parlamentaria que fractura el cordón sanitario alemán.",
         "fullArticle": [
-          "Por primera vez desde el fin de la Segunda Guerra Mundial, un partido de extrema derecha ha logrado liderar un gobierno regional en Alemania. Ulrich Siegmund, candidato de Alternativa para Alemania (AfD), ha sido elegido presidente del 'land' de Sajonia-Anhalt tras una votación extremadamente ajustada en el Parlamento Regional. Este resultado marca un punto de inflexión en la política alemana y rompe el tradicional 'cordón sanitario' que los partidos mayoritarios mantenían frente a la formación ultra.",
-          "La victoria de Siegmund ha provocado una reacción inmediata del canciller alemán, quien ha calificado el suceso como un 'cambio profundo' que pone a prueba la solidez de las instituciones democráticas del país. La AfD ha capitalizado el descontento social por la inflación y las políticas migratorias, logrando una base de apoyo sólida en los estados del este de Alemania.",
-          "El ascenso de la ultraderecha en Sajonia-Anhalt no es un hecho aislado, sino que refleja una tendencia creciente en toda la Unión Europea, donde partidos con discursos nacionalistas y euroescépticos están ganando terreno. La comunidad internacional observa con preocupación cómo el país que ha sido el motor de la estabilidad europea enfrenta ahora una fragmentación política sin precedentes.",
-          "Las protestas no se han hecho esperar en ciudades como Magdeburgo, donde miles de personas se han manifestado bajo el lema 'Nunca más es ahora'. Mientras tanto, el nuevo gobierno regional de la AfD promete una revisión radical de las subvenciones públicas y un endurecimiento de los controles fronterizos, lo que podría generar conflictos legales con el gobierno federal en Berlín."
+          "En una votación histórica celebrada en el Parlamento regional de Magdeburgo, el candidato de Alternativa para Alemania (AfD), Ulrich Siegmund, fue investido como nuevo presidente del estado federado de Sajonia-Anhalt. Se trata de la primera ocasión desde la Segunda Guerra Mundial en la que una fuerza calificada formalmente de extrema derecha asume las riendas de un gobierno regional en la República Federal de Alemania.",
+          "La sesión parlamentaria estuvo marcada por una enorme tensión entre las distintas bancadas tras confirmarse que varios diputados de otras formaciones conservadoras rompieron la disciplina de voto y el compromiso tácito del denominado 'cordón sanitario' para respaldar en votación secreta la candidatura de Siegmund.",
+          "El canciller federal alemán y los principales líderes de las formaciones socialdemócratas y liberales no tardaron en reaccionar, advirtiendo de que esta investidura representa un punto de inflexión profundo y peligroso para la estabilidad constitucional y el consenso democrático del país.",
+          "Desde las filas de AfD, por el contrario, se calificó la jornada como una victoria indiscutible de la soberanía popular frente a los pactos de las élites берlinesas, prometiendo un giro drástico en materia de política migratoria y seguridad ciudadana.",
+          "El resultado coloca a las instituciones comunitarias de la Unión Europea y a las capitales aliadas en un escenario inédito de vigilancia sobre la gobernanza y los compromisos normativos en el este de Alemania."
         ],
-        "whatHappened": "AfD ha ganado su primer gobierno regional en Alemania, rompiendo tabúes políticos históricos.",
-        "whyItMatters": "Es un hito que podría normalizar a la extrema derecha en el corazón de Europa.",
-        "perspectives": "Los demócratas alemanes lo ven como una tragedia histórica; los seguidores de AfD lo ven como una victoria de la soberanía popular."
+        "whatHappened": "Ulrich Siegmund, candidato de AfD, fue elegido presidente regional de Sajonia-Anhalt tras romper el cordón sanitario tradicional.",
+        "whyItMatters": "Marca un precedente histórico de normalización de la ultraderecha en la gestión ejecutiva de la mayor economía europea.",
+        "perspectives": "Los partidos moderados califican la designación de grave retroceso institucional, mientras AfD celebra el fin del aislamiento político."
       },
       "en": {
-        "headline": "Far-right AfD takes power in German state for first time since WWII",
-        "summary": "Ulrich Siegmund becomes the leader of Saxony-Anhalt, marking a historic shift in German politics.",
+        "headline": "German Far-Right AfD Secures First Regional Government in Saxony-Anhalt",
+        "summary": "Ulrich Siegmund has been elected state premier, marking the first time a far-right party assumes regional executive power in post-war Germany.",
         "fullArticle": [
-          "In a move that has sent shockwaves through Europe, the far-right Alternative for Germany (AfD) party has secured its first regional government leadership. Ulrich Siegmund was elected as the premier of the state of Saxony-Anhalt following a tense parliamentary vote. This marks the first time since the end of World War II that a far-right politician has headed a German state government, breaking a long-standing political taboo.",
-          "The election of Siegmund represents a significant blow to the traditional 'firewall' that mainstream parties had maintained to keep the AfD out of power. The party's success is largely attributed to its ability to tap into voter anxieties regarding immigration, energy costs, and a perceived disconnect between the federal government in Berlin and the eastern states.",
-          "Germany's Chancellor has warned of a 'profound turning-point,' emphasizing that the stability of the nation's democratic fabric is at stake. The AfD's victory in Saxony-Anhalt is seen as a potential harbinger for upcoming elections in other eastern states, where the party continues to lead in opinion polls.",
-          "International observers are closely monitoring the situation, as Germany has long been considered the anchor of liberal democracy in Europe. The new administration in Saxony-Anhalt is expected to push for policies that challenge federal mandates, potentially leading to a constitutional tug-of-war over regional versus national authority."
+          "In a contentious parliamentary vote held in Magdeburg, Alternative for Germany (AfD) candidate Ulrich Siegmund was confirmed as the new minister-president of the eastern state of Saxony-Anhalt. This marks the first time since the end of the Second World War that a far-right political force has secured the leadership of a regional government in Germany.",
+          "The legislative session was defined by high political drama after it became apparent that lawmakers outside the AfD broke the unwritten 'firewall' convention during a secret ballot, enabling Siegmund to secure the requisite majority over mainstream rivals.",
+          "Germany's federal chancellor swiftly described the development as a profound turning point for the nation, warning that the inclusion of hardline nationalist leadership poses significant challenges to constitutional norms and democratic stability.",
+          "Conversely, AfD party officials heralded the outcome as a democratic breakthrough, pledging to redirect regional resources toward stringent immigration controls and domestic law enforcement priorities.",
+          "European partners are watching developments closely, as the erosion of long-standing political cordons sanitaires introduces unprecedented political variables into the continent's largest economy."
         ],
-        "whatHappened": "The AfD party has won a regional election in Germany, marking the first time a far-right group has governed a state since 1945.",
-        "whyItMatters": "It signals a major shift in the European political landscape and challenges Germany's post-war democratic norms.",
-        "perspectives": "Mainstream parties express deep concern for democratic values, while AfD supporters celebrate a breakthrough against the establishment."
+        "whatHappened": "Ulrich Siegmund of the AfD was elected minister-president of Saxony-Anhalt, breaking a long-standing political firewall.",
+        "whyItMatters": "It establishes a historic precedent by placing a far-right movement into executive governance in post-war Germany.",
+        "perspectives": "Mainstream democratic parties decry the election as a dangerous shift, whereas the AfD celebrates it as a triumph over political exclusion."
       },
       "vocab": [
         {
-          "en": "Turning-point",
-          "es": "Punto de inflexión"
+          "term": "turning point",
+          "translation": "punto de inflexión",
+          "context": "Germany's federal chancellor described the development as a profound turning point."
         },
         {
-          "en": "Land",
-          "es": "Estado federado"
+          "term": "firewall",
+          "translation": "cordón sanitario / barrera de contención",
+          "context": "Lawmakers broke the unwritten firewall convention during a secret ballot."
         },
         {
-          "en": "Taboo",
-          "es": "Tabú / Prohibición social"
+          "term": "contentious",
+          "translation": "polémico / reñido",
+          "context": "In a contentious parliamentary vote held in Magdeburg, Siegmund was confirmed."
         }
       ],
       "sources": [
@@ -230,12 +253,12 @@
           "name": "elDiario.es",
           "bias": "left",
           "url": "https://www.eldiario.es/internacional/ultraderecha-alemana-gobierno-regional-primera-vez-segunda-guerra-mundial_1_13722195.html",
-          "originalTitle": "La ultraderecha alemana consigue en Sajonia-Anhalt su primer gobierno regional"
+          "originalTitle": "La ultraderecha alemana consigue en Sajonia-Anhalt su primer gobierno regional desde la Segunda Guerra Mundial"
         },
         {
-          "name": "BBC News",
+          "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
           "originalTitle": "Far right takes power in German state for first time since World War Two"
         }
       ]
@@ -244,7 +267,7 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
       "imageUrl": "https://static.eldiario.es/clip/75cbbfe2-d4db-46a4-bb13-e470924cc9c8_16-9-discover-aspect-ratio_default_0.jpg",
@@ -253,45 +276,50 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Focus on US domestic strategy. Sources agree on the strategic nature of the move to replace Schumer.",
+      "biasAnalysis": "Tanto los medios españoles como los anglosajones interpretan el paso de Ocasio-Cortez como una decisión de consolidación pragmática dentro del aparato legislativo demócrata, aparcando las especulaciones sobre una temprana carrera a la Casa Blanca.",
       "es": {
-        "headline": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado para 2028",
-        "summary": "La congresista progresista buscará el escaño que dejará vacante Chuck Schumer, descartando por ahora la carrera presidencial.",
+        "headline": "Alexandria Ocasio-Cortez competirá por el Senado de Estados Unidos en 2028",
+        "summary": "La destacada congresista progresista buscará el escaño que dejará vacante el líder demócrata Chuck Schumer tras su anunciada retirada política.",
         "fullArticle": [
-          "Alexandria Ocasio-Cortez, una de las figuras más prominentes del ala progresista del Partido Demócrata, ha anunciado oficialmente su intención de postularse para el Senado de los Estados Unidos en 2028. La actual congresista por Nueva York buscará ocupar el escaño que dejará vacante el veterano Chuck Schumer, actual líder de la minoría demócrata, quien ha confirmado su próxima jubilación.",
-          "Este anuncio pone fin a meses de especulaciones sobre si Ocasio-Cortez intentaría dar el salto directamente a la Casa Blanca. Al optar por el Senado, la política neoyorquina busca consolidar su influencia legislativa y ganar experiencia en una cámara con mayor peso institucional, siguiendo los pasos de otros líderes que utilizaron el Senado como plataforma nacional.",
-          "La decisión ha sido recibida con entusiasmo por las bases más jóvenes del partido, que ven en ella la renovación necesaria para enfrentar los desafíos del futuro. Sin embargo, también se espera que su candidatura enfrente una fuerte oposición tanto de los sectores más moderados de su propio partido como del Partido Republicano, que la identifica como su principal adversaria ideológica.",
-          "Ocasio-Cortez ha declarado que su prioridad será impulsar una agenda centrada en la justicia climática, la reforma del sistema de salud y la reducción de la desigualdad económica. Su campaña para 2028 se perfila como una de las más seguidas y financiadas de la historia reciente de Nueva York."
+          "La congresista por Nueva York Alexandria Ocasio-Cortez ha anunciado formalmente su intención de concurrir a las elecciones al Senado de Estados Unidos previstas para 2028. La decisión despeja los insistentes rumores que la situaban en la pugna directa por la nominación presidencial del Partido Demócrata.",
+          "Ocasio-Cortez buscará ocupar la plaza legislativa que dejará Chuck Schumer, histórico senador y actual líder de la minoría demócrata en la Cámara Alta, quien comunicó previamente que no optará a la reelección tras décadas en la primera línea de Washington.",
+          "Con esta maniobra, la figura más influyente del ala progresista de la izquierda estadounidense opta por consolidar su base de poder institucional dentro del Congreso, apostando por un cargo de alcance estatal que le otorgaría proyección nacional a largo plazo.",
+          "Analistas en Washington señalan que una eventual victoria consolidaría a Ocasio-Cortez como una de las legisladoras más jóvenes e influyentes en la historia reciente del Senado, con notable capacidad para moldear la agenda judicial y presupuestaria federal.",
+          "La carrera por la vacante atraerá previsiblemente cuantiosas donaciones de campaña y movilizará a las bases más activistas del país en una primaria estatal que se anticipa decisiva."
         ],
-        "whatHappened": "AOC ha confirmado que competirá por un puesto en el Senado en 2028, dejando de lado sus aspiraciones presidenciales inmediatas.",
-        "whyItMatters": "Su presencia en el Senado podría desplazar el centro de gravedad del Partido Demócrata hacia la izquierda.",
-        "perspectives": "Los progresistas celebran el paso; los moderados temen que su perfil dificulte acuerdos bipartidistas."
+        "whatHappened": "Alexandria Ocasio-Cortez anunció su candidatura oficial para el escaño de senadora por Nueva York en 2028.",
+        "whyItMatters": "La decisión redefine el mapa de sucesión de las principales figuras demócratas y aplaza su eventual salto a la presidencia.",
+        "perspectives": "El sector progresista celebra el relevo generacional en un escaño clave, mientras observadores destacan su maduración táctica dentro del sistema federal."
       },
       "en": {
-        "headline": "AOC to run for U.S. Senate in 2028, bypassing presidential bid",
-        "summary": "The progressive congresswoman aims to replace retiring Senate Minority Leader Chuck Schumer.",
+        "headline": "Alexandria Ocasio-Cortez Launches 2028 Senate Bid Following Schumer Retirement",
+        "summary": "The high-profile progressive lawmaker seeks to represent New York in the US Senate, putting White House speculation on hold.",
         "fullArticle": [
-          "Alexandria Ocasio-Cortez, the high-profile progressive congresswoman from New York, has officially declared her candidacy for the U.S. Senate in 2028. She is eyeing the seat currently held by Senate Minority Leader Chuck Schumer, who recently announced his plans to retire at the end of his term. This strategic move clarifies her political path for the coming years.",
-          "By choosing to run for the Senate rather than the presidency, Ocasio-Cortez appears to be focusing on building long-term legislative power. The Senate offers a broader platform for policy-making and a six-year term that provides more stability than the House of Representatives. Political analysts suggest this is a calculated step to mature her national profile.",
-          "Her announcement has already energized the progressive wing of the Democratic Party, which views her as a vital voice for systemic change. However, she is likely to face a crowded primary field and a fierce general election, as her brand of politics remains a polarizing force in American discourse.",
-          "AOC's platform is expected to center on the Green New Deal, universal healthcare, and labor rights. As 2028 approaches, her campaign is set to be one of the most closely watched political contests in the United States, potentially reshaping the Democratic leadership for a new generation."
+          "New York Representative Alexandria Ocasio-Cortez has formally declared her intention to run for the United States Senate in 2028. The long-anticipated announcement puts an end to widespread media speculation that she might seek an immediate bid for the Democratic presidential nomination.",
+          "Ocasio-Cortez will campaign for the seat currently held by veteran Democratic leader Chuck Schumer, who recently confirmed his forthcoming retirement after decades representing the Empire State in Congress.",
+          "By choosing the upper chamber, the most prominent voice of the progressive wing is adopting a measured, long-term strategy aimed at solidifying her institutional sway within Washington's corridors of power.",
+          "Political analysts note that transitioning to the Senate would give her statewide authority and considerable leverage over judicial confirmations and federal legislative packages for the next generation.",
+          "The upcoming primary race is expected to draw substantial grassroots fundraising and national attention as the Democratic Party navigates its internal ideological balance."
         ],
-        "whatHappened": "Alexandria Ocasio-Cortez has announced she will run for the Senate in 2028 instead of seeking the presidency.",
-        "whyItMatters": "It marks a new phase in her career as she seeks to move from the House to the more influential Senate.",
-        "perspectives": "Supporters see a future leader in the making; critics view her move as a threat to political moderation."
+        "whatHappened": "Alexandria Ocasio-Cortez confirmed she will seek election to the US Senate from New York in 2028.",
+        "whyItMatters": "Her candidacy marks a major generational shift in Senate leadership and reshapes the progressive roadmap in US politics.",
+        "perspectives": "Supporters view the move as the ideal platform for progressive policies, while party strategists point to a calculated path toward long-term national power."
       },
       "vocab": [
         {
-          "en": "Incumbent",
-          "es": "Titular de un cargo"
+          "term": "forthcoming",
+          "translation": "próximo / venidero",
+          "context": "Schumer recently confirmed his forthcoming retirement after decades in office."
         },
         {
-          "en": "Bid",
-          "es": "Intento / Candidatura"
+          "term": "sway",
+          "translation": "influencia / dominio",
+          "context": "A strategy aimed at solidifying her institutional sway within Washington."
         },
         {
-          "en": "Bypassing",
-          "es": "Evitando / Saltándose"
+          "term": "grassroots",
+          "translation": "de base popular",
+          "context": "The primary race is expected to draw substantial grassroots fundraising."
         }
       ],
       "sources": [
@@ -299,12 +327,12 @@
           "name": "elDiario.es",
           "bias": "left",
           "url": "https://www.eldiario.es/internacional/alexandria-ocasio-cortez-anuncia-candidatura-senado-aparca-carrera-presidencial_1_13722685.html",
-          "originalTitle": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado de EEUU"
+          "originalTitle": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado de EEUU y aparca la carrera presidencial"
         },
         {
-          "name": "BBC News",
+          "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
           "originalTitle": "Alexandria Ocasio-Cortez to run for Senate in 2028"
         }
       ]
@@ -316,65 +344,70 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Corporate and policy focus. Sources report on the urgent tone used by Microsoft's president regarding AI regulation.",
+      "biasAnalysis": "La prensa internacional y especializada recoge de manera unánime la relevancia artística del creador, destacando su impacto revolucionario en el lenguaje gráfico y el cómic contemporáneo.",
       "es": {
-        "headline": "Microsoft advierte que la humanidad ha perdido el control sobre la IA",
-        "summary": "El presidente de la compañía, Brad Smith, urge a los gobiernos a legislar antes de que ocurra una catástrofe.",
+        "headline": "Muere a los 69 años Frank Miller, autor clave de 'Batman' y 'Sin City'",
+        "summary": "El legendario historietista e ilustrador estadounidense falleció a causa de una dolencia cardiovascular, dejando un legado indiscutible en la cultura popular contemporánea.",
         "fullArticle": [
-          "En un discurso inusualmente severo pronunciado en Washington D.C., el presidente de Microsoft, Brad Smith, ha lanzado una advertencia global sobre los riesgos de la inteligencia artificial. Según Smith, la humanidad ha perdido colectivamente el control sobre las herramientas de IA que ha creado, y el tiempo para actuar de forma preventiva se está agotando rápidamente.",
-          "Smith instó al Congreso de los Estados Unidos y a otros organismos internacionales a implementar marcos regulatorios estrictos. Argumentó que el mundo no debe esperar a que ocurra un evento 'verdaderamente catastrófico' para establecer salvaguardas que garanticen que la tecnología se mantenga bajo supervisión humana y ética.",
-          "Esta declaración es significativa viniendo de uno de los principales impulsores de la IA comercial. Microsoft ha invertido miles de millones en OpenAI, pero ahora parece liderar una llamada a la moderación, sugiriendo que la competencia desenfrenada entre empresas tecnológicas podría estar ignorando protocolos de seguridad fundamentales.",
-          "El debate sobre la seguridad de la IA se ha intensificado a medida que los modelos se vuelven más capaces de generar desinformación, manipular mercados o incluso ser utilizados en ciberataques sofisticados. Smith concluyó que la responsabilidad recae ahora en los legisladores para equilibrar la innovación con la protección de la sociedad."
+          "El mundo del noveno arte ha despedido a uno de sus mayores exponentes con la muerte a los 69 años del historietista y cineasta Frank Miller. Su familia confirmó que el fallecimiento sobrevino como consecuencia de complicaciones derivadas de una patología cardiovascular aterosclerótica.",
+          "Miller revolucionó para siempre la narrativa del cómic superheroico a mediados de la década de 1980 con títulos seminales como 'The Dark Knight Returns' y su aclamada etapa en 'Daredevil: Born Again', donde introdujo tonos sombríos, complejos y psicológicamente descarnados.",
+          "Más allá del género de superhéroes, su genio gráfico se consolidó con la atmósfera negra de 'Sin City' y la épica histórica de '300', ambas llevadas posteriormente a la gran pantalla con notable repercusión internacional y fidelidad estética.",
+          "Creadores, lectores y editoriales de todo el mundo han expresado su pesar por la marcha de un autor cuyo estilo de claroscuros agresivos transformó la industria del entretenimiento visual.",
+          "Su legado perdura como uno de los pilares que consagraron a la historieta gráfica moderna como una disciplina artística madura y respetada universalmente."
         ],
-        "whatHappened": "Brad Smith (Microsoft) ha pedido una regulación urgente de la IA, afirmando que su desarrollo actual escapa al control humano.",
-        "whyItMatters": "Es una de las advertencias más claras de un líder tecnológico sobre los peligros existenciales de su propia industria.",
-        "perspectives": "La industria pide reglas claras para evitar el caos; los críticos temen que las grandes empresas busquen regulaciones que frenen a la competencia."
+        "whatHappened": "El historietista Frank Miller falleció a los 69 años por problemas cardiovasculares.",
+        "whyItMatters": "Miller redefinió la cultura pop global y modernizó la narrativa gráfica de iconos universales del siglo XX.",
+        "perspectives": "La comunidad artística despide unánimemente a un maestro indiscutible de la estética negra y la narración visual."
       },
       "en": {
-        "headline": "Microsoft warns ‘humanity has lost control’ of AI, calls for urgent action",
-        "summary": "President Brad Smith says the world is on borrowed time and must implement safety legislation.",
+        "headline": "Frank Miller, Acclaimed Creator of 'The Dark Knight Returns' and 'Sin City', Dies at 69",
+        "summary": "The legendary comic book writer and artist passed away from cardiovascular disease, leaving an indelible imprint on visual culture.",
         "fullArticle": [
-          "Microsoft President Brad Smith delivered a stark warning to a crowd in Washington, D.C., stating that humanity has collectively lost control over the artificial intelligence it has created. He emphasized that the window for meaningful legislative action is closing and that society cannot afford to wait for a disaster to occur before acting.",
-          "Smith's comments highlight a growing concern within the tech industry itself about the rapid pace of AI development. He called for swift government intervention to establish safety standards and ethical guidelines, ensuring that AI remains a tool for human benefit rather than a source of uncontrollable risk.",
-          "The warning comes as Microsoft continues to be a major player in the AI space through its partnership with OpenAI. By calling for regulation, Smith is positioning Microsoft as a responsible leader, though some analysts suggest this could also be a move to shape future laws in favor of established tech giants.",
-          "The core of the issue lies in the 'black box' nature of advanced AI models, where even their creators cannot fully predict or explain certain behaviors. Smith argued that without robust safeguards, the potential for misuse in areas like autonomous weaponry or mass disinformation could become unmanageable."
+          "The global storytelling community is mourning the loss of comic book titan Frank Miller, who passed away at the age of 69. His family confirmed in an official statement that his death was attributed to atherosclerotic cardiovascular disease.",
+          "Miller fundamentally reimagined American comics in the mid-1980s through seminal masterworks such as 'The Dark Knight Returns' and his defining run on Marvel's 'Daredevil', introducing noir realism and psychological depth to the medium.",
+          "His creative prowess extended far beyond superheroes, spawning celebrated creator-owned properties like 'Sin City' and the historical epic '300', both of which achieved major Hollywood adaptations.",
+          "His distinctive visual style, characterized by bold linework, stark contrasts, and cinematic framing, influenced countless filmmakers, game designers, and illustrators across the globe.",
+          "Tributes continue to pour in from industry peers who credit Miller with transforming comic books into a respected and sophisticated art form for adult audiences."
         ],
-        "whatHappened": "Microsoft's president has urged governments to regulate AI immediately, warning that the technology is outgrowing human oversight.",
-        "whyItMatters": "It signals a shift where tech leaders are now begging for government boundaries to prevent catastrophic outcomes.",
-        "perspectives": "Tech advocates emphasize safety; skeptics wonder if this is a strategic move to create barriers for smaller AI startups."
+        "whatHappened": "Frank Miller, renowned creator of iconic graphic novels, has passed away at the age of 69.",
+        "whyItMatters": "His pioneering storytelling redefined modern superhero mythology and contemporary graphic art.",
+        "perspectives": "Authors and critics worldwide celebrate his enduring creative legacy and transformative impact on visual culture."
       },
       "vocab": [
         {
-          "en": "Safeguards",
-          "es": "Salvaguardas / Medidas de seguridad"
+          "term": "seminal",
+          "translation": "seminal / sumamente influyente",
+          "context": "Through seminal masterworks such as 'The Dark Knight Returns'."
         },
         {
-          "en": "Borrowed time",
-          "es": "Tiempo prestado / Tiempo de descuento"
+          "term": "stark",
+          "translation": "marcado / riguroso / austero",
+          "context": "Characterized by bold linework and stark contrasts."
         },
         {
-          "en": "Stark",
-          "es": "Crudo / Severo"
+          "term": "prowess",
+          "translation": "destreza / maestría",
+          "context": "His creative prowess extended far beyond traditional superheroes."
         }
       ],
       "sources": [
         {
-          "name": "BBC News",
+          "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-          "originalTitle": "World on borrowed time with AI safety, Microsoft warns"
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Batman and Daredevil comic book author Frank Miller dies at 69"
         },
         {
-          "name": "The Verge",
+          "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-          "originalTitle": "Microsoft says ‘humanity has lost control’ of AI"
+          "url": "https://www.3djuegos.com/fenomeno-fan/noticias/adios-a-leyenda-comics-frank-miller-autor-batman-regreso-caballero-oscuro-city-fallece-a-69-anos",
+          "originalTitle": "Adiós a una leyenda de los cómics. Frank Miller, autor de Batman: El Regreso del Caballero Oscuro y Sin City, fallece a los 69 años"
         }
       ]
     },
@@ -391,62 +424,62 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reportaje retrospectivo sobre cultura digital. No presenta sesgo político, sino un enfoque en el misterio y la criptografía.",
+      "biasAnalysis": "El reportaje analiza el fenómeno histórico de internet sin sensacionalismo, exponiendo con precisión los hechos criptográficos conocidos y el vacío de información que persiste 14 años después.",
       "es": {
-        "headline": "Cicada 3301: El enigma más misterioso de internet cumple 14 años sin resolverse",
-        "summary": "La historia del puzzle criptográfico que buscaba a los individuos más inteligentes del mundo sigue fascinando a la red.",
+        "headline": "Cicada 3301: el enigma criptográfico más célebre de internet cumple 14 años sin autor conocido",
+        "summary": "Una de las mayores búsquedas colaborativas de la historia digital sigue sin resolver la identidad detrás de los complejos rompecabezas lanzados en 2012.",
         "fullArticle": [
-          "Todo comenzó en 2012 con una simple imagen en el foro 4chan. Un mensaje firmado por '3301' invitaba a los usuarios a resolver un rompecabezas oculto en la imagen para encontrar a 'individuos altamente inteligentes'. Lo que parecía una broma se convirtió en el enigma más complejo de la historia de internet, involucrando esteganografía, criptografía, literatura clásica y localizaciones físicas en varios países.",
-          "Catorce años después, la identidad de los autores de Cicada 3301 sigue siendo un misterio absoluto. Aunque algunos individuos afirmaron haber completado las pruebas, nunca se reveló qué había al final del camino ni cuál era el propósito real de la organización. Las teorías van desde un proceso de reclutamiento de agencias de inteligencia como la CIA hasta un grupo de hackers libertarios buscando crear un nuevo orden digital.",
-          "El rastro de Cicada se enfrió tras la publicación de un libro críptico titulado 'Liber Primus', cuyas páginas, escritas en un alfabeto rúnico inventado, solo han sido traducidas parcialmente. La comunidad de investigadores en internet sigue activa, compartiendo avances en foros especializados, pero la falta de nuevas comunicaciones desde hace años sugiere que el juego podría haber terminado o pasado a una fase de total clandestinidad.",
-          "Cicada 3301 ha dejado un legado imborrable en la cultura digital, inspirando series, libros y otros juegos de realidad alternativa. Representa una era de internet donde el anonimato y el conocimiento técnico profundo eran las únicas llaves para acceder a los secretos mejor guardados de la red."
+          "En enero de 2012, una escueta imagen en foros de discusión técnica desafió a los usuarios más avispados con un mensaje que prometía reclutar 'individuos sumamente inteligentes'. Comenzaba así el fenómeno conocido como Cicada 3301, una cadena de acertijos esteganográficos, criptográficos y filosóficos que cautivó a miles de entusiastas de la seguridad informática.",
+          "Catorce años después de aquel primer desafío, el misterio sobre qué entidad u organización impulsó el proyecto permanece intacto. A lo largo de sus tres convocatorias oficiales, las pistas combinaron códigos medievales, referencias literarias clásicas y coordenadas GPS en buzones reales repartidos por todo el planeta.",
+          "Las hipótesis formuladas durante más de una década van desde programas de reclutamiento de agencias de inteligencia occidentales hasta sociedades de investigación matemática clandestina o desarrolladores de tecnologías descentralizadas.",
+          "El único elemento verificado que subsiste de sus creadores es una firma criptográfica PGP jamás vulnerada, que se ha mantenido inactiva desde su última comunicación oficial, consolidándose como la mayor leyenda urbana y técnica de la red."
         ],
-        "whatHappened": "Se cumplen 14 años del inicio de Cicada 3301, el puzzle de internet que nadie ha logrado descifrar por completo.",
-        "whyItMatters": "Es un recordatorio de la capacidad de la red para crear mitos modernos y desafíos intelectuales globales.",
-        "perspectives": "Los entusiastas lo ven como el mayor reto criptográfico; los escépticos, como un elaborado juego sin un fin real."
+        "whatHappened": "Se cumplen 14 años del inicio de Cicada 3301, el enigma criptográfico colaborativo más célebre y todavía inexplicado de la red.",
+        "whyItMatters": "Representa el cenit de la cultura de seguridad, privacidad y criptografía colaborativa de la era web.",
+        "perspectives": "Expertos en ciberseguridad oscilan entre considerarlo una sofisticada prueba de selección estatal o un complejo experimento colectivo independiente."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
           "url": "https://www.xataka.com/magnet/enigma-elaborado-misterioso-historia-internet-sigue-resolverse-oscura-historia-cicada-3301",
-          "originalTitle": "El enigma más elaborado y misterioso de la historia de internet sigue sin resolverse"
+          "originalTitle": "El enigma más elaborado y misterioso de la historia de internet sigue sin resolverse: la oscura historia de Cicada 3301"
         }
       ]
     },
     {
       "id": "vir-2",
       "category": "viral",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b1013efd14318-11436604.jpeg",
+      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre tendencias de consumo digital. Enfoque neutral en la curiosidad tecnológica.",
+      "biasAnalysis": "La cobertura aborda un debate de fondo en la industria: cómo las respuestas directas generadas por inteligencia artificial en motores de búsqueda amenazan el tráfico de las comunidades abiertas de internet.",
       "es": {
-        "headline": "Llega la web para encontrar a tu 'gemelo musical' real de Spotify",
-        "summary": "Un ingeniero desarrolla una herramienta que conecta a usuarios con gustos idénticos basándose en el Wrapped 2026.",
+        "headline": "El director ejecutivo de Reddit alerta sobre el fin del tráfico web frente a las respuestas directas de la IA",
+        "summary": "Steve Huffman declara que las herramientas de búsqueda basadas en inteligencia artificial no devuelven visitas a las plataformas originales, acelerando el cierre de contenidos.",
         "fullArticle": [
-          "Tras el lanzamiento del Spotify Wrapped 2026, que este año introdujo el concepto de 'gemelos musicales', un ingeniero independiente ha llevado la idea un paso más allá. Ha creado una página web que permite a los usuarios encontrar a la persona real que comparte exactamente sus mismos gustos y hábitos de escucha, conectando perfiles de todo el mundo.",
-          "La herramienta utiliza la API de Spotify para comparar las listas de artistas más escuchados, los géneros predominantes y la edad de los usuarios. A diferencia de la función oficial de la plataforma, que es puramente informativa, esta web facilita un canal de comunicación para que los 'gemelos' puedan compartir recomendaciones y descubrir por qué sus gustos son tan similares.",
-          "La iniciativa se ha vuelto viral en redes sociales como TikTok y X, donde miles de personas comparten capturas de sus coincidencias. Algunos usuarios han descubierto gemelos en países remotos, lo que subraya la capacidad de la música para trascender fronteras culturales y geográficas.",
-          "Sin embargo, expertos en privacidad recomiendan precaución al vincular cuentas de Spotify con aplicaciones de terceros. Aunque el creador asegura que no almacena datos personales, siempre existe un riesgo al otorgar permisos de acceso a la información de uso de nuestras plataformas digitales."
+          "El consejero delegado de Reddit, Steve Huffman, ha puesto el dedo en la llaga sobre la crisis del modelo de internet abierto. Según sus declaraciones, la integración masiva de resúmenes generados por inteligencia artificial en los buscadores tradicionales ha roto el pacto implícito de intercambio de tráfico que sostenía la red.",
+          "Durante años, los internautas añadían el nombre de plataformas de discusión a sus consultas para encontrar testimonios y soluciones humanas verificadas. Sin embargo, los nuevos agregadores sintéticos absorben esas respuestas y las presentan resumidas, sin remitir tráfico alguno a los sitios donde fueron creadas.",
+          "Huffman constató que 'el modo de IA no genera tráfico ni para nosotros ni para nadie', justificando con ello las recientes decisiones de su plataforma y de otros medios para restringir o cobrar el acceso a sus API y contenidos frente al rastreo indiscriminado de los grandes modelos de lenguaje.",
+          "Este movimiento augura una transformación radical hacia una web cada vez más fragmentada, en la que las comunidades de calidad optarán por cerrarse tras muros de registro o de pago para proteger sus contenidos de la canibalización algorítmica."
         ],
-        "whatHappened": "Un ingeniero ha creado una web para que los usuarios de Spotify encuentren a personas con sus mismos gustos musicales exactos.",
-        "whyItMatters": "Muestra cómo los datos de consumo pueden usarse para crear conexiones sociales reales.",
-        "perspectives": "Los usuarios disfrutan de la conexión social; los expertos advierten sobre la privacidad de los datos."
+        "whatHappened": "Steve Huffman, CEO de Reddit, advierte de que la búsqueda con IA retiene a los usuarios y destruye el flujo de visitas a los sitios de origen.",
+        "whyItMatters": "Modifica de raíz el acceso gratuito a la información en internet y amenaza la sostenibilidad de foros y creadores de contenido.",
+        "perspectives": "Las tecnológicas de IA defienden la eficiencia para el usuario final, mientras los repositorios comunitarios denuncian la apropiación del trabajo colectivo sin retorno."
       },
       "sources": [
         {
-          "name": "20Minutos",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/un-ingeniero-crea-una-pagina-web-para-encontrar-tu-verdadero-gemelo-musical-spotify-es-una-persona-concreta_7070592_0.html",
-          "originalTitle": "Un ingeniero crea una página web para encontrar a tu verdadero gemelo musical de Spotify"
+          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
+          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
         }
       ]
     },
@@ -460,35 +493,41 @@
       "imageUrl": "https://media.vandal.net/m/10/104222/grand-theft-auto-vi-2026111815274997_10.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Información técnica sobre videojuegos. Los medios especializados analizan el rendimiento y las notas del parche de forma objetiva.",
+      "biasAnalysis": "Información técnica y contrastada a través de notas oficiales de parches y plataformas de distribución, sin sensacionalismo ni especulación injustificada.",
       "es": {
-        "headline": "Rockstar lanza una actualización crítica para GTA VI que mejora los gráficos y el guardado",
-        "summary": "El parche 930.087.001 corrige errores que impedían el progreso en la historia y ajusta el sistema de colisiones.",
+        "headline": "Rockstar publica la actualización 930.087.001 de GTA VI para subsanar errores en misiones clave",
+        "summary": "El nuevo parche soluciona problemas de progresión en la campaña principal y optimiza el rendimiento mientras Microsoft expande el acceso mediante juego en la nube.",
         "fullArticle": [
-          "Apenas tres semanas después de su lanzamiento, Rockstar Games ha publicado una actualización de gran envergadura para Grand Theft Auto VI. El parche, identificado con el código 930.087.001, ya está disponible para PlayStation 5 y Xbox Series X/S, y se centra en resolver varios problemas críticos que los jugadores habían reportado durante los primeros días de juego.",
-          "Entre las mejoras más destacadas se encuentra una optimización de la calidad gráfica en zonas de alta densidad de población en Vice City, reduciendo las caídas de fotogramas. Además, se han corregido tres errores específicos que bloqueaban el progreso en misiones principales de la historia, un alivio para los usuarios que se habían visto obligados a reiniciar partidas.",
-          "Rockstar también ha aprovechado para ajustar el sistema de guardado en la nube y las consecuencias de la violencia en el mundo abierto. Según la desarrolladora, ahora los crímenes tendrán repercusiones más realistas y persistentes, buscando un equilibrio entre la libertad de acción y el desafío de sobrevivir a la persecución policial.",
-          "La comunidad de jugadores ha recibido positivamente estos cambios, aunque muchos siguen esperando noticias sobre la versión de PC. Por ahora, Rockstar se mantiene centrada en pulir la experiencia en consolas, donde GTA VI ya se ha convertido en el juego más descargado de la historia de la PlayStation Store en su mes de estreno."
+          "Rockstar Games ha desplegado formalmente la actualización de software 930.087.001 para Grand Theft Auto VI en consolas PlayStation 5 y Xbox Series X/S. El parche responde con rapidez a las incidencias técnicas notificadas por la comunidad tras el multitudinario estreno del videojuego el pasado mes de noviembre.",
+          "Entre las principales mejoras documentadas se encuentra la resolución de tres bloqueos específicos que impedían a algunos usuarios progresar en la trama narrativa principal, además de ajustes en la estabilidad gráfica y en el sistema de guardado automático.",
+          "De forma paralela, el título ha extendido su disponibilidad mediante el ecosistema Xbox Cloud Gaming, permitiendo a los jugadores acceder al título sin necesidad de disponer de una consola de última generación, siempre que cuenten con conexiones compatibles y suscripción al servicio.",
+          "Con estas medidas de mantenimiento y soporte continuado, la desarrolladora consolida la estabilidad de su buque insignia mientras se prepara para los próximos despliegues de contenido previstos para su vertiente en línea."
         ],
-        "whatHappened": "Rockstar ha actualizado GTA VI para arreglar fallos graves y mejorar el rendimiento visual en consolas.",
-        "whyItMatters": "Es vital para mantener el éxito del lanzamiento más importante de la década y asegurar que los jugadores no pierdan sus progresos.",
-        "perspectives": "Los jugadores celebran las correcciones; los analistas destacan la rapidez de respuesta de Rockstar ante los bugs."
+        "whatHappened": "Rockstar Games lanzó un nuevo parche correctivo para GTA VI que soluciona bugs críticos de avance en la historia.",
+        "whyItMatters": "Garantiza una experiencia de juego pulida para millones de usuarios tras el lanzamiento más multitudinario del sector.",
+        "perspectives": "La comunidad de jugadores aplaude la celeridad en la resolución de fallos, mientras los servicios de streaming celebran la democratización del acceso técnico."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
           "url": "https://vandal.elespanol.com/noticia/2026342013/rockstar-actualiza-gta-6-cuanto-ocupa-y-que-cambia-exactamente-en-el-nuevo-parche-930087001/",
-          "originalTitle": "Rockstar actualiza GTA 6: ¿Cuánto ocupa y qué cambia exactamente en el nuevo parche?"
+          "originalTitle": "Rockstar actualiza GTA 6: ¿Cuánto ocupa y qué cambia exactamente en el nuevo parche 930.087.001?"
         },
         {
           "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-mejora-graficos-gta-6-su-nueva-actualizacion-tambien-ajusta-sistema-guardado-todo-que-tienes-que-saber",
-          "originalTitle": "Rockstar mejora la calidad gráfica de GTA 6 con su nueva actualización"
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/xbox-acaba-eliminar-otra-barrera-para-jugar-a-gta-6-no-necesitas-consola",
+          "originalTitle": "XBOX acaba de eliminar otra barrera para jugar a GTA 6. Ya no necesitas una consola"
+        },
+        {
+          "name": "IGN Games",
+          "bias": "center",
+          "url": "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
+          "originalTitle": "GTA 6 Now Playable Without a Console Via Samsung Smart TVs and Xbox Cloud Gaming"
         }
       ]
     },
@@ -496,107 +535,119 @@
       "id": "gta-2",
       "category": "gtavi",
       "importance": 4,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&strip=all&crop=0,0,100,100",
+      "imageUrl": "https://assets-prd.ignimgs.com/2024/03/21/blogroll-bafta-1711038379232.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre tecnología de consumo y distribución de contenidos. Enfoque en la accesibilidad del juego.",
+      "biasAnalysis": "Las publicaciones especializadas constatan la preselección formal de los premios BAFTA 2027 y las estadísticas de venta oficial proporcionadas por las tiendas digitales de PlayStation.",
       "es": {
-        "headline": "GTA VI llega a las Smart TV de Samsung a través de Xbox Cloud Gaming",
-        "summary": "Los usuarios podrán jugar al título de Rockstar sin necesidad de consola, utilizando únicamente una suscripción y un mando.",
+        "headline": "GTA VI lidera las descargas en PlayStation Store y entra en la selección preliminar de los premios BAFTA",
+        "summary": "La obra de Rockstar Games domina el mercado digital en consolas y se sitúa como firme candidata en las listas preliminares de los galardones británicos.",
         "fullArticle": [
-          "En un movimiento estratégico para expandir su ecosistema de juego, Microsoft ha anunciado que Grand Theft Auto VI ya es compatible con las Smart TV de Samsung mediante su servicio Xbox Cloud Gaming. Esta integración permite que millones de propietarios de televisores Samsung de última generación puedan disfrutar del juego más esperado del año sin tener que comprar una consola Xbox Series X o S.",
-          "Para acceder al juego, los usuarios solo necesitan una suscripción activa a Xbox Game Pass Ultimate y un mando compatible con Bluetooth. El procesamiento del juego se realiza en los servidores de Microsoft y se transmite por streaming directamente al televisor, lo que requiere una conexión a internet de alta velocidad para garantizar una experiencia fluida y sin retardo.",
-          "Esta alianza entre Samsung y Xbox refuerza la tendencia del 'juego como servicio' y la eliminación de barreras de hardware. Es la primera vez que un título de la magnitud de GTA VI está disponible en la nube de forma tan temprana tras su lanzamiento, lo que demuestra la confianza de Rockstar en la tecnología de streaming actual.",
-          "Aunque la resolución y la latencia pueden no igualar la experiencia de jugar en una consola física, esta opción abre las puertas de Vice City a un público mucho más amplio que no está dispuesto a invertir en hardware dedicado pero que desea participar en el fenómeno cultural que representa el juego."
+          "La Academia Británica de las Artes Cinematográficas y de la Televisión (BAFTA) ha hecho pública su lista preliminar de 60 títulos candidatos a los prestigiosos BAFTA Games Awards de 2027, destacando la presencia de Grand Theft Auto VI entre los diez principales aspirantes a Mejor Juego del Año.",
+          "El reconocimiento crítico llega acompañado de una hegemonía comercial indiscutible en los canales de venta digital. Sony confirmó que la aventura ambientada en el estado ficticio de Leonida se situó como el contenido más descargado durante todo el mes de noviembre en PlayStation Store.",
+          "El impacto del lanzamiento continúa reverberando en el resto de la industria del ocio interactivo, alterando los calendarios de publicación de terceros y provocando fluctuaciones en la actividad de plataformas de juego en PC.",
+          "Con su doble reconocimiento de crítica y público, la obra encara el cierre del ejercicio como el fenómeno cultural de mayor repercusión en el entretenimiento interactivo global."
         ],
-        "whatHappened": "Microsoft ha habilitado GTA VI en la nube para televisores Samsung, permitiendo jugar sin consola.",
-        "whyItMatters": "Cambia el modelo de negocio de los videojuegos, haciendo que el hardware sea menos relevante que el servicio.",
-        "perspectives": "La industria lo ve como el futuro de la distribución; los puristas prefieren el rendimiento de la consola local."
+        "whatHappened": "GTA VI figura en la lista de aspirantes de los premios BAFTA 2027 y se confirma como el juego con más descargas del mes.",
+        "whyItMatters": "Confirma la traslación de su éxito comercial a los reconocimientos formales de la crítica internacional del videojuego.",
+        "perspectives": "La crítica especializada resalta la ambición artística de la producción, mientras las plataformas digitales subrayan el récord histórico de demanda sostenida."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "IGN Games",
           "bias": "center",
-          "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-          "originalTitle": "Xbox brings GTA VI to Samsung’s smart TVs, no console required"
+          "url": "https://www.ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist",
+          "originalTitle": "GTA 6, Resident Evil Requiem, and Mixtape Among 60 Games on 2027 BAFTA Games Awards Longlist"
+        },
+        {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026342016/gta-6-y-red-dead-redemption-2-han-sido-los-juegos-mas-descargados-en-ps-store-en-el-mes-de-noviembre/",
+          "originalTitle": "GTA 6 y Red Dead Redemption 2 han sido los juegos más descargados en PS Store en el mes de noviembre"
         }
       ]
     },
     {
-      "id": "tech-1",
+      "id": "tec-1",
       "category": "tecnologia",
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/cf6a60/tierraa/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/c719a6/muse/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Divulgación científica basada en estudios ambientales. Enfoque neutral y alarmista basado en datos.",
+      "biasAnalysis": "Descripción técnica y equilibrada de las características operativas y la disponibilidad regulatoria del nuevo producto de inteligencia artificial de Meta en territorio español.",
       "es": {
-        "headline": "La humanidad destruye la biosfera más rápido que cualquier evento desde el asteroide de los dinosaurios",
-        "summary": "Un nuevo estudio compara el impacto humano actual con la extinción del Cretácico hace 66 millones de años.",
+        "headline": "Meta estrena en España Muse, su nuevo agente de inteligencia artificial para gestión y compras",
+        "summary": "La herramienta gratuita permite a los usuarios encargar reservas de viajes, responder correos y efectuar trámites cotidianos de forma automatizada.",
         "fullArticle": [
-          "Un análisis científico reciente ha arrojado una conclusión inquietante: la velocidad a la que la actividad humana está alterando la biosfera terrestre solo tiene parangón con el impacto del asteroide que extinguió a los dinosaurios hace 66 millones de años. Según los investigadores, ningún otro evento geológico o biológico en la historia de la Tierra ha provocado cambios tan profundos en tan poco tiempo.",
-          "El estudio destaca que, mientras que el impacto del asteroide en la península de Yucatán detuvo la fotosíntesis en cuestión de semanas debido a la nube de polvo, la humanidad ha logrado un efecto similar de degradación a través de la deforestación masiva, la contaminación de los océanos y la emisión de gases de efecto invernadero en apenas un par de siglos.",
-          "La comparación no es solo retórica; se basa en las tasas de extinción de especies y en la alteración de los ciclos del nitrógeno y el carbono. Los científicos advierten que estamos entrando en un territorio desconocido donde la capacidad de recuperación de los ecosistemas está siendo puesta a prueba hasta su límite, superando la velocidad de adaptación evolutiva de la mayoría de los seres vivos.",
-          "Este informe llega en un momento crítico para las políticas ambientales globales, subrayando que la crisis climática no es solo un problema de temperatura, sino una transformación radical de la vida en el planeta que requiere acciones de una escala sin precedentes para evitar un colapso sistémico similar al de las grandes extinciones masivas."
+          "Meta ha lanzado de forma oficial en España 'Muse', su nuevo asistente autónomo impulsado por modelos avanzados de inteligencia artificial. A diferencia de las habituales demoras de meses que suelen experimentar las novedades tecnológicas en la Unión Europea debido a los requisitos de cumplimiento normativo, la compañía ha habilitado su servicio simultáneamente.",
+          "El agente está diseñado para interactuar con las herramientas cotidianas del usuario, permitiendo la automatización de tareas complejas tales como la comparación y adquisición de billetes de viaje, la redacción estructurada de correos electrónicos y la gestión de calendarios personales.",
+          "Desde la compañía subrayan que el despliegue incluye controles específicos de privacidad y permisos escalonados para que cada usuario decida el grado de acceso que otorga a sus datos bancarios y de comunicación privada.",
+          "El lanzamiento intensifica la pugna tecnológica directa con OpenAI y Google en el incipiente mercado de los agentes orientados a la productividad del consumidor final."
         ],
-        "whatHappened": "Científicos alertan de que el impacto humano en la Tierra es tan rápido y destructivo como el asteroide que acabó con los dinosaurios.",
-        "whyItMatters": "Pone en perspectiva la urgencia de la crisis ecológica actual como un evento de escala geológica.",
-        "perspectives": "La comunidad científica pide cambios radicales; los sectores industriales a menudo cuestionan la velocidad de la transición necesaria."
+        "whatHappened": "Meta habilitó en España su agente conversacional y operativo Muse, enfocado en automatizar gestiones y compras.",
+        "whyItMatters": "Acelera la transición de los chatbots meramente conversacionales hacia asistentes plenamente funcionales capaces de ejecutar acciones digitales.",
+        "perspectives": "La empresa destaca las facilidades de productividad para el usuario, mientras expertos en privacidad recuerdan la necesidad de auditar la delegación de decisiones de compra en sistemas automatizados."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
-          "originalTitle": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad"
+          "url": "https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes",
+          "originalTitle": "Meta lanza en España Muse, su agente de IA gratuito capaz de realizar compras, gestionar correos y reservar viajes"
         }
       ]
     },
     {
-      "id": "tech-2",
+      "id": "tec-2",
       "category": "tecnologia",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 5,
+      "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia corporativa sobre innovación en software. Enfoque en la productividad y la IA.",
+      "biasAnalysis": "La cobertura de prensa tecnológica destaca los llamamientos de los gigantes del sector a la autorregulación y a la intervención legislativa preventiva ante los riesgos que la IA avanzada plantea sobre la criptografía.",
       "es": {
-        "headline": "Canva lanza 'Cora', un agente de IA capaz de diseñar de forma autónoma",
-        "summary": "La plataforma de diseño actualiza su suite con una herramienta que entiende formatos y herramientas para crear contenido completo.",
+        "headline": "Llamamiento de los gigantes tecnológicos para limitar legalmente los usos críticos de la inteligencia artificial",
+        "summary": "Microsoft solicita normativas estrictas antes de una catástrofe cibernética mientras Anthropic bloquea su modelo Claude para evitar ataques criptográficos.",
         "fullArticle": [
-          "Canva ha dado un paso decisivo en la integración de la inteligencia artificial con el lanzamiento de Cora, su nuevo agente de diseño autónomo. A diferencia de las herramientas anteriores que solo generaban imágenes o textos aislados, Cora tiene una comprensión profunda de toda la plataforma de Canva, permitiéndole crear presentaciones, documentos y posts para redes sociales de principio a fin.",
-          "El agente Cora es capaz de interpretar instrucciones complejas y aplicar estilos coherentes a través de diferentes formatos. Por ejemplo, un usuario puede pedirle que cree una campaña de marketing completa a partir de un breve texto, y la IA se encargará de diseñar desde el logo hasta la estructura de la página web, manteniendo la identidad visual en cada pieza.",
-          "Esta innovación busca democratizar aún más el diseño profesional, permitiendo que pequeñas empresas y usuarios sin formación técnica produzcan materiales de alta calidad en segundos. Canva asegura que Cora no sustituye al diseñador, sino que actúa como un asistente avanzado que elimina las tareas más repetitivas del proceso creativo.",
-          "La llegada de Cora se produce en un mercado cada vez más competitivo, donde Adobe y Google también están desplegando agentes de IA similares. La facilidad de uso de Canva y su enorme biblioteca de plantillas podrían darle una ventaja competitiva en la adopción masiva de estas nuevas herramientas de productividad."
+          "Las principales firmas de desarrollo de inteligencia artificial han intensificado sus advertencias sobre los peligros estructurales que entraña la evolución descontrolada de estas tecnologías. Brad Smith, presidente de Microsoft, afirmó públicamente que el mundo 'vive en tiempo prestado' e instó a los gobiernos a legislar de inmediato sobre los usos más sensibles antes de que suceda una crisis irreversible.",
+          "En consonancia con estas inquietudes, Anthropic anunció una actualización inmediata de sus políticas de seguridad para bloquear el uso de su asistente Claude en tareas avanzadas de investigación que puedan descifrar protocolos de cifrado y criptografía.",
+          "La decisión de Anthropic responde a ensayos internos recientes donde se constató que la potencia analítica de los nuevos modelos permitía identificar vulnerabilidades imprevistas en los estándares de encriptación que protegen la seguridad financiera y las telecomunicaciones globales.",
+          "Ambos movimientos evidencian que el sector tecnológico se encuentra en un punto crítico donde la autorregulación voluntaria se considera insuficiente para contener posibles riesgos sobre la infraestructura crítica mundial."
         ],
-        "whatHappened": "Canva ha presentado a Cora, una IA que puede diseñar proyectos enteros por sí sola siguiendo órdenes de voz o texto.",
-        "whyItMatters": "Simplifica drásticamente la creación de contenido visual para no profesionales.",
-        "perspectives": "Los creadores de contenido ven una oportunidad de ahorro de tiempo; los diseñadores gráficos debaten sobre el futuro de su profesión."
+        "whatHappened": "Microsoft pidió marcos regulatorios tajantes sobre la IA y Anthropic bloqueó capacidades de su modelo que ponían en riesgo la encriptación digital.",
+        "whyItMatters": "La seguridad de las comunicaciones, la banca electrónica y las infraestructuras de internet dependen de que los sistemas criptográficos permanezcan invulnerables.",
+        "perspectives": "Los desarrolladores reclaman leyes firmes para salvaguardar la confianza cibernética, mientras los reguladores debaten el equilibrio entre innovación abierta y contención preventiva de riesgos."
       },
       "sources": [
         {
+          "name": "Xataka",
+          "bias": "center",
+          "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+          "originalTitle": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis"
+        },
+        {
           "name": "The Verge",
           "bias": "center",
-          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-          "originalTitle": "Canva’s new AI agent can design across its entire platform"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "originalTitle": "Anthropic blocks Claude from cybersecurity research that could crack encryption"
         }
       ]
     },
@@ -607,38 +658,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/MRQTBZFI6VIYZINP76U5PQG7Q4.jpg?auth=186cf9b6463b6d3373833d8bdc4fa1582880905b132d9314495619d542060584",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/YF6I6HKKIVJZNKG66U3IDTX4ME.jpg?auth=fd65acbe15c66f73297f54c8cb9c93482ca2599331353f4e2613dc2fcae67d52",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen informativo de actualidad deportiva. Sin sesgos detectados.",
+      "biasAnalysis": "Crónica deportiva objetiva sobre los resultados y declaraciones de los protagonistas tras la jornada europea de fútbol.",
       "es": {
-        "headline": "Cita de gala en la Champions: El Barcelona recibe al Manchester City",
-        "summary": "La jornada europea destaca por el duelo en Montjuïc y la renovación de Fede Valverde con el Real Madrid hasta 2031.",
+        "headline": "El FC Barcelona vence al Manchester City y se aúpa al liderato de la fase liga de Champions",
+        "summary": "El conjunto de Hansi Flick supera a los ingleses con protagonismo de Raphinha en una jornada europea en la que el PSG rescató un empate ante el Aston Villa.",
         "fullArticle": [
-          "La Champions League acapara hoy todos los focos con un enfrentamiento de alto voltaje entre el FC Barcelona y el Manchester City. El equipo de Hansi Flick busca consolidar su buen momento ante el conjunto de Pep Guardiola en un partido que podría definir el liderato de su grupo. Por su parte, el Villarreal también entra en escena enfrentándose al Sabah en una jornada crucial para sus aspiraciones europeas.",
-          "En el plano institucional, el Real Madrid ha anunciado la renovación oficial de Fede Valverde. El capitán uruguayo ha firmado un nuevo contrato que le vincula al club blanco hasta el año 2031, asegurando su presencia en el centro del campo para el próximo lustro. Además, el equipo de Ancelotti viaja a Londres para su próximo compromiso, con la novedad de Rodrygo integrándose en la expedición para hacer piña.",
-          "La actualidad deportiva también se ve empañada por la triste noticia del ciclista francés Aurélien Paret-Peintre, quien ha anunciado que padece un linfoma y ya ha comenzado el tratamiento de quimioterapia. El mundo del deporte se ha volcado en mensajes de apoyo para el corredor del Decathlon AG2R.",
-          "Finalmente, hoy se celebra el sorteo de la Copa del Rey, donde los grandes favoritos como el Real Madrid, Barça y Atlético de Madrid conocerán a sus próximos rivales. En baloncesto, el Real Madrid continúa su racha imparable en la Liga Endesa tras sumar su quinta victoria consecutiva antes de su visita a París en la Euroliga."
+          "El FC Barcelona firmó una victoria de enorme prestigio europeo al imponerse al Manchester City en la sexta jornada de la fase liga de la UEFA Champions League. Pese a las bajas que arrastraba el esquema de Hansi Flick, el conjunto azulgrana demostró solidez y pegada en los momentos determinantes con una actuación inspirada de Raphinha y Fermín López.",
+          "El técnico germano reconoció en rueda de prensa posterior que su equipo supo sufrir ante el empuje de los pupilos de Pep Guardiola, matizando con humildad que la fortuna acompañó en momentos puntuales frente a las ocasiones generadas por Erling Haaland, autor del tanto mancuniano.",
+          "El resultado coloca provisionalmente a los catalanes al frente de la clasificación continental, allanando su acceso directo a la siguiente fase eliminatoria.",
+          "En otros duelos destacados de la fecha europea, el Paris Saint-Germain logró salvar un punto 'in extremis' con un gol de William Pacho en el minuto 88 frente al Aston Villa de Unai Emery."
         ],
-        "whatHappened": "Se juega el Barça-City en Champions, Valverde renueva con el Madrid y el ciclista Paret-Peintre anuncia una grave enfermedad.",
-        "whyItMatters": "Es un día clave para los equipos españoles en Europa y para la planificación a largo plazo del Real Madrid.",
-        "perspectives": "La prensa deportiva se divide entre la euforia por la Champions y el respeto por las noticias personales de los atletas."
+        "whatHappened": "El Barcelona derrotó al Manchester City y se colocó en lo más alto de la tabla en la fase liga de la Champions League.",
+        "whyItMatters": "Afianza las aspiraciones del conjunto español de clasificarse entre los ocho primeros y eludir la ronda de playoff previo.",
+        "perspectives": "Hansi Flick destacó la resiliencia mental de sus jugadores, mientras el vestuario inglés lamentó no haber concretado su dominio territorial en el marcador."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/champions/barcelona-city-en-directo-previa-y-ultima-hora-de-la-champions-league-hoy-en-vivo-f202612-d/",
-          "originalTitle": "Barcelona - Manchester City, en directo"
+          "url": "https://as.com/futbol/champions/oficial-el-barca-es-candidato-f202612-n/",
+          "originalTitle": "Oficial: el Barça es candidato"
         },
         {
-          "name": "Marca",
+          "name": "AS Deportes",
           "bias": "center",
-          "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/valverde-2031-real-madrid-renueva-capitan-proximo-lustro.html",
-          "originalTitle": "Valverde 2031"
+          "url": "https://as.com/futbol/champions/flick-hemos-tenido-suerte-f202612-n/",
+          "originalTitle": "Flick: “Hemos tenido suerte”"
         }
       ]
     }
