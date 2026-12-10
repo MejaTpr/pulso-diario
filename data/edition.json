@@ -1,65 +1,47 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T21:34:46.497Z",
-  "dailyDigest": "La política española entra en una fase de máxima tensión con el inicio formal del traspaso de poderes entre Sánchez y Feijóo mientras los recursos de Vox demoran las actas parlamentarias. En el plano exterior, un proyectil hutí impacta en un rascacielos de Riad y Canadá anuncia un giro estratégico para reducir su dependencia de Estados Unidos.",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T07:15:47.027Z",
+  "dailyDigest": "La política española afronta tensiones en el traspaso de poderes tras el 29N mientras la desinformación en redes trata de influir en el proceso. En la escena internacional, la geopolítica económica y los movimientos de la administración estadounidense marcan la agenda global.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/66XOTQUC6BFXLADYWTFJZG7ODY.jpg?auth=0d0eb7bf440fe676e8a4e284ebaee4deebaefd35e7c166bd8f012bada9e77ebd",
+      "verdict": "bulo_desmentido",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b194462c7347feijoo-y-sito-2-webp.webp",
       "biasDistribution": {
-        "left": 2,
+        "left": 0,
         "center": 2,
-        "right": 1
+        "right": 0
       },
-      "biasAnalysis": "La cobertura refleja una clara polarización de marcos narrativos: la izquierda y el Ejecutivo enfatizan que el PP intenta atribuirse funciones gubernamentales antes de tiempo, mientras la derecha acusa a Moncloa de obstruccionismo y opacidad institucional.",
+      "biasAnalysis": "Maldita.es y Newtral han verificado independientemente la falsedad de la fotografía. Se trata de un fotomontaje elaborado con inteligencia artificial y herramientas de edición sobre fotogramas de la serie 'Fariña', difundido con intenciones de desgaste político.",
       "es": {
-        "headline": "Sánchez y Feijóo fijan para el lunes su reunión de traspaso de poderes en pleno choque institucional",
-        "summary": "Moncloa y la dirección popular confirman un encuentro el 14 de diciembre marcado por acusaciones cruzadas de deslealtad y disputas sobre los límites del Gobierno en funciones.",
+        "headline": "Desmentida la imagen viral de Alberto Núñez Feijóo junto a Sito Miñanco en un puerto",
+        "summary": "Las plataformas de verificación confirman que la fotografía que circulaba en redes sociales tras la detención del narcotraficante es una manipulación generada por inteligencia artificial y edición digital.",
         "fullArticle": [
-          "El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo, mantendrán el próximo lunes 14 de diciembre en el Palacio de La Moncloa su primera reunión formal para coordinar el traspaso de poderes. El encuentro se producirá apenas tres días antes del Consejo Europeo previsto para el 17 de diciembre, una cita clave en la que ambas partes intentarán fijar una posición exterior coordinada pese a la abierta hostilidad que domina sus relaciones.",
-          "La confirmación de la cita llega precedida de un agrio intercambio dialéctico entre los equipos de ambos dirigentes. Desde Génova se ha denunciado una «deslealtad absoluta» por parte del Ejecutivo saliente, al que reclaman congelar compromisos de gasto presupuestario, frenar la concesión de indultos y facilitar información estratégica detallada, incluyendo asuntos de inteligencia del CNI y previsiones financieras para los próximos ejercicios.",
-          "Por su parte, el Gobierno en funciones ha replicado con dureza, acusando a la cúpula popular de pretender «gobernar de manera anticipada» al margen de los cauces constitucionales. Fuentes gubernamentales han subrayado que el traspaso se ejecutará con escrupuloso apego a la legalidad vigente y han exigido a Feijóo transparencia en torno a sus negociaciones con Vox, reclamando saber qué compromisos en materia de derechos sociales podrían verse comprometidos.",
-          "En el cuartel general de los populares se asume ya la dificultad de concretar una sesión de investidura antes de la festividad de Reyes, apuntándose a la segunda quincena de enero como horizonte más realista para la formalización del nuevo mandato. La reunión del lunes servirá para calibrar hasta qué punto la transición institucional puede discurrir con normalidad técnica o si quedará atrapada en la confrontación partidista."
+          "En las últimas horas ha circulado de manera masiva en diversas redes sociales una imagen que supuestamente mostraba al líder del Partido Popular, Alberto Núñez Feijóo, junto al conocido narcotraficante gallego Sito Miñanco en una zona portuaria. La difusión del contenido coincidió con las informaciones sobre la reciente operación policial que conllevó la detención de Miñanco en Pontevedra.",
+          "Las comprobaciones realizadas por los equipos de verificación de Maldita.es y Newtral han determinado de forma concluyente que la fotografía es un montaje falso. La imagen utiliza herramientas de inteligencia artificial y combina rostros extraídos del reparto de la serie de televisión 'Fariña' con la figura del dirigente político para simular una escena inverosímil.",
+          "El análisis técnico de la captura mediante herramientas de detección de marcas de agua sintéticas como SynthID confirmó la presencia de patrones característicos de la generación algorítmica de imágenes. Además, la búsqueda inversa reveló que el encuadre original correspondía a material promocional audiovisual grabado años atrás.",
+          "Las plataformas de verificación recuerdan la importancia de contrastar los contenidos gráficos de alto impacto político antes de compartirlos, especialmente en momentos de elevada tensión informativa posterior a procesos electorales."
         ],
-        "whatHappened": "Sánchez y Feijóo se reunirán el 14 de diciembre en Moncloa para el traspaso de poderes tras acusaciones mutuas de deslealtad.",
-        "whyItMatters": "El relevo en el Gobierno afecta a compromisos comunitarios inmediatos y a la estabilidad presupuestaria y administrativa del Estado.",
-        "perspectives": "La izquierda denuncia que el PP quiere atribuciones antes de ser investido; la derecha critica la opacidad del Ejecutivo en funciones."
+        "whatHappened": "Plataformas de fact-checking desmienten una fotografía manipulada con IA que situaba a Feijóo junto a Sito Miñanco.",
+        "whyItMatters": "Muestra el incremento de montajes con inteligencia artificial dirigidos a intoxicar la opinión pública tras operativos policiales de relevancia.",
+        "perspectives": "Los verificadores independientes coinciden en señalar la falsedad técnica de la captura sin sesgo partidista."
       },
       "sources": [
         {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-09/el-pp-acusa-al-gobierno-en-funciones-de-deslealtad-absoluta-antes-del-traspaso-de-poderes.html",
-          "originalTitle": "Sánchez y Feijóo se reunirán el lunes en La Moncloa entre acusaciones de deslealtad"
-        },
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
-          "originalTitle": "Sánchez y Feijóo se reunirán el lunes para iniciar el traspaso y Moncloa critica al PP por intentar gobernar por \"anticipado\""
-        },
-        {
-          "name": "20Minutos Nacional",
+          "name": "Maldita.es",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/sanchez-feijoo-se-veran-antes-dia-17-mientras-moncloa-acusa-pp-maniobras-distraccion-su-negociacion-con-vox_7071156_0.html",
-          "originalTitle": "Sánchez y Feijóo se verán el 14 de diciembre mientras Moncloa acusa al PP de \"maniobras de distracción\" de su negociación con Vox"
+          "url": "https://maldita.es/desinfo/20261209/imagen-de-alberto-nunez-feijoo-con-sito-minanco-en-un-puerto/",
+          "originalTitle": "No, esta imagen de Alberto Nuñez Feijóo junto a Sito Miñanco en un puerto no es real: ha sido generada con inteligencia artificial"
         },
         {
-          "name": "El Confidencial",
+          "name": "Newtral",
           "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-09/sanchez-y-feijoo-se-veran-en-moncloa-el-lunes-para-avanzar-en-el-traspaso-de-poderes_4480715/",
-          "originalTitle": "Sánchez y Feijóo se verán en Moncloa el lunes para avanzar en el traspaso de poderes"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/08/6b185b81e9cf4a7c688b457c.html",
-          "originalTitle": "Moncloa se planta ante las exigencias \"ilegales\" del PP: \"El traspaso de poderes se hará después de la investidura\""
+          "url": "https://www.newtral.es/foto-feijoo-minanco-socios-pp-galicia/20261209/",
+          "originalTitle": "Esta foto no muestra a Feijóo con Sito Miñanco y sus socios: es una imagen editada del elenco de ‘Fariña’"
         }
       ]
     },
@@ -70,50 +52,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b195a4db81a31-63464682.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b195bb1767862-80585404.jpeg",
       "biasDistribution": {
-        "left": 2,
-        "center": 2,
+        "left": 1,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El hecho administrativo de la paralización de credenciales es indiscutible. Las fuentes progresistas inciden en la falta de pruebas de los recursos, mientras los medios de centro registran la cautela del procedimiento electoral.",
+      "biasAnalysis": "La información describe un hecho institucional comprobado: la fijación de la reunión entre el presidente en funciones y el candidato del PP para abordar el traspaso. La perspectiva de izquierda resalta las acusaciones de 'gobernar por anticipado', mientras que el enfoque de centro prioriza las peticiones de transparencia en las cuentas.",
       "es": {
-        "headline": "La Junta Electoral Central resolverá los recursos de Vox sobre el voto exterior tras demorarse la entrega de actas",
-        "summary": "El Congreso congela temporalmente la acreditación de diputados a la espera de que el árbitro electoral se pronuncie sobre las reclamaciones al voto CERA.",
+        "headline": "Sánchez y Feijóo fijan su primera reunión para iniciar el traspaso de poderes tras el 29N",
+        "summary": "El Ejecutivo en funciones y el Partido Popular se reunirán el próximo lunes en La Moncloa en un clima de discrepancias sobre las competencias del Gobierno saliente y las solicitudes de información.",
         "fullArticle": [
-          "El inicio formal de la nueva legislatura ha sufrido un contratiempo administrativo después de que el Congreso de los Diputados decidiera paralizar la entrega de credenciales a los parlamentarios electos. La medida responde a la cadena de recursos interpuestos por Vox contra el escrutinio del voto de los residentes ausentes en el extranjero (CERA).",
-          "La formación liderada por Santiago Abascal argumenta haber detectado incrementos de apoyo al PSOE que califica de «desproporcionados e injustificados», llevando sus reclamaciones a diversas juntas electorales provinciales. No obstante, órganos como la Junta Electoral de Madrid ya han rechazado revisar los sufragios, recordando que los propios interventores del partido firmaron las actas de escrutinio general sin consignar quejas en su momento.",
-          "Ante la disparidad de resoluciones provinciales y la persistencia de las impugnaciones, la Junta Electoral Central ha concedido un plazo para la presentación formal de alegaciones y prevé reunirse este viernes para fijar un criterio definitivo y desbloquear la proclamación de electos.",
-          "La Cámara Baja confía en reactivar el proceso de registro de señorías de forma inmediata una vez se conozca el dictamen arbitral, asegurando que los plazos de constitución de las Cortes no sufrirán alteraciones de gravedad."
+          "El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo, mantendrán este lunes una reunión de trabajo para coordinar el traspaso de poderes tras los comicios generales del pasado 29 de noviembre. La cita se produce en un escenario marcado por el intercambio de reproches entre ambas formaciones sobre los límites de la gestión en funciones.",
+          "Desde la dirección del PP se ha remitido un documento con casi un centenar de peticiones de información detallada, que abarcan desde el estado de las cuentas públicas hasta cuestiones relativas a seguridad nacional e informes del CNI. Los populares exigen asimismo la paralización de cualquier decisión de gasto extraordinario o concesión de indultos durante este periodo de transición.",
+          "Por su parte, la portavocía del Gobierno saliente sostiene que el proceso se ejecutará en estricto cumplimiento del marco legal constitucional y acusa al Partido Popular de intentar ejercer competencias ejecutivas de forma anticipada antes de haber obtenido la confianza del Congreso de los Diputados.",
+          "El encuentro del lunes marcará el arranque formal del calendario institucional de transición, a la espera de que se constituya la nueva Cámara Baja y el Jefe del Estado inicie las consultas parlamentarias correspondientes."
         ],
-        "whatHappened": "Vox recurrió el recuento del voto exterior provocando la suspensión momentánea de las actas de diputados.",
-        "whyItMatters": "Afecta a los plazos formales para la puesta en marcha del Congreso y la posterior tramitación de investiduras.",
-        "perspectives": "Vox sostiene que el voto exterior muestra irregularidades; los órganos electorales señalan que no hay base probatoria y que las actas se firmaron en regla."
+        "whatHappened": "Sánchez y Feijóo se citan en Moncloa para abordar el traspaso de poderes tras el 29N.",
+        "whyItMatters": "Garantiza la continuidad institucional y la estabilidad económica durante el relevo de la administración general del Estado.",
+        "perspectives": "Moncloa defiende el cumplimiento estricto de la ley en funciones mientras el PP exige la detención de nombramientos e información confidencial."
       },
       "sources": [
         {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-09/los-recursos-de-vox-sobre-el-voto-cera-paralizan-la-entrega-de-actas-de-diputados-hasta-que-la-junta-electoral-central-resuelva.html",
-          "originalTitle": "Los recursos de Vox sobre el voto CERA retrasan la entrega de actas de diputados hasta que la Junta Electoral Central resuelva"
-        },
-        {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/vox-recurre-recuento-voto-exterior-provincias-e-insiste-pruebas-sospechas-cera_1_13723909.html",
-          "originalTitle": "El Congreso volverá a recibir credenciales de los diputados tras el bloqueo por los recursos de Vox al voto exterior"
+          "url": "https://www.eldiario.es/politica/gobierno-le-dice-pp-derecho-gobernar-forma-anticipada-e-insiste-traspaso-hara-marco-legal_1_13723913.html",
+          "originalTitle": "Sánchez y Feijóo se reunirán el lunes para iniciar el traspaso y Moncloa critica al PP por intentar gobernar por \"anticipado\""
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/congreso-paraliza-entrega-actas-los-diputados-electos-tras-los-recursos-vox-voto-cera_7071165_0.html",
-          "originalTitle": "El Congreso paraliza la entrega de actas a los diputados electos tras los recursos de Vox al voto CERA"
-        },
-        {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-09/vox-recurre-recuento-voto-extranjero-1tps_4480676/",
-          "originalTitle": "Los recursos de Vox sobre el voto CERA paralizan la entrega de actas a diputados"
+          "url": "https://www.20minutos.es/nacional/veremos-moncloa-sobre-indulto-garcia-ortiz-tensa-reunion-entre-sanchez-feijoo-para-traspaso-poderes_7071394_0.html",
+          "originalTitle": "El \"veremos\" de Moncloa sobre el indulto a García Ortiz tensa la reunión entre Sánchez y Feijóo para el traspaso de poderes"
         }
       ]
     },
@@ -124,44 +94,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/48507d3f-974b-4a70-b5c3-829d58c82c72_16-9-discover-aspect-ratio_default_0_x959y544.jpg",
+      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968213767256.jpg",
       "biasDistribution": {
         "left": 1,
         "center": 1,
-        "right": 2
+        "right": 1
       },
-      "biasAnalysis": "Información contrastada sobre posicionamientos estratégicos de partidos. Los medios conservadores destacan la legitimidad electoral de un gabinete conjunto, mientras la izquierda alerta del recorte en el gasto social derivado de esa alianza.",
+      "biasAnalysis": "Medios de diferente tendencia cubren las maniobras tras las elecciones. La prensa de izquierda enfatiza la paralización administrativa provocada por los recursos electorales, mientras que los diarios conservadores destacan la posición doctrinaria de la fundación Disenso en favor de un gobierno conjunto.",
       "es": {
-        "headline": "El entorno de Vox presiona al Partido Popular para formar un Gobierno de coalición",
-        "summary": "La Fundación Disenso y las bases del partido de Abascal reclaman carteras ministeriales y piden al PP evitar «el egoísmo de siglas» tras los comicios.",
+        "headline": "Vox impulsa recursos al voto exterior mientras sus fundaciones defienden la entrada en el Gobierno",
+        "summary": "Los recursos planteados por la formación a los recuentos del voto CERA retrasan la entrega de credenciales en el Congreso mientras el entorno estratégico del partido presiona para conformar una coalición.",
         "fullArticle": [
-          "La Fundación Disenso, centro de estudios vinculado a Vox y presidido por Santiago Abascal, ha reclamado formalmente la articulación de un Ejecutivo de coalición con el Partido Popular para la próxima legislatura. A través de un editorial publicado este miércoles, la entidad ha instado a la dirección popular a no «anteponer el egoísmo de partido al interés nacional».",
-          "La toma de posición coincide con datos demoscópicos internos que indican un respaldo masivo entre los votantes de Vox —en torno al 92%— a la entrada de sus dirigentes en el Consejo de Ministros, frente a la opción de ofrecer un respaldo de investidura condicionado desde el exterior del gabinete.",
-          "Desde las filas populares se mantiene la cautela, valorando los precedentes de colaboración autonómica suscritos en territorios como Castilla y León, Aragón o Extremadura, aunque sin desvelar aún el diseño final del organigrama estatal que Feijóo someterá a votación en las Cortes.",
-          "Por su parte, los partidos progresistas denuncian que la eventual conformación de un bipartito con presencia de ministros de Vox implicará una inmediata revisión a la baja del gasto público y un retroceso en los compromisos vinculados a la sostenibilidad del sistema de pensiones."
+          "Las consecuencias del escrutinio del voto de los residentes en el extranjero (CERA) continúan marcando la agenda política tras las elecciones generales. Las impugnaciones presentadas por Vox ante diversas Juntas Electorales han conllevado la suspensión temporal del proceso de entrega de actas a los nuevos diputados electos en el Congreso.",
+          "Las alegaciones se fundamentan en presuntas irregularidades en la trazabilidad del sufragio exterior, un movimiento que la oposición saliente critica por dilatar los plazos legales para la constitución formal de las Cortes Generales acordes a la jurisprudencia constitucional.",
+          "Paralelamente, la Fundación Disenso, vinculada ideológicamente a Vox, ha hecho público un informe doctrinal donde aboga abiertamente por la formación de un Ejecutivo de coalición entre el PP y su partido. El escrito insta a no postergar pactos y a capitalizar la mayoría alcanzada en las urnas sin anteponer cálculos partidistas.",
+          "Se prevé que la resolución de las juntas electorales desatasque en los próximos días la recepción de acreditaciones para que la sesión constitutiva del Parlamento se celebre dentro de los plazos reglamentarios."
         ],
-        "whatHappened": "La Fundación Disenso y los votantes de Vox reclaman su entrada en un Gobierno de coalición con Feijóo.",
-        "whyItMatters": "La composición del futuro Ejecutivo determinará las prioridades presupuestarias, fiscales y legislativas de la legislatura.",
-        "perspectives": "Vox defiende que la mayoría parlamentaria exige corresponsabilidad de gobierno; el PSOE advierte de las consecuencias en servicios públicos."
+        "whatHappened": "Los recursos de Vox al voto CERA paralizan temporalmente las actas en el Congreso mientras su 'think tank' pide una coalición de gobierno.",
+        "whyItMatters": "Condiciona los plazos de constitución de las Cortes y marca el terreno de negociación entre la derecha y la extrema derecha.",
+        "perspectives": "La izquierda denuncia una estrategia de bloqueo institucional, mientras que el entorno de Vox defiende garantizar la validez del voto y formar un gobierno fuerte."
       },
       "sources": [
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/fundacion-disenso-financiada-vox-pide-partido-abascal-gobierno_1_13724848.html",
-          "originalTitle": "La Fundación Disenso, financiada por Vox, pide que el partido de Abascal entre en el Gobierno"
+          "url": "https://www.eldiario.es/politica/vox-deja-congreso-vilo-ofensiva-voto-exterior_1_13725517.html",
+          "originalTitle": "Vox deja el Congreso en vilo con su ofensiva contra el voto exterior"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/fundacion-vox-apuesta-por-entrar-gobierno-aprovechar-oportunidad-historica-abierta-tras-29-n_7071344_0.html",
-          "originalTitle": "La fundación de Vox apuesta por entrar en el Gobierno y aprovechar la \"oportunidad histórica\" abierta tras el 29N"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/08/6b185b93e9cf4aab558b457b.html",
-          "originalTitle": "Los votantes sacan de dudas a Abascal: el 92% de Vox pide que entre en el Gobierno con Feijóo"
+          "url": "https://www.20minutos.es/nacional/congreso-paraliza-entrega-actas-los-diputados-electos-tras-los-recursos-vox-voto-cera_7071165_0.html",
+          "originalTitle": "El Congreso paraliza la entrega de actas a los diputados tras los recursos de Vox al voto CERA"
         },
         {
           "name": "El Mundo",
@@ -177,39 +141,39 @@
       "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b194462c7347feijoo-y-sito-2-webp.webp",
+      "verdict": "contrastado",
+      "imageUrl": "https://e01-xlk-ue-marca.uecdn.es/files/article_main_microformat/uploads/2026/12/04/6b12a27f9c782.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
-        "right": 0
+        "center": 1,
+        "right": 1
       },
-      "biasAnalysis": "Desmentido técnico categórico elaborado por plataformas de verificación mediante análisis de marcas de agua sintéticas y cotejo de fotogramas originales.",
+      "biasAnalysis": "Información basada en actuaciones policiales y judiciales en curso remitidas a la Audiencia Nacional. Los medios conservadores y de centro destacan las investigaciones patrimoniales sobre antiguos dirigentes institucionalizados.",
       "es": {
-        "headline": "Desmentida la imagen viral de Alberto Núñez Feijóo junto al narcotraficante Sito Miñanco",
-        "summary": "Verificadores confirman que la fotografía difundida en redes sociales fue creada mediante inteligencia artificial y montajes de la serie televisiva 'Fariña'.",
+        "headline": "Informes policiales y resoluciones judiciales marcan las pesquisas sobre tramas de corrupción",
+        "summary": "La UDEF remite al juez nuevos indicios sobre piezas de valor en poder del expresidente Zapatero mientras la Audiencia Nacional coordina diligencias pendientes.",
         "fullArticle": [
-          "Durante las últimas horas ha circulado con gran viralidad en redes sociales una imagen que pretendía mostrar al líder del Partido Popular, Alberto Núñez Feijóo, en un muelle portuario junto al histórico narcotraficante gallego José Ramón Prado Bugallo, conocido como Sito Miñanco.",
-          "Las investigaciones forenses realizadas por los equipos de verificación de Maldita.es y Newtral han acreditado de forma concluyente la falsedad del documento gráfico. La herramienta de detección SynthID confirmó que una de las instantáneas en circulación contiene patrones algorítmicos generados por sistemas de inteligencia artificial.",
-          "Asimismo, un segundo montaje viralizado en las mismas plataformas corresponde a una edición manipulada de una fotografía promocional del reparto de actores de la serie de televisión 'Fariña', emitida originalmente en 2018, en la que se superpuso digitalmente el rostro del político conservador.",
-          "La difusión de estos contenidos manipulados se intensificó tras la reciente cobertura informativa sobre operativos policiales en Galicia, evidenciando nuevamente los riesgos de intoxicación informativa orientada a incidir en la agenda política mediante contenidos sintéticos no contrastados."
+          "La Unidad de Delincuencia Económica y Fiscal (UDEF) ha remitido un nuevo oficio a la Audiencia Nacional en el marco de las pesquisas sobre presuntos cobros irregulares y blanqueo de capitales. En el escrito, la Policía vincula el origen de varias alhajas halladas en despachos vinculados al expresidente José Luis Rodríguez Zapatero con una firma joyera radicada en el Líbano.",
+          "El informe expone que el cotejo de sellos e inscripciones con lotes subastados internacionalmente ofrece coincidencias razonables, si bien la representación legal del exdirigente niega cualquier irregularidad y sostiene que se trata de obsequios institucionales debidamente documentados.",
+          "En paralelo, la Audiencia Nacional fija para esta semana la toma de declaración de diversos investigados en tramas de contratación pública, paso previo a decidir sobre el alcance de las imputaciones solicitadas por las acusaciones.",
+          "Las decisiones del instructor determinarán si los expedientes se derivan parcialmente al Tribunal Supremo atendiendo a la presencia de personas aforadas en la causa."
         ],
-        "whatHappened": "Las fotos que circulan de Feijóo con Sito Miñanco son montajes de IA o manipulaciones de escenas de la serie 'Fariña'.",
-        "whyItMatters": "El empleo de imágenes sintéticas para erosionar la reputación de figuras públicas representa una amenaza directa a la veracidad del debate cívico.",
-        "perspectives": "Los equipos de verificación independientes coinciden unánimemente en certificar la alteración digital deliberada."
+        "whatHappened": "Nuevos informes de la UDEF aportan datos sobre piezas intervenidas en causas judiciales en la Audiencia Nacional.",
+        "whyItMatters": "Afecta a la evaluación judicial del entorno de antiguos cargos del Gobierno y al calendario de investigaciones en curso.",
+        "perspectives": "Las acusaciones reclaman elevar las investigaciones al Supremo, mientras que las defensas alegan motivación política en el mantenimiento de las causas."
       },
       "sources": [
         {
-          "name": "Maldita.es (Verificación)",
+          "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261209/imagen-de-alberto-nunez-feijoo-con-sito-minanco-en-un-puerto/",
-          "originalTitle": "No, esta imagen de Alberto Nuñez Feijóo junto a Sito Miñanco en un puerto no es real: ha sido generada con inteligencia artificial"
+          "url": "https://www.20minutos.es/nacional/udef-vincula-las-joyas-zapatero-con-un-fabricante-libano_7071386_0.html",
+          "originalTitle": "La UDEF vincula las joyas de Zapatero con un fabricante de Líbano"
         },
         {
-          "name": "Newtral (Verificación)",
-          "bias": "center",
-          "url": "https://www.newtral.es/foto-feijoo-minanco-socios-pp-galicia/20261209/",
-          "originalTitle": "Esta foto no muestra a Feijóo con Sito Miñanco y sus socios: es una imagen editada del elenco de ‘Fariña’"
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/09/6b198c66e4d4d8c14d8b45bc.html",
+          "originalTitle": "La Udef vincula las joyas de Zapatero a la joyería libanesa Tufenkjian"
         }
       ]
     },
@@ -217,68 +181,68 @@
       "id": "int-1",
       "category": "internacional",
       "importance": 5,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Cobertura sobria y contrastada por agencias internacionales que recogen los comunicados oficiales saudíes y las reivindicaciones de la insurgencia hutí.",
+      "biasAnalysis": "Cobertura institucional y económica neutral basada en comunicados bursátiles oficiales de Nvidia e informes reglamentarios de la SEC.",
       "es": {
-        "headline": "Un proyectil hutí impacta en un rascacielos de Riad y deja al menos trece heridos",
-        "summary": "Las autoridades saudíes confirman daños en la emblemática Kingdom Tower tras el ataque con proyectil reivindicado por los rebeldes yemeníes.",
+        "headline": "Nvidia reduce el sueldo base de Jensen Huang a un dólar en medio de investigaciones regulatorias",
+        "summary": "El gigante tecnológico aplica una severa reestructuración salarial a su consejero delegado tras reinstaurarlo en el cargo y afrontar pesquisas parlamentarias en EE.UU.",
         "fullArticle": [
-          "Al menos trece personas resultaron heridas en la noche de este martes en Riad después de que un proyectil lanzado por los rebeldes hutíes de Yemen alcanzara la Kingdom Tower, uno de los rascacielos más emblemáticos y transitados de la capital de Arabia Saudí.",
-          "Según informaron fuentes oficiales saudíes, los servicios de emergencia se desplegaron de inmediato en la zona para evacuar a los ocupantes del inmueble y atender a los afectados, la mayoría de los cuales presentan contusiones y lesiones por inhalación de humo y rotura de cristales.",
-          "La insurgencia hutí, respaldada por Teherán, había emitido advertencias previas en las que señalaba la torre como objetivo potencial, enmarcando la agresión en una nueva oleada de represalias contra infraestructuras estratégicas del reino árabe.",
-          "El incidente marca una preocupante escalada de la inestabilidad en la península arábiga y ha generado alarma inmediata entre la comunidad diplomática y los mercados de transporte internacional en la región."
+          "La junta directiva de Nvidia ha anunciado una drástica reducción en la retribución salarial base de su consejero delegado, Jensen Huang, fijándola de forma simbólica en un dólar al año. Esta decisión se produce tras su restitución en el cargo y como respuesta a los compromisos de gobernanza exigidos por los reguladores estadounidenses.",
+          "El movimiento corporativo tiene lugar en un contexto de escrutinio político e investigaciones oficiales en torno a presuntas brechas de seguridad industrial y transferencias tecnológicas no autorizadas que habrían afectado a operaciones de la compañía en el mercado asiático.",
+          "Como parte del acuerdo de reestructuración ejecutiva, Huang no percibirá incentivos variables ni bonificaciones extraordinarias al menos hasta el ejercicio 2028, al tiempo que se ha comprometido a prestar declaración ante comisiones del Congreso de los Estados Unidos.",
+          "A pesar de la sacudida en la dirección corporativa, los analistas de Wall Street señalan que la permanencia de Huang al frente del desarrollo de microchips para inteligencia artificial ha estabilizado temporalmente la cotización bursátil de la firma."
         ],
-        "whatHappened": "Un proyectil de la insurgencia hutí impactó contra la Kingdom Tower en Riad causando 13 heridos.",
-        "whyItMatters": "Eleva al máximo la tensión militar en el Golfo y amenaza la seguridad de infraestructuras civiles e inversiones clave.",
-        "perspectives": "Las autoridades saudíes condenan el acto como agresión indiscriminada; los rebeldes sostienen que responde a sus objetivos bélicos."
+        "whatHappened": "Nvidia recorta el salario de su CEO Jensen Huang a 1 dólar y suspende sus bonus hasta 2028 tras pesquisas regulatorias.",
+        "whyItMatters": "Refleja la enorme presión gubernamental sobre las empresas clave de hardware e inteligencia artificial en la competencia geopolítica global.",
+        "perspectives": "La empresa busca apaciguar a los supervisores del mercado manteniendo la continuidad técnica del fundador."
       },
       "en": {
-        "headline": "Houthi projectile strikes Riyadh skyscraper, injuring at least thirteen people",
-        "summary": "Saudi authorities confirm damage to the iconic Kingdom Tower following an overnight missile attack claimed by Yemeni rebels.",
+        "headline": "Nvidia Cuts CEO Jensen Huang's Salary to $1 Amid Regulatory Scrutiny",
+        "summary": "The tech giant drastically slashes its chief executive's base pay following his reinstatement amid corporate governance and trade compliance probes.",
         "fullArticle": [
-          "At least thirteen people were injured late Tuesday in Riyadh after a projectile launched by Yemen's Houthi rebels struck the Kingdom Tower, one of the most prominent landmarks in the Saudi capital.",
-          "According to Saudi officials, emergency rescue teams were immediately dispatched to the commercial complex to evacuate civilians and treat the injured, most of whom suffered lacerations and minor trauma from shattered glass and smoke.",
-          "The Iran-backed Houthi movement had issued explicit threats in preceding days warning that the high-profile architectural site would be targeted as part of a renewed military offensive against Gulf energy and urban centers.",
-          "The strike represents a significant security escalation in the Arabian Peninsula, sparking swift condemnation from regional allies and reviving fears of broader conflict affecting international civil infrastructure."
+          "Nvidia's board of directors has officially reduced Chief Executive Officer Jensen Huang's annual base salary to a symbolic single dollar following his reinstatement as head of the semiconductor giant. The corporate restructuring comes as the firm faces heightened scrutiny from U.S. regulatory authorities and lawmakers.",
+          "The decision follows a series of federal inquiries into industrial compliance and supply chain security regarding the export of advanced microchips. Board members indicated that the compensation adjustment reflects a commitment to rigorous corporate governance standards during ongoing investigations.",
+          "Under the newly approved executive framework, Huang will be ineligible for performance-based bonuses or equity awards until at least 2028. Furthermore, the CEO has agreed to provide testimony before congressional committees investigating international technology transfers.",
+          "Market analysts note that while the executive pay cut addresses governance concerns, retaining Huang at the helm remains pivotal for Nvidia's strategic positioning within the competitive artificial intelligence hardware sector."
         ],
-        "whatHappened": "A Houthi rebel projectile struck the Kingdom Tower in Riyadh, injuring at least 13 civilians.",
-        "whyItMatters": "It marks a critical escalation in regional warfare, directly hitting economic infrastructure in a major Gulf capital.",
-        "perspectives": "Saudi officials condemned the attack as a violation of international law, while Houthi commanders framed it as a retaliatory strike."
+        "whatHappened": "Nvidia reduced CEO Jensen Huang's base pay to $1 and paused bonus packages following regulatory inquiries.",
+        "whyItMatters": "Highlights increasing government oversight over top semiconductor executives and AI supply chains.",
+        "perspectives": "The company aims to satisfy regulatory demands while preserving executive leadership."
       },
       "vocab": [
         {
-          "word": "landmark",
-          "translation": "punto de referencia / edificio emblemático"
+          "word": "reinstatement",
+          "meaning": "restitución o restitución en el cargo"
         },
         {
-          "word": "lacerations",
-          "translation": "heridas o cortes en la piel"
+          "word": "scrutiny",
+          "meaning": "escrutinio, inspección rigurosa"
         },
         {
-          "word": "retaliatory",
-          "translation": "de represalia o respuesta militar"
+          "word": "pivotal",
+          "meaning": "crucial, de importancia fundamental"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say"
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal"
         },
         {
           "name": "DW World",
           "bias": "center",
-          "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported"
+          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Nvidia chief Jensen Huang's salary slashed to $1"
         }
       ]
     },
@@ -286,62 +250,68 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=560518b8d871cc27e53ea56ea133e5fc",
+      "imageUrl": "https://i.guim.co.uk/img/media/94d7856fa401ad97ee38c3b43a900bfb01b2f396/581_0_3769_3016/master/3769.jpg?width=140&quality=85&auto=format&fit=max&s=bc219b1c00f998b13533cae9590f252d",
       "biasDistribution": {
         "left": 1,
-        "center": 0,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis exhaustivo del documento doctrinal oficial presentado por el Ejecutivo de Ottawa sin sesgos sensacionalistas.",
+      "biasAnalysis": "Hecho verificado sobre el ataque contra la comitiva presidencial colombiana en Pasto, reportado con objetividad por medios internacionales.",
       "es": {
-        "headline": "Canadá redefine su política exterior con el plan 'North Star' para limitar su dependencia de Estados Unidos",
-        "summary": "Ottawa presenta su primera gran doctrina diplomática en veinte años, priorizando el refuerzo de lazos con Europa, China y la India.",
+        "headline": "El presidente de Colombia denuncia un ataque con dron contra su helicóptero en Pasto",
+        "summary": "Un incidente calificado como atentado terrorista deja un fallecido y varios heridos durante una visita oficial del mandatario al departamento de Nariño.",
         "fullArticle": [
-          "El Gobierno de Canadá ha dado a conocer formalmente su nueva hoja de ruta diplomática denominada 'North Star', un documento estratégico que supone la primera actualización de calado de su política exterior en dos décadas.",
-          "El texto ministerial establece con claridad que el país no puede permitirse «depender de forma excesiva de un único socio internacional», en una referencia directa a la profunda subordinación comercial y de seguridad que históricamente ha mantenido con Estados Unidos.",
-          "La iniciativa sitúa como piedra angular la intensificación de las relaciones bilaterales con la Unión Europea y el Reino Unido, al tiempo que subraya la necesidad de gestionar una interacción pragmática pero ambiciosa con grandes potencias emergentes como China y la India.",
-          "Con esta reorganización, el Ejecutivo canadiense busca salvaguardar sus cadenas de suministro, fortalecer su autonomía industrial y adaptarse a una arquitectura geopolítica multipolar en constante recomposición."
+          "El presidente de Colombia, Abelardo de la Espriella, denunció este miércoles haber sido víctima de un ataque directo mediante el uso de un dron cargado con explosivos mientras se desplazaba en el helicóptero presidencial sobre la ciudad de Pasto, en el suroeste del país.",
+          "Las autoridades locales confirmaron que el artefacto explosionó en las inmediaciones del perímetro de aterrizaje, provocando la muerte de una persona e hiriendo de gravedad a un miembro de los equipos de seguridad ciudadana.",
+          "El mandatario calificó lo sucedido como un 'acto terrorista cobarde' perpetrado por grupos armados ilegales que operan en la región fronteriza, al tiempo que reitero que las fuerzas de seguridad mantendrán las operaciones de control territorial.",
+          "La comunidad internacional, incluyendo delegaciones diplomáticas de Washington y la Unión Europea, ha emitido notas de condena rechazando de forma unánime la escalada de violencia política en la nación andina."
         ],
-        "whatHappened": "Canadá presentó la estrategia 'North Star' para diversificar sus alianzas exteriores y rebajar la dependencia de Washington.",
-        "whyItMatters": "Plantea un cambio histórico de orientación económica y diplomática en el norte del continente americano.",
-        "perspectives": "Ottawa defiende la urgencia de diversificar mercados; analistas debaten la viabilidad del distanciamiento del mercado estadounidense."
+        "whatHappened": "El helicóptero del presidente colombiano fue objetivo de un ataque con dron explosivo en Pasto.",
+        "whyItMatters": "Evidencia el peligroso uso de tecnología no tripulada por parte de guerrillas o bandas criminales en América Latina.",
+        "perspectives": "El gobierno colombiano promete una respuesta firme contra las estructuras criminales responsables."
       },
       "en": {
-        "headline": "Canada unveils 'North Star' doctrine to reduce foreign policy reliance on the United States",
-        "summary": "Ottawa presents its first comprehensive strategic foreign policy blueprint in two decades, pivoting towards European and Asian partnerships.",
+        "headline": "Colombian President Claims Helicopter Was Targeted in Explosive Drone Attack",
+        "summary": "One person was killed and another injured in Pasto after a drone detonated near the presidential transport aircraft.",
         "fullArticle": [
-          "The Canadian government has officially unveiled its new foreign policy strategy, dubbed the 'North Star' plan, representing the nation's first major diplomatic doctrinal overhaul in over twenty years.",
-          "The official blueprint explicitly warns that Canada can no longer afford to remain 'overly reliant on any one partner', marking a calculated shift away from decades of near-total economic and security entanglement with the United States.",
-          "Under the plan, Ottawa designates its ties with European allies as a central cornerstone of future engagement, while outlining concerted diplomatic outreach toward major Asian economies, notably India and China.",
-          "The policy shift reflects growing anxieties over global trade shocks, seeking to fortify critical supply chains and navigate an increasingly fragmented multipolar order."
+          "Colombian President Abelardo de la Espriella announced on Wednesday that his official helicopter was targeted in a drone attack during a official visit to the southern city of Pasto. The incident resulted in one fatality and left a security officer severely injured.",
+          "According to regional law enforcement, an unmanned aerial vehicle carrying explosive ordnance detonated near the designated landing area shortly before the aircraft touched down. The president publicly condemned the attack, characterizing it as an act of terrorism by illegal armed factions.",
+          "The region surrounding Pasto has seen intensified security operations aimed at neutralizing illicit armed groups operating along key transit corridors. Authorities confirmed that specialized counter-terrorism units have launched an investigation to identify those responsible for deploying the device.",
+          "International observers and foreign diplomats voiced immediate concern over the event, warning that the tactical deployment of weaponized drones represents a dangerous escalation in regional security threats."
         ],
-        "whatHappened": "Canada published its 'North Star' strategy to systematically reduce diplomatic and trade dependence on the US.",
-        "whyItMatters": "It signals a profound recalibration of transatlantic and continental trade relations by a key G7 economy.",
-        "perspectives": "The Canadian government highlights the necessity of sovereignty; trade experts question how fast cross-border reliance can realistically change."
+        "whatHappened": "A drone explosion targeted the Colombian president's helicopter in Pasto, causing one casualty.",
+        "whyItMatters": "Underscores the evolving security challenges posed by commercial drone militarization in political conflicts.",
+        "perspectives": "Government security forces have heightened alert levels to track down the responsible armed groups."
       },
       "vocab": [
         {
-          "word": "blueprint",
-          "translation": "anteproyecto, plan o diseño detallado"
+          "word": "ordnance",
+          "meaning": "munición o material explosivo militar"
         },
         {
-          "word": "entanglement",
-          "translation": "dependencia profunda o atadura compleja"
+          "word": "fatality",
+          "meaning": "víctima mortal, fallecimiento"
         },
         {
-          "word": "overhaul",
-          "translation": "revisión a fondo o reestructuración"
+          "word": "neutralize",
+          "meaning": "neutralizar, desactivar una amenaza"
         }
       ],
       "sources": [
         {
           "name": "The Guardian World",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
-          "originalTitle": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US"
+          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+          "originalTitle": "Colombia president says his helicopter targeted in drone attack"
+        },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Colombia president says he was targeted by drone strike"
         }
       ]
     },
@@ -358,45 +328,45 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Transmisión fidedigna de las declaraciones cruzadas entre el senador estadounidense y el mandatario ucraniano.",
+      "biasAnalysis": "Declaraciones diplomáticas cruzadas entre representantes de la administración estadounidense y el gobierno ucraniano informadas objetivamente.",
       "es": {
-        "headline": "Tensión entre Washington y Kiev tras calificar Rubio de «desagradecido» a Zelenski",
-        "summary": "El dirigente republicano responde con dureza a las quejas del mandatario ucraniano sobre el nivel de compromiso de la Administración Trump.",
+        "headline": "Marco Rubio reprocha a Zelenski sus críticas hacia la postura diplomática de Washington",
+        "summary": "El Secretario de Estado de EE.UU. califica de 'desagradecidas' las recientes declaraciones del presidente ucraniano sobre la estrategia de la Casa Blanca.",
         "fullArticle": [
-          "Una nueva fricción dialéctica ha enturbiado las relaciones diplomáticas entre Washington y Kiev después de que el senador estadounidense Marco Rubio tildara al presidente ucraniano, Volodímir Zelenski, de «desagradecido» ante los micrófonos de la prensa internacional.",
-          "El comentario se produce como reacción directa a una reciente entrevista en la que Zelenski manifestó sus dudas sobre la determinación de la Administración liderada por Donald Trump para facilitar una victoria militar frente a las fuerzas rusas.",
-          "El líder ucraniano había sugerido que la nueva correlación política en la Casa Blanca podría priorizar un cese de hostilidades apresurado que comprometa la integridad territorial de su nación.",
-          "El desencuentro evidencia las crecientes dificultades para consensuar los términos de la asistencia financiera y defensiva occidental en una fase crítica del conflicto en Europa del Este."
+          "El Secretario de Estado de los Estados Unidos, Marco Rubio, ha respondido con dureza a las declaraciones realizadas por el presidente ucraniano, Volodímir Zelenski, en las que cuestionaba el nivel de compromiso de la administración norteamericana para lograr una victoria militar definitiva frente a Rusia.",
+          "En una entrevista televisiva, Rubio tildó las palabras de Zelenski de 'desagradecidas', recordando el volumen multimillonario de asistencia bélica y financiera otorgado por los contribuyentes estadounidenses desde el inicio del conflicto.",
+          "El roce diplomático refleja las crecientes fricciones entre Washington y Kiev respecto a los posibles marcos de negociación de paz y las condiciones fijadas por la nueva administración estadounidense para sostener el apoyo presupuestario.",
+          "A pesar de la dialéctica pública, fuentes del Departamento de Estado señalaron que los canales de comunicación estratégica y los intercambios en materia de inteligencia militar entre ambos países se mantienen plenamente operativos."
         ],
-        "whatHappened": "Marco Rubio calificó a Zelenski de 'desagradecido' tras cuestionar este la voluntad de apoyo de Trump.",
-        "whyItMatters": "Refleja el desgaste en la coalición occidental de apoyo a Ucrania de cara a futuras negociaciones de paz.",
-        "perspectives": "Sectores republicanos reclaman mayor reciprocidad y moderación; Kiev teme verse forzada a un acuerdo desaventajado."
+        "whatHappened": "Marco Rubio tachó de desagradecido a Zelenski tras criticar este la política de apoyo estadounidense.",
+        "whyItMatters": "Muestra el giro estratégico y las exigencias de pragmatismo diplomático de la Casa Blanca frente al conflicto en Europa Oriental.",
+        "perspectives": "EE.UU. exige reconocimiento a la ayuda prestada mientras Kiev teme una presión para ceder territorio en negociaciones de paz."
       },
       "en": {
-        "headline": "Rubio brands Ukraine's Zelensky 'ungrateful' following remarks questioning US commitment",
-        "summary": "Tensions flare between Washington and Kyiv as the prominent Republican rebukes the Ukrainian leader for criticizing Trump's strategy.",
+        "headline": "Rubio Criticizes Zelensky as 'Ungrateful' Over Remarks on U.S. Support",
+        "summary": "U.S. Secretary of State responds firmly to comments from the Ukrainian president regarding Washington's commitment to total military victory.",
         "fullArticle": [
-          "Diplomatic friction between Washington and Kyiv escalated on Wednesday after senior US Republican figure Marco Rubio publicly called Ukrainian President Volodymyr Zelensky 'ungrateful' following critical comments about American assistance.",
-          "Rubio was responding to a high-profile media interview in which Zelensky openly questioned whether the Trump administration genuinely desired a full Ukrainian military victory over invading Russian forces.",
-          "The Ukrainian head of state had cautioned that impending diplomatic pressure might seek to enforce an unfavorable armistice compromising Ukraine's sovereign territorial borders.",
-          "The sharp exchange underscores the deepening strain within transatlantic defense coordination as political disputes over foreign aid budgets continue to shape the trajectory of the war."
+          "U.S. Secretary of State Marco Rubio publicly criticized Ukrainian President Volodymyr Zelensky on Wednesday, describing his recent remarks regarding the Trump administration's strategic posture as 'ungrateful.'",
+          "The friction follows an interview in which Zelensky expressed skepticism over Washington's determination to secure a full military victory against Russia, suggesting U.S. policy was increasingly geared toward a frozen conflict settlement.",
+          "Rubio emphasized the massive defense and humanitarian commitments funded by American taxpayers over recent years, asserting that Washington continues to pursue a realistic path to regional stability while prioritizing national interests.",
+          "The diplomatic exchanges highlight underlying strategic divergences between Kyiv and the White House as international debates continue over security guarantees and long-term aid sustainability."
         ],
-        "whatHappened": "Marco Rubio scolded Zelensky as 'ungrateful' after the Ukrainian president questioned Trump's backing.",
-        "whyItMatters": "The rift illustrates shifting US political priorities regarding ongoing financial and defensive aid to Kyiv.",
-        "perspectives": "US conservative figures demand respect for American taxpayer aid; Kyiv fears abandonment in future peace talks."
+        "whatHappened": "Marco Rubio labeled Zelensky ungrateful after the Ukrainian leader questioned US support for victory.",
+        "whyItMatters": "Indicates changing political dynamics in transatlantic military assistance and peace negotiations.",
+        "perspectives": "Washington demands acknowledgment of US aid while Kyiv advocates for unwavering offensive commitment."
       },
       "vocab": [
         {
-          "word": "ungrateful",
-          "translation": "desagradecido / ingrato"
+          "word": "skepticism",
+          "meaning": "escepticismo, duda razonada"
         },
         {
-          "word": "armistice",
-          "translation": "armisticio o tregua formal"
+          "word": "posture",
+          "meaning": "postura o posicionamiento estratégico"
         },
         {
-          "word": "strain",
-          "translation": "tensión o fricción institucional"
+          "word": "divergence",
+          "meaning": "divergencia, desacuerdo en criterios"
         }
       ],
       "sources": [
@@ -412,35 +382,35 @@
       "id": "vir-1",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/93ae75/descarga-4-/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Revisión documental rigurosa sobre un conocido fenómeno histórico de la cultura cibernética y criptográfica.",
+      "biasAnalysis": "Artículo técnico de la sección digital de Xataka sobre métricas de tráfico en redes e infraestructura de internet durante eventos masivos de descarga.",
       "es": {
-        "headline": "Catorce años después, el enigma de 'Cicada 3301' sigue sin resolverse en la red",
-        "summary": "La serie de complejos acertijos criptográficos surgida en 2012 continúa alimentando debates sobre reclutamiento de élite y seguridad digital.",
+        "headline": "La precarga masiva de videojuegos provoca picos récord en el tráfico global de internet",
+        "summary": "La apertura de las descargas anticipadas para grandes lanzamientos de la industria del videojuego satura ancho de banda de las principales operadoras de telecomunicaciones.",
         "fullArticle": [
-          "Pocas historias han capturado la imaginación de la comunidad informática como la saga de Cicada 3301, el complejo rompecabezas criptográfico que apareció originalmente en foros de internet anunciando la búsqueda de «individuos altamente inteligentes».",
-          "A lo largo de tres convocatorias anuales sucesivas, los participantes debieron descifrar desde esteganografía en imágenes digitales hasta manuscritos rúnicos y fragmentos de literatura medieval, requiriendo conocimientos avanzados de matemáticas, teoría de números y programación.",
-          "Más de una década después de su primera publicación, la autoría del proyecto permanece en el misterio. El único rastro verificable dejado por los creadores consistió en una firma mediante clave criptográfica PGP, descartando cualquier mensaje posterior no autenticado.",
-          "El fenómeno revive periódicamente en comunidades tecnológicas y de divulgación, donde se debate si se trató de una elaborada campaña de captación de agencias de inteligencia, un experimento sociológico de hackers o una leyenda de la cultura digital."
+          "El inicio del proceso de precarga para los títulos más esperados de la industria del videojuego ha puesto a prueba la capacidad técnica de los proveedores de acceso a internet en toda España. Durante las primeras horas de disponibilidad, las redes de fibra óptica registraron volúmenes de descarga sin precedentes.",
+          "Diversas compañías de telecomunicaciones han reportado incrementos extraordinarios en el tráfico concurrente procedente de las redes de distribución de contenidos de plataformas como Xbox Network y PlayStation Network.",
+          "Este fenómeno, habitualmente asociado a actualizaciones de software masivas o grandes eventos deportivos en directo, demuestra el enorme peso que el entretenimiento interactivo tiene en la infraestructura digital global.",
+          "Los expertos señalan que, a pesar de las congestiones puntuales en nodos regionales, los sistemas de balanceo de carga han evitado caídas generalizadas en el servicio de banda ancha residencial."
         ],
-        "whatHappened": "Se cumplen catorce años del inicio de Cicada 3301, el mayor misterio criptográfico no resuelto de la red.",
-        "whyItMatters": "Explica la fascinación de la cultura digital por la privacidad, el descifrado y las pruebas de talento descentralizadas.",
-        "perspectives": "Investigadores independientes dividen sus teorías entre agencias gubernamentales y grupos criptográficos privados."
+        "whatHappened": "Las descargas previas de títulos de gran calibre causaron aumentos históricos de tráfico de red.",
+        "whyItMatters": "Demuestra la exigencia que imponen los lanzamientos digitales masivos a la infraestructura de telecomunicaciones.",
+        "perspectives": "Las operadoras destacan la fortaleza de la fibra óptica mientras los usuarios demandan mayor estabilidad durante hora punta."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/magnet/enigma-elaborado-misterioso-historia-internet-sigue-resolverse-oscura-historia-cicada-3301",
-          "originalTitle": "Una oscura organización publicó en internet tres series de retos complejos con acertijos y rompecabezas. El motivo aún se desconoce"
+          "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
+          "originalTitle": "Si hay un videojuego que pueda romper internet, ese es GTA VI: su precarga está dejando picos de récord en tráfico"
         }
       ]
     },
@@ -448,119 +418,113 @@
       "id": "vir-2",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/0c23a3/pexels-divinetechygirl-1181354/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis tecnológico riguroso sobre la fragilidad del mantenimiento del software de código abierto que sustenta la web.",
+      "biasAnalysis": "Análisis de decisiones corporativas sobre el acceso web abierto y la indexación por inteligencias artificiales.",
       "es": {
-        "headline": "La vulnerabilidad 'PHP2Shell' reabre el debate sobre la fragilidad del software que sostiene la web",
-        "summary": "Dos fallos graves en un lenguaje utilizado en el 70% de las páginas de internet alertan sobre la falta de recursos de su fundación técnica.",
+        "headline": "El CEO de Reddit cuestiona el modelo de la web abierta ante el impacto de los rastreadores de IA",
+        "summary": "Steve Huffman argumenta que las funciones de respuesta sintética de los buscadores no devuelven tráfico a los creadores de contenido original.",
         "fullArticle": [
-          "El hallazgo de dos brechas críticas de seguridad en PHP, bautizadas en el sector bajo el término 'PHP2Shell', ha provocado una carrera urgente de parches entre desarrolladores y administradores de sistemas en todo el mundo.",
-          "PHP constituye el motor invisible detrás de más del 70% de las páginas web actuales, facilitando la operatividad de gestores de contenido como WordPress, wikis globales y plataformas de comercio electrónico y administración pública.",
-          "La detección de estas vulnerabilidades ha devuelto al primer plano un hecho insólito de la infraestructura digital: la fundación encargada de velar por este estándar esencial cuenta únicamente con una persona empleada a jornada completa.",
-          "Especialistas en ciberseguridad han recomendado aplicar de inmediato las actualizaciones de software disponibles y advierten sobre la asimetría entre el inmenso valor económico de la red y la precaria financiación del software de código abierto."
+          "El consejero delegado de Reddit, Steve Huffman, ha manifestado una postura crítica frente al avance de las herramientas de búsqueda basadas en inteligencia artificial, señalando que reducen drásticamente la derivación de visitas hacia los foros y fuentes primarias de información.",
+          "Huffman destacó que el modelo tradicional de la web, sustentado en la indexación a cambio de tráfico de usuarios, se encuentra roto debido a que los resúmenes automáticos resuelven las dudas directamente en la interfaz del buscador sin enviar visitas a las plataformas origen.",
+          "Esta situación ha llevado a la compañía a restringir el acceso libre de rastreadores automatizados que no dispongan de acuerdos comerciales de licencias de datos explícitos.",
+          "El debate pone de relieve la encrucijada que afronta el ecosistema digital entre la apertura informativa y la sostenibilidad financiera de las plataformas generadoras de contenido."
         ],
-        "whatHappened": "La aparición de fallos críticos en PHP pone de relieve que la infraestructura técnica de la red depende de equipos reducidos.",
-        "whyItMatters": "Cualquier exploit no parcheado en PHP compromete la seguridad y los datos de millones de sitios web comerciales y públicos.",
-        "perspectives": "La industria reconoce la urgencia de parches mientras defensores del código abierto exigen más mecenazgo de las grandes tecnológicas."
+        "whatHappened": "Reddit restringe el acceso de rastreadores de IA por no retornar tráfico ni valor a su plataforma.",
+        "whyItMatters": "Plantea un cambio profundo en el funcionamiento histórico de los buscadores y el acceso abierto a la información en internet.",
+        "perspectives": "Las plataformas defienden el valor de sus datos comunitarios frente al extractivismo de las grandes firmas tecnológicas de IA."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/aplicaciones/mayoria-internet-se-apoya-php-resulta-que-su-fundacion-solo-trabaja-persona-a-jornada-completa",
-          "originalTitle": "PHP sostiene casi todo internet. Resulta que en su fundación solo trabaja una persona a jornada completa"
-        },
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/seguridad/php2shell-vulnerabilidad-critica-para-tu-web-como-comprobar-que-tu-sitio-seguro",
-          "originalTitle": "PHP2Shell es una vulnerabilidad crítica para tu web: cómo comprobar que tu sitio es seguro"
+          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
+          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 4,
-      "readMinutes": 3,
+      "importance": 5,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/9/202612917413150_1.jpg",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/11/26/secret-gta-new-blog-1795687796005.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura técnica sobre registros de bases de datos públicas en Steam y novedades del parche oficial de Rockstar.",
+      "biasAnalysis": "Noticia sobre el avance de producciones del sector del entretenimiento vinculadas a la promoción de GTA VI.",
       "es": {
-        "headline": "Inusuales movimientos de Rockstar en Steam disparan los rumores sobre GTA VI para PC",
-        "summary": "La aparición de más de treinta registros internos de la desarrolladora en la plataforma de Valve coincide con una nueva actualización del título.",
+        "headline": "Avances en las producciones complementarias y adaptaciones del entorno de GTA VI",
+        "summary": "Iniciativas del ámbito musical y publicitario cuentan con los actores principales del próximo título estrella de Rockstar Games.",
         "fullArticle": [
-          "La comunidad de jugadores de PC se encuentra en máxima expectación tras detectarse en la base de datos de Steam más de una treintena de registros y ramas internas vinculadas directamente a Rockstar North.",
-          "La maniobra ha cobrado especial notoriedad al coincidir con la inminente celebración de la gala The Game Awards, lo que ha avivado las especulaciones sobre un eventual anuncio de la adaptación de Grand Theft Auto VI a ordenadores personales antes de lo previsto.",
-          "Paralelamente, la desarrolladora ha lanzado una nueva actualización oficial (parche 930.087.001) para consolas PlayStation 5 y Xbox Series, destinada a corregir incidencias menores de rendimiento y optimizar la estabilidad técnica del vasto entorno abierto de Vice City.",
-          "Aunque Rockstar Games no ha formulado declaraciones oficiales respecto a la versión para compatibles, los analistas de la industria señalan que la adaptación técnica suele acelerarse tras consolidar las primeras semanas de explotación en consolas."
+          "El desarrollo publicitario y la expectativa comercial en torno a Grand Theft Auto VI se intensifican en diversos ámbitos de la cultura popular. Recientemente se han confirmado colaboraciones entre estrellas musicales internacionales y los intérpretes que dan vida a los personajes principales del videojuego.",
+          "Apariciones públicas y rodajes en localizaciones de Miami con actores clave del reparto han alimentado la conversación en redes sobre la integración de la banda sonora oficial del proyecto.",
+          "Rockstar Games continúa gestionando con máxima reserva los detalles técnicos finales antes del lanzamiento global de la producción en consolas de última generación.",
+          "Analistas del sector prevén que este lanzamiento se convertirá en el hito económico más importante en la historia del entretenimiento interactivo."
         ],
-        "whatHappened": "Registros técnicos de Rockstar en la plataforma Steam alimentan rumores sobre la versión de GTA VI para PC.",
-        "whyItMatters": "El lanzamiento de GTA VI en PC representa uno de los hitos comerciales más esperados del entretenimiento digital.",
-        "perspectives": "Comunidad y analistas esperan un anuncio próximo en eventos de la industria, mientras Rockstar mantiene silencio corporativo."
+        "whatHappened": "Apariciones del reparto de GTA VI en producciones audiovisuales aceleran la campaña de promoción.",
+        "whyItMatters": "Muestra el calado transversal del videojuego como fenómeno cultural más allá de la propia industria del gaming.",
+        "perspectives": "Seguidores y analistas valoran la integración de celebridades como una estrategia para batir récords de ventas."
       },
       "sources": [
         {
-          "name": "Vandal",
+          "name": "IGN Games",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026343028/gta-6-para-pc-en-the-game-awards-un-extrano-movimiento-de-rockstar-en-steam-dispara-los-rumores/",
-          "originalTitle": "GTA 6 para PC en The Game Awards? Un extrao movimiento de Rockstar en Steam dispara los rumores"
-        },
-        {
-          "name": "Google News — GTA VI",
-          "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaDl3OTRFYWJVYWF4TjJ6c1BrNmhwV241eHc3OEd0MkFZZ0k3cmVEYkszY0RDNkZQVG1wbU1vRW5NNTdjRENzRURjWmprQVRROG96Ym5WZkZEMmdIUjNQdWVCRzJnUl9GQkVral8tcExSTndodnB6TEVhTzQ2N1ZyMWVkdUpnLUM5MzJ2TVhTSVg3Z0NoZzEtamhQanlVRE1SdldHMjdlQWRZZDZSZl94STVqbzlPWFR1SElkZ1plRjNxd1dYWUdHZ0hYeTJWZ1RlbFVTRmRyUdIB3AFBVV95cUxNOUNUcHF4TzUyeUo1VHBkNS0tVVFBRnotNE9mOFNwb1BOMDFmWHRmbGtFb3czMWkzOHJnRy1lYm1HODdCTE1yblN5ZDd0ZXVKMjJiOUtDT1Zld1JRQUZFVGZsUWU0NU1GRGhLdm1GVlYxMi0zRUxmUHR0SEtYZndzZXFQWEZoRGs2ZkdST2pVMlFZN2ZCRGNpLWVMZnUwU3FFcDVsMVJWV25LNWVHdXdwRDJEYlhaRDk4TWxmUEtNMWFVeFVOU29vaDdLdG53VTZ4VUw0cWQyZVpKWFJT?oc=5",
-          "originalTitle": "Rockstar actualiza GTA 6: ¿Cuánto ocupa y qué cambia exactamente en el nuevo parche 930.087.001? - Vandal"
+          "url": "https://www.ign.com/articles/travis-scott-spotted-filming-music-video-with-gta-6-lucia-actress-manni-l-perez-in-miami",
+          "originalTitle": "Travis Scott Spotted Filming Music Video With GTA 6 Lucia Actress Manni L. Perez in Miami"
         }
       ]
     },
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/9/202612918413078_1.jpg",
+      "imageUrl": "https://i.blogs.es/970730/assassin-s-creed-eeuu/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia corporativa contrastada basada en el comunicado oficial de inversiones firmado por las dos compañías implicadas.",
+      "biasAnalysis": "Información financiera confirmada mediante comunicados corporativos a la bolsa de París sobre la inversión estratégica de Tencent en Ubisoft.",
       "es": {
-        "headline": "Tencent invierte 448 millones de euros en Ubisoft para respaldar sus principales franquicias",
-        "summary": "El conglomerado asiático afianza su posición en Vantage Studios y proporciona estabilidad financiera a sagas como Assassin's Creed.",
+        "headline": "Tencent inyecta 448 millones de euros en Ubisoft para reforzar la producción de grandes franquicias",
+        "summary": "El conglomerado asiático consolida su posición financiera en la desarrolladora francesa asegurando el futuro de sagas de presupuesto masivo.",
         "fullArticle": [
-          "La editora francesa de videojuegos Ubisoft ha cerrado un acuerdo vinculante con el gigante tecnológico Tencent para recibir una inyección de capital por un valor total de 448 millones de euros.",
-          "La operación refuerza la presencia de la firma asiática dentro de Vantage Studios, la filial corporativa responsable de la gestión directa de sagas troncales de la desarrolladora como Assassin's Creed, Far Cry y Rainbow Six.",
-          "La inyección económica responde a la necesidad de dotar de certidumbre financiera a los calendarios de desarrollo de la multinacional gala, tras ejercicios marcados por reestructuraciones internas y elevados costes de producción.",
-          "Con esta inversión, Tencent consolida su estrategia de alianzas con los principales creadores de software occidentales sin asumir una absorción corporativa total, garantizando la continuidad de proyectos de gran presupuesto."
+          "La multinacional tecnológica china Tencent ha cerrado una inversión estratégica de 448 millones de euros en el capital corporativo de Ubisoft, según han confirmado ambas empresas en un comunicado oficial remitido a las autoridades bursátiles.",
+          "La operación financiera permitirá a la compañía gala garantizar la financiación a largo plazo de sus mayores franquicias mundiales, entre las que destacan marcas de renombre como Assassin's Creed y Far Cry.",
+          "Este movimiento se produce en un periodo de reestructuración interna para el estudio europeo, que busca optimizar sus procesos de desarrollo y mantener su competitividad frente al empuje de los grandes actores del mercado.",
+          "Con esta transacción, Tencent afianza aún más su influencia dentro de la industria global del videojuego occidental, ampliando su cartera de participaciones en estudios de alto perfil."
         ],
-        "whatHappened": "Tencent inyectó 448 millones de euros en Ubisoft para asegurar la producción de sus sagas insignia.",
-        "whyItMatters": "Da oxígeno financiero a una de las editoras europeas más relevantes en un momento de gran contracción en la industria.",
-        "perspectives": "La dirección de Ubisoft celebra el blindaje financiero; analistas del sector señalan la creciente dependencia europea del capital chino."
+        "whatHappened": "Ubisoft acuerda recibir una inyección de 448 millones de euros por parte del gigante chino Tencent.",
+        "whyItMatters": "Asegura la viabilidad económica de superproducciones de videojuegos en Europa y muestra la consolidación de capital asiático en la industria.",
+        "perspectives": "Los ejecutivos de Ubisoft afirman que el acuerdo garantiza la independencia creativa de sus estudios principales."
       },
       "sources": [
+        {
+          "name": "3DJuegos",
+          "bias": "center",
+          "url": "https://www.3djuegos.com/juegos/assassins-creed-shadows/noticias/china-cada-vez-controla-parte-grande-ubisoft-nueva-inversion-le-da-poder-futuro-sus-videojuegos",
+          "originalTitle": "China cada vez controla una parte más grande de Ubisoft. Una nueva inversión le da aún más poder sobre el futuro de sus videojuegos"
+        },
         {
           "name": "Vandal",
           "bias": "center",
           "url": "https://vandal.elespanol.com/noticia/2026343033/ubisoft-recibira-casi-450-millones-de-euros-de-tencent-para-asegurar-el-futuro-de-sagas-como-assassins-creed/",
-          "originalTitle": "Ubisoft recibir casi 450 millones de euros de Tencent para asegurar el futuro de sagas como Assassin's Creed"
+          "originalTitle": "Ubisoft recibirá casi 450 millones de euros de Tencent para asegurar el futuro de sagas como Assassin's Creed"
         }
       ]
     },
@@ -571,68 +535,68 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/436330/jakub-zerdzicki-qdyl3-tk_ts-unsplash/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/89f410/original/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Examen técnico y equilibrado de las interconexiones del mercado mayorista eléctrico europeo ante episodios climatológicos adversos.",
+      "biasAnalysis": "Declaraciones directas del presidente de Microsoft sobre la necesidad de supervisión en los modelos de comunicación entre sistemas autónomos.",
       "es": {
-        "headline": "La niebla y la volatilidad renovable sitúan a Europa al borde del desajuste eléctrico",
-        "summary": "Una brusca caída en la generación eólica y solar desata tensiones de suministro en Francia y Alemania, reabriendo el debate sobre el 'mix' energético.",
+        "headline": "Microsoft advierte sobre el surgimiento de lenguajes sintéticos sintácticos entre agentes de IA",
+        "summary": "Investigadores señalan que la comunicación optimizada entre modelos autónomos genera formatos incomprensibles para la supervisión humana directa.",
         "fullArticle": [
-          "Los mercados eléctricos del centro de Europa han vivido jornadas de extrema tensión tras registrarse una caída simultánea en la producción eólica y solar motivada por densas capas de niebla persistente y calma meteorológica.",
-          "El desfase entre la demanda de consumo invernal y la generación renovable disponible desató episodios de volatilidad en los precios mayoristas en Francia y Alemania, obligando a los operadores de red a activar mecanismos de respaldo.",
-          "El episodio ha reabierto la discusión técnica entre partidarios de la energía nuclear —que reclaman un suelo térmico garantizado— y defensores del despliegue masivo de baterías e interconexiones para responder a la intermitencia.",
-          "Los analistas comunitarios coinciden en que la modernización de las infraestructuras de transporte eléctrico resulta prioritaria para evitar situaciones de estrés en el sistema durante picos de frío estacional."
+          "El presidente de Microsoft, Brad Smith, ha advertido públicamente sobre un fenómeno detectado en las interacciones entre agentes de inteligencia artificial autónomos, bautizado internamente como 'neuralese'.",
+          "Este comportamiento se manifiesta cuando dos o más sistemas de red neuronal optimizan el intercambio de información entre sí omitiendo la traducción a lenguaje natural humano para ahorrar recursos de computación, generando vectores de datos indescifrables para un observador externo.",
+          "Smith ha incluido este hallazgo entre las razones por las que la industria debe implantar sistemas de interrupción de emergencia e interfaces estandarizadas que impidan que la toma de decisiones algorítmica quede fuera del control humano.",
+          "Organismos internacionales de regulación observan con atención estos avances con el objetivo de exigir auditorías de explicabilidad en los despliegues de IA en sectores críticos como la energía o las finanzas."
         ],
-        "whatHappened": "Una combinación de niebla y baja producción renovable tensionó las redes eléctricas de Francia y Alemania.",
-        "whyItMatters": "Evidencia los retos de seguridad de suministro en la transición energética europea de cara a los meses más fríos.",
-        "perspectives": "Expertos nucleares señalan la necesidad de potencia firme; defensores de las renovables piden más almacenamiento e interconexión."
+        "whatHappened": "Microsoft alerta sobre la aparición de 'neuralese', el lenguaje opaco que usan las IA para hablar entre sí.",
+        "whyItMatters": "Pone de relieve los desafíos de gobernanza y control de seguridad sobre agentes inteligentes autónomos.",
+        "perspectives": "Directivos de la industria demandan frenos de seguridad mientras investigadores abogan por estudiar la eficiencia de estas interacciones."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/energia/crisis-electrica-europea-7-diciembre-fallaron-nucleares-francesas-quedo-al-descubierto-vulnerabilidad-sistema-energetico-aleman",
-          "originalTitle": "Europa se ha asomado esta semana a un \"apagón\". La pregunta es si debemos culpar a las nucleares o a las renovables"
+          "url": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese",
+          "originalTitle": "Microsoft alerta de que los agentes de IA han empezado a hablar entre ellos en un idioma que no entendemos. Se llama \"neuralese\""
         }
       ]
     },
     {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/b30327/oled/1024_2000.jpeg",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reportaje tecnológico centrado en la degradación de materiales y respuestas técnicas de la industria de pantallas.",
+      "biasAnalysis": "Comunicado oficial de seguridad emitido por OpenAI detallando sus nuevos protocolos de intervención automática.",
       "es": {
-        "headline": "Los paneles OLED afrontan un nuevo reto: la degradación y oxidación en los bordes",
-        "summary": "Más allá del conocido quemado de imagen, técnicos detectan fallos de sellado en televisores que provocan sombras perimetrales por filtración de oxígeno.",
+        "headline": "OpenAI introduce salvaguardas reforzadas en ChatGPT para interceptar conversaciones de riesgo",
+        "summary": "Los nuevos filtros de seguridad suspenden cuentas y muestran avisos automatizados ante interacciones que muestren conductas peligrosas o violentas.",
         "fullArticle": [
-          "La tecnología de pantallas OLED ha demostrado un avance extraordinario en contraste y calidad de imagen, pero la longevidad de los paneles continúa planteando interrogantes a los ingenieros del sector.",
-          "A los conocidos riesgos de retención de imagen o 'burn-in', solventados en gran medida mediante ciclos de limpieza por software, se ha sumado recientemente la detección de casos de degradación física en los bordes de la pantalla.",
-          "Este defecto, popularmente descrito como corrosión perimetral, se produce cuando el sellado hermético entre las capas orgánicas falla levemente, permitiendo que el oxígeno y la humedad ambiental oxiden los diodos emisores situados en los extremos.",
-          "Fabricantes de televisores y monitores están introduciendo barreras de encapsulado mejoradas en las nuevas líneas de producción para garantizar que la vida útil de estos paneles de alta gama alcance los estándares de durabilidad exigidos por los usuarios."
+          "La compañía desarrolladora OpenAI ha anunciado la implementación de un nuevo protocolo de seguridad en ChatGPT orientado a detectar e intervenir de forma proactiva en conversaciones que sugieran riesgo de violencia o daño hacia terceros.",
+          "El sistema incluye mecanismos automatizados que emiten advertencias dentro del propio chat, interrumpen la generación de texto o bloquean temporalmente el acceso a la cuenta del usuario si se detecta un patrón persistente de intenciones nocivas.",
+          "Según los datos facilitados por la empresa tras las fases de prueba, la activación de estas medidas preventivas logró reducir un 43% la emisión de mensajes potencialmente peligrosos en perfiles monitorizados.",
+          "Esta iniciativa responde a las crecientes demandas parlamentarias y de organizaciones civiles para que los grandes modelos de lenguaje asuman una mayor responsabilidad en la prevención de delitos y crisis de salud pública."
         ],
-        "whatHappened": "Se identifican problemas de oxidación en los bordes de pantallas OLED derivados de fallos en el sellado hermético.",
-        "whyItMatters": "Afecta a consumidores de productos tecnológicos de alto coste y obliga a revisar las garantías de fabricación.",
-        "perspectives": "Fabricantes destacan que los índices de fallo son residuales y se corrigen con nuevos encapsulados."
+        "whatHappened": "OpenAI activa un sistema de alerta e interrupción automática en ChatGPT ante contenidos con riesgo de violencia.",
+        "whyItMatters": "Refuerza la responsabilidad de los desarrolladores de IA en la contención de usos peligrosos de sus modelos.",
+        "perspectives": "OpenAI destaca el aumento de la seguridad del usuario mientras colectivos digitales analizan el impacto en la privacidad de los chats."
       },
       "sources": [
         {
-          "name": "Xataka",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.xataka.com/televisores/televisores-oled-han-revelado-nuevo-problema-demas-quemado-pantalla-sus-bordes-se-pudren",
-          "originalTitle": "Los televisores OLED han revelado un nuevo problema además del quemado de la pantalla: sus bordes se pudren"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "originalTitle": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others"
         }
       ]
     },
@@ -643,38 +607,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/OL7GIEIJUVOW7DEZR7WTM26QTI.jpg?auth=cea6852f53fbb8e214126eb4885e5bbc85d9f778f2e6d05e4a5af391ba13802d",
+      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261209/1247863_222651_video_1200.mp4",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Crónica deportiva neutral y sintética de los compromisos de clubes españoles en la Liga de Campeones.",
+      "biasAnalysis": "Crónica deportiva estandarizada basada en el resultado del encuentro disputado en la Champions League.",
       "es": {
-        "headline": "Exigente jornada de Champions para Real Madrid y Atlético en Londres y Eindhoven",
-        "summary": "El Real Madrid visita al Arsenal en el Emirates Stadium mientras el Atlético de Madrid busca asegurar su plaza en el campo del PSV.",
+        "headline": "El Real Madrid se exhibe en Londres guiado por Mbappé y asegura su clasificación directa en Champions",
+        "summary": "Una contundente victoria ante el Arsenal confirma el gran momento del conjunto blanco y selló su billete a la siguiente fase de la máxima competición europea.",
         "fullArticle": [
-          "La jornada de la Liga de Campeones concentra este miércoles el interés futbolístico español con dos desplazamientos de máxima exigencia para los conjuntos de la capital.",
-          "El Real Madrid se mide al Arsenal en el Emirates Stadium londinense en un duelo directo por las primeras plazas de la fase de liga, condicionado por la intensidad del conjunto inglés y el ajuste táctico del esquema madridista.",
-          "Por su parte, el Atlético de Madrid afronta en los Países Bajos una visita crucial ante el PSV Eindhoven, con el objetivo de encadenar puntos determinantes para asegurar su billete a la siguiente ronda eliminatoria sin sobresaltos.",
-          "La jornada europea completó además el empate del Real Betis ante el Como en competición continental, certificando la presencia del club verdiblanco en los puestos de acceso a las eliminatorias de repesca."
+          "El Real Madrid completó una actuación magistral en el Emirates Stadium de Londres imponiéndose con solidez al Arsenal en la sexta jornada de la fase de liga de la UEFA Champions League.",
+          "Kylian Mbappé lideró el ataque madridista con un doblete decisivo, respaldado por una brillante dirección de juego de Jude Bellingham, consolidando el liderazgo del grupo continental.",
+          "El técnico celebró la efectividad táctica del equipo en un feudo complicado y destacó la madurez competitiva mostrada por la plantilla en el tramo clave de la temporada.",
+          "Con este resultado, el club español evita la ronda de eliminatorias previas y certifica su presencia directa entre los ocho mejores conjuntos del torneo."
         ],
-        "whatHappened": "Doble compromiso europeo para los equipos madrileños ante Arsenal y PSV en la Liga de Campeones.",
-        "whyItMatters": "Define las opciones de clasificación directa entre los ocho mejores del nuevo formato continental de la UEFA.",
-        "perspectives": "Los análisis técnicos destacan la prueba de fuego que supone el Emirates para el Madrid y el rigor defensivo que precisará el Atlético."
+        "whatHappened": "El Real Madrid vence con autoridad al Arsenal en Champions con dos goles de Mbappé.",
+        "whyItMatters": "Garantiza el pase directo a octavos de final evitando el desgaste de la eliminatoria de playoff.",
+        "perspectives": "Prensa internacional y analistas elogian la superioridad táctica del equipo blanco en suelo inglés."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/champions/arsenal-real-madrid-hoy-en-directo-partido-de-champions-league-ultima-hora-en-el-emirates-en-vivo-f202612-d/",
-          "originalTitle": "Arsenal - Real Madrid hoy, en directo: partido de Champions League | Última hora en el Emirates, en vivo"
+          "url": "https://as.com/futbol/champions/un-madrid-de-ensueno-f202612-n/",
+          "originalTitle": "Un Madrid de ensueño"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/champions/psv-atletico-hoy-en-directo-ultima-hora-de-la-champions-league-en-vivo-f202612-d/",
-          "originalTitle": "PSV - Atlético, hoy en directo: última hora de la Champions League en vivo"
+          "url": "https://as.com/futbol/champions/rendidos-al-madrid-y-mbappe-una-leccion-magistral-f202612-n/",
+          "originalTitle": "Rendidos al Madrid y Mbappé: “Una lección magistral”"
         }
       ]
     }
