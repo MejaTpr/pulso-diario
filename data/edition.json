@@ -1,113 +1,47 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-10T23:25:43.864Z",
-  "dailyDigest": "La política española queda marcada por el aplazamiento a enero del debate presupuestario europeo y los avances entre PP y Vox hacia la investidura. En el tablero internacional, Israel abre una nueva etapa tras desalojar el Parlamento a Netanyahu y nombrar primer ministro a Gadi Eisenkot.",
+  "generatedAt": "2026-12-11T08:46:45.708Z",
+  "dailyDigest": "Las negociaciones entre el Partido Popular y Vox avanzan en el plano programático mientras la Audiencia Nacional fija para enero declaraciones clave del denominado caso Cloacas. En el ámbito internacional, Gadi Eisenkot asume el mando en Israel tras desalojar a Netanyahu, al tiempo que GTA VI corona su dominio cultural ganando el GOTY en The Game Awards.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/KCXH2BDK5NMV7B7BEWMIEX2WXI.jpg?auth=5c8002081b6cdea4bc5b40760164e22a6425ed542bea79fe9c75eebeb37bfabe",
-      "biasDistribution": {
-        "left": 2,
-        "center": 1,
-        "right": 2
-      },
-      "biasAnalysis": "Hecho institucional confirmado. La prensa progresista lo califica como un logro de Sánchez y un gesto de prudencia institucional por estar en funciones, mientras la prensa conservadora lo tacha de maniobra evasiva y subraya el desconcierto en las instituciones comunitarias.",
-      "es": {
-        "headline": "El Consejo Europeo pospone a enero la cumbre presupuestaria a petición de Pedro Sánchez",
-        "summary": "António Costa acepta retrasar el debate fiscal comunitario para que sea el nuevo Ejecutivo español el que fije su voto en Bruselas.",
-        "fullArticle": [
-          "El presidente del Consejo Europeo, António Costa, ha confirmado formalmente el aplazamiento hasta finales de enero de la cumbre extraordinaria prevista para este mes de diciembre, en la que los Veintisiete debían iniciar la votación y el reparto de los presupuestos comunitarios. La decisión se adoptó tras recibir una comunicación oficial del presidente del Gobierno en funciones, Pedro Sánchez, en la que solicitaba dar margen a la investidura en España.",
-          "Desde el Palacio de la Moncloa se argumentó que un Ejecutivo en funciones carece de la legitimidad política suficiente para comprometer a largo plazo la posición financiera del Estado en un asunto estructural para la Unión Europea. Sánchez trasladó la conveniencia de que sea Alberto Núñez Feijóo, previsible nuevo presidente tras las elecciones, quien asuma la representación plenaria de España en dicha votación.",
-          "La determinación de las instituciones europeas ha provocado reacciones dispares en el arco político nacional. Mientras la dirección del Partido Popular calificó de acertada la postergación acordada por Bruselas, sus portavoces criticaron que Moncloa remitiera la carta sin consensuar los términos de la petición de forma previa con el principal partido de la oposición.",
-          "En el plano diplomático, el movimiento no ha estado exento de tensiones en las cancillerías comunitarias, donde algunos socios confiaban en encarrilar las cuentas antes de cerrar el año. El relevo de poder en España condicionará así el inicio del curso político europeo con el debate fiscal en el centro de la agenda de enero."
-        ],
-        "whatHappened": "António Costa aplazó la cumbre sobre el presupuesto de la UE a enero tras solicitarlo Pedro Sánchez por estar su Gobierno en funciones.",
-        "whyItMatters": "El próximo presidente del Gobierno español será quien negocie y vote las partidas financieras de las que dependen fondos comunitarios clave.",
-        "perspectives": "La izquierda defiende la decisión por rigor democrático y respeto al nuevo ciclo; la derecha critica la falta de consulta de Moncloa y señala precedentes de cumbres en funciones."
-      },
-      "sources": [
-        {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
-          "originalTitle": "Sánchez logra aplazar a enero la negociación del presupuesto europeo"
-        },
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/sanchez-pide-posponer-consejo-europeo-diciembre-finales-enero-acuda-feijoo-presidente_1_13727093.html",
-          "originalTitle": "El presidente del Consejo Europeo acuerda posponer la cumbre a enero para que acuda Feijóo como presidente"
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/sanchez-pide-posponer-consejo-europeo-este-mes-enero-cuando-previsiblemente-espana-ya-tendra-un-nuevo-gobierno_7071729_0.html",
-          "originalTitle": "Costa aplaza el Consejo Europeo de este mes tras recibir la petición de Sánchez de dejar en manos de Feijóo la votación del Presupuesto"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html",
-          "originalTitle": "La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado"
-        },
-        {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html",
-          "originalTitle": "Estupor y críticas en Bruselas por la maniobra de Sánchez"
-        }
-      ]
-    },
-    {
-      "id": "esp-2",
-      "category": "espana",
-      "importance": 5,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/CIRGJLYTAVDV3DLLETP5FJA2CE.jpg?auth=eca48f1834188351435820a94fb8df07b029e63e2df0963b72f94ca802ccd82c",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b115954a59df8-20804160.webp",
       "biasDistribution": {
         "left": 1,
-        "center": 2,
+        "center": 1,
         "right": 1
       },
-      "biasAnalysis": "Información plenamente respaldada por comunicados y declaraciones oficiales de ambos partidos. El desacuerdo interpretativo reside en la conveniencia del pacto: la izquierda advierte de retrocesos legislativos, mientras el centro y la derecha ponen el acento en la estabilidad parlamentaria.",
+      "biasAnalysis": "La información fáctica coincide en que ambas formaciones han iniciado contactos técnicos para acordar un programa común. Los medios de izquierda enfatizan las discrepancias en política europea y la presión de Abascal, mientras la prensa conservadora y de centro destaca la voluntad de consenso y la discreción pactada.",
       "es": {
-        "headline": "PP y Vox aceleran su programa común con el 23 de diciembre como horizonte de investidura",
-        "summary": "Los equipos negociadores confirman sintonía en el marco programático y proyectan la derogación de las leyes de memoria y amnistía.",
+        "headline": "PP y Vox aceleran el diseño de un programa común mientras postergan el reparto de carteras",
+        "summary": "Los equipos negociadores de Alberto Núñez Feijóo y Santiago Abascal mantienen encuentros presenciales bajo estricta reserva para cerrar medidas presupuestarias e institucionales antes de abordar la estructura del futuro Ejecutivo.",
         "fullArticle": [
-          "Las delegaciones del Partido Popular y Vox han intensificado este jueves sus negociaciones presenciales con el objetivo de sellar un acuerdo programático antes del 23 de diciembre, fecha fijada para la sesión constitutiva de las Cortes Generales y la elección de las mesas del Congreso y el Senado. Ambas formaciones emitieron comunicados coordinados subrayando que las conversaciones avanzan con plena normalidad.",
-          "La portavoz popular Ester Muñoz señaló que existe margen suficiente para encauzar el pacto y remarcó la disposición del PP a atender el mandato salido de las urnas. En el terreno legislativo, dirigentes del partido confirmaron que el pacto incluirá el compromiso de derogar tanto la ley de memoria democrática como la ley de amnistía aprobadas durante la anterior legislatura.",
-          "Pese a la coincidencia en las líneas maestras de política interior y fiscal, la dirección de Vox ha expresado cautela y ha criticado los acuerdos que los populares mantienen con fuerzas socialdemócratas en las instituciones europeas, exigiendo coherencia en las prioridades compartidas.",
-          "Por ahora, ambas formaciones han acordado centrar las conversaciones en los ejes de contenido antes de abordar la estructura del futuro Consejo de Ministros, postergando la definición de cargos ministeriales hasta que el programa legislativo quede formalmente cerrado."
+          "Las delegaciones negociadoras del Partido Popular y Vox han intensificado esta semana sus reuniones de trabajo con el objetivo prioritario de forjar las bases de un acuerdo programático para la próxima legislatura. A través de un comunicado conjunto de idéntico contenido distribuido de manera coordinada, ambas formaciones ratificaron que las conversaciones avanzan 'en la línea correcta' y con un clima constructivo, circunscribiendo por ahora las deliberaciones al ámbito de las medidas de gobierno.",
+          "La cita entre Alberto Núñez Feijóo y Santiago Abascal celebrada hace una semana ha dado paso a comisiones técnicas que analizan áreas estratégicas como la fiscalidad, la simplificación administrativa y la seguridad ciudadana. Ambas partes han convenido mantener una disciplina de estricta reserva informativa para evitar las tensiones que en procesos anteriores erosionaron la confianza mutua ante la opinión pública.",
+          "Pese a la sintonía exhibida en materia económica, persisten fricciones ideológicas de calado. Desde Vox se insiste en marcar distancias respecto a los acuerdos alcanzados por el Partido Popular con los socialdemócratas en las instituciones comunitarias de Bruselas, al tiempo que reclaman garantías explícitas sobre derogaciones legislativas de carácter social.",
+          "El debate más complejo, relativo a la eventual entrada de Vox en el Consejo de Ministros y el peso específico de cada formación en la estructura del gabinete, ha quedado deliberadamente pospuesto. Los negociadores pretenden blindar primero un texto articulado con compromisos calendarizados antes de afrontar el organigrama ministerial previo a la sesión de investidura."
         ],
-        "whatHappened": "PP y Vox mantuvieron reuniones presenciales para cerrar su programa antes de la constitución de las Cortes, confirmando que derogarán la amnistía y la memoria democrática.",
-        "whyItMatters": "El acuerdo marcará el rumbo político del país, la gobernabilidad de la legislatura y la revisión de reformas centrales del gobierno anterior.",
-        "perspectives": "El PP destaca la voluntad de cambio y el entendimiento; Vox pide garantías programáticas y critica los consensos en Bruselas; la oposición progresista advierte de retrocesos en derechos civiles."
+        "whatHappened": "PP y Vox han celebrado reuniones de trabajo presenciales para redactar un programa de gobierno conjunto y han aplazado el reparto de ministerios.",
+        "whyItMatters": "Determinará la estabilidad y la orientación de las políticas económicas, fiscales y sociales del próximo Ejecutivo en España.",
+        "perspectives": "La izquierda alerta de concesiones ideológicas a la extrema derecha, mientras la derecha reivindica la necesidad de un cambio político ordenado y sin filtraciones."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
-          "originalTitle": "El PP confirma que derogará la ley de memoria democrática y la de amnistía"
+          "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
+          "originalTitle": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
           "url": "https://www.20minutos.es/nacional/pp-vox-avanzan-un-programa-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html",
           "originalTitle": "El PP y Vox avanzan en un programa conjunto en sus primeras reuniones \"presenciales\" y aplazan el debate sobre formar coalición"
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/pp-llama-vox-entender-mandato-las-urnas-asegura-que-no-habra-ningun-problema-para-compartir-gobierno_7071566_0.html",
-          "originalTitle": "El PP llama a Vox a entender \"el mandato\" de las urnas y asegura que no habrá \"ningún problema\" para compartir Gobierno"
         },
         {
           "name": "El Mundo",
@@ -118,44 +52,44 @@
       ]
     },
     {
-      "id": "esp-3",
+      "id": "esp-2",
       "category": "espana",
-      "importance": 4,
-      "readMinutes": 3,
+      "importance": 5,
+      "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/03/18/17738580368926.jpg",
       "biasDistribution": {
-        "left": 0,
-        "center": 2,
+        "left": 1,
+        "center": 1,
         "right": 1
       },
-      "biasAnalysis": "Noticia estrictamente judicial basada en providencias de la Audiencia Nacional. Los medios de centroderecha enfatizan el respaldo a los informes policiales de la UCO, mientras que las fuentes de centro describen con precisión el calendario procesal fijado por el juez.",
+      "biasAnalysis": "El auto judicial es idéntico para todos los medios. La prensa de izquierdas subraya la falta de pruebas concluyentes en los informes policiales, mientras que la cabecera conservadora recalca la obligación legal del juez de investigar los indicios remitidos por la Guardia Civil.",
       "es": {
-        "headline": "El juez Pedraz cita a declarar a Santos Cerdán y descarta pronunciarse sobre Sánchez antes de enero",
-        "summary": "La Audiencia Nacional interrogará a los principales testigos del caso de presunto espionaje antes de valorar una exposición motivada al Tribunal Supremo.",
+        "headline": "Pedraz cita en enero a la cúpula de organización del PSOE antes de decidir sobre la imputación de Sánchez",
+        "summary": "El magistrado de la Audiencia Nacional interrogará a Santos Cerdán, Leire Díez y Javier Pérez Dolset tras defender la validez de los informes de la Guardia Civil en la causa de espionaje e influencias.",
         "fullArticle": [
-          "El magistrado de la Audiencia Nacional Santiago Pedraz ha fijado para el próximo mes de enero las comparecencias judiciales del exsecretario de Organización del PSOE Santos Cerdán, de Leire Díez y del empresario Javier Pérez Dolset, en el marco de la investigación abierta sobre supuestas prácticas irregulares y fontanería política.",
-          "En su resolución, el instructor descartó adoptar cualquier decisión relativa a elevar una exposición motivada al Tribunal Supremo sobre Pedro Sánchez antes de escuchar en sede judicial a los tres citados, frenando temporalmente las peticiones que solicitaban una imputación inmediata del presidente en funciones.",
-          "Asimismo, el titular del juzgado respaldó la labor investigadora desarrollada por la Unidad Central Operativa (UCO) de la Guardia Civil, recordando que el cuerpo policial tiene la obligación legal de poner en conocimiento del tribunal cualquier indicio recabado en el curso de sus pesquisas.",
-          "Pedraz también dictó un apercibimiento formal a la asesoría jurídica del PSOE, concediéndole de plazo hasta el 21 de diciembre para remitir la documentación requerida bajo advertencia expresa de incurrir en un posible delito de desobediencia judicial si no atiende la orden."
+          "El magistrado de la Audiencia Nacional Santiago Pedraz ha acordado tomar declaración como investigados el próximo mes de enero a Santos Cerdán, exsecretario de Organización del PSOE, junto a la militante Leire Díez y al empresario Javier Pérez Dolset. Con esta ronda testifical, el instructor pospone cualquier pronunciamiento sobre una hipotética elevación de causa al Tribunal Supremo respecto al presidente del Gobierno en funciones, Pedro Sánchez.",
+          "En su resolución, el juez ha respaldado expresamente la labor de la Unidad Central Operativa (UCO) de la Guardia Civil, recordando que las fuerzas policiales tienen la obligación de consignar en sus atestados cualquier indicio derivado de las pesquisas. Pedraz respondió así a las críticas vertidas desde el entorno gubernamental, que tachaban las conclusiones policiales de conjeturas sustentadas en testimonios cruzados de terceros.",
+          "Asimismo, el titular del Juzgado Central de Instrucción ha reiterado al PSOE la exigencia de remitir documentación interna pendiente, advirtiendo con iniciar diligencias por presunta desobediencia contra el responsable de su asesoría jurídica si el material no es entregado antes de la fecha límite establecida para el 21 de diciembre.",
+          "El trámite procesal de enero resulta decisivo para delimitar si las actuaciones investigadas correspondieron a iniciativas particulares o si existió una coordinación orgánica desde la sede socialista para recopilar información sensible, un asunto que marca de lleno la agenda política de la transición parlamentaria."
         ],
-        "whatHappened": "El juez Pedraz citó para enero a testigos clave del caso de presunto espionaje y no decidirá sobre Sánchez hasta haberles tomado declaración.",
-        "whyItMatters": "La causa judicial afecta directamente a la cúpula directiva del PSOE y condiciona el debate sobre las responsabilidades políticas en el partido.",
-        "perspectives": "Los informes policiales reclaman investigar posibles vínculos superiores; la defensa del partido insiste en la inexistencia de delito y el juez opta por agotar testificales antes de actuar."
+        "whatHappened": "El juez Pedraz citó para enero a Santos Cerdán y otros cargos, descartando resolver de forma inmediata sobre Pedro Sánchez mientras defiende el informe de la UCO.",
+        "whyItMatters": "Una eventual imputación judicial en instancias superiores condicionaría el futuro liderazgo de la oposición y el desenlace de la legislatura.",
+        "perspectives": "El entorno socialista denuncia una maniobra basada en rumores sin sustento fáctico, mientras la acusación y la oposición exigen depurar responsabilidades penales de inmediato."
       },
       "sources": [
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/juez-pedraz-prolonga-sospecha-pedro-sanchez-deja-futuro-manos-santos-cerdan_1_13728522.html",
+          "originalTitle": "El juez Pedraz prolonga la sospecha sobre Pedro Sánchez y deja su futuro en manos de Santos Cerdán"
+        },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
           "url": "https://www.20minutos.es/nacional/juez-cita-cerdan-leire-diez-dolset-enero-descarta-decidir-sobre-imputacion-sanchez-antes-tomarles-declaracion_7071749_0.html",
           "originalTitle": "El juez cita a Cerdán, Leire Díez y Dolset en enero y descarta decidir sobre la imputación de Sánchez antes de tomarles declaración"
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/juez-allana-camino-ante-una-posible-imputacion-sanchez-supremo-podria-investigar-las-cloacas-sin-asumir-caso-sepi_7071312_0.html",
-          "originalTitle": "El juez allana el camino ante una posible imputación de Sánchez: el Supremo podría investigar las cloacas sin asumir el caso SEPI"
         },
         {
           "name": "El Mundo",
@@ -166,38 +100,86 @@
       ]
     },
     {
-      "id": "esp-4",
+      "id": "esp-3",
       "category": "espana",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
-      "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b1ac36dcbfcddownload-jpg.jpg",
+      "verdict": "contrastado",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/10/6b1ad5414c1e01-51586567.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
+        "right": 1
+      },
+      "biasAnalysis": "Ambas cabeceras abordan el retorno desde el punto de vista del protocolo y la fractura política en Cataluña. El enfoque conservador enfatiza el aspecto humano y familiar de los nueve años de ausencia en Bélgica, mientras el medio de centro subraya el nuevo escenario institucional bajo el mandato de Salvador Illa.",
+      "es": {
+        "headline": "Puigdemont prepara su regreso a Cataluña tras nueve años en el extranjero en un escenario político transformado",
+        "summary": "El expresidente de la Generalitat tiene previsto participar este sábado en un acto político con antiguos dirigentes del 1-O, en una cita que no contará con representantes del Govern socialista de Salvador Illa.",
+        "fullArticle": [
+          "Nueve años después de fijar su residencia en Waterloo tras los acontecimientos del otoño de 2017, Carles Puigdemont prevé aterrizar este sábado en territorio nacional. El líder de Junts participará en un encuentro público en el que se reunirá con dirigentes y figuras asociadas a la consulta del 1 de octubre, cerrando una prolongada etapa de actividad política comunitaria e internacional.",
+          "La convocatoria institucional evidencia la fragmentación del arco parlamentario catalán: a la cita no acudirán integrantes del actual Govern encabezado por Salvador Illa ni representantes de formaciones de ámbito estatal como PSC, PP o Vox. El Ejecutivo autonómico ha optado por mantener un perfil de estricta distancia para salvaguardar la normalidad institucional alcanzada en los últimos meses.",
+          "El contexto político y social con el que se encontrará el dirigente dista sensiblemente del panorama de 2017. Las encuestas de opinión sitúan el acceso a la vivienda, los servicios públicos y la situación económica como las principales preocupaciones de la ciudadanía, mientras las fuerzas soberanistas afrontan un debate interno sobre su estrategia tras perder la mayoría parlamentaria.",
+          "El regreso coincide además con la antesala del ciclo electoral municipal y servirá para comprobar la capacidad de Junts de reorganizar su liderazgo orgánico en un tablero donde la centralidad política la ostenta actualmente el socialismo catalán."
+        ],
+        "whatHappened": "Carles Puigdemont tiene previsto regresar a España este sábado para celebrar un acto con dirigentes del 1-O sin la presencia del Govern de la Generalitat.",
+        "whyItMatters": "Marca un punto de inflexión en la etapa posterior al proceso independentista y condicionará las dinámicas de oposición en Cataluña.",
+        "perspectives": "Junts proyecta la vuelta como una reivindicación de legitimidad, mientras el PSC busca despolitizar la jornada y la derecha constitucionalista critica las garantías procesales otorgadas."
+      },
+      "sources": [
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/cataluna/puigdemont-vuelve-catalunya-9-anos-despues-para-reencontrarse-con-dirigentes-1-un-acto-sin-govern_7071765_0.html",
+          "originalTitle": "Puigdemont llega mañana a España nueve años después de su fuga y se citará con los dirigentes del 1-O en un acto al que no acudirá el Govern"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/cataluna/pasteleria-amer-waterloo-dos-funerales-vida-familiar-20261211012906-nt.html",
+          "originalTitle": "De la pastelería de Amer a Waterloo: dos funerales y una vida familiar a distancia"
+        }
+      ]
+    },
+    {
+      "id": "esp-4",
+      "category": "espana",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "bulo_desmentido",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b1baa7d2d21fmarroquis-votando-melilla-29n-1-webp.webp",
+      "biasDistribution": {
+        "left": 1,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación técnica incontrovertible. Circulaba en plataformas digitales una captura falsificada atribuida a un diario digital, diseñada mediante inteligencia artificial para generar desinformación de impacto político.",
+      "biasAnalysis": "Verificación técnica de Maldita.es que desenmascara un contenido sintético viral. Coincide con informes oficiales de los letrados de la Junta Electoral Central recogidos por la prensa generalista que descartan indicios fundados de fraude en los comicios.",
       "es": {
-        "headline": "Desmentida la falsa noticia sobre una exigencia de Delcy Rodríguez a Pedro Sánchez",
-        "summary": "Una captura manipulada con herramientas de inteligencia artificial suplantó la cabecera de El Español para difundir un contenido inexistente.",
+        "headline": "Desmentido el vídeo viral generado por inteligencia artificial sobre una supuesta compra de votos en Melilla",
+        "summary": "Una grabación falsa en la que figuraban supuestos testimonios de pagos para empadronarse y votar al PSOE procede de una productora de contenidos audiovisuales sintéticos y carece de sustento real.",
         "fullArticle": [
-          "En las últimas horas se ha viralizado en redes sociales una supuesta captura de pantalla atribuida al diario digital El Español, en la que se aseguraba textualmente que Delcy Rodríguez, vicepresidenta de Venezuela, habría exigido al presidente en funciones Pedro Sánchez la devolución de lingotes de oro tras el cambio político.",
-          "El equipo de verificación de Maldita.es ha acreditado que la imagen es un montaje manipulado sintéticamente. El análisis forense mediante la herramienta SynthID detectó patrones inequívocos de generación por ordenador y edición sobre la tipografía corporativa del medio original.",
-          "Una revisión detallada de la hemeroteca y del código fuente de El Español confirmó que dicha información jamás ha sido publicada ni redactada por ninguno de sus profesionales, coincidiendo además con la difusión de otros bulos sobre el panorama postelectoral.",
-          "Este tipo de desinformación visual aprovecha investigaciones judiciales en curso sobre tramas comerciales pasadas para viralizar narrativas falsas con apariencia de rigor informativo mediante la usurpación de marcas periodísticas reconocidas."
+          "En las últimas jornadas ha circulado en redes sociales un contenido en formato de vídeo que aparentaba ser una entrevista televisiva a jóvenes de origen marroquí, en la cual aseguraban haber cobrado 50 euros por registrarse en el censo electoral de Melilla para respaldar al Partido Socialista en los comicios generales del 29 de noviembre.",
+          "La verificación técnica desarrollada por Maldita.es ha demostrado que el metraje no corresponde a ninguna cobertura informativa real ni refleja hechos verídicos, sino que fue creado íntegramente mediante herramientas de inteligencia artificial generativa. La publicación original partió del canal 'Jaranor Films', un perfil que explicita en su biografía dedicarse a la producción audiovisual automatizada.",
+          "Pese a que las plataformas digitales incorporaban advertencias automáticas indicando la naturaleza sintética de las imágenes, diversos fragmentos fueron descontextualizados y viralizados como si se tratara de una prueba fehaciente de fraude electoral organizado.",
+          "El desmentido se alinea con el criterio emitido por los letrados de la Junta Electoral Central, quienes han propuesto desestimar los recursos relativos al escrutinio en la ciudad autónoma al constatar la ausencia de indicios sustantivos que comprometan la legalidad del sufragio."
         ],
-        "whatHappened": "Maldita.es desmintió una captura viralizada generada con IA que simulaba una noticia de El Español sobre Delcy Rodríguez y Pedro Sánchez.",
-        "whyItMatters": "El uso de inteligencia artificial para clonar cabeceras periodísticas reales amenaza con inducir a engaño masivo a los lectores en redes.",
-        "perspectives": "La verificación demuestra la falsedad absoluta de la imagen, desarticulando un intento coordinado de intoxicación digital."
+        "whatHappened": "Maldita.es verificó que el vídeo de supuestos sobornos a votantes marroquíes en Melilla fue creado artificialmente con IA por una cuenta artística.",
+        "whyItMatters": "La proliferación de montajes hiperrealistas sobre procesos electorales amenaza la confianza pública en las instituciones democráticas.",
+        "perspectives": "Los verificadores alertan de los riesgos de la desinformación sintética, mientras los organismos electorales ratifican la validez técnica de los resultados."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261210/delcy-le-exige-a-sanchez-que-le-devuelva-el-oro-que-le-trajo-para-los-acuerdos-ya-no-es-presidente/",
-          "originalTitle": "No, esta supuesta publicación de El Español que afirma que \"Delcy exige a Pedro Sánchez que le devuelva el oro\" no es real: está editada con IA"
+          "url": "https://maldita.es/desinfo/20261211/este-video-muestra-una-entrevista-de-la-sexta-a-jovenes-marroquies-explicando-que-les-ofrecieron-50-euros-a-cada-uno-para-incluirlos-en-el-censo-llevarlos-en-furgoneta-a-melilla-y-votar-al-psoe/",
+          "originalTitle": "No, este vídeo de una entrevista a \"jóvenes marroquíes\" explicando que les ofrecieron 50 euros para incluirlos en el censo de Melilla y votar al PSOE no es real: se ha generado con"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html",
+          "originalTitle": "Los letrados de la Junta Electoral Central proponen rechazar el recurso de Vox y PP para repetir las elecciones en Melilla"
         }
       ]
     },
@@ -208,71 +190,65 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/f2ae5d88-9ab2-42d6-bada-025dc46a3611_16-9-discover-aspect-ratio_default_0_x1130y449.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
       "biasDistribution": {
-        "left": 2,
-        "center": 1,
+        "left": 0,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia de máxima relevancia internacional confirmada por votación parlamentaria. El tratamiento editorial varía en el grado de dureza con el legado de Netanyahu, pero coincide plenamente en el hecho histórico de su salida de la jefatura de gobierno.",
+      "biasAnalysis": "Información contrastada a partir de despachos internacionales sobre el traspaso de poder en Israel y la primera reunión formal del nuevo gabinete de concentración multipartidista.",
       "es": {
-        "headline": "Gadi Eisenkot asume como primer ministro de Israel y pone fin a la etapa de Netanyahu",
-        "summary": "El Parlamento israelí inviste al exjefe del Estado Mayor tras ganar una moción de confianza apoyada por 58 diputados.",
+        "headline": "Gadi Eisenkot encabeza su primer Consejo de Ministros en Israel tras desbancar a Netanyahu",
+        "summary": "El antiguo jefe del Estado Mayor asume el liderazgo de una heterogénea coalición de gobierno con el compromiso explícito de cambiar el rumbo político y de seguridad del país.",
         "fullArticle": [
-          "El Parlamento de Israel ha investido este jueves a Gadi Eisenkot como nuevo primer ministro del país, sellando con 58 votos favorables la salida de Benjamín Netanyahu, quien pasa a liderar la oposición tras haber encabezado el Ejecutivo de manera casi ininterrumpida entre 2009 y 2026.",
-          "Eisenkot, general retirado y antiguo jefe del Estado Mayor del Ejército, se comprometió en su discurso inaugural ante la Knéset a enderezar el rumbo estratégico del país y restablecer la cohesión interna tras años de profunda polarización y desgaste bélico.",
-          "La caída parlamentaria del bloque de Netanyahu culmina un prolongado periodo de presión política, protestas ciudadanas y reproches de la comunidad internacional en torno a la gestión del conflicto en Oriente Próximo y la crisis humanitaria en la Franja de Gaza.",
-          "El nuevo Ejecutivo de concentración afronta ahora el reto inmediato de estabilizar la seguridad regional, reanudar negociaciones diplomáticas multilaterales y atender las exigencias de reformas institucionales que reclama la sociedad civil israelí."
+          "El nuevo primer ministro de Israel, Gadi Eisenkot, ha presidido este viernes su primera reunión oficial de gabinete en Jerusalén tras consumar el relevo en la jefatura del Ejecutivo. La toma de posesión pone fin al mandato de Benjamin Netanyahu, la figura política con mayor permanencia en el cargo de la historia moderna de la nación.",
+          "Durante su intervención inaugural ante los miembros de su gabinete, el exjefe del Estado Mayor del ejército subrayó su determinación de 'cambiar el rumbo' estratégico de Israel. Eisenkot encabeza una de las alianzas políticas más transversales que se recuerdan en el Parlamento, conformada por fuerzas centristas, laboristas y sectores conservadores descontentos con la gestión de su antecesor.",
+          "El cambio de liderazgo ha suscitado una inmediata reacción en el plano diplomático exterior. El presidente estadounidense Donald Trump felicitó públicamente al mandatario israelí, expresando su expectativa de coordinar estrechamente las políticas de defensa y distensión regional en Oriente Próximo.",
+          "El nuevo gabinete afrontará de inmediato desafíos cruciales: la reanudación de negociaciones en los frentes de seguridad regional, la estabilización de los presupuestos de defensa y la reconciliación del clima cívico tras meses de aguda polarización interna."
         ],
-        "whatHappened": "Gadi Eisenkot fue investido como primer ministro de Israel tras triunfar en el voto parlamentario y desalojar a Benjamín Netanyahu.",
-        "whyItMatters": "Supone un giro histórico en el liderazgo de Oriente Próximo tras casi dos décadas de primacía de Netanyahu.",
-        "perspectives": "La coalición entrante promete recomponer el tejido institucional y la relación con aliados; los partidarios de Netanyahu denuncian una alianza precaria y prometen una férrea oposición."
+        "whatHappened": "Gadi Eisenkot celebró su primer consejo de ministros tras desbancar del poder a Benjamin Netanyahu al frente de una amplia coalición.",
+        "whyItMatters": "Reorienta la geopolítica de Oriente Próximo y las relaciones de Israel con la administración estadounidense y sus vecinos regionales.",
+        "perspectives": "Los partidarios de Eisenkot destacan su pragmatismo militar e institucional, mientras los seguidores del Likud prevén una coalición frágil e inestable."
       },
       "en": {
-        "headline": "Gadi Eisenkot sworn in as Israeli prime minister, ousting Benjamin Netanyahu",
-        "summary": "The Knesset confirmed the former army chief after a knife-edge confidence vote, ending nearly two decades of Netanyahu's dominance.",
+        "headline": "Israeli PM Gadi Eisenkot Convenes First Cabinet Meeting Following Netanyahu's Ouster",
+        "summary": "The former military chief officially assumed executive power leading a diverse parliamentary coalition, pledging to redirect national strategy and regional security.",
         "fullArticle": [
-          "The Israeli parliament has sworn in former military chief Gadi Eisenkot as the country's new prime minister, securing 58 votes in a historic confidence session that formally relegates Benjamin Netanyahu to the role of opposition leader after dominant tenures spanning 2009 to 2026.",
-          "Addressing the plenum shortly after the ballot, Eisenkot pledged to alter the nation's trajectory, rebuild damaged diplomatic ties and address deep domestic fractures exacerbated by prolonged conflict across the region.",
-          "The defeat of Netanyahu's right-wing bloc marks the culmination of intense parliamentary maneuvering and mounting public dissent regarding his war leadership and international legal fallout over the humanitarian crisis.",
-          "The incoming government now inherits urgent defense dilemmas, strained alliances with key Western capitals, and the delicate task of preserving a diverse coalition in an unpredictable political environment."
+          "Israel's newly installed Prime Minister Gadi Eisenkot held his inaugural cabinet meeting on Friday, formally opening a fresh political era after ending Benjamin Netanyahu's record tenure in office. The transition marks one of the most substantial governmental realignments in modern Israeli history.",
+          "Addressing cabinet members in Jerusalem, the former military chief of staff pledged to decisively alter the country's strategic trajectory. Eisenkot now leads a historically broad alliance spanning centrist factions, social democrats, and disaffected right-wing legislators united against the previous administration.",
+          "International recognition followed swiftly, with US President Donald Trump extending congratulations to Eisenkot and expressing confidence in sustained bilateral security cooperation across the Middle East.",
+          "The fledgling government faces immediate domestic and regional trials, including securing border stability, reviewing protracted military operations, and restoring public trust following extended civic polarization."
         ],
-        "whatHappened": "Gadi Eisenkot took office as Israel's prime minister after winning a parliamentary confidence vote, removing Benjamin Netanyahu from power.",
-        "whyItMatters": "This marks a profound leadership shift in Middle Eastern geopolitics following Netanyahu's long-standing rule.",
-        "perspectives": "Eisenkot's allies view the transition as a vital reset for democracy and stability, while Netanyahu's camp argues the new government lacks enduring cohesion."
+        "whatHappened": "Gadi Eisenkot led his first cabinet session after unseating Benjamin Netanyahu with a broad coalition.",
+        "whyItMatters": "It marks a critical turning point in Middle Eastern diplomacy, regional warfare strategies, and Israeli domestic policy.",
+        "perspectives": "Supporters praise Eisenkot's steady military acumen, whereas conservative opponents contend the diverse coalition lacks long-term ideological cohesion."
       },
       "vocab": [
         {
-          "term": "ousted",
-          "meaning": "desalojado o expulsado de un cargo o posición de poder"
+          "word": "ouster",
+          "meaning": "destitución, expulsión o relevo forzoso de un cargo"
         },
         {
-          "term": "confidence vote",
-          "meaning": "moción o voto de confianza parlamentario"
+          "word": "fledgling",
+          "meaning": "novato, recién formado o incipiente"
         },
         {
-          "term": "fractures",
-          "meaning": "divisiones o fracturas sociales y políticas"
+          "word": "acumen",
+          "meaning": "perspicacia, agudeza o capacidad de discernimiento"
         }
       ],
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/internacional/eisenkot-investido-primer-ministro-israel-desaloja-netanyahu-tres-anos-genocidio_1_13727915.html",
-          "originalTitle": "Eisenkot es investido primer ministro de Israel y desaloja a Netanyahu del poder tras tres años de genocidio"
-        },
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/internacional/gadi-eisenkot-exgeneral-arrebatado-netanyahu-israel_1_13726972.html",
-          "originalTitle": "Quién es Gadi Eisenkot, el exgeneral que ha arrebatado el poder a Netanyahu en Israel"
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu"
         },
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote"
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Gadi Eisenkot is Israel's new PM – how could it change the country?"
         }
       ]
     },
@@ -280,137 +256,131 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/d61f22e00f5eff25540aa5df96f091acb3e0cf69/682_0_6818_5455/master/6818.jpg?width=140&quality=85&auto=format&fit=max&s=ae6fe9f3482bf56465bfa57514ef8e52",
+      "imageUrl": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/573_0_4667_3734/master/4667.jpg?width=140&quality=85&auto=format&fit=max&s=97eb576fbf01203e19c1f796450ce560",
       "biasDistribution": {
         "left": 1,
-        "center": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Noticia confirmada a partir de declaraciones institucionales en Canadá. La cobertura subraya el giro de Ottawa hacia una mayor autonomía estratégica en un entorno de tensiones globales.",
+      "biasAnalysis": "El diario británico The Guardian informa sobre una medida migratoria sin precedentes del Home Office británico, recogiendo tanto la justificación gubernamental como la alarma de colectivos de derechos humanos.",
       "es": {
-        "headline": "Canadá pone en marcha su primer servicio secreto de espionaje en el exterior",
-        "summary": "Ottawa anuncia la creación de una agencia equivalente al MI6 o la CIA para ganar autonomía tras depender durante décadas de sus aliados occidentales.",
+        "headline": "Reino Unido impone un veto migratorio generalizado a todos los ciudadanos de Eritrea",
+        "summary": "El Ministerio del Interior británico prohíbe la entrada de visitantes eritreos tras la negativa del gobierno de Asmara a aceptar la repatriación de solicitantes de asilo rechazados.",
         "fullArticle": [
-          "El Gobierno de Canadá ha desvelado este jueves la creación de su primer servicio de inteligencia exterior independiente, una decisión que pondrá fin a su singularidad como el único país del G7 que carecía de una agencia de espionaje operativo más allá de sus fronteras.",
-          "Durante décadas, la recopilación de información estratégica canadiense dependió casi en exclusiva de la red de intercambio de los 'Five Eyes', integrada junto a Estados Unidos, Reino Unido, Australia y Nueva Zelanda, así como del análisis interno del CSIS.",
-          "El anuncio institucional subrayó la necesidad de contar con recursos propios ante la fragmentación de alianzas tradicionales y la proliferación de amenazas transnacionales, cibernéticas y de injerencia exterior.",
-          "La nueva estructura de espionaje dispondrá de facultades operativas en el extranjero para blindar cadenas de suministro, activos estratégicos y la toma de decisiones soberana del Ejecutivo canadiense en escenarios de crisis."
+          "El Home Office británico ha resuelto prohibir de manera categórica la entrada a Reino Unido de cualquier ciudadano con pasaporte de Eritrea. La medida, calificada de inédita por especialistas en legislación migratoria, responde a la negativa reiterada del régimen de Asmara a aceptar las deportaciones de delincuentes convictos y solicitantes de asilo cuyas peticiones fueron denegadas.",
+          "La decisión supone la cancelación de visados de visita y la imposibilidad de tramitar nuevas autorizaciones temporales para familiares, académicos y profesionales eritreos que pretendían viajar legalmente al archipiélago británico.",
+          "Diversas organizaciones no gubernamentales dedicadas a los derechos humanos y la ayuda a los refugiados han expresado su profunda alarma ante la disposición gubernamental, recordando el historial de vulneraciones a las libertades civiles en Eritrea y denunciando que la medida penaliza injustamente a civiles indefensos por las desavenencias con una autocracia.",
+          "El Ejecutivo británico, por su parte, defendió la firmeza de la resolución como un mecanismo de presión diplomática indispensable para asegurar que los Estados de origen cumplan con los convenios bilaterales de repatriación y control de fronteras."
         ],
-        "whatHappened": "Canadá anunció la creación formal de su primera agencia de inteligencia exterior con atribuciones operativas globales.",
-        "whyItMatters": "Refuerza la autonomía defensiva de Ottawa y reconfigura los equilibrios de intercambio informativo entre las potencias del G7.",
-        "perspectives": "El Ejecutivo defiende el proyecto como indispensable para proteger la soberanía; analistas debaten sobre los costes de implantación y los mecanismos de control judicial."
+        "whatHappened": "El Ministerio de Interior del Reino Unido vetó la entrada a todos los ciudadanos de Eritrea por el desacuerdo con Asmara sobre deportaciones.",
+        "whyItMatters": "Sienta un precedente de sanción migratoria colectiva para presionar a gobiernos que rechazan repatriaciones.",
+        "perspectives": "El gobierno laborista argumenta la salvaguarda del control fronterizo, mientras organizaciones humanitarias condenan el castigo colectivo a inocentes."
       },
       "en": {
-        "headline": "Canada launches its first dedicated foreign intelligence agency",
-        "summary": "Ottawa announces the creation of an overseas spy service comparable to MI6 to bolster strategic autonomy in an uncertain global landscape.",
+        "headline": "UK Home Office Imposes Unprecedented Travel Ban on All Eritrean Nationals",
+        "summary": "The British government has blocked entries from Eritrea following Asmara's steadfast refusal to accept deported criminals and rejected asylum seekers.",
         "fullArticle": [
-          "The Canadian government has officially announced the formation of its first foreign espionage agency, shedding its distinction as the only G7 nation operating without a dedicated external intelligence service such as Britain's MI6 or the CIA.",
-          "Historically, Canadian policymakers relied heavily on foreign intelligence shared through the Five Eyes alliance, alongside defensive counterintelligence conducted on home soil by the Canadian Security Intelligence Service.",
-          "Government officials framed the initiative as a decisive step toward national self-reliance, arguing that rapidly shifting geopolitical alignments require independent intelligence collection capabilities.",
-          "The new agency will be tasked with operating overseas to safeguard vital economic interests, evaluate emerging geopolitical risks, and insulate the country against foreign interference."
+          "In an unprecedented policy escalation, the UK Home Office has instituted a blanket ban preventing all Eritrean nationals from visiting the United Kingdom. The diplomatic standoff stems from the Eritrean government's prolonged refusal to repatriate convicted offenders and individuals whose asylum claims have been formally dismissed.",
+          "The measure immediately suspends visitor visa processing, effectively halting legitimate family visits, business travel, and cultural exchanges between the two nations.",
+          "Refugee advocacy groups and human rights monitors expressed immediate outrage, underscoring that Eritrea remains one of the world's most repressive states and arguing that ordinary citizens should not bear the brunt of geopolitical disputes between sovereign administrations.",
+          "British ministers maintained that the sweeping sanctions are necessary to compel foreign compliance with international deportation protocols and maintain domestic border security standards."
         ],
-        "whatHappened": "Canada announced the establishment of its first dedicated foreign spy service to operate internationally.",
-        "whyItMatters": "It marks a major strategic departure from decades of reliance on allied intelligence networks for overseas operations.",
-        "perspectives": "Officials view it as vital for national sovereignty in a fractured world; intelligence watchdogs call for stringent oversight mechanisms."
+        "whatHappened": "The UK Home Office banned all entries of Eritrean citizens due to Asmara's refusal to accept returned migrants.",
+        "whyItMatters": "It establishes a notable precedent in Western immigration enforcement, using blanket visa bans as leverage against recalcitrant states.",
+        "perspectives": "The British government defends it as necessary enforcement, while humanitarian advocates criticize it as unjust collective punishment."
       },
       "vocab": [
         {
-          "term": "self-reliance",
-          "meaning": "autosuficiencia o autonomía en la toma de decisiones"
+          "word": "blanket ban",
+          "meaning": "prohibición generalizada o total"
         },
         {
-          "term": "alignments",
-          "meaning": "alineamientos geopolíticos o coaliciones internacionales"
+          "word": "bear the brunt",
+          "meaning": "llevarse la peor parte o soportar el golpe principal"
         },
         {
-          "term": "oversight",
-          "meaning": "supervisión, control o fiscalización institucional"
+          "word": "recalcitrant",
+          "meaning": "reacio, renuente u obstinado frente a normas"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Canada has been quietly building its first ever foreign spy service, Carney says"
-        },
-        {
           "name": "The Guardian World",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-          "originalTitle": "Canada launches first foreign spy agency ‘to determine own destiny’"
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+          "originalTitle": "Home Office bans all Eritreans from visiting UK in unprecedented move"
         }
       ]
     },
     {
       "id": "int-3",
       "category": "internacional",
-      "importance": 3,
-      "readMinutes": 3,
+      "importance": 4,
+      "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/9980b467e9780e8e9acd85bc3b12f71661396980/212_0_2012_1610/master/2012.jpg?width=140&quality=85&auto=format&fit=max&s=037d41dcd5fb2e30faa2643dc97ac24c",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 1,
+        "left": 0,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Hecho cultural y de subastas contrastado. Ambas fuentes recogen la confirmación oficial del comprador, enfocando la noticia en el valor patrimonial del diseño y el recorrido del vestido.",
+      "biasAnalysis": "La cobertura de BBC y Deutsche Welle describe con objetividad la comparecencia y las reformas internas de Nvidia para responder a las exigencias regulatorias y geopolíticas de Estados Unidos sobre semiconductores de IA.",
       "es": {
-        "headline": "El Museo de la Moda de Chile adquiere en subasta el icónico vestido de la princesa Diana",
-        "summary": "La institución de Santiago desembolsa 5,8 millones de dólares por la célebre prenda de 1994 y la exhibirá en París el próximo verano.",
+        "headline": "Nvidia reformará sus canales de venta de chips de inteligencia artificial ante las sospechas de contrabando hacia China",
+        "summary": "El consejero delegado Jensen Huang comparece ante legisladores en Washington para anunciar controles más estrictos tras detectarse filtraciones ilícitas de procesadores avanzados.",
         "fullArticle": [
-          "La identidad del comprador anónimo que recientemente adquirió por 5,8 millones de dólares el recordado vestido negro utilizado por la princesa Diana en 1994 ha sido revelada este jueves: se trata del Museo de la Moda de Santiago de Chile.",
-          "La institución cultural chilena, reconocida internacionalmente por albergar una de las colecciones textiles más prestigiosas del mundo, confirmó la operación asegurando que la pieza representa un hito fundamental en la historia del diseño contemporáneo.",
-          "El vestido de seda, bautizado popularmente por la prensa británica como el 'revenge dress', fue confeccionado por la diseñadora griega Christina Stambolian y lució en la Serpentine Gallery la misma noche en que el príncipe Carlos admitió públicamente su infidelidad.",
-          "La directiva del museo adelantó que la emblemática pieza viajará a Europa en los próximos meses para encabezar una gran muestra monográfica prevista en París durante la temporada estival."
+          "El gigante tecnológico Nvidia implementará una reestructuración exhaustiva en su modelo de distribución de microchips avanzados tras confirmarse que parte de su tecnología de inteligencia artificial fue introducida clandestinamente en territorio chino vulnerando las restricciones comerciales vigentes.",
+          "El director ejecutivo de la compañía, Jensen Huang, expuso el plan ante comisiones parlamentarias en Washington, reconociendo la necesidad de incrementar la trazabilidad de los componentes para evitar que intermediarios desvíen cargamentos destinados a otros mercados hacia compradores vetados por motivos de seguridad nacional.",
+          "El testimonio se produce en un momento de estricta supervisión corporativa, reflejada también en ajustes internos de remuneración y gobernanza dentro de la compañía californiana para garantizar el alineamiento con las directrices regulatorias de las autoridades federales.",
+          "La medida ilustra la encrucijada estratégica que atraviesa la industria global de semiconductores, obligada a calibrar sus millonarios ingresos comerciales con las exigencias de soberanía tecnológica y contención geoestratégica impuestas por la Casa Blanca."
         ],
-        "whatHappened": "El Museo de la Moda de Santiago de Chile confirmó haber comprado por 5,8 millones de dólares el icónico vestido que Diana de Gales lució en 1994.",
-        "whyItMatters": "Pone fin a la incógnita del paradero de una de las piezas más famosas de la historia de la moda del siglo XX.",
-        "perspectives": "Expertos en patrimonio valoran que la prenda quede bajo la custodia de un museo público especializado en lugar de una colección privada cerrada."
+        "whatHappened": "Jensen Huang anunció ante legisladores de EE. UU. una profunda reforma en la distribución de chips de IA de Nvidia para frenar el contrabando hacia China.",
+        "whyItMatters": "La pugna por los semiconductores de vanguardia condiciona el equilibrio tecnológico y militar entre las dos principales potencias económicas del planeta.",
+        "perspectives": "Nvidia busca preservar su acceso comercial bajo normas estrictas, mientras los reguladores estadounidenses exigen cortar cualquier fuga de potencia computacional."
       },
       "en": {
-        "headline": "Chile's Museo de la Moda revealed as buyer of Princess Diana's $5.8m dress",
-        "summary": "The Santiago-based cultural institution acquired the iconic 1994 garment and plans to showcase it in Paris next summer.",
+        "headline": "Nvidia Overhauls AI Chip Distribution Amid Scrutiny Over Illicit Smuggling into China",
+        "summary": "CEO Jensen Huang outlined stringent sales safeguards before US lawmakers after admitting advanced processors bypassed export embargoes through third-party conduits.",
         "fullArticle": [
-          "The identity of the buyer who paid a record $5.8m for the famous off-the-shoulder black silk dress worn by Diana, Princess of Wales, in 1994 was confirmed on Thursday as the Museo de la Moda in Santiago, Chile.",
-          "The private foundation, renowned for preserving landmark historical garments, stated that the acquisition cements the artifact's role as a cultural cornerstone of late 20th-century fashion.",
-          "Designed by Christina Stambolian and widely dubbed the 'revenge dress', the garment became an instant sensation when Diana wore it to the Serpentine Gallery the same evening Prince Charles publicly acknowledged his infidelity in a televised interview.",
-          "Museum curators announced that the piece will anchor a prominent retrospective exhibition scheduled to debut in Paris during the summer of 2027."
+          "Semiconductor powerhouse Nvidia is overhauling its commercial sales and supply chain oversight following revelations that its high-performance artificial intelligence chips were illicitly diverted into Chinese facilities despite extensive trade curbs.",
+          "Appearing before congressional committees, chief executive Jensen Huang conceded that unauthorized channels had compromised strict export controls, prompting the company to mandate direct verification mechanisms on end-user deployments worldwide.",
+          "The hearing highlights mounting regulatory pressure on Silicon Valley hardware leaders, as Washington intensifies scrutiny over critical computational hardware capable of accelerating state-level algorithmic capabilities.",
+          "Balancing international commercial revenue against stringent national security directives has become the defining operational challenge for global chipmakers as export controls continue to redefine global supply chains."
         ],
-        "whatHappened": "Santiago's Museo de la Moda was revealed as the purchaser of Princess Diana's iconic $5.8 million evening dress.",
-        "whyItMatters": "The high-profile cultural relic will transition into museum preservation and public exhibition rather than remaining hidden in private hands.",
-        "perspectives": "Curators celebrate the acquisition as a triumph for historical preservation; fashion commentators highlight the enduring cultural pull of royal history."
+        "whatHappened": "Nvidia announced an overhaul of its chip sales models to comply with US export restrictions and prevent unauthorized shipments to China.",
+        "whyItMatters": "Access to top-tier AI processors sits at the center of global strategic rivalries and economic decoupling.",
+        "perspectives": "Industry leaders advocate for lawful enterprise trade, while defense policymakers insist on air-tight export enforcement."
       },
       "vocab": [
         {
-          "term": "dubbed",
-          "meaning": "apodado o bautizado popularmente con un nombre"
+          "word": "trade curbs",
+          "meaning": "restricciones o limitaciones comerciales"
         },
         {
-          "term": "cornerstone",
-          "meaning": "piedra angular o elemento fundamental"
+          "word": "conduit",
+          "meaning": "conducto, canal o intermediario"
         },
         {
-          "term": "retrospective",
-          "meaning": "exposición que repasa la trayectoria histórica de una obra o figura"
+          "word": "air-tight",
+          "meaning": "hermético, blindado o sin fisuras"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed"
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns"
         },
         {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-          "originalTitle": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed"
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Nvidia chief Jensen Huang's salary slashed to $1"
         }
       ]
     },
@@ -421,61 +391,25 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Crónica técnica sobre el cambio de modelo en las plataformas sociales. Se recogen declaraciones públicas del directivo de Reddit sobre la ruptura del pacto clásico entre buscadores y sitios web abiertos.",
-      "es": {
-        "headline": "Reddit bloquea el acceso a sus hilos ante el auge de las respuestas generadas por IA",
-        "summary": "Steve Huffman declara el fin de la web abierta argumentando que los resúmenes automáticos de los buscadores canibalizan las visitas.",
-        "fullArticle": [
-          "Durante más de una década, la costumbre de millones de internautas al buscar una solución técnica en Google consistía en añadir el término 'reddit' al final de la consulta. Ese hábito cotidiano ha entrado en vía muerta tras la decisión del portal de cerrar drásticamente sus datos a rastreadores externos.",
-          "El consejero delegado de la compañía, Steve Huffman, justificó la medida al sostener abiertamente que el modo de navegación basado en respuestas automáticas generadas por inteligencia artificial no devuelve tráfico a los creadores originales de las comunidades.",
-          "Huffman argumentó que los buscadores tradicionales mantenían un intercambio simbiótico al indexar contenido a cambio de derivar usuarios, pero que la integración de resúmenes sintéticos rompe por completo esa ecuación al retener al visitante sin visitas efectivas.",
-          "El movimiento profundiza el repliegue de los grandes repositorios comunitarios tras barreras de registro y acuerdos comerciales de pago, confirmando un giro estructural hacia un internet fragmentado donde el conocimiento colectivo deja de ser público por defecto."
-        ],
-        "whatHappened": "El CEO de Reddit defendió restringir el rastreo externo al considerar que las herramientas de IA consumen el contenido sin generar tráfico de retorno.",
-        "whyItMatters": "Modifica de raíz la forma en que los usuarios acceden a foros de ayuda, opiniones reales y soluciones técnicas en la red.",
-        "perspectives": "Las plataformas defienden la supervivencia económica de sus comunidades ante el extractivismo de datos; los defensores del internet abierto lamentan la pérdida de acceso público a la información."
-      },
-      "sources": [
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
-          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
-        }
-      ]
-    },
-    {
-      "id": "vir-2",
-      "category": "viral",
-      "importance": 3,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
       "imageUrl": "https://i.blogs.es/0c23a3/pexels-divinetechygirl-1181354/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Alerta de ciberseguridad contrastada en el ecosistema informático global. Se contextualiza la extrema vulnerabilidad técnica de la infraestructura digital frente a la escasez de recursos de los proyectos de código abierto.",
+      "biasAnalysis": "El reportaje analiza con datos contrastados la dependencia de la infraestructura web respecto a proyectos de código abierto mantenidos con recursos humanos y financieros mínimos.",
       "es": {
-        "headline": "Una alerta crítica en PHP reabre el debate sobre la fragilidad del mantenimiento en internet",
-        "summary": "Dos fallos graves de seguridad en el lenguaje que respalda el 70% de las páginas web revelan que su fundación depende de una sola persona en nómina.",
+        "headline": "La fragilidad de la web: PHP sostiene el 70% de internet con un único empleado a tiempo completo",
+        "summary": "La detección de fallos críticos en el lenguaje de programación que sustenta millones de servidores reactiva el debate sobre la sostenibilidad del software libre.",
         "fullArticle": [
-          "El hallazgo de dos vulnerabilidades críticas denominadas 'PHP2Shell' en el código de PHP ha obligado en las últimas horas a administradores de sistemas y gigantes tecnológicos de todo el mundo a desplegar parches de emergencia a contrarreloj.",
-          "El lenguaje de programación, concebido hace tres décadas, sostiene cerca del 70% de los sitios web activos a nivel global, sirviendo de motor a plataformas como WordPress, tiendas electrónicas, medios de comunicación y portales de servicios públicos esenciales.",
-          "La crisis de seguridad ha vuelto a destapar una realidad paradójica del ecosistema digital: pese a su peso en la economía de internet, la fundación encargada de coordinar el núcleo de PHP cuenta con apenas un profesional trabajando a jornada completa para su mantenimiento.",
-          "Expertos del sector han advertido de que la enorme desproporción entre el valor económico que sostienen las herramientas de software libre y la financiación real que reciben para auditorías de seguridad constituye uno de los mayores puntos ciegos de la infraestructura moderna."
+          "El hallazgo durante los últimos días de dos fallos de seguridad calificados como críticos en el lenguaje PHP ha movilizado a los equipos de sistemas de medio mundo para parchear servidores y plataformas. Sin embargo, más allá de la emergencia técnica inmediata, el incidente ha devuelto a la actualidad un dato desconcertante: la fundación responsable del núcleo de este lenguaje apenas cuenta con una persona contratada a jornada completa.",
+          "Según estadísticas consolidadas del sector como las elaboradas por W3Techs, PHP sigue siendo el motor que ejecuta cerca del 70% de los sitios web de todo el planeta, sirviendo de base a plataformas tan masivas como WordPress, portales gubernamentales, entornos universitarios y miles de tiendas de comercio electrónico.",
+          "La desproporción entre la dependencia global de esta infraestructura digital y los escasos recursos institucionales que la sustentan ilustra una paradoja recurrente del ecosistema tecnológico moderno, donde corporaciones multimillonarias rentabilizan código mantenido por voluntarios y organizaciones no lucrativas.",
+          "La comunidad de desarrolladores ha renovado las peticiones a la industria para articular modelos de patrocinio estables que eviten el agotamiento de los mantenedores y garanticen auditorías periódicas antes de que surjan brechas capaces de paralizar servicios críticos."
         ],
-        "whatHappened": "La detección de dos vulnerabilidades graves en PHP expuso el riesgo global derivado de la escasez de personal financiado en el proyecto.",
-        "whyItMatters": "La mayoría de servicios online que utiliza la ciudadanía a diario depende de cimientos de código abierto poco dotados económicamente.",
-        "perspectives": "La comunidad de desarrolladores reclama un compromiso económico formal de las multinacionales que se benefician del software sin apoyar su mantenimiento."
+        "whatHappened": "Descubiertas dos vulnerabilidades críticas en PHP, lenguaje que sustenta la mayoría de webs mundiales pese a tener un solo empleado a jornada completa en su fundación.",
+        "whyItMatters": "Afecta a la seguridad directa de miles de páginas y servicios digitales cotidianos utilizados por ciudadanos y empresas.",
+        "perspectives": "Expertos en ciberseguridad urgen a las grandes tecnológicas a financiar de forma proporcional el software libre del que dependen sus negocios."
       },
       "sources": [
         {
@@ -493,38 +427,80 @@
       ]
     },
     {
-      "id": "gta-1",
-      "category": "gtavi",
-      "importance": 5,
+      "id": "vir-2",
+      "category": "viral",
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/58/58300/grand-theft-auto-vi-202611181534583_3.jpg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/10/6b1ab5abd15e26-93261158.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia regulatoria internacional basada en resoluciones oficiales del gobierno iraquí, recogida por agencias de noticias y medios especializados en tecnología.",
+      "biasAnalysis": "Crónica de tendencias digitales y redes sociales sobre la respuesta creativa de un comercio local de hostelería ante una serie de incidentes delictivos.",
       "es": {
-        "headline": "Irak prohíbe la comercialización de GTA VI tres semanas después de su lanzamiento",
-        "summary": "El organismo regulador de telecomunicaciones veta la distribución física y digital del juego de Rockstar e impone sanciones de hasta 18.000 euros.",
+        "headline": "De la adversidad a las redes: el restaurante cántabro que convirtió tres asaltos en fenómeno viral",
+        "summary": "Los hosteleros del restaurante Nevada Guarnizo en Cantabria logran el respaldo masivo de internet al responder con humor e ironía a sucesivos robos en su local.",
         "fullArticle": [
-          "Las autoridades de Irak han dictado una orden de prohibición inmediata que veta de forma estricta la venta y distribución de Grand Theft Auto VI en todo el país, apenas tres semanas después del estreno comercial del título de Rockstar Games.",
-          "La Comisión de Medios y Comunicaciones de Irak fundamentó su determinación alegando que el contenido del videojuego vulnera las leyes locales de protección de menores al presentar conductas delictivas explícitas, violencia y material perjudicial para el orden público.",
-          "La normativa aprobada establece multas equivalentes a 18.000 euros tanto para establecimientos minoristas como para importadores o distribuidores digitales que ofrezcan copias del título dentro de las fronteras iraquíes.",
-          "La medida se suma al historial de restricciones que diversas entregas de la franquicia han enfrentado en Oriente Próximo, aunque analistas dudan de la efectividad práctica del veto ante el tráfico de descargas mediante redes privadas y cuentas regionales alternativas."
+          "Sufrir un robo en un establecimiento de hostelería supone siempre un perjuicio patrimonial y un golpe anímico importante. Sufrir tres episodios similares en el lapso de apenas quince días suele abocar al desánimo. Sin embargo, los propietarios del restaurante Nevada Guarnizo, situado en Cantabria, decidieron ensayar una respuesta insólita que ha terminado conquistando las plataformas sociales.",
+          "Lejos de difundir lamentos amargos, los gestores del local optaron por publicar vídeos y mensajes en clave de humor desenfadado dirigidos a los supuestos asaltantes, recomendándoles horarios más convenientes o bromeando sobre la escasa rentabilidad del botín obtenido en sus incursiones nocturnas.",
+          "La reacción se propagó rápidamente en redes sociales como TikTok e Instagram, acumulando millones de visualizaciones y transformando la oleada de asaltos en una inesperada campaña de apoyo vecinal y notoriedad pública para el negocio.",
+          "El caso se ha convertido en un ejemplo de cómo la comunicación empática y la reinterpretación de situaciones traumáticas mediante la cultura digital pueden generar corrientes de solidaridad orgánica hacia el comercio tradicional."
         ],
-        "whatHappened": "El regulador de telecomunicaciones de Irak prohibió oficialmente la distribución y comercialización de Grand Theft Auto VI bajo amenaza de sanciones.",
-        "whyItMatters": "Muestra los choques regulatorios y culturales que afrontan los grandes lanzamientos de ocio interactivo en mercados no occidentales.",
-        "perspectives": "Los reguladores iraquíes invocan la defensa moral y la tutela de la juventud; la industria recuerda que los sistemas de clasificación por edades existen precisamente para guiar el consumo sin recurrir a la censura."
+        "whatHappened": "Un bar cántabro víctima de tres robos en dos semanas se volvió viral tras publicar respuestas satíricas en redes sociales.",
+        "whyItMatters": "Refleja cómo los pequeños negocios emplean las dinámicas digitales para visibilizar problemas de seguridad y recabar apoyo comunitario.",
+        "perspectives": "Usuarios y vecinos han aplaudido el sentido del humor de los hosteleros, mientras colectivos comerciales recuerdan la necesidad de mayor presencia policial."
       },
       "sources": [
         {
-          "name": "Vandal",
+          "name": "20Minutos Tendencias",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026344041/irak-prohibe-la-venta-de-gta-6-tres-semanas-despues-de-su-lanzamiento/",
-          "originalTitle": "Irak prohbe la venta de GTA 6 tres semanas despus de su lanzamiento"
+          "url": "https://www.20minutos.es/gonzoo/sufrir-tres-robos-dos-semanas-convertirse-virales-restaurante-que-ha-transformado-su-desgracia-promocion_7071818_0.html",
+          "originalTitle": "De sufrir tres robos en dos semanas a convertirse en virales: el restaurante que ha transformado su desgracia en promoción"
+        }
+      ]
+    },
+    {
+      "id": "gta-1",
+      "category": "gtavi",
+      "importance": 5,
+      "readMinutes": 4,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "Noticia contrastada basada en los resultados oficiales de la ceremonia The Game Awards 2026 y declaraciones directas de los directores de Rockstar Games.",
+      "es": {
+        "headline": "Grand Theft Auto VI se corona como Juego del Año en The Game Awards 2026",
+        "summary": "La obra de Rockstar Games confirma su condición de hito cultural alzándose con el premio GOTY en una gala donde sus creadores reivindicaron las grandes experiencias narrativas individuales.",
+        "fullArticle": [
+          "En la madrugada de este viernes, Grand Theft Auto VI se alzó con el galardón a Mejor Juego del Año (GOTY) en la edición 2026 de The Game Awards, celebrada en Los Ángeles. El título de Rockstar Games rubricó las previsiones de la crítica especializada y la industria, completando una cosecha histórica de premios en distintas categorías técnicas y narrativas.",
+          "Al recoger el reconocimiento principal, Rob Nelson, uno de los directores clave de la producción de Rockstar, quiso destacar la vigencia del diseño centrado en el jugador solitario: 'El público todavía desea y demanda grandes experiencias para un solo jugador', enfatizó ante el auditorio tras meses de debates sobre el modelo de juegos como servicio.",
+          "El impacto comercial y técnico de GTA VI ha sido determinante en las votaciones del jurado, acreditado por un despliegue gráfico sin precedentes en su recreación del estado de Leonida y unos registros de interacción que rompieron picos de tráfico en las redes de telecomunicaciones durante sus fases de acceso.",
+          "Con esta distinción, Rockstar Games consolida su posición de referencia en el entretenimiento digital contemporáneo y corona un año marcado por la renovación del interés global hacia las grandes superproducciones interactivas."
+        ],
+        "whatHappened": "GTA 6 ganó el premio GOTY en The Game Awards 2026 y sus desarrolladores defendieron el valor de las historias en solitario.",
+        "whyItMatters": "Marca un estándar para la industria audiovisual y define la dirección de las inversiones millonarias en ocio electrónico para los próximos años.",
+        "perspectives": "La crítica unánime ensalza el logro tecnológico y narrativo, mientras analistas debaten sobre el listón inalcanzable que fija para otros estudios."
+      },
+      "sources": [
+        {
+          "name": "IGN Games",
+          "bias": "center",
+          "url": "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
+          "originalTitle": "‘People Still Want Great Single-Player Experiences’ Says Rockstar’s Rob Nelson as GTA 6 Wins GOTY at The Game Awards 2026"
+        },
+        {
+          "name": "3DJuegos",
+          "bias": "center",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/confirmado-gta-6-mejor-juego-ano-se-corona-premio-goty-estos-todos-ganadores-the-game-awards-2026",
+          "originalTitle": "Confirmado: GTA 6 es el mejor juego del año y se corona con el premio GOTY. Estos son todos los ganadores de los The Game Awards 2026"
         }
       ]
     },
@@ -535,38 +511,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/10/202612101647557_1.jpg",
+      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Seguimiento exhaustivo del evento más relevante de la industria del videojuego. La información distingue con pulcritud entre anuncios oficiales contrastados y las expectativas sobre adaptaciones técnicas a PC.",
+      "biasAnalysis": "Información tecnológica sobre los nuevos métodos de distribución del juego a través de servicios de juego en la nube e integraciones en televisores inteligentes.",
       "es": {
-        "headline": "La gala The Game Awards 2026 reúne a la industria con la atención puesta en los galardones del año",
-        "summary": "El certamen de Geoff Keighley celebra su edición anual con novedades de grandes estudios y la sombra de una futura versión de GTA VI para ordenador.",
+        "headline": "GTA VI elimina la barrera del hardware con su llegada al juego en la nube en televisores inteligentes",
+        "summary": "La habilitación del título a través de aplicaciones de streaming integradas en pantallas compatibles permite disfrutar de Vice City sin necesidad de adquirir una consola de última generación.",
         "fullArticle": [
-          "La ceremonia anual de The Game Awards ha congregado esta noche a los principales creadores, editores y seguidores de la industria mundial del videojuego en Los Ángeles, consolidándose como la cita de referencia para premiar a las mejores producciones de 2026.",
-          "El certamen, conducido por Geoff Keighley, no solo decide los ganadores en categorías como Juego del Año (GOTY), sino que tradicionalmente actúa como el gran escaparate publicitario del sector de cara a la campaña navideña y los estrenos del próximo ejercicio.",
-          "La jornada ha estado marcada por una intensa actividad en foros comunitarios tras detectarse movimientos recientes en los registros de servidores asociados a Rockstar Games, lo que desató especulaciones sobre un eventual anuncio de la versión para PC de Grand Theft Auto VI.",
-          "Junto a los reconocimientos artísticos y de diseño, las principales compañías de entretenimiento han aprovechado la cita para actualizar sus hojas de ruta y presentar tráileres inéditos de sus próximos proyectos de gran presupuesto."
+          "Una de las transformaciones más significativas en la distribución de videojuegos de gran presupuesto se ha materializado con la apertura de Grand Theft Auto VI a plataformas de retransmisión en la nube directamente accesibles desde televisores compatibles de marcas como Samsung.",
+          "Hasta hace poco, disfrutar del ambicioso título requería disponer obligatoriamente de una consola de actual generación de gama alta. Con la nueva arquitectura de streaming implementada en cooperación con los servicios de Xbox y plataformas asociadas, los usuarios únicamente precisan de un televisor con la app correspondiente, una conexión a internet de alta velocidad y un mando compatible.",
+          "Este paso derriba una barrera económica de entrada de varios cientos de euros en equipamiento físico, acelerando la penetración del videojuego entre un público masivo que no acostumbra a renovar dispositivos de sobremesa con frecuencia.",
+          "Paralelamente, la comunidad de jugadores en ordenador continúa analizando los movimientos técnicos en las bases de datos de plataformas como Steam, a la espera de noticias oficiales sobre la futura adaptación para PC."
         ],
-        "whatHappened": "The Game Awards 2026 celebró su gala anual de premios con gran expectación mediática en torno a los anuncios del sector y los planes de Rockstar.",
-        "whyItMatters": "El evento define los éxitos comerciales y creativos del año y marca el calendario tecnológico de los próximos meses para millones de aficionados.",
-        "perspectives": "La comunidad celebró los galardones a los títulos más innovadores mientras los analistas examinan la sostenibilidad financiera del modelo de superproducciones."
+        "whatHappened": "GTA 6 ya se puede jugar en la nube a través de televisores inteligentes compatibles sin necesidad de comprar una consola.",
+        "whyItMatters": "Democratiza el acceso a juegos de máximo nivel gráfico y consolida la transición de la industria hacia el consumo por streaming sin hardware dedicado.",
+        "perspectives": "Los usuarios celebran el ahorro económico, mientras los puristas del rendimiento debaten sobre la latencia y la compresión de imagen frente a las máquinas dedicadas."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026344044/sigue-aqui-en-directo-the-game-awards-2026-todos-los-anuncios-y-premios-de-la-gala-de-los-goty/",
-          "originalTitle": "Sigue aqu EN DIRECTO The Game Awards 2026: Todos los anuncios y premios de la gala de los GOTY"
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa3lleFQ1bVdkR25TTmMxWnM4OWc3c0drS1IwamVsZ1pBUFEzN3dqVjlDUnFwdGhyMW5INlM1T0FENmhCZC1JY0FzdUVyZGFmVWFfSmJ3cVZzV3FSX1dYV211QzVpX0JpR1Y1eVpZd3YwZWJCRnhDbzN5Z2stclpmTy1NRTRpMTMwYldUUlFwaUNPZ2Q0WUwxa2ozZWdPUE5Lc21IRVdnNngyRlBPUkJjY0NETVJpUWFSSlZ1dVBNUEJ2bXUxN0daTjI2bW9YWEtvLVFTNGZJOUF2aFh3djgw0gHkAUFVX3lxTE9HVnFZV2hYWjVsRlN4U293QW1FR1E2dHVDZ2Fqb1JrdUZiOC1senFnUHVmSUlwTXJlVFEtRkxRcVdwZWswR3dtTG45VmEzQUNKWFctN1VGX0c1UDhnTWk2M0dmY1J5SkZRS1hUV2tBMGZqb29pRHg0emFCWWV5OGlHd3Jsam92R1hhQlBSWUpSVGprQVNFVno0VXZrV1N4STNwZ2Vwd2Rsb1ltNnRZQjFPZE9oSkdtaHQyWklzLV9fY3VlMXdueG9ESUlRcjJON2dEbkZJNTVnbkZtVHh2QnJoZFBpcQ?oc=5",
+          "originalTitle": "Ya puedes jugar a GTA 6 sin tener una consola ni pagar Game Pass: solo necesitas un televisor Samsung compatible - Vandal"
         },
         {
-          "name": "Google News — GTA VI",
+          "name": "3DJuegos",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQVJFZWc0a1VfVFFXTnphNXlOM3N6S29mWWk5STViWjF0NXpzdFdPbmg3YmRZbFV5VlZUZHdrN1Rvek9Wa21GNFVlUWZqYXczendwZkV0OXNuZzE3clFhcTYwRU5RU3lUcHhWbmhkaENSRGZVbXMwbVRUelhXOTRjRVkzSEdfdk9uVWloUjREV3VqMVJhdGFIUC1lb1FRRjJQZjNEZ2tSZEUzbGZNRnlzWHcyUmRFdG1wWl9ESHptRTlNTGRtV1VLcllhVDlmbWxVdER5Qzd0NmlWRjRf0gHiAUFVX3lxTE1xamF0SjRqWHc0LUwyOXloUjFrUFZ3cmpMcUVBWExkTjgyTnhOeUVyemVwTkFmVmU1ZndtbHpWMVY0Q2plcWJJWEZ1amd6NFQ5RlJXWGo0dks2dC1rQUNMR0d0aWRWd29Ed1U1WDIzXzlvVTJRYXA3NjJidzNtT1F0QjNnc084Y2E3aWx2bnU2NGJZR3ZIUEVvdkI4Vm5Wb3pNXzFvUkdLNGxZQmxfVEFJeVB1Yzd1WGpER2pWaVJLYnJPUDlUV3FkTTc0Yk9rektQOTJFWWFHYlYxVUhrMm1zNHc?oc=5",
-          "originalTitle": "¿Se anunciará hoy GTA 6 para PC en The Game Awards? Un extraño movimiento de Rockstar en Steam dispara los rumores - Vandal"
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZHBRMDg2ZU5rc0ZHTTMxdnhlcFpRLVhrZmptcWRsOWp5NUhlNENhQVQzTDlERlphTU5WaWZlb3BWUGYyMnowc0FQVEZYV1dzRGxFaDhJbXFhY2JueWZwUTE5ZHhfZHlENGZYeVFSY3ZjbTQ3cEJUZjYzZTkzakJyOTZtQk1tWTk5MWxLQ1BLTUxCM2l2bUxlcGc5WDJzQWFzZWFaOXhkWEs2bkd2MnZsbUZ2eFhlZngxMU1vazB4VVJYSzlDSlhvQXVadFVxZ9IB0wFBVV95cUxPak9lbHRBWkRsZXVkY2JLaE5IWU53ekh0MGRjR2ZIcXpkcnRyZ1VGaDBIeHcwdlBzWUhKc0o2RXhTMWJOVVo0OEtyNW1OeEpndTUtNXI5aFpJOURweUVQS2ZlWGVJV2ZRZUE2Ui13WTd3S044bFpRdkNnamxDb0tTeXRHbUZfeElRSDVHZWQ3dVlQYjJveGdlSUJNY2ZpTERjN2x6R1VoSUhCak1HQnJjT19fN19wNE53aWJNel92LTVPVWVTTWt1NzFKa2pBQWEwNzM0?oc=5",
+          "originalTitle": "XBOX acaba de eliminar otra barrera para jugar a GTA 6. Ya no necesitas una consola - 3DJuegos"
         }
       ]
     },
@@ -577,44 +553,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
-        "center": 3,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia empresarial y geopolítica de primer orden. La información proviene de declaraciones preparadas por Nvidia ante el Congreso de EE. UU. y decisiones corporativas sobre el gobierno de la empresa.",
+      "biasAnalysis": "Información técnica verificada sobre el despliegue del software de Apple para pantallas domésticas inteligentes y la integración oficial de modelos de lenguaje de terceros.",
       "es": {
-        "headline": "Nvidia mantendrá la propiedad de sus servidores de IA en la nube para frenar el contrabando de microchips",
-        "summary": "Jensen Huang anuncia ante el Congreso de EE. UU. un modelo estricto de control del hardware para evitar transferencias no autorizadas.",
+        "headline": "Apple abre el ecosistema HomeView a modelos de inteligencia artificial como ChatGPT y Claude",
+        "summary": "La primera gran actualización de software del dispositivo doméstico de Apple permite a los usuarios interactuar por voz con chatbots de terceros directamente desde la pantalla inteligente.",
         "fullArticle": [
-          "El director ejecutivo de Nvidia, Jensen Huang, ha comunicado que la compañía adoptará una estricta política de cumplimiento según la cual retendrá la propiedad legal y operativa de los centros de cómputo de alta potencia que suministra a proveedores regionales de servicios en la nube.",
-          "La medida responde directamente a las presiones del Comité de Inteligencia de la Cámara de Representantes de Estados Unidos, que investiga posibles vías de elusión de las restricciones a la exportación que han permitido la filtración de procesadores avanzados hacia terceros países no autorizados.",
-          "Al conservar la titularidad directa sobre los bastidores de computación en lugar de venderlos como bienes de equipo transferibles, Nvidia podrá supervisar de forma telemática y física el uso legítimo de las tarjetas aceleradoras, evitando su desvío en mercados secundarios opacos.",
-          "El anuncio coincide con la reestructuración corporativa interna de la tecnológica, que tras restituir a Huang al frente de la compañía redujo formalmente su salario base nominal a un dólar anual mientras concluyen los requerimientos regulatorios en Washington."
+          "Apple ha lanzado la actualización de software HomeView 27.3, la primera gran revisión para su reciente pantalla inteligente para el hogar. La principal novedad radica en la apertura de su entorno conversacional a asistentes de inteligencia artificial de terceros, permitiendo la integración de sistemas como ChatGPT, Claude y Gemini.",
+          "A través de esta actualización, los residentes en el hogar pueden alternar entre las órdenes habituales del sistema operativo doméstico y consultas complejas de razonamiento conversacional gestionadas por modelos avanzados de lenguaje, empleando comandos vocales directos.",
+          "La decisión de los ingenieros de Cupertino representa un cambio relevante en su histórica estrategia de cerrojo operativo, reconociendo que los usuarios valoran disponer de modelos alternativos de IA generativa para resolver tareas de planificación doméstica, asistencia técnica o redacción.",
+          "El despliegue global de la versión 27.3 se realizará de forma automática en los dispositivos compatibles durante las próximas 48 horas, requiriendo vinculación previa de las cuentas pertinentes para servicios de terceros."
         ],
-        "whatHappened": "Nvidia modificó su política comercial para retener la propiedad de sus sistemas de IA y evitar el contrabando de chips avanzados.",
-        "whyItMatters": "Endurece los controles tecnológicos mundiales y refleja la creciente subordinación del negocio de semiconductores a la geopolítica.",
-        "perspectives": "Washington exige blindar el monopolio tecnológico por seguridad nacional; la industria busca fórmulas para cumplir la ley sin asfixiar la expansión comercial en centros de datos asociados."
+        "whatHappened": "Apple lanzó la versión 27.3 de HomeView que permite dialogar con asistentes como ChatGPT o Claude desde su dispositivo.",
+        "whyItMatters": "Transforma el uso de las pantallas inteligentes domésticas y normaliza la convivencia de múltiples inteligencias artificiales en el hogar.",
+        "perspectives": "Analistas destacan la flexibilidad añadida para el usuario, aunque expertos en privacidad recomiendan revisar qué datos se transmiten a servidores externos."
       },
       "sources": [
         {
           "name": "The Verge",
           "bias": "center",
-          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-          "originalTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling"
-        },
-        {
-          "name": "DW World",
-          "bias": "center",
-          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Nvidia chief Jensen Huang's salary slashed to $1"
-        },
-        {
-          "name": "3DJuegos",
-          "bias": "center",
-          "url": "https://www.3djuegos.com/pc/noticias/nvidia-ha-perdonado-a-jensen-huang-su-regreso-como-ceo-implica-sueldo-que-casi-nadie-aceptaria",
-          "originalTitle": "NVIDIA ha perdonado a Jensen Huang, pero su regreso como CEO implica un sueldo que casi nadie aceptaría"
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "originalTitle": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude"
         }
       ]
     },
@@ -625,80 +589,74 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/49d333/laura-ockel-niehqgsymru-unsplash/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/ebc817/llaves_aluminio_enfocada/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Hito científico y tecnológico respaldado por documentación académica del Programa Nacional de I+D de China. El análisis periodístico se ciñe a la relevancia de la métrica en la carrera por la litografía avanzada.",
+      "biasAnalysis": "Artículo divulgativo apoyado en informes técnicos de clubes automovilísticos europeos sobre vulnerabilidades de radiofrecuencia en sistemas de apertura sin llave.",
       "es": {
-        "headline": "Científicos de Shanghái desarrollan una máquina de rayos X capaz de medir a escala atómica",
-        "summary": "La Academia China de Ciencias presenta un instrumento de metrología con una precisión de 0,1 nanómetros para la fabricación de chips.",
+        "headline": "Por qué envolver la llave del coche en papel de aluminio funciona frente al robo de vehículos modernos",
+        "summary": "Informes del club automovilístico alemán ADAC confirman que blindar los mandos inteligentes neutraliza los ataques de repetición de señal utilizados por ladrones.",
         "fullArticle": [
-          "Un equipo multidisciplinar de investigadores adscritos al sincrotrón de Shanghái, bajo la supervisión de la Academia China de Ciencias, ha presentado un equipo de inspección y metrología basado en fuentes de rayos X de alta energía con una precisión de medición certificada de 0,1 nanómetros.",
-          "Dicha cota métrica equivale al tamaño aproximado de un solo átomo de hidrógeno, superando las tolerancias que hasta la fecha limitaban la calibración y el control de defectos en las obleas de silicio dentro de los nodos más avanzados de producción.",
-          "El avance forma parte de los proyectos estratégicos del gigante asiático para solventar las dificultades de ensamblaje en nanotecnología y avanzar hacia una cadena de producción autosuficiente de semiconductores sin depender de maquinaria de escaneo occidental.",
-          "Especialistas en microelectrónica señalan que, aunque la metrología ultraprecisa es un requisito imprescindible para el desarrollo de fotolitografía avanzada, la transición hacia la producción industrial en masa de microchips comerciales requerirá todavía solventar importantes retos térmicos y mecánicos."
+          "Los sistemas de acceso y arranque sin llave, conocidos genéricamente como 'keyless', han transformado la comodidad al volante al permitir abrir el vehículo y encender el motor sin sacar el mando del bolsillo. Sin embargo, esa misma señal continua de radiofrecuencia ha sido aprovechada por bandas especializadas mediante los llamados 'ataques de retransmisión'.",
+          "Estos hurtos consisten en utilizar amplificadores de señal cerca de la vivienda de la víctima para captar la emisión de la llave situada en el recibidor y reenviarla al vehículo aparcado en la calle, engañando a los sensores y abriendo las puertas en segundos.",
+          "Tras diez años de ensayos técnicos, el club automovilístico alemán ADAC ha corroborado que soluciones caseras tan elementales como envolver el mando en varias capas de papel de aluminio crean una rudimentaria pero efectiva 'jaula de Faraday', impidiendo que las ondas electromagnéticas salgan al exterior.",
+          "Aunque los fabricantes han comenzado a incorporar sensores de movimiento que apagan la señal del mando tras varios minutos de reposo, el uso de fundas bloqueadoras o blindajes metálicos sigue siendo el método preventivo más accesible y contrastado para los usuarios."
         ],
-        "whatHappened": "China presentó un dispositivo de medición por rayos X con una tolerancia de 0,1 nanómetros, clave para verificar semiconductores avanzados.",
-        "whyItMatters": "Acerca al país a resolver los cuellos de botella técnicos en la fabricación de chips de última generación al margen de la tecnología extranjera.",
-        "perspectives": "La comunidad científica asiática celebra el hito de ingeniería; analistas del sector puntualizan que la verificación atómica no garantiza por sí sola la viabilidad económica en fábrica."
+        "whatHappened": "Organismos automovilísticos alemanes ratifican la eficacia del papel de aluminio para bloquear la señal de llaves 'keyless' y evitar robos por amplificación.",
+        "whyItMatters": "Protege a cualquier propietario de vehículos recientes frente a una de las modalidades de sustracción silenciosa más extendidas.",
+        "perspectives": "Técnicos de seguridad aconsejan recurrir a blindajes físicos mientras la industria del automóvil termina de implementar chips de banda ultraancha más seguros."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/componentes/academia-china-ciencias-acaba-presentar-maquina-inspeccion-rayos-x-precision-0-1-nm-tamano-solo-atomo-hidrogeno",
-          "originalTitle": "La Academia China de Ciencias acaba de presentar una máquina de inspección por rayos X con una precisión de 0,1 nm, el tamaño de un solo átomo de hidrógeno"
+          "url": "https://www.xataka.com/movilidad/hay-conductores-que-envuelven-llaves-su-coche-papel-aluminio-alemania-lleva-10-anos-explicando-que-esta-justificado",
+          "originalTitle": "Hay conductores que envuelven las llaves de su coche en papel de aluminio: Alemania lleva 10 años explicando por qué está justificado"
         }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261207/1246991_123718_video_1200.mp4",
       "biasDistribution": {
         "left": 0,
-        "center": 4,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Resumen puramente deportivo y fáctico que sintetiza los marcadores, los partes de estado físico de jugadores clave y las competiciones europeas de la jornada.",
+      "biasAnalysis": "Resumen deportivo neutro que recopila los datos técnicos del balance español en la fase de grupos de la Champions y actuaciones individuales clave.",
       "es": {
-        "headline": "Resumen deportivo: Rodri brilla en Champions, el Madrid tropieza en París y la Real Sociedad remonta",
-        "summary": "Jornada continental marcada por el protagonismo del mediocentro español, la derrota blanca en baloncesto y la preocupación por Fede Valverde.",
+        "headline": "Resumen deportivo: hegemonía continental en Champions y protagonismo estelar de Rodri y Mbappé",
+        "summary": "Los clubes españoles cierran la jornada europea consolidando sus posiciones de privilegio en el nuevo formato de liga continental con actuaciones destacadas en Madrid, Barcelona y el Metropolitano.",
         "fullArticle": [
-          "La jornada deportiva europea ha dejado actuaciones destacadas en el panorama continental. En el fútbol continental, el mediocentro español Rodri volvió a acaparar los elogios tras firmar un despliegue extraordinario en la medular del FC Barcelona, superando en volumen de pases y kilómetros recorridos a todo el bloque rival en su último compromiso.",
-          "Por su parte, la Real Sociedad firmó una meritoria remontada internacional tras levantar un 0-2 en contra frente al Torreense gracias a la entrada del canterano Dani Díaz y a los dobletes anotados por Takefusa Kubo y Óskarsson en un tramo final frenético.",
-          "En la actualidad del Real Madrid, los servicios médicos permanecen pendientes de la evolución física de Fede Valverde, quien terminó con molestias en el tendón de Aquiles, mientras que en la sección de baloncesto el equipo cayó derrotado en la Euroliga ante el París Basketball en un desenlace caótico.",
-          "En el Atlético de Madrid, Diego Simeone trasladó su satisfacción con el rendimiento ofrecido por Cardoso y Le Normand, al tiempo que en el ámbito de los fichajes el Deportivo de La Coruña negocia la ampliación del contrato del veterano delantero Pierre-Emerick Aubameyang."
+          "La jornada europea deja un balance sobresaliente para los representantes del fútbol español en la máxima competición continental. El Real Madrid ratificó su estatus como el conjunto más regular bajo el nuevo sistema de liguilla única de la Champions, acumulando diecisiete victorias en veinticinco partidos y asegurando con holgura su plaza entre los primeros clasificados con una sobresaliente pegada ofensiva liderada por Kylian Mbappé.",
+          "Por su parte, el Barcelona consolida su estructura medular al ritmo de Rodri Hernández, cuyo despliegue táctico y rigor con el balón acapara los elogios de la prensa deportiva tras firmar cifras de precisión quirúrgica frente a los mediocampos más cotizados de Europa.",
+          "En el Atlético de Madrid, Diego Pablo Simeone celebró el notable paso al frente de su zaga con Cardoso y Le Normand afianzando la solvencia defensiva tras su compromiso ante el PSV Eindhoven.",
+          "El panorama polideportivo se completa con el avance del Deportivo de La Coruña en las negociaciones para sellar la continuidad del atacante Pierre-Emerick Aubameyang, en una semana de intensa actividad competitiva previa al parón invernal."
         ],
-        "whatHappened": "El protagonismo de Rodri, la remontada de la Real Sociedad, el traspié del Real Madrid en la Euroliga y las pruebas médicas a Valverde centraron el día.",
-        "whyItMatters": "Compila de forma directa y sin rodeos toda la actualidad deportiva del fútbol de clubes y el baloncesto europeo para el lector español.",
-        "perspectives": "Los clubes evalúan la fatiga acumulada del calendario mientras los técnicos ajustan rotaciones de cara a los compromisos de liga del fin de semana."
+        "whatHappened": "Los clubes españoles completaron una brillante fecha europea en la Champions, acompañados de destacadas actuaciones individuales de Rodri y Mbappé.",
+        "whyItMatters": "Define el cuadro de clasificados directos a octavos y confirma el dominio competitivo de los equipos nacionales en Europa.",
+        "perspectives": "Analistas deportivos elogian la madurez competitiva de los conjuntos de LaLiga frente al desgaste físico de sus rivales continentales."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
+          "url": "https://as.com/futbol/champions/principes-de-europa-f202612-n/",
+          "originalTitle": "Príncipes de Europa"
+        },
+        {
+          "name": "AS Deportes",
+          "bias": "center",
           "url": "https://as.com/futbol/375-millones-engullidos-por-rodri-f202612-n/",
           "originalTitle": "375 millones engullidos por Rodri"
-        },
-        {
-          "name": "AS Deportes",
-          "bias": "center",
-          "url": "https://as.com/baloncesto/euroliga/demasiado-frenesi-hasta-para-el-madrid-de-pedro-martinez-f202612-n/",
-          "originalTitle": "Demasiado frenesí hasta para el Madrid de Pedro Martínez"
-        },
-        {
-          "name": "AS Deportes",
-          "bias": "center",
-          "url": "https://as.com/futbol/uefa/dani-diaz-se-viste-de-petit-diable-y-revoluciona-a-la-real-para-remontar-f202612-n/",
-          "originalTitle": "Dani Díaz se viste de ‘Petit Diable’ y revoluciona a la Real para remontar"
         },
         {
           "name": "Marca",
