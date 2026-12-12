@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T09:01:57.286Z",
-  "dailyDigest": "El regreso de Carles Puigdemont tras nueve años en el extranjero marca un punto de inflexión en la política catalana y nacional, mientras avanzan los contactos de investidura entre el Partido Popular y Vox. En el ámbito internacional, Ucrania y Rusia muestran cautelosa sintonía ante la propuesta de treguas navideñas auspiciadas por Washington.",
+  "generatedAt": "2026-12-12T22:42:48.932Z",
+  "dailyDigest": "El regreso de Carles Puigdemont a Cataluña tras nueve años marca la agenda política nacional, mientras que en el ámbito internacional destaca la dimisión del primer ministro belga y una trágica explosión en Serbia.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,25 +10,25 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969281344918.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/915fb7a4-3f05-4730-a9b0-7d88a4f2e41d_16-9-discover-aspect-ratio_default_1157801.jpg",
       "biasDistribution": {
         "left": 2,
-        "center": 1,
-        "right": 2
+        "center": 2,
+        "right": 1
       },
-      "biasAnalysis": "La cobertura es unánime en el hecho del retorno tras casi una década en Bélgica, pero difiere notablemente en el encuadre: los medios conservadores enfatizan la irrelevancia actual del debate secesionista en las encuestas, mientras que los progresistas abordan el contraste social y las tensiones internas dentro del movimiento independentista.",
+      "biasAnalysis": "Los medios de izquierda destacan el 'cierre de ciclo' y la normalización, mientras que la derecha subraya la indiferencia de parte de la sociedad y la división del independentismo.",
       "es": {
-        "headline": "Puigdemont regresa a Cataluña tras nueve años en Bélgica en un escenario político transformado",
-        "summary": "El expresidente de la Generalitat vuelve a España para participar en actos conmemorativos del 1-O ante una sociedad catalana centrada en los servicios públicos y la vivienda.",
+        "headline": "Carles Puigdemont regresa a Cataluña tras nueve años de ausencia",
+        "summary": "El expresidente catalán vuelve para un acto en el Parlament en un contexto de división independentista y prioridades sociales renovadas.",
         "fullArticle": [
-          "Carles Puigdemont pone fin este sábado a nueve años de estancia en Bélgica con su regreso a territorio español. El expresidente de la Generalitat y líder de Junts ha emprendido el viaje de vuelta amparado en las garantías jurídicas derivadas de la aplicación de la amnistía, cerrando formalmente una etapa de casi una década marcada por la judicialización del conflicto institucional iniciado en el otoño de 2017.",
-          "El retorno incluye un acto institucional y una convocatoria popular diseñada por Junts con el propósito de reactivar a sus bases electorales frente al retroceso advertido por los sondeos. Sin embargo, la cita no contará con representación del Govern presidido por Salvador Illa ni de las principales fuerzas del arco parlamentario como el PSC, el Partido Popular o Vox, lo que evidencia el aislamiento institucional del evento.",
-          "La Cataluña que recibe al dirigente de Junts difiere de forma sustancial del clima sociopolítico imperante en 2017. El actual Ejecutivo autonómico socialista y la fragmentación del bloque nacionalista reflejan un cambio de ciclo en el que las preocupaciones ciudadanas han virado hacia la crisis del acceso a la vivienda, la saturación del transporte ferroviario de Rodalies y el debate sobre la gestión de la inmigración.",
-          "Desde el punto de vista demoscópico, diversos estudios sitúan el debate de la independencia en niveles mínimos de prioridad ciudadana en comparación con el momento álgido del 'procés'. Los vetos cruzados en el Parlament y la falta de mayorías dejan al expresidente la compleja tarea de definir el rumbo de su formación ante los próximos ciclos electorales municipales y autonómicos."
+          "Carles Puigdemont ha regresado este sábado a Cataluña después de casi una década desde su marcha a Bélgica en 2017. El líder de Junts ha protagonizado un acto en las inmediaciones del Parlament de Cataluña, arropado por figuras históricas del nacionalismo como Jordi Pujol y Artur Mas, aunque con la notable ausencia de representantes del actual Govern de la Generalitat, liderado por el socialista Salvador Illa.",
+          "Durante su intervención, Puigdemont ha reivindicado la legitimidad del referéndum del 1 de octubre y ha hecho un llamamiento a mantener viva la aspiración de independencia. Sin embargo, el escenario político que encuentra es sustancialmente distinto al de su partida: el independentismo ha perdido la mayoría absoluta en la cámara autonómica y las encuestas reflejan un desgaste del movimiento frente a problemas de gestión diaria.",
+          "La jornada ha transcurrido sin incidentes legales inmediatos, dado el marco jurídico actual que ha permitido su retorno sin riesgo de detención por los cargos derivados del 'procés'. No obstante, el regreso no ha contado con el respaldo de formaciones como el PSC, PP o Vox, que han criticado el acto por considerarlo un intento de revivir un conflicto que la sociedad catalana busca superar.",
+          "Expertos y analistas coinciden en que este retorno cierra un ciclo personal para Puigdemont, pero abre una incógnita sobre su papel futuro en la política catalana. Con las elecciones municipales de 2027 en el horizonte, Junts busca utilizar esta figura como revulsivo electoral ante una ciudadanía cuyas principales preocupaciones actuales son la vivienda, la sequía y el estado de los servicios públicos."
         ],
-        "whatHappened": "Carles Puigdemont regresa a Cataluña tras nueve años en el extranjero para participar en un acto con dirigentes del 1-O, sin asistencia institucional del Govern.",
-        "whyItMatters": "Simboliza el cierre definitivo del ciclo del 1-O en un contexto donde el debate territorial ha sido desplazado por urgencias socioeconómicas.",
-        "perspectives": "La prensa progresista analiza la distancia entre el relato independentista y los problemas de la ciudadanía, mientras la conservadora subraya la pérdida de peso electoral y la irrelevancia sociológica del secesionismo."
+        "whatHappened": "Carles Puigdemont volvió a Cataluña tras 9 años para un acto político sin ser detenido.",
+        "whyItMatters": "Simboliza el fin de una etapa del conflicto catalán y pone a prueba la hegemonía del PSC en la región.",
+        "perspectives": "La izquierda lo ve como un paso hacia la normalidad; la derecha lo tilda de desafío al Estado y destaca la falta de apoyo masivo."
       },
       "sources": [
         {
@@ -41,25 +41,25 @@
           "name": "elDiario.es",
           "bias": "left",
           "url": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html",
-          "originalTitle": "Puigdemont emprende su viaje de regreso a Catalunya tras nueve años en Bélgica"
+          "originalTitle": "Puigdemont regresa a Catalunya nueve años después"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
           "url": "https://www.20minutos.es/cataluna/puigdemont-vuelve-catalunya-9-anos-despues-para-reencontrarse-con-dirigentes-1-un-acto-sin-govern_7071765_0.html",
-          "originalTitle": "Puigdemont llega mañana a España nueve años después de su fuga y se citará con los dirigentes del 1-O en un acto al que no acudirá el Govern"
+          "originalTitle": "Puigdemont llega mañana a España nueve años después de su fuga"
+        },
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-12/asi-ha-sido-la-vuelta-de-carlos-puigdemont-en-imagenes_4483051/",
+          "originalTitle": "Así ha sido la vuelta de Carlos Puigdemont en imágenes"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/cataluna/2026/12/10/6b1af17fe4d4d88b198b45ba.html",
-          "originalTitle": "Puigdemont aterriza en una Cataluña donde el independentismo ni suma ni preocupa: la secesión es el decimotercer problema"
-        },
-        {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/cataluna/patrimonio-carles-puigdemont-casa-325000-euros-120000-20261212070000-nt.html",
-          "originalTitle": "El patrimonio de Carles Puigdemont: una casa de 325.000 euros, 120.000 en el banco y una hipoteca de 100.000"
+          "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html",
+          "originalTitle": "Amer, el pueblo donde sí esperan a Puigdemont, frente a la indiferencia general"
         }
       ]
     },
@@ -70,92 +70,92 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "opinativo",
-      "imageUrl": "https://static.eldiario.es/clip/6c49bba5-b5bc-484a-9101-089c6d11cf69_16-9-discover-aspect-ratio_default_0_x550y649.jpg",
+      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/12/1521560179-U20884469426JAC-U408415539109GC-1200x840@diario_abc.JPG",
       "biasDistribution": {
-        "left": 2,
-        "center": 1,
-        "right": 0
+        "left": 0,
+        "center": 2,
+        "right": 1
       },
-      "biasAnalysis": "La información procede de filtraciones y comunicados conjuntos sobre negociaciones en marcha. Mientras la cabecera generalista de centro destaca la sintonía en el programa económico, los medios progresistas ponen la lupa en los roces respecto al control de la política exterior y los cargos ministeriales.",
+      "biasAnalysis": "La cobertura se centra en la estrategia de Vox para presentarse como un socio moderado pero firme ante el PP, con un enfoque más institucional en medios de derecha.",
       "es": {
-        "headline": "PP y Vox avanzan en las bases de un programa de investidura y posponen el organigrama de gobierno",
-        "summary": "Ambas formaciones constatan sintonía programática en sus reuniones presenciales mientras delimitan las discrepancias en política exterior y peso ministerial.",
+        "headline": "PP y Vox avanzan en un programa conjunto mientras Abascal pide un cambio 'tranquilo'",
+        "summary": "Las negociaciones para la formación de gobierno progresan en contenidos programáticos, mientras Santiago Abascal refuerza su perfil internacional en Roma.",
         "fullArticle": [
-          "El Partido Popular y Vox han iniciado formalmente sus conversaciones presenciales para articular la investidura de Alberto Núñez Feijóo. En un comunicado idéntico emitido de forma simultánea, ambas organizaciones han señalado que el ánimo de entendimiento es constructivo y que el trabajo inicial se centrará en cerrar un acuerdo programático conjunto antes de abordar la estructura de un hipotético Ejecutivo.",
-          "Pese a las señales públicas de moderación, en el seno de las comisiones negociadoras se han detectado los primeros escollos significativos. Las discrepancias giran en torno al peso de la política exterior y la proyección internacional, un ámbito en el que Santiago Abascal reivindica sus lazos con dirigentes europeos como Giorgia Meloni y Marine Le Pen, frente a la insistencia popular de mantener un perfil institucional y previsible ante Bruselas.",
-          "En el plano organizativo, el debate sobre el encaje de Vox continúa abierto. En el partido de Abascal se evalúan diferentes escenarios para su líder, que van desde una vicepresidencia sin competencias ejecutivas directas hasta carteras de calado como Defensa, con el objetivo de evitar el desgaste político que supusieron las coaliciones autonómicas.",
-          "La negociación continuará durante los próximos días bajo la consigna de reducir el ruido mediático. El reto principal para Feijóo radica en asegurar la estabilidad parlamentaria necesaria para su investidura sin asumir compromisos que comprometan la cohesión interna del PP o generen tensiones prematuras con los socios de la Unión Europea."
+          "El Partido Popular y Vox han emitido un comunicado conjunto confirmando avances significativos en el diseño de un programa de gobierno tras las elecciones del 29-N. Aunque ambas formaciones han decidido aplazar el debate sobre la estructura de una posible coalición, el tono de las reuniones presenciales ha sido calificado de 'total entendimiento'.",
+          "Paralelamente, Santiago Abascal ha viajado a Roma para participar en el foro Atreju, invitado por la primera ministra italiana Giorgia Meloni. Desde allí, el líder de Vox ha defendido la necesidad de un cambio político 'profundo pero tranquilo', alejándose de la retórica más agresiva de la campaña para adoptar una postura de estadista ante sus aliados europeos.",
+          "En España, Alberto Núñez Feijóo mantiene la cautela sobre la entrada de Vox en el Consejo de Ministros. Las negociaciones se centran actualmente en ejes como la política económica, la energía y la revisión de leyes de memoria, puntos donde ambas formaciones parecen haber encontrado un terreno común para iniciar la legislatura.",
+          "Se espera que las conversaciones continúen durante la próxima semana, con la presión añadida de los plazos institucionales para la investidura. Mientras tanto, el PSOE observa desde la oposición, criticando lo que consideran una 'claudicación' del PP ante las exigencias de la derecha populista."
         ],
-        "whatHappened": "Las direcciones del PP y Vox negocian un pacto programático para la investidura de Feijóo, dejando para más adelante el reparto de carteras.",
-        "whyItMatters": "Determinará la composición y la orientación ideológica del próximo Gobierno de España tras los comicios generales.",
-        "perspectives": "Los comunicados oficiales destacan el clima positivo, pero los análisis internos señalan tiranteces por la política exterior y el grado de visibilidad que tendrá Vox en los ministerios."
+        "whatHappened": "PP y Vox progresan en su agenda común mientras Abascal modera su discurso en Italia.",
+        "whyItMatters": "Define la estabilidad y el rumbo ideológico del próximo gobierno de España.",
+        "perspectives": "El PP busca un pacto programático sin ruido; Vox exige respeto a su peso electoral con un tono institucional."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/control-politica-exterior-irrumpe-negociacion-pp-vox-gobierno_1_13730307.html",
-          "originalTitle": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno"
-        },
-        {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html",
-          "originalTitle": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse"
-        },
-        {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/pp-vox-avanzan-un-programa-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html",
-          "originalTitle": "El PP y Vox avanzan en un programa conjunto en sus primeras reuniones \"presenciales\" y aplazan el debate sobre formar coalición"
+          "url": "https://www.20minutos.es/nacional/pp-vox-avanzan-un-program-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html",
+          "originalTitle": "El PP y Vox avanzan en un programa conjunto en sus primeras reuniones presenciales"
+        },
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-12/abascal_4483133/",
+          "originalTitle": "Abascal apuesta por un cambio político profundo pero tranquilo"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/abascal-promete-cambio-politico-profundo-tranquilo-votaron-20261212201341-nt.html",
+          "originalTitle": "Abascal promete un cambio político «profundo pero tranquilo»"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/1d206178-4535-401d-ad86-cfa234ab7449_16-9-discover-aspect-ratio_default_0_x1093y242.jpg",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/NEUUKIIFXZKQVJ5H765WCSNKYQ.jpg?auth=37a3336bc114a9b6097b0aeb7885080dcf39e4cd90efbb8482128962e2657487",
       "biasDistribution": {
-        "left": 2,
+        "left": 1,
         "center": 0,
-        "right": 1
+        "right": 2
       },
-      "biasAnalysis": "El caso involucra acciones penales formales con audios incorporados a la querella. Los medios de izquierdas acentúan la vertiente de presunto encubrimiento partidista de una agresión sexual interna, mientras que los conservadores recogen las diligencias centrándose en el conflicto judicial de coacciones.",
+      "biasAnalysis": "El País enfatiza la 'confusión' diplomática, mientras que El Mundo y ABC presentan la postura del PP como una defensa necesaria de los valores democráticos frente al chavismo.",
       "es": {
-        "headline": "El exalcalde de Algeciras se querella contra la cúpula del PP andaluz por presuntas coacciones",
-        "summary": "José Ignacio Landaluce aporta grabaciones que denuncian presiones para forzar su renuncia y frenar una denuncia interna de agresión sexual.",
+        "headline": "Tensión en Bruselas por la exigencia del PP de mantener sanciones a Venezuela",
+        "summary": "La postura firme de Alberto Núñez Feijóo contra Delcy Rodríguez genera debate en la Unión Europea sobre el futuro de las sanciones al régimen chavista.",
         "fullArticle": [
-          "El exalcalde de Algeciras, José Ignacio Landaluce, ha formalizado una querella criminal en los juzgados contra el secretario general del Partido Popular en Andalucía, Antonio Repullo, y el presidente provincial del partido en Cádiz, Bruno García. La demanda atribuye a ambos dirigentes presuntos delitos de coacciones para forzar su renuncia institucional.",
-          "El escrito judicial incorpora grabaciones de conversaciones mantenidas a finales del pasado año. Según el contenido de estos registros, los responsables autonómicos del partido habrían instado a Landaluce a abandonar su cargo a cambio de frenar la tramitación interna de una denuncia presentada contra él por una senadora popular a raíz de un presunto tocamiento no consentido.",
-          "La presentación de la querella ha desencadenado una fuerte tormenta política en el ámbito andaluz. Las formaciones de la oposición parlamentaria han exigido explicaciones inmediatas al presidente de la Junta, Juanma Moreno, y han solicitado dimisiones al considerar que la dirección del PP intentó silenciar una acusación por motivos de conveniencia partidista.",
-          "Por el momento, los servicios jurídicos de la formación popular en Andalucía analizan las implicaciones del proceso judicial. El desarrollo de la causa determinará si las presiones denunciadas traspasaron el marco de la gestión interna de una crisis política para constituir un ilícito penal punible."
+          "La política exterior española ha provocado un intenso debate en Bruselas tras la exigencia del Partido Popular de mantener y endurecer las sanciones contra Delcy Rodríguez y otros 68 jerarcas del gobierno venezolano. Esta postura choca con los intentos previos del gobierno en funciones de Pedro Sánchez por flexibilizar ciertas medidas en busca de diálogo.",
+          "Desde el PP, Cayetana Álvarez de Toledo ha vinculado cualquier levantamiento de sanciones a la liberación total de presos políticos y a la fijación de una fecha clara para elecciones presidenciales transparentes en Venezuela. La portavoz popular realizó estas declaraciones tras una reunión con la líder opositora María Corina Machado.",
+          "En la Unión Europea, la firmeza del PP ha generado dudas sobre la cohesión del bloque respecto a Venezuela. Algunos diplomáticos advierten que una postura excesivamente rígida podría poner en riesgo el paquete completo de medidas restrictivas si no se alcanza un consenso unánime entre los estados miembros.",
+          "Por su parte, el PSOE critica que el PP utilice la política exterior como herramienta de confrontación interna, asegurando que la posición de España debería ser consensuada para no perder peso en las instituciones europeas durante este periodo de transición gubernamental."
         ],
-        "whatHappened": "José Ignacio Landaluce se ha querellado contra dos altos cargos del PP andaluz por coacciones para que dimitiera y se enterrara una denuncia interna.",
-        "whyItMatters": "Afecta a la cúpula del PP en Andalucía y cuestiona la gestión interna de las denuncias por conductas inapropiadas en los partidos políticos.",
-        "perspectives": "La oposición reclama responsabilidades políticas a Juanma Moreno por supuesto encubrimiento, mientras la defensa de los cargos populares sostiene que se trató de gestiones de orden interno."
+        "whatHappened": "El PP presiona en la UE para no retirar las sanciones a la cúpula venezolana, enfrentándose a la línea diplomática anterior.",
+        "whyItMatters": "Afecta a las relaciones diplomáticas de España y a la estrategia de la UE frente a crisis democráticas internacionales.",
+        "perspectives": "La izquierda teme un aislamiento diplomático; la derecha defiende la coherencia moral frente a dictaduras."
       },
       "sources": [
         {
-          "name": "elDiario.es",
+          "name": "El País",
           "bias": "left",
-          "url": "https://www.eldiario.es/andalucia/cadiz/exalcalde-algeciras-querella-numero-2-pp-andaluz-presuntas-coacciones-obligarlo-dimitir_1_13729596.html",
-          "originalTitle": "El exalcalde de Algeciras se querella contra el número 2 del PP andaluz por presuntas coacciones para obligarlo a dimitir"
-        },
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/andalucia/oposicion-moreno-pide-dimision-numero-tapar-denuncia-sexual-alcalde-algeciras_1_13730940.html",
-          "originalTitle": "La oposición a Moreno pide la dimisión de su número dos por \"tapar\" la denuncia sexual contra el alcalde de Algeciras"
+          "url": "https://elpais.com/espana/2026-12-12/confusion-en-bruselas-tras-la-exigencia-del-pp-de-mantener-las-sanciones-a-delcy-rodriguez.html",
+          "originalTitle": "Confusión en Bruselas tras la exigencia del PP de mantener las sanciones a Delcy Rodríguez"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/andalucia/2026/12/11/6b1bbc02e9cf4a01418b459a.html",
-          "originalTitle": "El ex alcalde de Algeciras José Ignacio Landaluce se querella contra la cúpula del PP por presuntas coacciones"
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1c4703fdddff0c148b4587.html",
+          "originalTitle": "Feijóo lleva al límite su veto a absolver a Delcy Rodríguez en la UE"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/alvarez-toledo-exige-fecha-elecciones-venezuela-junto-20261212202514-nt.html",
+          "originalTitle": "Álvarez de Toledo vincula la liberación de presos políticos al levantamiento de sanciones"
         }
       ]
     },
@@ -166,32 +166,32 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/IL20261211164316-fake-okdiaro-Puigdemont-Azov-1024x575.jpg",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b1c32e8c5126portada-38-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación formal de Newtral que demuestra una falsificación digital. Se trata de un montaje gráfico que imita la identidad visual de un periódico digital para viralizar un contenido inexistente.",
+      "biasAnalysis": "Verificación técnica de datos basada en registros públicos y cronología de eventos para desmentir una narrativa viral malintencionada.",
       "es": {
-        "headline": "Desmentido el montaje que atribuía una reunión entre Puigdemont y el batallón Azov suplantando a OkDiario",
-        "summary": "Una captura viralizada en redes sociales utiliza la tipografía y el logotipo del medio digital para difundir una cita falsa en Bruselas.",
+        "headline": "Desmentida la teoría conspirativa sobre el pasado de Lidia Bedman",
+        "summary": "Verificadores confirman que los rumores sobre la esposa de Santiago Abascal son falsos y se basan en una interpretación errónea de una entrevista televisiva.",
         "fullArticle": [
-          "En las últimas jornadas ha circulado en diversas redes sociales una supuesta captura de pantalla que aseguraba que Carles Puigdemont se habría reunido en Bruselas con el líder fundador del batallón ucraniano Azov, Andriy Biletsky. La imagen mostraba el diseño de cabecera y tipografías habituales del diario digital OkDiario.",
-          "El equipo de verificación de Newtral ha analizado la publicación y ha constatado que se trata de una falsificación digital completa. El contenido nunca fue publicado por el medio mencionado ni consta en ningún registro de sus servidores web ni en herramientas de archivado digital como Wayback Machine.",
-          "Las comprobaciones periodísticas sobre las agendas de los implicados confirman la ausencia de cualquier contacto de esta naturaleza. El montaje responde al patrón habitual de desinformación consistente en fabricar titulares de impacto sobre plantillas de prensa reconocida para dotar de credibilidad aparente a informaciones falsas.",
-          "Los expertos en alfabetización mediática recuerdan la importancia de comprobar la existencia de enlaces directos a los sitios web originales y desconfiar de capturas estáticas que carecen de fecha verificable o hipervínculo contrastable."
+          "En los últimos días ha circulado de forma viral una teoría de la conspiración que afirmaba que Lidia Bedman, esposa del líder de Vox, Santiago Abascal, había trabajado como 'escort' en Irún. Según estas publicaciones, así habría conocido a su actual marido, citando como supuesta fuente una entrevista en el programa 'Salvados'.",
+          "Sin embargo, la plataforma de verificación Maldita.es ha confirmado que esta información es totalmente falsa. El contenido original al que hacen referencia las publicaciones malintencionadas pertenece a un episodio de 'Salvados' emitido en septiembre de 2024 titulado 'Txakurras', donde se entrevistaba a antiguos escoltas de personas amenazadas por ETA.",
+          "En ningún momento de dicha entrevista se menciona a Lidia Bedman ni se sugiere actividad alguna relacionada con los rumores difundidos. La confusión parece haber sido orquestada mediante el uso de capturas de pantalla fuera de contexto y relatos inventados para dañar la imagen pública de la familia del político.",
+          "Este tipo de desinformación personal suele repuntar en periodos de alta tensión política, como el actual proceso de formación de gobierno. Los expertos recomiendan verificar siempre la fuente original antes de compartir contenidos que ataquen la vida privada de figuras públicas sin pruebas documentales."
         ],
-        "whatHappened": "Una imagen manipulada imitó el diseño de OkDiario para difundir falsamente un encuentro entre Puigdemont y el batallón Azov.",
-        "whyItMatters": "Alerta sobre la manipulación visual y el uso de marcas periodísticas para legitimar relatos falsos en momentos de tensión informativa.",
-        "perspectives": "Las plataformas de verificación identifican un patrón común de desinformación centrado en atribuir vínculos extremistas a dirigentes políticos en vísperas de acontecimientos clave."
+        "whatHappened": "Se difundió un bulo sobre el pasado de Lidia Bedman que ha sido desmentido por falta de pruebas y manipulación de fuentes.",
+        "whyItMatters": "Muestra la vulnerabilidad de la conversación pública ante ataques personales basados en mentiras fabricadas.",
+        "perspectives": "Los verificadores actúan de forma neutral basándose en hechos; la narrativa original buscaba el desprestigio personal."
       },
       "sources": [
         {
-          "name": "Newtral (Verificación)",
+          "name": "Maldita.es",
           "bias": "center",
-          "url": "https://www.newtral.es/okdiario-uigdemont-azov-biletski/20261211/",
-          "originalTitle": "‘OkDiario’ no ha informado sobre una reunión entre Puigdemont y el fundador del batallón de Azov en Bruselas"
+          "url": "https://maldita.es/desinfo/20261211/lidia-bedman-fue-escort-en-irun-y-fue-asi-como-conocio-a-su-marido-santiago-abascal/",
+          "originalTitle": "La teoría de la conspiración de que Lidia Bedman fue “escort” en Irún"
         }
       ]
     },
@@ -202,59 +202,65 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información diplomática reportada por la BBC tras declaraciones de contactos directos entre Washington, Kiev y Moscú. Las posturas reflejan cautela respecto al alcance de un alto el fuego temporal.",
+      "biasAnalysis": "Información factual reportada por agencias internacionales. El enfoque se centra en la magnitud de la tragedia y el impacto en la industria de defensa serbia.",
       "es": {
-        "headline": "Ucrania y Rusia respaldan la propuesta de un alto el fuego temporal durante las fiestas",
-        "summary": "Moscú y Kiev evalúan una tregua durante Navidad y Año Nuevo promovida por la mediación estadounidense junto a un intercambio de prisioneros.",
+        "headline": "Tragedia en Serbia: 11 muertos tras una explosión en una fábrica de explosivos",
+        "summary": "Una serie de detonaciones en una planta cerca de Belgrado deja más de 1.700 heridos y sacude la industria de defensa del país.",
         "fullArticle": [
-          "Los gobiernos de Ucrania y Rusia han emitido señales favorables para explorar una pausa en las hostilidades con motivo del periodo navideño y de Año Nuevo. La iniciativa, que contempla además un canje coordinado de prisioneros de guerra, ha sido impulsada a través de contactos diplomáticos promovidos por la administración estadounidense.",
-          "Tanto Vladimir Putin como Volodímir Zelenski mantuvieron conversaciones telefónicas separadas con Washington para evaluar las condiciones sobre el terreno. Fuentes conocedoras de los contactos señalan que la prioridad inmediata es establecer corredores seguros y pactar la logística para el intercambio humanitario de cientos de combatientes retenidos.",
-          "A pesar del optimismo inicial que despierta una posible disminución temporal de los ataques sobre infraestructuras civiles, analistas militares mantienen reservas sobre el cumplimiento exhaustivo del alto el fuego en las líneas de contacto más disputadas en el este y sur de Ucrania.",
-          "El desarrollo de esta tregua estacional servirá como barómetro para comprobar si existe margen operativo para negociaciones diplomáticas de mayor alcance durante los primeros meses del próximo año o si las partes retomarán los combates con intensidad redoblada tras las festividades."
+          "Una devastadora explosión en una fábrica de explosivos en Barič, cerca de Belgrado, ha causado la muerte de al menos 11 personas y ha dejado heridas a más de 1.700. El Servicio Sismológico de Serbia registró más de diez detonaciones en un intervalo de 15 minutos, lo que da una idea de la magnitud del siniestro que ha conmocionado a la nación.",
+          "Los supervivientes describen escenas de caos absoluto, con explosiones que sacudieron las viviendas cercanas y despertaron a los residentes entre gritos y cristales rotos. El gobierno serbio ha declarado tres días de luto nacional mientras los equipos de emergencia continúan trabajando en la zona, que sigue siendo peligrosa debido al riesgo de nuevas detonaciones.",
+          "La planta afectada es una pieza clave en la industria de defensa de Serbia, considerada la mayor potencia armamentística de los Balcanes Occidentales. Este incidente plantea serias dudas sobre los protocolos de seguridad en un sector que es vital tanto para la economía nacional como para las exportaciones militares del país.",
+          "Las autoridades han iniciado una investigación exhaustiva para determinar las causas del accidente. Mientras tanto, la comunidad internacional ha expresado sus condolencias y algunos países vecinos han ofrecido asistencia médica para tratar a la ingente cantidad de heridos, muchos de los cuales presentan quemaduras graves y traumas acústicos."
         ],
-        "whatHappened": "Kiev y Moscú consideran abrir una tregua temporal en Navidad y Año Nuevo con un canje de prisioneros tras mediaciones internacionales.",
-        "whyItMatters": "Podría suponer el primer respiro humanitario y diplomático significativo en meses de combates en el frente ucraniano.",
-        "perspectives": "Los mediadores confían en que sea un paso constructivo, mientras analistas militares advierten del riesgo de reagrupamiento táctico de tropas."
+        "whatHappened": "Una fábrica de armas en Serbia explotó, causando múltiples víctimas y daños masivos.",
+        "whyItMatters": "Afecta a la seguridad regional y pone en entredicho la infraestructura industrial de un exportador clave de armas.",
+        "perspectives": "El gobierno se centra en la gestión de la crisis; los analistas cuestionan la falta de inversión en seguridad industrial."
       },
       "en": {
-        "headline": "Ukraine and Russia Signal Readiness for Holiday Ceasefire Proposals",
-        "summary": "Moscow and Kyiv express tentative backing for a temporary holiday truce and major prisoner swap following diplomatic talks with Washington.",
+        "headline": "Serbia Explosives Factory Blast Kills 11 and Injures Over 1,700",
+        "summary": "A series of massive detonations near Belgrade has devastated a key defense plant, leading to a national tragedy.",
         "fullArticle": [
-          "Ukraine and Russia have signalled initial support for a temporary cessation of hostilities over the Christmas and New Year period. The diplomatic opening, which includes a coordinated exchange of prisoners of war, emerged following separate bilateral discussions between Washington and leaders Vladimir Putin and Volodymyr Zelensky.",
-          "The talks addressed operational parameters aimed at mitigating strikes against critical energy infrastructure and finalizing humanitarian transfers. Diplomatic envoys emphasized that establishing credible monitoring mechanisms along the frontline remains crucial to preventing isolated skirmishes from escalating.",
-          "While international observers welcome the potential lull in fighting as a much-needed humanitarian reprieve for civilians, defense analysts caution that temporary truces often present logistical hazards. Disputed sectors across eastern Ukraine remain heavily entrenched, making strict field adherence difficult to enforce.",
-          "The coming weeks will reveal whether this holiday pause can serve as a stepping stone toward broader diplomatic engagement or merely provide both armies with brief operational respite before winter operations resume."
+          "A catastrophic explosion at an explosives factory in Barič, near Belgrade, has claimed at least 11 lives and left more than 1,700 people injured. Serbia's Seismological Survey reported recording over ten distinct detonations within a 15-minute window, highlighting the sheer scale of the disaster that has gripped the country.",
+          "Survivors recounted harrowing experiences of being jolted awake by blasts that rocked their homes and shattered windows. The Serbian government has declared three days of national mourning as emergency crews remain on-site, navigating a hazardous environment where the risk of further explosions persists.",
+          "The facility is a cornerstone of Serbia's defense industry, which stands as the largest arms powerhouse in the Western Balkans. This tragedy has sparked urgent questions regarding safety protocols and oversight within a sector that is crucial for both the domestic economy and international military exports.",
+          "Authorities have launched a comprehensive investigation to pinpoint the cause of the incident. In the meantime, global leaders have extended their condolences, and neighboring nations have offered medical support to help manage the overwhelming number of casualties suffering from severe burns and trauma."
         ],
-        "whatHappened": "Ukraine and Russia signaled preliminary backing for a temporary holiday ceasefire and prisoner exchange brokered through US contacts.",
-        "whyItMatters": "A temporary truce could offer essential relief to frontline communities and test the waters for future diplomatic talks.",
-        "perspectives": "Diplomats see it as a promising confidence-building measure, whereas military strategists warn both sides might use the lull to regroup."
+        "whatHappened": "A major arms factory in Serbia exploded, resulting in numerous deaths and widespread injuries.",
+        "whyItMatters": "It impacts regional security and raises serious concerns about industrial safety in a key arms-exporting nation.",
+        "perspectives": "The government is focused on crisis management, while industry experts criticize potential lapses in safety standards."
       },
       "vocab": [
         {
-          "word": "ceasefire",
-          "meaning": "alto el fuego / tregua militar temporal"
+          "en": "Detonations",
+          "es": "Detonaciones"
         },
         {
-          "word": "reprieve",
-          "meaning": "respiro / aplazamiento de una situación adversa"
+          "en": "Mourning",
+          "es": "Luto / Duelo"
         },
         {
-          "word": "skirmish",
-          "meaning": "escaramuza / enfrentamiento armado menor"
+          "en": "Powerhouse",
+          "es": "Potencia / Centro neurálgico"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+          "originalTitle": "Blast at Serbia explosives factory kills 11 and injures more than 1,700"
+        },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125",
+          "originalTitle": "Serbia: Is the Balkans' arms powerhouse in trouble?"
         }
       ]
     },
@@ -265,71 +271,59 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
       "biasDistribution": {
-        "left": 2,
+        "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El conflicto diplomático está contrastado por declaraciones oficiales del Ministerio del Interior británico y el Ministerio de Información eritreo. The Guardian incide en la preocupación humanitaria mientras la BBC destaca la advertencia de medidas recíprocas.",
+      "biasAnalysis": "Reporte político estándar sobre una crisis de gobierno europea. Neutralidad mantenida por la fuente original.",
       "es": {
-        "headline": "Eritrea advierte al Reino Unido con medidas de reciprocidad tras la suspensión de visados",
-        "summary": "Londres prohíbe la entrada a todos los ciudadanos eritreos por desacuerdos en la repatriación de solicitantes de asilo denegados.",
+        "headline": "Dimite el primer ministro de Bélgica tras el fracaso de los presupuestos",
+        "summary": "Bart De Wever renuncia a su cargo después de meses de negociaciones infructuosas para acordar las cuentas públicas del país.",
         "fullArticle": [
-          "El gobierno de Eritrea ha calificado de inadmisible la decisión del Ministerio del Interior británico de suspender la emisión de visados a todos sus nacionales y ha advertido de que aplicará medidas de represalia proporcionales. La controversia marca el punto más tenso en las relaciones bilaterales en años recientes.",
-          "El Ejecutivo británico justificó la medida tras la negativa reiterada de las autoridades eritreas a aceptar de vuelta a ciudadanos cuyas solicitudes de asilo habían sido formalmente desestimadas, así como a personas con condenas penales en territorio británico. La suspensión generalizada abarca visitas de turismo, negocios e intercambios oficiales.",
-          "El ministro de Información eritreo, Yemane Meskel, acusó a las autoridades británicas de falsear la posición de su país en las conversaciones migratorias y de emplear sanciones diplomáticas arbitrarias contra ciudadanos comunes ajenos a los desacuerdos institucionales.",
-          "Diversas ONG y defensores de los derechos humanos han expresado alarma ante el impacto humanitario de la medida, recordando el historial de vulneraciones y servicio militar obligatorio indefinido que impulsa el éxodo en el país del Cuerno de África, lo que complica los procesos de devolución conforme al derecho internacional."
+          "El primer ministro de Bélgica, Bart De Wever, ha presentado su dimisión ante el Rey tras el colapso de las negociaciones presupuestarias. Después de meses intentando forjar un consenso entre los socios de la coalición, la incapacidad de llegar a un acuerdo sobre las medidas de austeridad y el gasto público ha precipitado el fin de su mandato.",
+          "La crisis política en Bélgica no es una novedad, pero esta renuncia llega en un momento de especial vulnerabilidad económica en la eurozona. Las discrepancias entre los partidos flamencos y valones sobre cómo equilibrar las cuentas han vuelto a demostrar la complejidad de gobernar un país con profundas divisiones lingüísticas y políticas.",
+          "De Wever, líder de la formación nacionalista flamenca N-VA, había intentado implementar una agenda de reformas estructurales que chocó frontalmente con las demandas de los partidos más progresistas de la coalición. El bloqueo se volvió insalvable durante la última ronda de conversaciones celebrada esta semana.",
+          "Ahora, el monarca belga deberá iniciar una ronda de consultas con los líderes de los principales partidos para designar a un nuevo 'formador' o mediador. Si no se logra articular una nueva mayoría, el país podría verse abocado a unas elecciones anticipadas, prolongando la parálisis administrativa."
         ],
-        "whatHappened": "Londres prohibió la concesión de visados a eritreos tras no aceptar repatriaciones, y el gobierno africano amenaza con represalias diplomáticas.",
-        "whyItMatters": "Evidencia el endurecimiento de las políticas migratorias europeas y la tensión con terceros países en materia de devoluciones forzosas.",
-        "perspectives": "Reino Unido argumenta que ningún país puede negarse a acoger a sus nacionales expulsados; Eritrea tacha la prohibición de castigo colectivo y chantaje diplomático."
+        "whatHappened": "El primer ministro belga dimitió por no poder aprobar los presupuestos del Estado.",
+        "whyItMatters": "Aumenta la inestabilidad en el corazón de la Unión Europea y refleja las tensiones internas crónicas de Bélgica.",
+        "perspectives": "Los conservadores culpan a la falta de realismo fiscal de sus socios; la oposición critica la rigidez de De Wever."
       },
       "en": {
-        "headline": "Eritrea Threatens Reciprocal Action Following UK Blanket Visa Suspension",
-        "summary": "Asmara accuses London of misrepresenting migrant negotiations after the Home Office banned Eritrean nationals over failed deportation talks.",
+        "headline": "Belgium's Prime Minister Resigns After Failed Budget Negotiations",
+        "summary": "Bart De Wever quits his post following months of deadlock over the country's financial planning.",
         "fullArticle": [
-          "The Eritrean government has condemned an unprecedented move by the UK Home Office to ban all Eritrean nationals from visiting the United Kingdom, pledging to implement retaliatory reciprocal measures. The diplomatic rupture follows prolonged disagreements over the return of individuals whose asylum claims were refused.",
-          "British authorities enacted the blanket ban after alleging that the Horn of Africa nation consistently failed to cooperate in accepting back deported nationals, including convicted offenders. The sanction halts tourist, transit, and business visas across the board.",
-          "Eritrea's Information Minister, Yemane Meskel, pushed back forcefully, asserting that London had distorted bilateral communications and resorted to punitive diplomatic measures against ordinary citizens seeking lawful travel.",
-          "Human rights advocates and refugee organizations have raised severe concerns regarding the broader implications. Critics emphasize that Eritrea's harsh internal conditions and open-ended conscription necessitate rigorous protection standards, warning that diplomatic impasses must not undermine legal obligations."
+          "Belgium's Prime Minister, Bart De Wever, has tendered his resignation to the King following the total collapse of budget negotiations. After months of struggling to build consensus among coalition partners, the inability to agree on austerity measures and public spending has brought his leadership to an abrupt end.",
+          "Political crises are not uncommon in Belgium, but this resignation comes at a time of significant economic vulnerability within the eurozone. Disagreements between Flemish and Walloon parties over balancing the books have once again highlighted the difficulty of governing a nation with deep linguistic and political divides.",
+          "De Wever, leader of the Flemish nationalist N-VA party, had attempted to push through a series of structural reforms that faced fierce opposition from more progressive coalition members. The deadlock became insurmountable during the final round of talks held earlier this week.",
+          "The Belgian monarch must now begin a series of consultations with party leaders to appoint a new 'formateur' or mediator. If a new majority cannot be established, the country may be forced into early elections, further prolonging the current administrative paralysis."
         ],
-        "whatHappened": "Eritrea threatened reciprocal measures after the UK banned all Eritrean visitors due to stalled deportations of rejected asylum seekers.",
-        "whyItMatters": "It marks an aggressive escalation in immigration diplomacy, impacting diaspora families and testing bilateral treaties.",
-        "perspectives": "The UK insists foreign governments must readmit citizens who have no legal right to stay, while Eritrea decries the blanket travel ban as punitive overreach."
+        "whatHappened": "The Belgian PM resigned due to an inability to pass the national budget.",
+        "whyItMatters": "It increases instability in the heart of the EU and reflects Belgium's chronic internal tensions.",
+        "perspectives": "Conservatives blame a lack of fiscal realism from partners; the opposition criticizes De Wever's rigidity."
       },
       "vocab": [
         {
-          "word": "blanket ban",
-          "meaning": "prohibición total / medida generalizada"
+          "en": "Resigns",
+          "es": "Dimite / Renuncia"
         },
         {
-          "word": "reciprocal",
-          "meaning": "recíproco / de correspondencia mutua"
+          "en": "Budget",
+          "es": "Presupuesto"
         },
         {
-          "word": "impasse",
-          "meaning": "callejón sin salida / punto muerto en una negociación"
+          "en": "Deadlock",
+          "es": "Punto muerto / Callejón sin salida"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Eritrea threatens UK with 'reciprocal measures' over visa ban"
-        },
-        {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-          "originalTitle": "Eritrea condemns UK’s visa ban after clash over migrant returns"
-        },
-        {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-          "originalTitle": "Home Office bans all Eritreans from visiting UK in unprecedented move"
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+          "originalTitle": "Belgium's prime minister resigns after failed budget negotiations"
         }
       ]
     },
@@ -340,101 +334,95 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/86f0539ab34d85f08fbc08f9bac74f82262820d3/542_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=2cfb7099c3e20c1cb006c576361214df",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
+        "left": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Hechos contrastados mediante diligencias policiales y comunicados judiciales locales en Milwaukee. La información detalla los elementos del ataque sin adjetivación especulativa.",
+      "biasAnalysis": "The Guardian ofrece una exclusiva sobre flujos financieros. El enfoque es crítico con la gestión de recursos tras la captura de Maduro.",
       "es": {
-        "headline": "Un fallecido en un tiroteo calificado de ataque dirigido en una mezquita de Milwaukee",
-        "summary": "El agresor de 19 años portaba blindaje con simbología nazi y fue abatido por un civil armado tras abrir fuego en el centro religioso.",
+        "headline": "EE.UU. envió 500 millones de dólares en efectivo a Venezuela tras la caída de Maduro",
+        "summary": "El cargamento de dinero físico, procedente de las ventas de petróleo, fue gestionado por Washington para estabilizar el Banco Central venezolano.",
         "fullArticle": [
-          "Un ataque con arma de fuego en una mezquita de Milwaukee, en el estado de Wisconsin, se ha saldado con una persona muerta y conmoción en la comunidad musulmana local. Las fuerzas de seguridad han catalogado el suceso como una acción violenta deliberadamente dirigida contra la congregación religiosa.",
-          "El atacante, un joven de 19 años pertrechado con chaleco balístico decorado con una esvástica, penetró en el recinto antes de abrir fuego. El agresor resultó abatido en el interior de la mezquita por una persona armada que se encontraba presente entre los fieles.",
-          "Equipos policiales y agencias federales han establecido un perímetro de investigación para examinar la vivienda del autor y sus actividades recientes en entornos digitales con el fin de determinar la existencia de cómplices o redes de odio vinculadas a grupos supremacistas.",
-          "Organizaciones de derechos civiles en Estados Unidos han reiterado su preocupación por el repunte de incidentes violentos motivados por ideologías extremistas contra minorías religiosas, reclamando mayor protección institucional para los centros de culto en todo el país."
+          "El gobierno de Estados Unidos envió más de 500 millones de dólares en efectivo al Banco Central de Venezuela entre julio y septiembre de 2026. Esta operación se realizó tras tomar el control de los ingresos petroleros del país tras la captura del expresidente Nicolás Maduro, según documentos revelados recientemente.",
+          "El dinero, transportado en aviones comerciales y de carga, tiene como objetivo inyectar liquidez en una economía devastada por años de hiperinflación y sanciones. Washington asumió la gestión financiera de los recursos venezolanos en el exterior para asegurar que los fondos se utilicen en la reconstrucción del país y no en redes de corrupción.",
+          "Esta medida ha generado debate sobre la soberanía financiera de Venezuela y el papel de EE.UU. como administrador 'de facto' de sus recursos naturales. Mientras algunos sectores ven en esto una ayuda necesaria para la transición, otros critican la excesiva dependencia de las decisiones tomadas desde la Casa Blanca.",
+          "El flujo de efectivo es solo una parte de un plan más amplio de estabilización que incluye la renegociación de la deuda externa y la reactivación de la industria petrolera con inversión extranjera. La transparencia en el uso de estos 500 millones será clave para ganar la confianza de los mercados internacionales."
         ],
-        "whatHappened": "Un joven de 19 años con chaleco y símbolos nazis mató a una persona en una mezquita de Milwaukee antes de ser abatido por un civil armado.",
-        "whyItMatters": "Vuelve a encender la alerta sobre la violencia supremacista armada contra minorías religiosas en suelo estadounidense.",
-        "perspectives": "Líderes locales piden tipificar el ataque como crimen de odio y reforzar la seguridad en centros de culto, mientras continúa el análisis del perfil del tirador."
+        "whatHappened": "EE.UU. inyectó medio billón de dólares en efectivo a Venezuela usando sus propios ingresos petroleros bloqueados.",
+        "whyItMatters": "Muestra el nivel de control de EE.UU. sobre la transición venezolana y el esfuerzo por estabilizar su moneda.",
+        "perspectives": "Se presenta como una medida técnica de estabilización, aunque levanta suspicacias sobre la autonomía nacional."
       },
       "en": {
-        "headline": "One Dead in Targeted Attack on Milwaukee Mosque Community",
-        "summary": "A 19-year-old assailant carrying neo-Nazi symbols was fatally shot by an armed bystander after opening fire at a local Islamic centre.",
+        "headline": "US Shipped Over $500 Million in Cash to Venezuela After Maduro Seizure",
+        "summary": "The physical currency, derived from oil sales, was managed by Washington to stabilize the Venezuelan Central Bank.",
         "fullArticle": [
-          "A deadly shooting at a mosque in Milwaukee, Wisconsin, has left one person dead in what law enforcement officials have characterized as a targeted attack against the local Muslim congregation. The incident occurred during community gatherings, prompting an immediate tactical response.",
-          "According to preliminary police reports, the 19-year-old suspect arrived at the scene equipped with body armor bearing swastika insignias. After initiating gunfire inside the facility, the assailant was fatally shot by an armed individual present among the attendees before further casualties occurred.",
-          "Federal and municipal investigators have launched a broad inquiry into the gunman’s background, reviewing his social media activity and residence to ascertain whether he acted alone or maintained ties to organized white supremacist networks.",
-          "Advocacy groups across the country have reiterated calls for heightened security measures around religious institutions, underscoring persistent concerns regarding ideologically motivated violence targeting faith communities."
+          "The United States government shipped more than $500 million in cash to Venezuela’s central bank between July and September 2026. This operation took place after the US took control of the country’s oil revenues following the capture of President Nicolás Maduro, according to recently disclosed documents.",
+          "The money, reportedly shipped in airplanes, aims to inject liquidity into an economy devastated by years of hyperinflation and sanctions. Washington assumed financial management of Venezuelan resources abroad to ensure that funds are used for the country’s reconstruction rather than corruption networks.",
+          "This move has sparked a debate over Venezuela’s financial sovereignty and the role of the US as a 'de facto' administrator of its natural resources. While some sectors see this as necessary aid for the transition, others criticize the excessive dependence on decisions made in the White House.",
+          "The cash flow is just one part of a broader stabilization plan that includes renegotiating foreign debt and reviving the oil industry with foreign investment. Transparency in the use of these $500 million will be key to gaining the confidence of international markets."
         ],
-        "whatHappened": "A 19-year-old gunman wearing body armor with a swastika was killed after fatally shooting one person at a Milwaukee mosque.",
-        "whyItMatters": "The tragedy underscores the ongoing domestic threat posed by radicalized white supremacist shooters targeting minority places of worship.",
-        "perspectives": "Civil rights organizations demand federal hate-crime designations and greater protection for worship spaces amid escalating threats."
+        "whatHappened": "The US injected half a billion dollars in cash into Venezuela using blocked oil revenues.",
+        "whyItMatters": "It demonstrates the level of US control over the Venezuelan transition and the effort to stabilize its currency.",
+        "perspectives": "It is framed as a technical stabilization measure, though it raises concerns about national autonomy."
       },
       "vocab": [
         {
-          "word": "body armor",
-          "meaning": "chaleco antibalas / blindaje corporal"
+          "en": "Seizure",
+          "es": "Captura / Incautación"
         },
         {
-          "word": "bystander",
-          "meaning": "transeúnte / testigo presente en el lugar de los hechos"
+          "en": "Revenues",
+          "es": "Ingresos / Rentas"
         },
         {
-          "word": "casualties",
-          "meaning": "víctimas / bajas humanas (muertos y heridos)"
+          "en": "Shipment",
+          "es": "Envío / Cargamento"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "originalTitle": "US shipped more than half a billion in cash to Venezuela after Maduro seizure"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
+      "verdict": "viral_sin_confirmar",
+      "imageUrl": "https://i.blogs.es/93ae75/descarga-4-/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El fenómeno digital combina métricas reales de tráfico de red y tendencias verificables en Google con el debate social en torno a las puntuaciones del juego más esperado de la década.",
+      "biasAnalysis": "Análisis de cultura digital sobre un misterio histórico de internet. No hay sesgo político, solo recopilación de hechos y teorías.",
       "es": {
-        "headline": "La fiebre por GTA VI satura el tráfico de telecomunicaciones y monopoliza las tendencias",
-        "summary": "Las descargas previas y los debates en torno a las notas en agregadores como Metacritic rompen marcas de actividad en la red española.",
+        "headline": "Cicada 3301: El misterio más grande de internet cumple 14 años sin resolverse",
+        "summary": "La organización secreta que reclutaba 'mentes brillantes' mediante acertijos criptográficos sigue siendo un enigma para la comunidad digital.",
         "fullArticle": [
-          "El ecosistema digital en España y a escala global experimenta jornadas de congestión inédita motivadas por el despliegue del último título de Rockstar Games. La habilitación de las descargas previas de Grand Theft Auto VI en las plataformas de PlayStation y Xbox ha generado picos de tráfico que han puesto a prueba la capacidad de distribución de las principales operadoras de telecomunicaciones.",
-          "Paralelamente, las herramientas de monitorización de tendencias sitúan términos como 'metacritic gta 6' en lo más alto de las búsquedas en España. La comunidad de jugadores debate activamente sobre los ajustes infinitesimales en la media de puntuaciones tras la publicación de nuevas reseñas de prensa especializada internacional.",
-          "Los expertos en infraestructura de telecomunicaciones señalan que lanzamientos de esta escala concentran volúmenes masivos de datos en intervalos temporales muy reducidos, un fenómeno que habitualmente solo se equipara con finales de grandes competiciones deportivas transmitidas en directo.",
-          "El impacto cultural trasciende el nicho habitual de los videojuegos para convertirse en una conversación dominante en redes sociales y foros, donde miles de usuarios comparten el progreso de sus descargas y debaten sobre las mecánicas del juego."
+          "Hace catorce años, una imagen con un texto críptico apareció en los foros de 4chan. Firmada por una entidad autodenominada 'Cicada 3301', buscaba a individuos con una inteligencia superior para someterlos a una serie de pruebas. Lo que comenzó como un simple hilo en un foro se convirtió en la búsqueda del tesoro digital más compleja y fascinante de la historia.",
+          "Los acertijos de Cicada 3301 no solo requerían conocimientos avanzados de criptografía, sino también de literatura clásica, numerología maya y filosofía. Los participantes debían viajar a localizaciones físicas en todo el mundo para encontrar códigos QR pegados en farolas, lo que demostraba que la organización tenía recursos globales.",
+          "A día de hoy, nadie sabe con certeza quién estaba detrás de Cicada. Las teorías varían desde agencias de inteligencia como la CIA o el MI6 buscando reclutar hackers, hasta grupos de ciberactivistas o incluso un elaborado experimento sociológico de una empresa tecnológica.",
+          "Aunque la organización dejó de publicar retos hace años, su legado perdura. Cicada 3301 cambió la forma en que entendemos la seguridad en la red y la gamificación del reclutamiento, dejando tras de sí una estela de misterio que la comunidad de internet se niega a dejar morir."
         ],
-        "whatHappened": "Las descargas masivas de GTA VI y la expectación sobre sus análisis colocan al juego en el primer puesto de tendencias y presionan las redes de datos.",
-        "whyItMatters": "Ilustra cómo un lanzamiento de ocio digital moderno tiene el poder de alterar el comportamiento y las capacidades técnicas de internet.",
-        "perspectives": "Los operadores gestionan contingencias técnicas de ancho de banda mientras los foros digitales se dividen entre debates sobre notas de prensa y la expectación jugable."
+        "whatHappened": "Se recuerda el aniversario del inicio de Cicada 3301, el enigma criptográfico más famoso de la red.",
+        "whyItMatters": "Representa la cúspide de la cultura del misterio y la criptografía en la era de internet.",
+        "perspectives": "Para unos es una herramienta de reclutamiento de élite; para otros, una leyenda urbana digital sin un propósito real."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
-          "originalTitle": "Si hay un videojuego que pueda romper internet, ese es GTA VI: su precarga está dejando picos de récord en tráfico"
-        },
-        {
-          "name": "Google Trends España",
-          "bias": "center",
-          "url": "https://trends.google.com/trending/rss?geo=ES",
-          "originalTitle": "metacritic gta 6"
+          "url": "https://www.xataka.com/magnet/enigma-elaborado-misterioso-historia-internet-sigue-resolverse-oscura-historia-cicada-3301",
+          "originalTitle": "Una oscura organización publicó en internet tres series de retos complejos con acertijos y rompecabezas"
         }
       ]
     },
@@ -445,74 +433,68 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/11/6b1bceb017ac47-53305518.webp",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/11/6b1bd47969ec95-24184674.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Historia de interés humano y fenómeno de redes sociales confirmada por un comunicado institucional del zoológico de Ichikawa en Japón.",
+      "biasAnalysis": "Información meteorológica basada en predicciones populares. Se mantiene la cautela sobre la precisión a largo plazo.",
       "es": {
-        "headline": "Conmoción en redes tras la muerte de Punch, el pequeño mono japonés que enterneció al mundo con su peluche",
-        "summary": "El zoológico de Ichikawa confirma el fallecimiento del macaco cuya imagen aferrado a un muñeco naranja se convirtió en icono viral.",
+        "headline": "Jorge Rey advierte de un cambio brusco de tiempo antes de Navidad",
+        "summary": "El joven meteorólogo predice la llegada de un frente frío con nieve y lluvias intensas a partir de la próxima semana.",
         "fullArticle": [
-          "Punch, el pequeño mono que conquistó a millones de internautas en todo el mundo tras difundirse imágenes en las que aparecía permanentemente abrazado a un peluche naranja, ha fallecido en Japón. La institución zoológica de Ichikawa confirmó el deceso tras varios días en los que el animal permaneció bajo atención veterinaria intensiva.",
-          "La historia de Punch se viralizó hace meses cuando sus cuidadores compartieron cómo el primate, que había sido rechazado por su madre poco después de nacer, adoptó un juguete de trapo como figura de apego para superar el estrés y encontrar consuelo durante su crianza artificial.",
-          "Las instantáneas y vídeos del animal interactuando con su muñeco acumularon decenas de millones de visualizaciones en plataformas como TikTok, Instagram y X, generando una ola internacional de empatía hacia su recuperación.",
-          "El centro zoológico ha agradecido las muestras de afecto llegadas desde diversos países y ha comunicado que en los próximos días ofrecerá un balance médico detallado sobre las causas de su fallecimiento."
+          "Jorge Rey, el joven conocido por sus predicciones meteorológicas basadas en métodos tradicionales y modelos científicos, ha lanzado un aviso sobre lo que espera a España en los próximos días. Según su último análisis, la estabilidad actual tiene los días contados debido a la entrada de un frente polar por el norte de la península.",
+          "A partir del miércoles 16 de diciembre, se espera un descenso generalizado de las temperaturas y la aparición de lluvias que podrían ser persistentes en la mitad norte. La cota de nieve bajará significativamente, lo que podría dejar las primeras estampas puramente invernales en los sistemas montañosos justo antes de las fiestas navideñas.",
+          "Rey también ha apuntado hacia un posible episodio de frío extremo a principios de enero, sugiriendo que el invierno de 2026 podría ser más riguroso de lo habitual. Aunque sus métodos a veces generan debate entre los meteorólogos oficiales, su tasa de acierto en fenómenos extremos le ha otorgado una gran relevancia en redes sociales.",
+          "Protección Civil y los servicios de emergencia recomiendan a la población revisar los sistemas de calefacción y extremar las precauciones en los desplazamientos por carretera previstos para el próximo fin de semana, ante la posibilidad de placas de hielo y visibilidad reducida."
         ],
-        "whatHappened": "Falleció en Japón el mono Punch, cuya historia de apego a un muñeco naranja tras ser rechazado por su madre conmovió a millones de usuarios.",
-        "whyItMatters": "Refleja los mecanismos emocionales que articulan la cultura viral global ante historias de vulnerabilidad animal.",
-        "perspectives": "La comunidad internauta expresa tristeza unánime mientras los cuidadores agradecen la empatía internacional recibida."
+        "whatHappened": "El meteorólogo Jorge Rey anunció un frente frío inminente con nieve y lluvias para la semana previa a Navidad.",
+        "whyItMatters": "Afecta a la planificación de viajes y al consumo energético en los hogares españoles.",
+        "perspectives": "Sus seguidores confían en su capacidad de anticipación; los expertos oficiales piden prudencia con las predicciones a largo plazo."
       },
       "sources": [
         {
           "name": "20Minutos Tendencias",
           "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/muere-punch-pequeno-mono-que-conmovio-mundo-abrazado-su-peluche-naranja_7072143_0.html",
-          "originalTitle": "Muere Punch, el pequeño mono japonés que conmovió al mundo abrazado a su peluche naranja"
+          "url": "https://www.20minutos.es/gonzoo/jorge-rey-adelanta-cambio-tiempo-espana-antes-navidad-lluvias-frio-nevadas-varias-provincias_7072177_0.html",
+          "originalTitle": "Jorge Rey adelanta un cambio de tiempo en España antes de Navidad"
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 5,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/11/202612111147765_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/9/202612916141884_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Datos analíticos de ventas de firmas de mercado e información de la gala de The Game Awards 2026 recogidos por medios especializados independientes.",
+      "biasAnalysis": "Cobertura técnica sobre el realismo del juego. Se basa en opiniones de expertos externos al sector del videojuego.",
       "es": {
-        "headline": "GTA VI roza los 60 millones de copias vendidas y se corona triunfador en The Game Awards",
-        "summary": "El nuevo título de Rockstar pulveriza los registros de su predecesor al alcanzar en pocas semanas cifras que a otras obras maestras les costó años.",
+        "headline": "Expertos en geología y telecomunicaciones, asombrados por el realismo de GTA VI",
+        "summary": "Profesionales de diversos campos técnicos destacan la precisión microscópica con la que Rockstar ha recreado infraestructuras y formaciones naturales.",
         "fullArticle": [
-          "Grand Theft Auto VI consolida su condición de acontecimiento comercial y crítico sin precedentes. Tras su lanzamiento, las últimas estimaciones de firmas especializadas en análisis de mercado como Alinea Analytics sitúan las ventas del videojuego en el entorno de los 60 millones de copias en todo el mundo, colocándolo a las puertas del top 10 de títulos más vendidos de la historia de la industria.",
-          "El rendimiento comercial de la obra de Rockstar Games pulveriza los récords de su predecesor, GTA V, que necesitó más de dos años en el mercado para alcanzar cotas similares. El título se encuentra a solo cinco millones de unidades de igualar las marcas acumuladas de clásicos contemporáneos como Skyrim o The Witcher 3.",
-          "El éxito de ventas ha venido acompañado del respaldo institucional de la crítica en la última edición de The Game Awards 2026, donde el título se alzó con el máximo galardón de Juego del Año (GOTY), reconociendo su salto técnico y la complejidad narrativa de su mundo abierto ambientado en el ficticio estado de Leonida.",
-          "Mientras los usuarios exploran las miles de variables narrativas de sus misiones principales, la industria se prepara para el siguiente paso estratégico de la compañía: el despliegue de su vertiente multijugador y la eventual llegada del título a la plataforma de PC."
+          "Grand Theft Auto VI no solo está rompiendo récords de ventas, sino que está captando la atención de profesionales ajenos a la industria del videojuego. Geólogos y expertos en telecomunicaciones han analizado el mundo abierto de Leonida, quedando impactados por el nivel de detalle técnico que Rockstar Games ha implementado en elementos que suelen pasar desapercibidos.",
+          "En el campo de la geología, los expertos destacan la formación de los estratos rocosos y la erosión de las costas, que siguen patrones físicos reales. Por otro lado, ingenieros de telecomunicaciones han señalado que la disposición de las antenas de telefonía y el cableado urbano en el juego responde a una lógica de ingeniería civil auténtica, algo nunca visto con tal precisión en un entorno virtual.",
+          "Este nivel de realismo no es solo estético; influye en la jugabilidad. Por ejemplo, la señal del teléfono móvil del personaje puede variar según la proximidad a las infraestructuras recreadas, y la composición del terreno afecta de forma realista a la conducción de los vehículos según su peso y tracción.",
+          "Rockstar parece haber llevado la consultoría técnica a un nuevo nivel, contratando a especialistas para asegurar que cada rincón del mapa sea coherente. Este esfuerzo consolida a GTA VI como un referente no solo del entretenimiento, sino de la simulación de mundos digitales complejos."
         ],
-        "whatHappened": "Grand Theft Auto VI alcanza cerca de 60 millones de copias vendidas en tiempo récord y se lleva el GOTY en The Game Awards 2026.",
-        "whyItMatters": "Confirma la hegemonía económica del sector del videojuego frente al cine y la música en la facturación cultural mundial.",
-        "perspectives": "Los analistas celebran un hito histórico de ventas mientras los jugadores aguardan detalles sobre el modo multijugador online."
+        "whatHappened": "Profesionales de ciencias e ingeniería elogiaron la precisión técnica y el realismo de GTA VI.",
+        "whyItMatters": "Marca un nuevo estándar en la creación de mundos virtuales y la convergencia entre simulación y realidad.",
+        "perspectives": "Los desarrolladores lo ven como un logro técnico; los expertos externos lo consideran una herramienta de visualización casi profesional."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026345057/gta-6-habria-vendido-60-millones-de-copias-y-acariciaria-el-top-10-de-los-juegos-mas-vendidos-de-la-historia/",
-          "originalTitle": "GTA 6 habra vendido 60 millones de copias y acariciara el top 10 de los juegos ms vendidos de la historia"
-        },
-        {
-          "name": "Google News — GTA VI",
-          "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGdjWUdkRTJJYTRzenNWb3Jmc1RUNC1mTUZ0NXlGVFNnNW53bkVrNDRhbVpoM2pGSFpCNHBBeWh6MVV5MXp3dmdsT3MxdGdmcExxRHFkd1puZHVCT3Q2emVEMXZ1dGZ2RTJsMXllaWRpMzRYTklVZzFPTGUtTGp6MlJXZncyZl9ESGc2U3paYy1HU2puNXdqU01jWi1XYXlvbnVtY2k0OUxFQk83bVF2OVUzU0J5Q282MnVXYg?oc=5",
-          "originalTitle": "GTA 6 triunfa a lo grande en The Game Awards 2026 y se convierte en el GOTY del evento - LEVELUP"
+          "url": "https://vandal.elespanol.com/noticia/2026346009/gta-6-es-tan-realista-que-deja-boquiabiertos-a-expertos-reales-con-detalles-de-los-que-pocos-se-han-dado-cuenta/",
+          "originalTitle": "GTA 6 es tan realista que deja boquiabiertos a expertos reales"
         }
       ]
     },
@@ -520,41 +502,41 @@
       "id": "gta-2",
       "category": "gtavi",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/11/2026121117592137_1.jpg",
+      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Anuncio oficial de Crystal Dynamics durante la ceremonia de The Game Awards contrastado por la cobertura de prensa especializada en videojuegos.",
+      "biasAnalysis": "Reporte de datos comerciales y tráfico de red. Información objetiva sobre el impacto económico del lanzamiento.",
       "es": {
-        "headline": "Crystal Dynamics desvela 'The Lord of the Rings: Legolas' como una aventura de acción fiel al canon de Tolkien",
-        "summary": "Los creadores de Tomb Raider desarrollan un juego en tercera persona que explorará los orígenes del príncipe elfo de la Tierra Media.",
+        "headline": "GTA VI alcanza los 60 millones de copias vendidas en tiempo récord",
+        "summary": "El título de Rockstar logra en solo tres semanas lo que a su predecesor le costó más de dos años, saturando las redes globales.",
         "fullArticle": [
-          "Una de las mayores sorpresas surgidas de la gala de The Game Awards ha sido la presentación oficial de The Lord of the Rings: Legolas. El nuevo proyecto corre a cargo de Crystal Dynamics, veterano estudio californiano responsable de las entregas modernas de la saga Tomb Raider, que ahora asume la traslación del universo de J.R.R. Tolkien.",
-          "El título se define como una aventura de acción en tercera persona centrada en combates acrobáticos y exploración vertical. La trama se ubicará en una época previa a los acontecimientos narrados en El Señor de los Anillos, explorando los orígenes y la juventud del príncipe de los elfos silvanos en el Gran Bosque Verde.",
-          "Los responsables de Crystal Dynamics han enfatizado su compromiso estricto con el canon literario de Tolkien, trabajando en coordinación con los albaceas del legado del escritor británico para representar fielmente las culturas élficas y los conflictos territoriales poco explorados en las adaptaciones cinematográficas.",
-          "La recepción entre la comunidad de aficionados ha oscilado entre la expectación por el dinamismo jugable que promete el estudio y la cautela habitual que rodea a cualquier adaptación de la literatura fantástica clásica en la industria interactiva."
+          "Grand Theft Auto VI ha reescrito la historia de la industria del entretenimiento al alcanzar la cifra de 60 millones de unidades vendidas en apenas tres semanas desde su lanzamiento. Para poner este dato en perspectiva, GTA V, el producto cultural más rentable de la historia hasta ahora, necesitó más de dos años para llegar a ese mismo volumen de ventas.",
+          "Este éxito masivo ha tenido consecuencias tangibles en la infraestructura de internet. Las principales operadoras de telecomunicaciones han reportado picos de tráfico históricos coincidiendo con la apertura de las precargas y las actualizaciones del juego, obligando a gestionar el ancho de banda para evitar caídas en otros servicios críticos.",
+          "El impacto económico se extiende más allá de las ventas directas. El aumento en la demanda de consolas de última generación y componentes de PC ha revitalizado el sector del hardware, mientras que las acciones de Take-Two Interactive, la empresa matriz de Rockstar, se mantienen en máximos históricos.",
+          "A pesar de algunas críticas menores sobre el rendimiento en ciertos sistemas, el consenso general de los jugadores y la crítica especializada es de entusiasmo absoluto. Rockstar ha demostrado una vez más que su capacidad para generar expectación y cumplir con ella no tiene rival en el mercado global."
         ],
-        "whatHappened": "Crystal Dynamics anunció un nuevo juego de acción en tercera persona centrado en los orígenes de Legolas en el universo de Tolkien.",
-        "whyItMatters": "Supone la primera gran producción de alto presupuesto centrada exclusivamente en el personaje élfico y promete rigor literario.",
-        "perspectives": "Los desarrolladores defienden el potencial de contar historias que Tolkien solo esbozó, mientras los seguidores vigilan el respeto al canon original."
+        "whatHappened": "GTA VI vendió 60 millones de copias en 21 días, superando todos los hitos previos de la franquicia.",
+        "whyItMatters": "Confirma el poder de los videojuegos como la forma de entretenimiento dominante y más lucrativa del siglo XXI.",
+        "perspectives": "La industria lo celebra como un motor económico; los analistas de red advierten sobre la necesidad de mejorar las infraestructuras digitales."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026345056/the-lord-of-the-rings-legolas-desvela-sus-primeros-detalles-y-promete-ser-fiel-a-la-obra-de-tolkien/",
-          "originalTitle": "The Lord of the Rings: Legolas desvela sus primeros detalles y promete ser fiel a la obra de Tolkien"
+          "url": "https://vandal.elespanol.com/noticia/2026346009/gta-6-es-tan-realista-que-deja-boquiabiertos-a-expertos-reales-con-detalles-de-los-que-pocos-se-han-dado-cuenta/",
+          "originalTitle": "GTA 6 habría conseguido en tres semanas lo que a GTA 5 le llevó más de dos años"
         },
         {
-          "name": "3DJuegos",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/the-lord-of-the-rings-legolas/noticias/muchos-creen-conocer-a-legolas-gracias-a-peliculas-senor-anillos-tolkien-apenas-hablo-ahi-esta-potencial-su-nuevo-juego",
-          "originalTitle": "Muchos creen conocer a Legolas gracias a las películas de El Señor de los Anillos. Tolkien apenas habló de él y ahí está el potencial de su nuevo juego"
+          "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
+          "originalTitle": "Si hay un videojuego que pueda romper internet, ese es GTA VI"
         }
       ]
     },
@@ -565,110 +547,110 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/ec6c34/gemini_generated_image_k5y73dk5y73dk5y7/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/5b2159/hm-hospitales/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Acuerdo institucional vinculante cerrado entre el Consejo de la UE y el Parlamento Europeo tras años de deliberaciones formales.",
+      "biasAnalysis": "Reporte de ciberseguridad sobre un incidente real. Enfoque en la protección de datos y la transparencia corporativa.",
       "es": {
-        "headline": "La Unión Europea aprueba el euro digital y sienta las bases para su entrada en vigor",
-        "summary": "Los negociadores comunitarios cierran el marco legal para emitir la versión electrónica del efectivo del Banco Central Europeo.",
+        "headline": "Filtración masiva de datos médicos en HM Hospitales",
+        "summary": "El grupo hospitalario privado confirma la exposición en internet de DNIs, teléfonos e historias clínicas de miles de pacientes.",
         "fullArticle": [
-          "Tras más de tres años de complejas deliberaciones técnicas y políticas, los equipos negociadores del Consejo de la Unión Europea y el Parlamento Europeo han alcanzado un acuerdo vinculante sobre la implantación del euro digital. La moneda electrónica respaldada por el Banco Central Europeo (BCE) encara de este modo su fase definitiva de desarrollo legal.",
-          "El euro digital está concebido para actuar como un complemento electrónico del dinero en efectivo tradicional, permitiendo transacciones minoristas instantáneas, gratuitas y accesibles para todos los ciudadanos y empresas dentro de la eurozona, tanto con conexión a la red como en modalidades sin conectividad.",
-          "Uno de los puntos clave del pacto legislativo ha sido la protección de la privacidad del usuario, equiparándola en la medida de lo técnicamente posible a la confidencialidad que ofrece el dinero metálico, así como el establecimiento de límites máximos de depósito para evitar fugas repentinas de liquidez en las entidades bancarias comerciales.",
-          "El BCE y los reguladores comunitarios comenzarán ahora las pruebas operativas de infraestructura informática antes de su despliegue progresivo, que busca salvaguardar la soberanía monetaria europea frente a gigantes tecnológicos y sistemas de pago extracomunitarios."
+          "HM Hospitales, uno de los grupos de sanidad privada más importantes de España, ha reconocido oficialmente un grave incidente de seguridad que ha expuesto datos sensibles de sus pacientes en la red. La filtración incluye información personal como nombres, números de DNI y teléfonos, pero lo más preocupante es el acceso a partes de las historias clínicas.",
+          "El grupo detectó la brecha el pasado 4 de diciembre, aunque la confirmación pública ha llegado una semana después. Según los primeros informes técnicos, los datos habrían sido publicados en foros especializados de ciberdelincuencia, lo que aumenta el riesgo de ataques de 'phishing' o suplantación de identidad para los afectados.",
+          "La Agencia Española de Protección de Datos (AEPD) ya ha sido notificada y podría iniciar una investigación para determinar si las medidas de seguridad del grupo eran suficientes. HM Hospitales ha asegurado que está trabajando con expertos en ciberseguridad para cerrar la vulnerabilidad y contactar con los pacientes cuya información ha sido comprometida.",
+          "Este suceso subraya la creciente vulnerabilidad del sector sanitario ante los ciberataques, dado el alto valor de los datos médicos en el mercado negro. Los expertos recomiendan a los pacientes de HM Hospitales estar alerta ante cualquier comunicación sospechosa y cambiar sus contraseñas de acceso a los portales del paciente."
         ],
-        "whatHappened": "Las instituciones de la UE pactaron la normativa definitiva para lanzar el euro digital como alternativa pública y electrónica al efectivo.",
-        "whyItMatters": "Cambiará la forma de realizar pagos cotidianos y garantiza un medio de pago soberano frente a plataformas privadas extranjeras.",
-        "perspectives": "Las autoridades comunitarias defienden la inclusión financiera y la soberanía del euro, mientras la banca comercial vigila los topes de tenencia para evitar tensiones de liquidez."
+        "whatHappened": "Un ciberataque a HM Hospitales expuso datos médicos y personales de pacientes en internet.",
+        "whyItMatters": "Pone en riesgo la privacidad más íntima de miles de ciudadanos y cuestiona la seguridad de la sanidad privada.",
+        "perspectives": "La empresa enfatiza su gestión del incidente; los expertos en privacidad critican la demora en la comunicación oficial."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/empresas-y-economia/ue-da-luz-verde-al-euro-digital-prepara-camino-para-su-entrada-vigor",
-          "originalTitle": "La UE da luz verde al euro digital y prepara el camino para su entrada en vigor"
+          "url": "https://www.xataka.com/seguridad/hm-hospitales-avisa-filtracion-dni-telefono-datos-historia-clinica-pacientes-expuestos-internet",
+          "originalTitle": "HM Hospitales avisa de una filtración: DNI, teléfono y datos de la historia clínica"
         }
       ]
     },
     {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/772160/2026-12-10-00_00_2026-12-10-23_59_sentinel-2_l2a_true_color/1024_2000.jpeg",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Datos científicos y de observación de la Tierra contrastados a través de las imágenes de alta resolución del programa satelital europeo Copernicus.",
+      "biasAnalysis": "Análisis crítico de informes corporativos sobre sostenibilidad. Se cuestiona la metodología de comunicación de la empresa.",
       "es": {
-        "headline": "Los satélites de Copernicus detectan una mancha de 20 kilómetros cuadrados en el Mar Menor",
-        "summary": "Las imágenes del Sentinel-2 muestran una turbidez anómala que amenaza con frenar la luz que necesitan las praderas marinas.",
+        "headline": "OpenAI bajo escrutinio por el impacto ambiental de ChatGPT",
+        "summary": "Un nuevo informe revela que cada consulta consume 0,33 vatios-hora, pero los críticos acusan a la empresa de ocultar el coste real en recursos hídricos.",
         "fullArticle": [
-          "Los satélites del programa europeo de observación de la Tierra, Copernicus, han detectado una llamativa mancha blanquecina de unos 20 kilómetros cuadrados en el interior de la laguna litoral del Mar Menor, en la Región de Murcia. Las imágenes capturadas por el sensor Sentinel-2 muestran la extensión de este fenómeno en capas de color real.",
-          "La formación de esta anomalía en las aguas lagunares ha generado inquietud entre la comunidad científica y los ecólogos marinos. El principal riesgo asociado radica en la reducción de la penetración de la luz solar hacia el fondo, lo que podría impedir la fotosíntesis y asfixiar las praderas de vegetación subacuática que sostienen el equilibrio biológico del enclave.",
-          "Los expertos analizan el origen de la mancha, evaluando si responde a una resuspensión de sedimentos de carbonato cálcico provocada por corrientes de viento o a nuevos desequilibrios químicos relacionados con aportes de agua dulce o escorrentías agrícolas.",
-          "La detección satelital temprana permite a las administraciones públicas y centros de investigación monitorizar en tiempo real la dispersión del fenómeno antes de adoptar eventuales medidas de mitigación para preservar este frágil ecosistema costero."
+          "OpenAI ha publicado un informe técnico detallando el consumo energético de su popular chatbot, ChatGPT. Según los datos facilitados, una consulta estándar consume una mediana de 0,33 vatios-hora, lo que la empresa compara de forma optimista con ver 15 segundos de televisión. Sin embargo, esta comparativa ha sido recibida con escepticismo por expertos ambientales.",
+          "El principal punto de crítica es que el informe omite el impacto masivo que los centros de datos tienen en las comunidades locales, especialmente en lo que respecta al consumo de agua para refrigeración. Las métricas presentadas por OpenAI son vistas por algunos analistas como un intento de simplificar un problema complejo mediante analogías poco rigurosas.",
+          "A medida que la inteligencia artificial se integra en más servicios cotidianos, la huella de carbono de estas tecnologías se convierte en una preocupación de primer orden para los reguladores. La falta de transparencia sobre el origen de la energía utilizada y el volumen total de agua evaporada en los procesos de computación sigue siendo un obstáculo para evaluar la sostenibilidad real de la IA.",
+          "Desde el sector tecnológico se defiende que la eficiencia de los modelos está mejorando rápidamente, pero el crecimiento exponencial del número de usuarios compensa cualquier ahorro individual. El debate sobre si los beneficios de la IA justifican su coste ambiental promete intensificarse en los próximos años."
         ],
-        "whatHappened": "El satélite Sentinel-2 de Copernicus captó una gran mancha blanquecina de 20 km² en las aguas del Mar Menor que amenaza las praderas marinas.",
-        "whyItMatters": "La falta de luz en el fondo puede reactivar crisis de anoxia y degradar aún más la biodiversidad del ecosistema lagunar.",
-        "perspectives": "Los científicos investigan si se trata de un fenómeno geológico natural o de un nuevo episodio de estrés ambiental por escorrentías."
+        "whatHappened": "OpenAI publicó datos de consumo energético de ChatGPT que han sido criticados por ser incompletos y simplistas.",
+        "whyItMatters": "La sostenibilidad de la IA es crucial para los objetivos climáticos globales y la gestión de recursos naturales.",
+        "perspectives": "OpenAI intenta normalizar el consumo; los ecologistas exigen datos reales sobre el impacto en agua y territorio."
       },
       "sources": [
         {
-          "name": "Xataka",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.xataka.com/ecologia-y-naturaleza/mancha-blanca-20-kilometros-cuadrados-avanza-mar-menor-amenaza-ahogar-sus-praderas-submarinas",
-          "originalTitle": "Una mancha blanca de 20 kilómetros cuadrados avanza en el Mar Menor: amenaza con ahogar sus praderas submarinas"
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "originalTitle": "OpenAI’s new water and power numbers are missing the big picture"
         }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/ON32DKUIAZOVBEI6PU6N7GTTU4.jpg?auth=45d14be24c9546d548dc628f22466165fd6044a24ddb71fb34d600d08dcff9f1",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/D2ZNJB2T6BBETEHIDQ42FEJTSM.jpg?auth=0b8bacebb56327d9369ab1487486b42213ba990f33977fa08a2405768455cfac",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Crónica polideportiva basada en la final disputada de la Copa NBA y las declaraciones públicas de Valentino Rossi recogidas en medios deportivos.",
+      "biasAnalysis": "Resumen deportivo basado en resultados oficiales y crónicas de partidos. Enfoque en el rendimiento y las estadísticas.",
       "es": {
-        "headline": "Los Celtics se alzan con la Copa NBA y Valentino Rossi reabre la polémica histórica de MotoGP",
-        "summary": "Boston conquista el torneo de Copa liderado por Jayson Tatum mientras el piloto italiano vuelve a culpar a Márquez del desenlace del Mundial de 2015.",
+        "headline": "El Barça se escapa en La Liga y el Real Madrid bate récords en baloncesto",
+        "summary": "Un Barcelona letal golea al Málaga para distanciarse a 11 puntos del liderato, mientras el Madrid de basket anota 126 puntos en una exhibición histórica.",
         "fullArticle": [
-          "La jornada deportiva deja el éxito de Boston Celtics, que sumaron un nuevo título a sus vitrinas al proclamarse campeones de la Copa NBA tras derrotar a los San Antonio Spurs en el emblemático parqué de Indiana. Con Jayson Tatum galardonado como Jugador Más Valioso (MVP) de la fase final y una sólida actuación colectiva, los de Massachusetts confirmaron su dominio competitivo.",
-          "En el panorama del motor, la actualidad ha venido marcada por el regreso de la discordia histórica en MotoGP. En unas controvertidas declaraciones públicas, Valentino Rossi insistió en no haber superado lo ocurrido en el campeonato del mundo de 2015, señalando que la intervención de Marc Márquez fue inaceptable y le privó de alcanzar su décimo entorchado mundial.",
-          "El fútbol europeo, por su parte, se prepara para el inédito derbi de la capital francesa entre el Paris Saint-Germain y el emergente Paris FC, un duelo entre el primer y tercer clasificado de la liga gala que pone a prueba la hegemonía del proyecto parisino tradicional.",
-          "En el fútbol español, los clubes de Primera División afinan su preparación táctica para la próxima jornada del campeonato con especial atención a las ruedas de prensa previas y los ajustes en las alineaciones titulares."
+          "El FC Barcelona de Hansi Flick sigue imparable en La Liga tras arrollar al Málaga con una exhibición ofensiva liderada por Fermín y Gabriel Jesús. Con esta victoria, el conjunto azulgrana mantiene una media de cuatro goles por partido y deja al Real Madrid a una distancia de 11 puntos, consolidando su candidatura al título con una autoridad que no se recordaba en años.",
+          "En el mundo del baloncesto, el Real Madrid ha firmado su mejor actuación anotadora de la temporada al alcanzar los 126 puntos frente al Río Breogán. Con un primer cuarto demoledor (19-39), los blancos se apoyaron en un Campazzo estelar para olvidar sus recientes tropiezos europeos y demostrar su profundidad de plantilla.",
+          "La jornada también ha dejado noticias en el Betis, donde Isco Alarcón salvó un punto ante el Racing en un partido marcado por la gran actuación de Zabiri. Mientras tanto, en el pádel, la tensión ha estallado en las Masters Finals de Barcelona con un enfrentamiento verbal y gestual entre Lebrón y Galán que ha dado la vuelta al mundo del deporte.",
+          "Por último, en el ámbito internacional, el empate entre Manchester City y Chelsea (con un gol insólito del Dibu Martínez en propia puerta) mantiene la Premier League en un puño, mientras que el Atlético de Madrid de Simeone saca conclusiones positivas de sus nuevos fichajes tras el último choque europeo."
         ],
-        "whatHappened": "Boston Celtics ganó la Copa NBA con Tatum de MVP y Valentino Rossi revivió sus críticas a Marc Márquez por el título de 2015.",
-        "whyItMatters": "Combina el palmarés del torneo de baloncesto estadounidense con el debate latente sobre una de las rivalidades más intensas del motociclismo.",
-        "perspectives": "La afición de Boston celebra un nuevo trofeo para su dinastía mientras el entorno del motociclismo se divide ante la persistencia de las quejas de Rossi."
+        "whatHappened": "El Barça domina el fútbol nacional, el Madrid de basket rompe récords y hay tensión máxima en el pádel profesional.",
+        "whyItMatters": "Define las jerarquías en las principales competiciones españolas antes del parón navideño.",
+        "perspectives": "La prensa deportiva destaca el 'rodillo' de Flick y la recuperación anímica del Madrid en la pista."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/baloncesto/nba/los-celtics-diversifican-su-palmares-f202612-n/",
-          "originalTitle": "Los Celtics diversifican su palmarés"
+          "url": "https://as.com/futbol/primera/un-lider-sin-piedad-f202612-n/",
+          "originalTitle": "Un líder sin piedad"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/motor/motociclismo/si-marquez-no-me-hubiera-hecho-perder-yo-tambien-tendria-10-titulos-f202612-n/",
-          "originalTitle": "“Si Márquez no me hubiera hecho perder, yo también tendría 10 títulos”"
+          "url": "https://as.com/baloncesto/el-madrid-firma-su-record-de-la-temporada-126-puntos-f202612-n/",
+          "originalTitle": "El Madrid firma su récord de la temporada: 126 puntos"
         }
       ]
     }
