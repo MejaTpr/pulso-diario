@@ -1,41 +1,107 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-11T23:51:44.274Z",
-  "dailyDigest": "La política española aborda la transición institucional tras las elecciones del 29-N mientras la Junta Electoral Central desestima las impugnaciones de Melilla y PP y Vox avanzan en sus programas. En el plano internacional y tecnológico, la Unión Europea aprueba el euro digital y los servicios de emergencia gestionan las secuelas climáticas en el Índico.",
+  "generatedAt": "2026-12-12T09:01:57.286Z",
+  "dailyDigest": "El regreso de Carles Puigdemont tras nueve años en el extranjero marca un punto de inflexión en la política catalana y nacional, mientras avanzan los contactos de investidura entre el Partido Popular y Vox. En el ámbito internacional, Ucrania y Rusia muestran cautelosa sintonía ante la propuesta de treguas navideñas auspiciadas por Washington.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/NUHWRQK36BCY5OPPTPDQXTKX7U.jpg?auth=d89b5b968a4e04627cc7d15d21f12fe640c09d9c00ad7a079de14f9c8158183f",
+      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969281344918.jpg",
       "biasDistribution": {
-        "left": 1,
+        "left": 2,
         "center": 1,
-        "right": 0
+        "right": 2
       },
-      "biasAnalysis": "La cobertura de las conversaciones entre Partido Popular y Vox muestra ligeras diferencias de enfoque: los medios progresistas inciden en la presión de Abascal sobre los líderes autonómicos populares, mientras que los medios generalistas destacan la sincronización y la cautela de ambas direcciones al posponer la entrada formal en un gobierno conjunto.",
+      "biasAnalysis": "La cobertura es unánime en el hecho del retorno tras casi una década en Bélgica, pero difiere notablemente en el encuadre: los medios conservadores enfatizan la irrelevancia actual del debate secesionista en las encuestas, mientras que los progresistas abordan el contraste social y las tensiones internas dentro del movimiento independentista.",
       "es": {
-        "headline": "PP y Vox avanzan en las bases de un programa común y posponen el debate sobre una coalición",
-        "summary": "Ambas formaciones constatan sintonía programática en sus reuniones presenciales iniciales pero evitan definir por ahora el reparto de carteras.",
+        "headline": "Puigdemont regresa a Cataluña tras nueve años en Bélgica en un escenario político transformado",
+        "summary": "El expresidente de la Generalitat vuelve a España para participar en actos conmemorativos del 1-O ante una sociedad catalana centrada en los servicios públicos y la vivienda.",
         "fullArticle": [
-          "Las direcciones del Partido Popular y Vox han iniciado formalmente sus conversaciones presenciales para articular una mayoría parlamentaria tras las elecciones del pasado 29 de noviembre. Ambas formaciones han emitido comunicaciones coordinadas en las que califican el ritmo de las negociaciones de constructivo y confirman que el entendimiento avanza en las líneas programáticas prioritarias.",
-          "El diálogo se centra en estos momentos en fijar compromisos legislativos en materia económica, fiscal y territorial antes de abrir el debate sobre la estructura del futuro Ejecutivo. Fuentes de ambos partidos señalan que la prioridad inmediata consiste en sellar un documento programático compartido que garantice la investidura de Alberto Núñez Feijóo.",
-          "Desde las filas de Vox, su dirección ha subrayado la necesidad de dejar una impronta clara de su programa en los acuerdos, señalando contradicciones previas en votaciones europeas entre populares y socialistas. Pese a estas advertencias públicas, los equipos negociadores mantienen un calendario de trabajo continuo para agilizar los textos comunes.",
-          "El aplazamiento de la discusión sobre el reparto ministerial responde a la estrategia de no encallar el proceso antes de la constitución formal de las Cortes Generales. En las próximas jornadas, las comisiones técnicas continuarán revisando los puntos de fricción, especialmente en las áreas de educación, memoria democrática y políticas de género."
+          "Carles Puigdemont pone fin este sábado a nueve años de estancia en Bélgica con su regreso a territorio español. El expresidente de la Generalitat y líder de Junts ha emprendido el viaje de vuelta amparado en las garantías jurídicas derivadas de la aplicación de la amnistía, cerrando formalmente una etapa de casi una década marcada por la judicialización del conflicto institucional iniciado en el otoño de 2017.",
+          "El retorno incluye un acto institucional y una convocatoria popular diseñada por Junts con el propósito de reactivar a sus bases electorales frente al retroceso advertido por los sondeos. Sin embargo, la cita no contará con representación del Govern presidido por Salvador Illa ni de las principales fuerzas del arco parlamentario como el PSC, el Partido Popular o Vox, lo que evidencia el aislamiento institucional del evento.",
+          "La Cataluña que recibe al dirigente de Junts difiere de forma sustancial del clima sociopolítico imperante en 2017. El actual Ejecutivo autonómico socialista y la fragmentación del bloque nacionalista reflejan un cambio de ciclo en el que las preocupaciones ciudadanas han virado hacia la crisis del acceso a la vivienda, la saturación del transporte ferroviario de Rodalies y el debate sobre la gestión de la inmigración.",
+          "Desde el punto de vista demoscópico, diversos estudios sitúan el debate de la independencia en niveles mínimos de prioridad ciudadana en comparación con el momento álgido del 'procés'. Los vetos cruzados en el Parlament y la falta de mayorías dejan al expresidente la compleja tarea de definir el rumbo de su formación ante los próximos ciclos electorales municipales y autonómicos."
         ],
-        "whatHappened": "PP y Vox han celebrado sus primeras reuniones formales para diseñar un programa conjunto de gobierno, postergando la discusión sobre ministerios.",
-        "whyItMatters": "De este acuerdo depende la formación de un nuevo Gobierno central o la eventualidad de un bloqueo parlamentario prolongado.",
-        "perspectives": "La izquierda alerta del impacto de las exigencias ideológicas de Vox, mientras los negociadores priorizan proyectar estabilidad y acuerdo programático."
+        "whatHappened": "Carles Puigdemont regresa a Cataluña tras nueve años en el extranjero para participar en un acto con dirigentes del 1-O, sin asistencia institucional del Govern.",
+        "whyItMatters": "Simboliza el cierre definitivo del ciclo del 1-O en un contexto donde el debate territorial ha sido desplazado por urgencias socioeconómicas.",
+        "perspectives": "La prensa progresista analiza la distancia entre el relato independentista y los problemas de la ciudadanía, mientras la conservadora subraya la pérdida de peso electoral y la irrelevancia sociológica del secesionismo."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
-          "originalTitle": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil"
+          "url": "https://elpais.com/espana/catalunya/2026-12-12/el-regreso-de-carles-puigdemont-a-cataluna-cierra-el-ciclo-politico-del-proces.html",
+          "originalTitle": "El regreso de Carles Puigdemont a Cataluña cierra el ciclo político del ‘procés’"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html",
+          "originalTitle": "Puigdemont emprende su viaje de regreso a Catalunya tras nueve años en Bélgica"
+        },
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/cataluna/puigdemont-vuelve-catalunya-9-anos-despues-para-reencontrarse-con-dirigentes-1-un-acto-sin-govern_7071765_0.html",
+          "originalTitle": "Puigdemont llega mañana a España nueve años después de su fuga y se citará con los dirigentes del 1-O en un acto al que no acudirá el Govern"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/cataluna/2026/12/10/6b1af17fe4d4d88b198b45ba.html",
+          "originalTitle": "Puigdemont aterriza en una Cataluña donde el independentismo ni suma ni preocupa: la secesión es el decimotercer problema"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/cataluna/patrimonio-carles-puigdemont-casa-325000-euros-120000-20261212070000-nt.html",
+          "originalTitle": "El patrimonio de Carles Puigdemont: una casa de 325.000 euros, 120.000 en el banco y una hipoteca de 100.000"
+        }
+      ]
+    },
+    {
+      "id": "esp-2",
+      "category": "espana",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "opinativo",
+      "imageUrl": "https://static.eldiario.es/clip/6c49bba5-b5bc-484a-9101-089c6d11cf69_16-9-discover-aspect-ratio_default_0_x550y649.jpg",
+      "biasDistribution": {
+        "left": 2,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "La información procede de filtraciones y comunicados conjuntos sobre negociaciones en marcha. Mientras la cabecera generalista de centro destaca la sintonía en el programa económico, los medios progresistas ponen la lupa en los roces respecto al control de la política exterior y los cargos ministeriales.",
+      "es": {
+        "headline": "PP y Vox avanzan en las bases de un programa de investidura y posponen el organigrama de gobierno",
+        "summary": "Ambas formaciones constatan sintonía programática en sus reuniones presenciales mientras delimitan las discrepancias en política exterior y peso ministerial.",
+        "fullArticle": [
+          "El Partido Popular y Vox han iniciado formalmente sus conversaciones presenciales para articular la investidura de Alberto Núñez Feijóo. En un comunicado idéntico emitido de forma simultánea, ambas organizaciones han señalado que el ánimo de entendimiento es constructivo y que el trabajo inicial se centrará en cerrar un acuerdo programático conjunto antes de abordar la estructura de un hipotético Ejecutivo.",
+          "Pese a las señales públicas de moderación, en el seno de las comisiones negociadoras se han detectado los primeros escollos significativos. Las discrepancias giran en torno al peso de la política exterior y la proyección internacional, un ámbito en el que Santiago Abascal reivindica sus lazos con dirigentes europeos como Giorgia Meloni y Marine Le Pen, frente a la insistencia popular de mantener un perfil institucional y previsible ante Bruselas.",
+          "En el plano organizativo, el debate sobre el encaje de Vox continúa abierto. En el partido de Abascal se evalúan diferentes escenarios para su líder, que van desde una vicepresidencia sin competencias ejecutivas directas hasta carteras de calado como Defensa, con el objetivo de evitar el desgaste político que supusieron las coaliciones autonómicas.",
+          "La negociación continuará durante los próximos días bajo la consigna de reducir el ruido mediático. El reto principal para Feijóo radica en asegurar la estabilidad parlamentaria necesaria para su investidura sin asumir compromisos que comprometan la cohesión interna del PP o generen tensiones prematuras con los socios de la Unión Europea."
+        ],
+        "whatHappened": "Las direcciones del PP y Vox negocian un pacto programático para la investidura de Feijóo, dejando para más adelante el reparto de carteras.",
+        "whyItMatters": "Determinará la composición y la orientación ideológica del próximo Gobierno de España tras los comicios generales.",
+        "perspectives": "Los comunicados oficiales destacan el clima positivo, pero los análisis internos señalan tiranteces por la política exterior y el grado de visibilidad que tendrá Vox en los ministerios."
+      },
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/control-politica-exterior-irrumpe-negociacion-pp-vox-gobierno_1_13730307.html",
+          "originalTitle": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno"
+        },
+        {
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html",
+          "originalTitle": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse"
         },
         {
           "name": "20Minutos Nacional",
@@ -46,92 +112,50 @@
       ]
     },
     {
-      "id": "esp-2",
+      "id": "esp-3",
       "category": "espana",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/79fe0a32-544d-49aa-a0fa-9000df99affc_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/1d206178-4535-401d-ad86-cfa234ab7449_16-9-discover-aspect-ratio_default_0_x1093y242.jpg",
       "biasDistribution": {
-        "left": 1,
+        "left": 2,
         "center": 0,
-        "right": 2
+        "right": 1
       },
-      "biasAnalysis": "El rechazo de la JEC es un hecho jurídico objetivo recogido de forma unánime en el espectro mediático. La prensa conservadora remarca la sorpresa del triunfo socialista en la plaza norteafricana, mientras que los medios progresistas enfatizan la falta de base jurídica y la desestimación unánime del recurso.",
+      "biasAnalysis": "El caso involucra acciones penales formales con audios incorporados a la querella. Los medios de izquierdas acentúan la vertiente de presunto encubrimiento partidista de una agresión sexual interna, mientras que los conservadores recogen las diligencias centrándose en el conflicto judicial de coacciones.",
       "es": {
-        "headline": "La Junta Electoral Central desestima por unanimidad repetir las elecciones en Melilla",
-        "summary": "El árbitro electoral rechaza los recursos de PP y Vox por falta de fundamento y valida los resultados de los comicios del 29-N en la circunscripción.",
+        "headline": "El exalcalde de Algeciras se querella contra la cúpula del PP andaluz por presuntas coacciones",
+        "summary": "José Ignacio Landaluce aporta grabaciones que denuncian presiones para forzar su renuncia y frenar una denuncia interna de agresión sexual.",
         "fullArticle": [
-          "La Junta Electoral Central (JEC) ha acordado este viernes por unanimidad desestimar íntegramente los recursos interpuestos por el Partido Popular y Vox, en los que ambas fuerzas solicitaban la anulación y repetición de los comicios generales del pasado 29 de noviembre en Melilla. La resolución ratifica el escrutinio oficial en la ciudad autónoma, donde el PSOE obtuvo la victoria.",
-          "El órgano electoral concluye que no concurren irregularidades que justifiquen una medida excepcional como la invalidación del proceso de votación. En su dictamen, los letrados señalaron que las reclamaciones no aportaron pruebas concluyentes de vulneración sistemática del voto y que parte de las impugnaciones sobre el censo de residentes en el exterior se formularon fuera de plazo.",
-          "La resolución de la JEC permite desbloquear la entrega formal de credenciales a los parlamentarios electos por dicha demarcación. Con este fallo se cierra la vía electoral ordinaria, dejando únicamente expedita la opción de recurrir en amparo ante los tribunales jurisdiccionales si las partes deciden proseguir el litigio.",
-          "El pronunciamiento supone un paso definitivo para la consolidación de la composición del Congreso de los Diputados. La confirmación del escaño melillense despeja el cómputo final de fuerzas con el que las formaciones acudirán a la sesión constitutiva de las Cortes."
+          "El exalcalde de Algeciras, José Ignacio Landaluce, ha formalizado una querella criminal en los juzgados contra el secretario general del Partido Popular en Andalucía, Antonio Repullo, y el presidente provincial del partido en Cádiz, Bruno García. La demanda atribuye a ambos dirigentes presuntos delitos de coacciones para forzar su renuncia institucional.",
+          "El escrito judicial incorpora grabaciones de conversaciones mantenidas a finales del pasado año. Según el contenido de estos registros, los responsables autonómicos del partido habrían instado a Landaluce a abandonar su cargo a cambio de frenar la tramitación interna de una denuncia presentada contra él por una senadora popular a raíz de un presunto tocamiento no consentido.",
+          "La presentación de la querella ha desencadenado una fuerte tormenta política en el ámbito andaluz. Las formaciones de la oposición parlamentaria han exigido explicaciones inmediatas al presidente de la Junta, Juanma Moreno, y han solicitado dimisiones al considerar que la dirección del PP intentó silenciar una acusación por motivos de conveniencia partidista.",
+          "Por el momento, los servicios jurídicos de la formación popular en Andalucía analizan las implicaciones del proceso judicial. El desarrollo de la causa determinará si las presiones denunciadas traspasaron el marco de la gestión interna de una crisis política para constituir un ilícito penal punible."
         ],
-        "whatHappened": "La JEC desestimó por unanimidad la petición de PP y Vox de repetir las elecciones en Melilla al no acreditarse irregularidades.",
-        "whyItMatters": "Valida el resultado electoral definitivo y permite el nombramiento de los diputados electos sin incertidumbre legal.",
-        "perspectives": "Los recurrentes argumentaban dudas sobre el voto por correo y exterior, mientras la JEC y las demás fuerzas defienden la plena transparencia del escrutinio."
+        "whatHappened": "José Ignacio Landaluce se ha querellado contra dos altos cargos del PP andaluz por coacciones para que dimitiera y se enterrara una denuncia interna.",
+        "whyItMatters": "Afecta a la cúpula del PP en Andalucía y cuestiona la gestión interna de las denuncias por conductas inapropiadas en los partidos políticos.",
+        "perspectives": "La oposición reclama responsabilidades políticas a Juanma Moreno por supuesto encubrimiento, mientras la defensa de los cargos populares sostiene que se trató de gestiones de orden interno."
       },
       "sources": [
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html",
-          "originalTitle": "La Junta Electoral rechaza por unanimidad el recurso de Vox y PP para repetir las elecciones en Melilla"
+          "url": "https://www.eldiario.es/andalucia/cadiz/exalcalde-algeciras-querella-numero-2-pp-andaluz-presuntas-coacciones-obligarlo-dimitir_1_13729596.html",
+          "originalTitle": "El exalcalde de Algeciras se querella contra el número 2 del PP andaluz por presuntas coacciones para obligarlo a dimitir"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/andalucia/oposicion-moreno-pide-dimision-numero-tapar-denuncia-sexual-alcalde-algeciras_1_13730940.html",
+          "originalTitle": "La oposición a Moreno pide la dimisión de su número dos por \"tapar\" la denuncia sexual contra el alcalde de Algeciras"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
-          "originalTitle": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla"
-        },
-        {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html",
-          "originalTitle": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox"
-        }
-      ]
-    },
-    {
-      "id": "esp-3",
-      "category": "espana",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/2b7d82fb-b231-4903-9b26-2df069edc7ed_16-9-discover-aspect-ratio_default_0_x486y786.jpg",
-      "biasDistribution": {
-        "left": 1,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "La información describe una resolución cautelar estrictamente procesal de la Audiencia Nacional. Los medios de izquierdas ponen el foco en las quejas de colectivos de memoria democrática, mientras que la cobertura de centro describe el conflicto competencial entre la vía civil y la contencioso-administrativa.",
-      "es": {
-        "headline": "La Audiencia Nacional suspende de forma cautelar la disolución de la Fundación Francisco Franco",
-        "summary": "La sala contenciosa frena provisionalmente la orden del Ministerio de Cultura para evitar perjuicios irreparables antes de entrar al fondo del asunto.",
-        "fullArticle": [
-          "La Sección Quinta de la Sala de lo Contencioso-Administrativo de la Audiencia Nacional ha acordado la suspensión cautelar de la orden emitida por el Ministerio de Cultura que promovía el procedimiento de extinción de la Fundación Nacional Francisco Franco. El tribunal argumenta que ejecutar la disolución en este momento causaría un daño irreparable antes de una sentencia firme.",
-          "La resolución judicial responde al recurso presentado por los representantes de la entidad, quienes alegaban que la aplicación de los preceptos de la Ley de Memoria Democrática por la vía administrativa vulneraba sus derechos de asociación y defensa procesal. Con esta medida, la fundación mantiene su personalidad jurídica mientras se dilucida la causa.",
-          "El auto judicial explica que, de continuarse con la liquidación administrativa simultáneamente a los procedimientos en curso ante la jurisdicción civil, cualquier pronunciamiento posterior quedaría vacío de contenido práctico. La decisión no prejuzga la legalidad última de la orden ministerial, circunscribiéndose a preservar el estado actual de la entidad.",
-          "Organizaciones de víctimas del franquismo han criticado la paralización judicial al considerar que retrasa la plena aplicación de las directrices memorialistas, en tanto el Ministerio de Cultura estudia los recursos pertinentes contra la medida cautelar."
-        ],
-        "whatHappened": "La Audiencia Nacional suspendió preventivamente la extinción administrativa de la Fundación Francisco Franco dictada por el Ministerio de Cultura.",
-        "whyItMatters": "Condiciona la aplicación de la Ley de Memoria Democrática respecto a entidades vinculadas a la exaltación de la dictadura.",
-        "perspectives": "El Gobierno defiende el mandato legal de extinción, mientras la defensa jurídica de la fundación alega vulneración de garantías procesales y derecho asociativo."
-      },
-      "sources": [
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html",
-          "originalTitle": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco"
-        },
-        {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-11/la-audiencia-nacional-suspende-cautelarmente-la-extincion-de-la-fundacion-francisco-franco_4482700/",
-          "originalTitle": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco"
+          "url": "https://www.elmundo.es/andalucia/2026/12/11/6b1bbc02e9cf4a01418b459a.html",
+          "originalTitle": "El ex alcalde de Algeciras José Ignacio Landaluce se querella contra la cúpula del PP por presuntas coacciones"
         }
       ]
     },
@@ -139,7 +163,7 @@
       "id": "esp-4",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
       "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/IL20261211164316-fake-okdiaro-Puigdemont-Azov-1024x575.jpg",
@@ -148,19 +172,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El contenido examinado constituye un montaje fabricado que clona la identidad gráfica de un medio de comunicación para vincular a un líder político con un grupo extremista. Verificado y catalogado como falsedad intencionada.",
+      "biasAnalysis": "Verificación formal de Newtral que demuestra una falsificación digital. Se trata de un montaje gráfico que imita la identidad visual de un periódico digital para viralizar un contenido inexistente.",
       "es": {
-        "headline": "Desmentido el falso reporte que atribuía a Puigdemont una reunión con el batallón Azov",
-        "summary": "Una captura viralizada suplanta la cabecera de un diario digital para inventar un encuentro del expresidente catalán en Bruselas.",
+        "headline": "Desmentido el montaje que atribuía una reunión entre Puigdemont y el batallón Azov suplantando a OkDiario",
+        "summary": "Una captura viralizada en redes sociales utiliza la tipografía y el logotipo del medio digital para difundir una cita falsa en Bruselas.",
         "fullArticle": [
-          "Durante las últimas horas ha circulado con intensidad en diversas plataformas de mensajería y redes sociales una supuesta captura de pantalla que atribuía al medio 'OkDiario' una exclusiva sobre un presunto encuentro en Bruselas entre el expresidente catalán Carles Puigdemont y el líder del batallón Azov, Andriy Biletski.",
-          "Las investigaciones llevadas a cabo por verificadores independientes confirman que se trata de un montaje gráfico diseñado mediante técnicas de edición digital y clonación tipográfica. No existe constancia en las hemerotecas del medio aludido de la publicación de tal información, ni los registros de archivo digital conservan rastro de dicho titular.",
-          "Asimismo, los equipos de comunicación de los dirigentes señalados han desmentido categóricamente que se haya celebrado reunión alguna de tales características, calificando el material de desinformación deliberada orientada a explotar el clima de debate sobre el retorno de Puigdemont a España.",
-          "Los expertos en seguridad de la información recuerdan la importancia de comprobar la URL oficial de las noticias y desconfiar de imágenes aisladas que carecen de enlace activo al medio de comunicación original emisor."
+          "En las últimas jornadas ha circulado en diversas redes sociales una supuesta captura de pantalla que aseguraba que Carles Puigdemont se habría reunido en Bruselas con el líder fundador del batallón ucraniano Azov, Andriy Biletsky. La imagen mostraba el diseño de cabecera y tipografías habituales del diario digital OkDiario.",
+          "El equipo de verificación de Newtral ha analizado la publicación y ha constatado que se trata de una falsificación digital completa. El contenido nunca fue publicado por el medio mencionado ni consta en ningún registro de sus servidores web ni en herramientas de archivado digital como Wayback Machine.",
+          "Las comprobaciones periodísticas sobre las agendas de los implicados confirman la ausencia de cualquier contacto de esta naturaleza. El montaje responde al patrón habitual de desinformación consistente en fabricar titulares de impacto sobre plantillas de prensa reconocida para dotar de credibilidad aparente a informaciones falsas.",
+          "Los expertos en alfabetización mediática recuerdan la importancia de comprobar la existencia de enlaces directos a los sitios web originales y desconfiar de capturas estáticas que carecen de fecha verificable o hipervínculo contrastable."
         ],
-        "whatHappened": "Una imagen manipulada imitaba el diseño de 'OkDiario' para asegurar falsamente que Carles Puigdemont se reunió en Bruselas con el fundador de Azov.",
-        "whyItMatters": "El uso de capturas apócrifas busca desinformar a la opinión pública sobre figuras políticas de alta notoriedad sin base factual.",
-        "perspectives": "Los equipos de verificación confirman la falsedad técnica del montaje, instando a comprobar fuentes primarias."
+        "whatHappened": "Una imagen manipulada imitó el diseño de OkDiario para difundir falsamente un encuentro entre Puigdemont y el batallón Azov.",
+        "whyItMatters": "Alerta sobre la manipulación visual y el uso de marcas periodísticas para legitimar relatos falsos en momentos de tensión informativa.",
+        "perspectives": "Las plataformas de verificación identifican un patrón común de desinformación centrado en atribuir vínculos extremistas a dirigentes políticos en vísperas de acontecimientos clave."
       },
       "sources": [
         {
@@ -175,54 +199,54 @@
       "id": "int-1",
       "category": "internacional",
       "importance": 5,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "La cobertura se apoya en despachos diplomáticos de la BBC y DW sobre los contactos para treguas de fin de año en Ucrania, contextualizados con la demora presupuestaria de la UE.",
+      "biasAnalysis": "Información diplomática reportada por la BBC tras declaraciones de contactos directos entre Washington, Kiev y Moscú. Las posturas reflejan cautela respecto al alcance de un alto el fuego temporal.",
       "es": {
-        "headline": "Contactos diplomáticos tantean una tregua temporal para Navidad y Año Nuevo en Ucrania",
-        "summary": "Volodímir Zelenski y Vladímir Putin abordan propuestas de alto el fuego e intercambios de prisioneros impulsadas por mediación internacional.",
+        "headline": "Ucrania y Rusia respaldan la propuesta de un alto el fuego temporal durante las fiestas",
+        "summary": "Moscú y Kiev evalúan una tregua durante Navidad y Año Nuevo promovida por la mediación estadounidense junto a un intercambio de prisioneros.",
         "fullArticle": [
-          "Las cancillerías de Kiev y Moscú han mantenido contactos indirectos en torno a la propuesta de establecer un alto el fuego temporal coincidiendo con las festividades de Navidad y Año Nuevo. Las conversaciones, impulsadas mediante gestiones diplomáticas internacionales, contemplan una tregua limitada y un intercambio a gran escala de prisioneros de guerra.",
-          "La iniciativa surge en un momento de extrema dureza en la línea de frente, tras recientes ofensivas aéreas rusas contra infraestructuras críticas y transporte urbano en Ucrania. El presidente Volodímir Zelenski insistió en que cualquier pausa en los combates debe contar con garantías verificables de cese de hostilidades y no servir para reagrupamientos tácticos.",
-          "Paralelamente, en Bruselas, el aplazamiento de las deliberaciones sobre el marco presupuestario plurianual de la Unión Europea ha generado inquietud sobre los fondos asignados a la asistencia militar y humanitaria a Kiev para el próximo ejercicio.",
-          "Los observadores internacionales se muestran prudentes respecto a la viabilidad práctica del alto el fuego, recordando que acuerdos parciales previos fracasaron debido a la falta de mecanismos independientes de verificación sobre el terreno."
+          "Los gobiernos de Ucrania y Rusia han emitido señales favorables para explorar una pausa en las hostilidades con motivo del periodo navideño y de Año Nuevo. La iniciativa, que contempla además un canje coordinado de prisioneros de guerra, ha sido impulsada a través de contactos diplomáticos promovidos por la administración estadounidense.",
+          "Tanto Vladimir Putin como Volodímir Zelenski mantuvieron conversaciones telefónicas separadas con Washington para evaluar las condiciones sobre el terreno. Fuentes conocedoras de los contactos señalan que la prioridad inmediata es establecer corredores seguros y pactar la logística para el intercambio humanitario de cientos de combatientes retenidos.",
+          "A pesar del optimismo inicial que despierta una posible disminución temporal de los ataques sobre infraestructuras civiles, analistas militares mantienen reservas sobre el cumplimiento exhaustivo del alto el fuego en las líneas de contacto más disputadas en el este y sur de Ucrania.",
+          "El desarrollo de esta tregua estacional servirá como barómetro para comprobar si existe margen operativo para negociaciones diplomáticas de mayor alcance durante los primeros meses del próximo año o si las partes retomarán los combates con intensidad redoblada tras las festividades."
         ],
-        "whatHappened": "Ucrania y Rusia evaluaron posibles ceses el fuego temporales para las fiestas navideñas tras contactos promovidos por la diplomacia de Donald Trump.",
-        "whyItMatters": "Un respiro humanitario aliviaría temporalmente a la población civil en pleno invierno y facilitaría el retorno de prisioneros.",
-        "perspectives": "Kiev exige garantías sólidas para no comprometer sus posiciones, mientras analistas europeos temen vacíos en la financiación comunitaria."
+        "whatHappened": "Kiev y Moscú consideran abrir una tregua temporal en Navidad y Año Nuevo con un canje de prisioneros tras mediaciones internacionales.",
+        "whyItMatters": "Podría suponer el primer respiro humanitario y diplomático significativo en meses de combates en el frente ucraniano.",
+        "perspectives": "Los mediadores confían en que sea un paso constructivo, mientras analistas militares advierten del riesgo de reagrupamiento táctico de tropas."
       },
       "en": {
-        "headline": "Diplomatic Talks Explore Potential Christmas and New Year Ceasefire in Ukraine",
-        "summary": "Kyiv and Moscow indicate initial openness to holiday pauses and prisoner swaps following mediated diplomatic proposals.",
+        "headline": "Ukraine and Russia Signal Readiness for Holiday Ceasefire Proposals",
+        "summary": "Moscow and Kyiv express tentative backing for a temporary holiday truce and major prisoner swap following diplomatic talks with Washington.",
         "fullArticle": [
-          "Diplomatic channels between Kyiv and Moscow have seen cautious activity regarding a potential temporary truce during the Christmas and New Year period. The proposals, supported by high-level international mediation, envision a limited cessation of hostilities coupled with a substantial exchange of prisoners of war.",
-          "The discussions come amidst persistent combat operations across eastern and southern regions, marked by severe airstrikes against urban centers and critical public infrastructure. Ukrainian President Volodymyr Zelensky has emphasized that any operational pause must be strictly verifiable and not exploited for military repositioning.",
-          "Simultaneously, deliberations in Brussels regarding the European Union's long-term budget framework have experienced delays, introducing broader uncertainty surrounding future financial and defence commitments to Ukraine.",
-          "Security analysts continue to express tempered expectations, noting that while holiday truces offer temporary humanitarian relief, formal enforcement mechanisms remain difficult to implement in contested zones."
+          "Ukraine and Russia have signalled initial support for a temporary cessation of hostilities over the Christmas and New Year period. The diplomatic opening, which includes a coordinated exchange of prisoners of war, emerged following separate bilateral discussions between Washington and leaders Vladimir Putin and Volodymyr Zelensky.",
+          "The talks addressed operational parameters aimed at mitigating strikes against critical energy infrastructure and finalizing humanitarian transfers. Diplomatic envoys emphasized that establishing credible monitoring mechanisms along the frontline remains crucial to preventing isolated skirmishes from escalating.",
+          "While international observers welcome the potential lull in fighting as a much-needed humanitarian reprieve for civilians, defense analysts caution that temporary truces often present logistical hazards. Disputed sectors across eastern Ukraine remain heavily entrenched, making strict field adherence difficult to enforce.",
+          "The coming weeks will reveal whether this holiday pause can serve as a stepping stone toward broader diplomatic engagement or merely provide both armies with brief operational respite before winter operations resume."
         ],
-        "whatHappened": "Ukraine and Russia signaled consideration of a holiday ceasefire and prisoner exchange following diplomatic discussions.",
-        "whyItMatters": "A temporary halt could mitigate civilian hardship during winter and facilitate humanitarian releases.",
-        "perspectives": "Diplomatic mediators push for confidence-building measures, while defense planners remain wary of tactical exploitation."
+        "whatHappened": "Ukraine and Russia signaled preliminary backing for a temporary holiday ceasefire and prisoner exchange brokered through US contacts.",
+        "whyItMatters": "A temporary truce could offer essential relief to frontline communities and test the waters for future diplomatic talks.",
+        "perspectives": "Diplomats see it as a promising confidence-building measure, whereas military strategists warn both sides might use the lull to regroup."
       },
       "vocab": [
         {
-          "word": "cessation of hostilities",
-          "meaning": "cese de hostilidades o suspensión temporal de combates"
+          "word": "ceasefire",
+          "meaning": "alto el fuego / tregua militar temporal"
         },
         {
-          "word": "deliberations",
-          "meaning": "deliberaciones o debates formales"
+          "word": "reprieve",
+          "meaning": "respiro / aplazamiento de una situación adversa"
         },
         {
-          "word": "tempered expectations",
-          "meaning": "expectativas moderadas o prudentes"
+          "word": "skirmish",
+          "meaning": "escaramuza / enfrentamiento armado menor"
         }
       ],
       "sources": [
@@ -231,12 +255,6 @@
           "bias": "center",
           "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
           "originalTitle": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
-        },
-        {
-          "name": "DW World",
-          "bias": "center",
-          "url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "EU's delayed budget showdown puts Ukraine support in 'limbo'"
         }
       ]
     },
@@ -247,59 +265,71 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg",
       "biasDistribution": {
-        "left": 0,
+        "left": 2,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información meteorológica e institucional contrastada a partir de los partes de protección civil y alertas emitidas por el gobierno de Maldivas y fuentes de la BBC.",
+      "biasAnalysis": "El conflicto diplomático está contrastado por declaraciones oficiales del Ministerio del Interior británico y el Ministerio de Información eritreo. The Guardian incide en la preocupación humanitaria mientras la BBC destaca la advertencia de medidas recíprocas.",
       "es": {
-        "headline": "Maldivas declara el estado de desastre nacional ante la llegada del ciclón Kaani",
-        "summary": "El fenómeno meteorológico golpea al archipiélago con intensas precipitaciones e inundaciones tras dejar estragos en Sri Lanka.",
+        "headline": "Eritrea advierte al Reino Unido con medidas de reciprocidad tras la suspensión de visados",
+        "summary": "Londres prohíbe la entrada a todos los ciudadanos eritreos por desacuerdos en la repatriación de solicitantes de asilo denegados.",
         "fullArticle": [
-          "El Gobierno de la República de Maldivas ha decretado el estado de desastre nacional preventivo ante el embate del ciclón Kaani, un sistema meteorológico que ha provocado fuertes temporales de viento, marejadas ciclónicas y lluvias torrenciales en el océano Índico.",
-          "La tormenta se desplaza hacia el oeste tras haber generado graves inundaciones y deslizamientos de tierra en varios distritos de Sri Lanka, donde los servicios de emergencia continúan atendiendo a miles de familias desplazadas de sus hogares.",
-          "Las autoridades maldivas han movilizado a las fuerzas de defensa y a los comités locales de emergencia para coordinar la evacuación de residentes en las islas de menor altitud, suspendiendo las conexiones marítimas interinsulares y las actividades escolares.",
-          "Los expertos en climatología destacan que la baja cota media sobre el nivel del mar en el archipiélago incrementa la vulnerabilidad de la infraestructura costera frente a marejadas provocadas por ciclones de esta envergadura."
+          "El gobierno de Eritrea ha calificado de inadmisible la decisión del Ministerio del Interior británico de suspender la emisión de visados a todos sus nacionales y ha advertido de que aplicará medidas de represalia proporcionales. La controversia marca el punto más tenso en las relaciones bilaterales en años recientes.",
+          "El Ejecutivo británico justificó la medida tras la negativa reiterada de las autoridades eritreas a aceptar de vuelta a ciudadanos cuyas solicitudes de asilo habían sido formalmente desestimadas, así como a personas con condenas penales en territorio británico. La suspensión generalizada abarca visitas de turismo, negocios e intercambios oficiales.",
+          "El ministro de Información eritreo, Yemane Meskel, acusó a las autoridades británicas de falsear la posición de su país en las conversaciones migratorias y de emplear sanciones diplomáticas arbitrarias contra ciudadanos comunes ajenos a los desacuerdos institucionales.",
+          "Diversas ONG y defensores de los derechos humanos han expresado alarma ante el impacto humanitario de la medida, recordando el historial de vulneraciones y servicio militar obligatorio indefinido que impulsa el éxodo en el país del Cuerno de África, lo que complica los procesos de devolución conforme al derecho internacional."
         ],
-        "whatHappened": "Maldivas activó la alerta máxima y el estado de desastre nacional ante las inundaciones ocasionadas por el ciclón Kaani.",
-        "whyItMatters": "Pone en riesgo la conectividad y el abastecimiento de las comunidades insulares más vulnerables del océano Índico.",
-        "perspectives": "Las autoridades priorizan la protección civil preventiva mientras organismos meteorológicos siguen la trayectoria de la tormenta."
+        "whatHappened": "Londres prohibió la concesión de visados a eritreos tras no aceptar repatriaciones, y el gobierno africano amenaza con represalias diplomáticas.",
+        "whyItMatters": "Evidencia el endurecimiento de las políticas migratorias europeas y la tensión con terceros países en materia de devoluciones forzosas.",
+        "perspectives": "Reino Unido argumenta que ningún país puede negarse a acoger a sus nacionales expulsados; Eritrea tacha la prohibición de castigo colectivo y chantaje diplomático."
       },
       "en": {
-        "headline": "Maldives Declares National Disaster as Cyclone Kaani Brings Destructive Storms",
-        "summary": "Severe weather hits low-lying atolls following destructive flooding across coastal Sri Lanka.",
+        "headline": "Eritrea Threatens Reciprocal Action Following UK Blanket Visa Suspension",
+        "summary": "Asmara accuses London of misrepresenting migrant negotiations after the Home Office banned Eritrean nationals over failed deportation talks.",
         "fullArticle": [
-          "The government of the Maldives has officially declared a state of national disaster in response to Cyclone Kaani, which has swept across the Indian Ocean bringing gale-force winds and intense precipitation to vulnerable low-lying atolls.",
-          "The meteorological system advanced toward the island nation after triggering flash flooding and widespread disruption throughout several southern and coastal provinces in Sri Lanka, where rescue personnel remain deployed.",
-          "Emergency protocols in the Maldives have mobilized national defense assets to assist residents in vulnerable island communities, alongside immediate suspensions of maritime transport and public schooling.",
-          "Environmental agencies note that the minimal elevation of the Maldivian islands significantly elevates the risk of severe seawater inundation and damage to municipal water desalination systems."
+          "The Eritrean government has condemned an unprecedented move by the UK Home Office to ban all Eritrean nationals from visiting the United Kingdom, pledging to implement retaliatory reciprocal measures. The diplomatic rupture follows prolonged disagreements over the return of individuals whose asylum claims were refused.",
+          "British authorities enacted the blanket ban after alleging that the Horn of Africa nation consistently failed to cooperate in accepting back deported nationals, including convicted offenders. The sanction halts tourist, transit, and business visas across the board.",
+          "Eritrea's Information Minister, Yemane Meskel, pushed back forcefully, asserting that London had distorted bilateral communications and resorted to punitive diplomatic measures against ordinary citizens seeking lawful travel.",
+          "Human rights advocates and refugee organizations have raised severe concerns regarding the broader implications. Critics emphasize that Eritrea's harsh internal conditions and open-ended conscription necessitate rigorous protection standards, warning that diplomatic impasses must not undermine legal obligations."
         ],
-        "whatHappened": "The Maldives declared a state of national disaster due to severe impacts from Cyclone Kaani.",
-        "whyItMatters": "Extreme weather events test disaster resilience in geographically vulnerable island territories.",
-        "perspectives": "Government officials emphasize public safety protocols as meteorological models predict continued heavy rainfall."
+        "whatHappened": "Eritrea threatened reciprocal measures after the UK banned all Eritrean visitors due to stalled deportations of rejected asylum seekers.",
+        "whyItMatters": "It marks an aggressive escalation in immigration diplomacy, impacting diaspora families and testing bilateral treaties.",
+        "perspectives": "The UK insists foreign governments must readmit citizens who have no legal right to stay, while Eritrea decries the blanket travel ban as punitive overreach."
       },
       "vocab": [
         {
-          "word": "gale-force winds",
-          "meaning": "vientos con fuerza de temporal o muy intensos"
+          "word": "blanket ban",
+          "meaning": "prohibición total / medida generalizada"
         },
         {
-          "word": "low-lying atolls",
-          "meaning": "atolones de baja altitud sobre el nivel del mar"
+          "word": "reciprocal",
+          "meaning": "recíproco / de correspondencia mutua"
         },
         {
-          "word": "seawater inundation",
-          "meaning": "anegamiento o inundación por agua de mar"
+          "word": "impasse",
+          "meaning": "callejón sin salida / punto muerto en una negociación"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Cyclone lashes Maldives after triggering floods in Sri Lanka"
+          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Eritrea threatens UK with 'reciprocal measures' over visa ban"
+        },
+        {
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+          "originalTitle": "Eritrea condemns UK’s visa ban after clash over migrant returns"
+        },
+        {
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+          "originalTitle": "Home Office bans all Eritreans from visiting UK in unprecedented move"
         }
       ]
     },
@@ -310,101 +340,101 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/435_0_4669_3734/master/4669.jpg?width=140&quality=85&auto=format&fit=max&s=0f5fd5c7cb529ec922d45f652e7d7890",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
       "biasDistribution": {
-        "left": 1,
+        "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El tema enfrenta la decisión soberana del Home Office británico con las protestas del gobierno de Asmara y de ONGs pro-derechos humanos recogidas en The Guardian y la BBC.",
+      "biasAnalysis": "Hechos contrastados mediante diligencias policiales y comunicados judiciales locales en Milwaukee. La información detalla los elementos del ataque sin adjetivación especulativa.",
       "es": {
-        "headline": "Tensión entre Reino Unido y Eritrea tras la suspensión británica de visados a ciudadanos eritreos",
-        "summary": "Londres prohíbe las solicitudes de entrada al acusar a Asmara de no aceptar la repatriación de solicitantes de asilo denegados.",
+        "headline": "Un fallecido en un tiroteo calificado de ataque dirigido en una mezquita de Milwaukee",
+        "summary": "El agresor de 19 años portaba blindaje con simbología nazi y fue abatido por un civil armado tras abrir fuego en el centro religioso.",
         "fullArticle": [
-          "El Ministerio del Interior británico (Home Office) ha formalizado la suspensión total en la concesión de visados para todos los ciudadanos procedentes de Eritrea, en una decisión que el Gobierno de Londres califica de respuesta proporcionada ante la negativa de las autoridades de Asmara a aceptar el retorno de sus nacionales cuya solicitud de asilo ha sido rechazada.",
-          "La medida representa una escalada diplomática de consecuencias directas para familiares, estudiantes y diplomáticos eritreos. El ministro de Información de Eritrea, Yemane Meskel, condenó de forma tajante la decisión británica, acusando al Ejecutivo británico de aplicar castigos colectivos incompatibles con los acuerdos internacionales.",
-          "Organizaciones humanitarias y de apoyo a refugiados han expresado profunda preocupación por la medida, recordando los informes internacionales que documentan un severo reclutamiento militar indefinido y restricciones sistemáticas de libertades básicas en el país africano.",
-          "El litigio migratorio refleja una tendencia más amplia en varias capitales occidentales, que recurren crecientemente a restricciones consulares como mecanismo de presión bilateral sobre terceros Estados para agilizar convenios de repatriación."
+          "Un ataque con arma de fuego en una mezquita de Milwaukee, en el estado de Wisconsin, se ha saldado con una persona muerta y conmoción en la comunidad musulmana local. Las fuerzas de seguridad han catalogado el suceso como una acción violenta deliberadamente dirigida contra la congregación religiosa.",
+          "El atacante, un joven de 19 años pertrechado con chaleco balístico decorado con una esvástica, penetró en el recinto antes de abrir fuego. El agresor resultó abatido en el interior de la mezquita por una persona armada que se encontraba presente entre los fieles.",
+          "Equipos policiales y agencias federales han establecido un perímetro de investigación para examinar la vivienda del autor y sus actividades recientes en entornos digitales con el fin de determinar la existencia de cómplices o redes de odio vinculadas a grupos supremacistas.",
+          "Organizaciones de derechos civiles en Estados Unidos han reiterado su preocupación por el repunte de incidentes violentos motivados por ideologías extremistas contra minorías religiosas, reclamando mayor protección institucional para los centros de culto en todo el país."
         ],
-        "whatHappened": "Reino Unido vetó los visados para ciudadanos de Eritrea ante la falta de cooperación de su gobierno en repatriaciones migratorias.",
-        "whyItMatters": "Sienta un precedente severo en el uso de la política consular como instrumento coercitivo en materia de control de fronteras.",
-        "perspectives": "Londres defiende la exigencia de reciprocidad migratoria; Eritrea y colectivos humanitarios denuncian arbitrariedad y perjuicio a inocentes."
+        "whatHappened": "Un joven de 19 años con chaleco y símbolos nazis mató a una persona en una mezquita de Milwaukee antes de ser abatido por un civil armado.",
+        "whyItMatters": "Vuelve a encender la alerta sobre la violencia supremacista armada contra minorías religiosas en suelo estadounidense.",
+        "perspectives": "Líderes locales piden tipificar el ataque como crimen de odio y reforzar la seguridad en centros de culto, mientras continúa el análisis del perfil del tirador."
       },
       "en": {
-        "headline": "Diplomatic Dispute Intensifies as UK Halts Visa Processing for Eritrean Nationals",
-        "summary": "The Home Office imposes an unprecedented ban after Asmara declines to accept returned asylum applicants.",
+        "headline": "One Dead in Targeted Attack on Milwaukee Mosque Community",
+        "summary": "A 19-year-old assailant carrying neo-Nazi symbols was fatally shot by an armed bystander after opening fire at a local Islamic centre.",
         "fullArticle": [
-          "The UK Home Office has enacted a comprehensive suspension on issuing visitor visas to all Eritrean nationals, citing the Asmara government's ongoing refusal to cooperate with the repatriation of rejected asylum applicants and individuals convicted of offences.",
-          "The unilateral measure marks a notable hardening of British immigration enforcement. In response, Eritrean Information Minister Yemane Meskel condemned the decision, describing the blanket restriction as unfair collective punishment against ordinary citizens.",
-          "Human rights advocates and legal bodies have voiced concern over the ban's implications, pointing to well-documented reports regarding mandatory indefinite national service and civic restrictions within the East African country.",
-          "The confrontation highlights an escalating global dynamic wherein domestic visa channels are increasingly leveraged as geopolitical leverage to enforce compliance on international migrant return agreements."
+          "A deadly shooting at a mosque in Milwaukee, Wisconsin, has left one person dead in what law enforcement officials have characterized as a targeted attack against the local Muslim congregation. The incident occurred during community gatherings, prompting an immediate tactical response.",
+          "According to preliminary police reports, the 19-year-old suspect arrived at the scene equipped with body armor bearing swastika insignias. After initiating gunfire inside the facility, the assailant was fatally shot by an armed individual present among the attendees before further casualties occurred.",
+          "Federal and municipal investigators have launched a broad inquiry into the gunman’s background, reviewing his social media activity and residence to ascertain whether he acted alone or maintained ties to organized white supremacist networks.",
+          "Advocacy groups across the country have reiterated calls for heightened security measures around religious institutions, underscoring persistent concerns regarding ideologically motivated violence targeting faith communities."
         ],
-        "whatHappened": "The UK suspended visitor visas for Eritreans over disagreements concerning the return of failed asylum seekers.",
-        "whyItMatters": "It marks a drastic escalation in leveraging consular access to force bilateral cooperation on migrant deportations.",
-        "perspectives": "The UK asserts immigration law enforcement, whereas Eritrean officials and rights groups call the policy punitive and disproportionate."
+        "whatHappened": "A 19-year-old gunman wearing body armor with a swastika was killed after fatally shooting one person at a Milwaukee mosque.",
+        "whyItMatters": "The tragedy underscores the ongoing domestic threat posed by radicalized white supremacist shooters targeting minority places of worship.",
+        "perspectives": "Civil rights organizations demand federal hate-crime designations and greater protection for worship spaces amid escalating threats."
       },
       "vocab": [
         {
-          "word": "blanket restriction",
-          "meaning": "restricción general o indiscriminada"
+          "word": "body armor",
+          "meaning": "chaleco antibalas / blindaje corporal"
         },
         {
-          "word": "repatriation",
-          "meaning": "repatriación o retorno forzoso a un país de origen"
+          "word": "bystander",
+          "meaning": "transeúnte / testigo presente en el lugar de los hechos"
         },
         {
-          "word": "geopolitical leverage",
-          "meaning": "palanca o ventaja de presión geopolítica"
+          "word": "casualties",
+          "meaning": "víctimas / bajas humanas (muertos y heridos)"
         }
       ],
       "sources": [
         {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-          "originalTitle": "Eritrea condemns UK’s visa ban after clash over migrant returns"
-        },
-        {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Eritreans flee to the mountains as military call-up intensifies"
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
+      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis tecnológico y de cultura digital sobre los cambios en la arquitectura de la web y el cierre de plataformas comunitarias al rastreo libre de motores de IA.",
+      "biasAnalysis": "El fenómeno digital combina métricas reales de tráfico de red y tendencias verificables en Google con el debate social en torno a las puntuaciones del juego más esperado de la década.",
       "es": {
-        "headline": "El cierre de Reddit a los buscadores y la IA abre el debate sobre el fin de la web abierta",
-        "summary": "Steve Huffman defiende el blindaje del contenido de los foros frente a modelos de inteligencia artificial que consumen datos sin generar tráfico.",
+        "headline": "La fiebre por GTA VI satura el tráfico de telecomunicaciones y monopoliza las tendencias",
+        "summary": "Las descargas previas y los debates en torno a las notas en agregadores como Metacritic rompen marcas de actividad en la red española.",
         "fullArticle": [
-          "Durante más de una década, la fórmula recurrente de añadir la palabra 'reddit' al término de cualquier búsqueda en Google constituyó una de las vías más eficientes para encontrar recomendaciones técnicas y experiencias reales de usuarios. Sin embargo, las recientes declaraciones de su director ejecutivo, Steve Huffman, consolidan un viraje estructural en la arquitectura de la plataforma.",
-          "Huffman ha confirmado que la compañía restringirá severamente el acceso de los rastreadores automatizados y de los motores de búsqueda basados en inteligencia artificial, argumentando que las respuestas sintetizadas por los nuevos bots consumen los foros pero no devuelven tráfico ni lectores a las comunidades generadoras del contenido.",
-          "Esta postura ha encendido una intensa discusión entre desarrolladores, archivistas de internet y usuarios habituales. Mientras los defensores de la web abierta alertan sobre la fragmentación y la privatización de los repositorios comunes de conocimiento, las plataformas sostienen que el coste de alimentar modelos externos amenaza su modelo operativo.",
-          "El movimiento de Reddit no es un caso aislado, sino parte de una tendencia generalizada donde grandes repositorios de discusión y medios de comunicación instalan muros infranqueables para proteger sus datos frente a la captura masiva de las grandes tecnológicas."
+          "El ecosistema digital en España y a escala global experimenta jornadas de congestión inédita motivadas por el despliegue del último título de Rockstar Games. La habilitación de las descargas previas de Grand Theft Auto VI en las plataformas de PlayStation y Xbox ha generado picos de tráfico que han puesto a prueba la capacidad de distribución de las principales operadoras de telecomunicaciones.",
+          "Paralelamente, las herramientas de monitorización de tendencias sitúan términos como 'metacritic gta 6' en lo más alto de las búsquedas en España. La comunidad de jugadores debate activamente sobre los ajustes infinitesimales en la media de puntuaciones tras la publicación de nuevas reseñas de prensa especializada internacional.",
+          "Los expertos en infraestructura de telecomunicaciones señalan que lanzamientos de esta escala concentran volúmenes masivos de datos en intervalos temporales muy reducidos, un fenómeno que habitualmente solo se equipara con finales de grandes competiciones deportivas transmitidas en directo.",
+          "El impacto cultural trasciende el nicho habitual de los videojuegos para convertirse en una conversación dominante en redes sociales y foros, donde miles de usuarios comparten el progreso de sus descargas y debaten sobre las mecánicas del juego."
         ],
-        "whatHappened": "Reddit restringe el acceso libre de rastreadores e inteligencias artificiales a sus foros para evitar que aprovechen sus contenidos sin dirigir tráfico.",
-        "whyItMatters": "Cambia radicalmente el funcionamiento de las búsquedas en internet y la disponibilidad de consejos contrastados por comunidades reales.",
-        "perspectives": "Las plataformas defienden su propiedad intelectual frente al saqueo de las IA, mientras la comunidad lamenta la pérdida de una internet colaborativa y abierta."
+        "whatHappened": "Las descargas masivas de GTA VI y la expectación sobre sus análisis colocan al juego en el primer puesto de tendencias y presionan las redes de datos.",
+        "whyItMatters": "Ilustra cómo un lanzamiento de ocio digital moderno tiene el poder de alterar el comportamiento y las capacidades técnicas de internet.",
+        "perspectives": "Los operadores gestionan contingencias técnicas de ancho de banda mientras los foros digitales se dividen entre debates sobre notas de prensa y la expectación jugable."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
-          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
+          "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
+          "originalTitle": "Si hay un videojuego que pueda romper internet, ese es GTA VI: su precarga está dejando picos de récord en tráfico"
+        },
+        {
+          "name": "Google Trends España",
+          "bias": "center",
+          "url": "https://trends.google.com/trending/rss?geo=ES",
+          "originalTitle": "metacritic gta 6"
         }
       ]
     },
@@ -415,33 +445,27 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/11/6b1bceb017ac47-53305518.webp",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia viral sobre la despedida en redes sociales al macaco japonés Punch, contrastada con el comunicado del zoológico de Ichikawa.",
+      "biasAnalysis": "Historia de interés humano y fenómeno de redes sociales confirmada por un comunicado institucional del zoológico de Ichikawa en Japón.",
       "es": {
-        "headline": "Conmoción en redes sociales por la muerte de Punch, el célebre macaco japonés del peluche",
-        "summary": "El zoológico de Ichikawa confirma el fallecimiento del pequeño primate que acumuló millones de visitas en internet.",
+        "headline": "Conmoción en redes tras la muerte de Punch, el pequeño mono japonés que enterneció al mundo con su peluche",
+        "summary": "El zoológico de Ichikawa confirma el fallecimiento del macaco cuya imagen aferrado a un muñeco naranja se convirtió en icono viral.",
         "fullArticle": [
-          "El parque zoológico de la ciudad de Ichikawa, en Japón, ha comunicado oficialmente el fallecimiento de Punch, una cría de macaco de un año que alcanzó celebridad internacional en plataformas digitales durante los últimos meses.",
-          "El animal se convirtió en un fenómeno viral masivo tras publicarse diversos vídeos en los que aparecía aferrado de manera permanente a un muñeco de peluche naranja, proporcionado por los cuidadores de las instalaciones para suplir el apego materno tras haber sido rechazado por su progenitora al nacer.",
-          "Las imágenes generaron una corriente de simpatía en todo el mundo, canalizando debates sobre el cuidado animal en cautividad y el uso del enriquecimiento ambiental para primates en situaciones de desamparo temprano.",
-          "La institución zoológica ha agradecido el apoyo recibido por la comunidad digital y ha anunciado que compartirá los resultados veterinarios pertinentes, habilitando un espacio conmemorativo en sus instalaciones."
+          "Punch, el pequeño mono que conquistó a millones de internautas en todo el mundo tras difundirse imágenes en las que aparecía permanentemente abrazado a un peluche naranja, ha fallecido en Japón. La institución zoológica de Ichikawa confirmó el deceso tras varios días en los que el animal permaneció bajo atención veterinaria intensiva.",
+          "La historia de Punch se viralizó hace meses cuando sus cuidadores compartieron cómo el primate, que había sido rechazado por su madre poco después de nacer, adoptó un juguete de trapo como figura de apego para superar el estrés y encontrar consuelo durante su crianza artificial.",
+          "Las instantáneas y vídeos del animal interactuando con su muñeco acumularon decenas de millones de visualizaciones en plataformas como TikTok, Instagram y X, generando una ola internacional de empatía hacia su recuperación.",
+          "El centro zoológico ha agradecido las muestras de afecto llegadas desde diversos países y ha comunicado que en los próximos días ofrecerá un balance médico detallado sobre las causas de su fallecimiento."
         ],
-        "whatHappened": "Murió a los doce meses de edad Punch, el pequeño macaco del zoológico japonés de Ichikawa que se viralizó por abrazar un peluche.",
-        "whyItMatters": "Ilustra el alcance de los fenómenos de apego emocional colectivo originados en redes sociales en torno al bienestar animal.",
-        "perspectives": "Los cuidadores destacan la labor de acogida realizada, mientras millones de usuarios en redes han expresado sus condolencias."
+        "whatHappened": "Falleció en Japón el mono Punch, cuya historia de apego a un muñeco naranja tras ser rechazado por su madre conmovió a millones de usuarios.",
+        "whyItMatters": "Refleja los mecanismos emocionales que articulan la cultura viral global ante historias de vulnerabilidad animal.",
+        "perspectives": "La comunidad internauta expresa tristeza unánime mientras los cuidadores agradecen la empatía internacional recibida."
       },
       "sources": [
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Punch, the internet-famous monkey, dies aged one at Japanese zoo"
-        },
         {
           "name": "20Minutos Tendencias",
           "bias": "center",
@@ -463,19 +487,19 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Estimaciones de mercado independientes y seguimiento en medios especializados como Vandal sobre el ritmo comercial de ventas de Grand Theft Auto VI a pocas semanas de su estreno.",
+      "biasAnalysis": "Datos analíticos de ventas de firmas de mercado e información de la gala de The Game Awards 2026 recogidos por medios especializados independientes.",
       "es": {
-        "headline": "Grand Theft Auto VI alcanza los 60 millones de copias vendidas en sus primeras semanas en el mercado",
-        "summary": "Los informes de analistas sitúan al título de Rockstar Games a un paso del top 10 histórico del entretenimiento digital tras coronarse en los Game Awards.",
+        "headline": "GTA VI roza los 60 millones de copias vendidas y se corona triunfador en The Game Awards",
+        "summary": "El nuevo título de Rockstar pulveriza los registros de su predecesor al alcanzar en pocas semanas cifras que a otras obras maestras les costó años.",
         "fullArticle": [
-          "El lanzamiento comercial de Grand Theft Auto VI continúa pulverizando registros en la industria del ocio interactivo. De acuerdo con las estimaciones publicadas por la firma de análisis de mercado Alinea Analytics y recogidas por medios del sector, el videojuego de Rockstar Games habría alcanzado ya los 60 millones de unidades distribuidas entre PlayStation 5 y Xbox Series X/S.",
-          "Esta cifra sitúa a la nueva entrega ambientada en el estado ficticio de Leonida a tan solo cinco millones de copias de igualar la trayectoria vitalicia de hitos comerciales como Skyrim y The Witcher 3, un volumen que a su predecesor, Grand Theft Auto V, le llevó más de dos años consolidar en las tiendas.",
-          "El hito comercial coincide con la consagración del título en la gala de The Game Awards 2026, donde se alzó con el máximo galardón de Juego del Año (GOTY), impulsando una nueva oleada de compras de cara al periodo de consumo navideño.",
-          "Pese a que Rockstar Games y Take-Two Interactive aún no han emitido sus cuentas trimestrales definitivas, los datos preliminares ratifican que el impacto económico de la franquicia no tiene parangón en el mercado del entretenimiento global."
+          "Grand Theft Auto VI consolida su condición de acontecimiento comercial y crítico sin precedentes. Tras su lanzamiento, las últimas estimaciones de firmas especializadas en análisis de mercado como Alinea Analytics sitúan las ventas del videojuego en el entorno de los 60 millones de copias en todo el mundo, colocándolo a las puertas del top 10 de títulos más vendidos de la historia de la industria.",
+          "El rendimiento comercial de la obra de Rockstar Games pulveriza los récords de su predecesor, GTA V, que necesitó más de dos años en el mercado para alcanzar cotas similares. El título se encuentra a solo cinco millones de unidades de igualar las marcas acumuladas de clásicos contemporáneos como Skyrim o The Witcher 3.",
+          "El éxito de ventas ha venido acompañado del respaldo institucional de la crítica en la última edición de The Game Awards 2026, donde el título se alzó con el máximo galardón de Juego del Año (GOTY), reconociendo su salto técnico y la complejidad narrativa de su mundo abierto ambientado en el ficticio estado de Leonida.",
+          "Mientras los usuarios exploran las miles de variables narrativas de sus misiones principales, la industria se prepara para el siguiente paso estratégico de la compañía: el despliegue de su vertiente multijugador y la eventual llegada del título a la plataforma de PC."
         ],
-        "whatHappened": "Estimaciones del sector confirman que GTA VI ha rozado los 60 millones de copias vendidas a las pocas semanas de debutar.",
-        "whyItMatters": "Marca un récord absoluto de velocidad comercial en la historia económica del videojuego.",
-        "perspectives": "Los analistas señalan una absorción sin precedentes del mercado de consolas actuales, consolidando a Take-Two como líder indiscutible."
+        "whatHappened": "Grand Theft Auto VI alcanza cerca de 60 millones de copias vendidas en tiempo récord y se lleva el GOTY en The Game Awards 2026.",
+        "whyItMatters": "Confirma la hegemonía económica del sector del videojuego frente al cine y la música en la facturación cultural mundial.",
+        "perspectives": "Los analistas celebran un hito histórico de ventas mientras los jugadores aguardan detalles sobre el modo multijugador online."
       },
       "sources": [
         {
@@ -499,45 +523,45 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/11/20261211188294_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/11/2026121117592137_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información directa sobre el lanzamiento de la primera expansión oficial de contenido para Hollow Knight: Silksong anunciada por Team Cherry y cubierta por los portales españoles de videojuegos.",
+      "biasAnalysis": "Anuncio oficial de Crystal Dynamics durante la ceremonia de The Game Awards contrastado por la cobertura de prensa especializada en videojuegos.",
       "es": {
-        "headline": "Team Cherry lanza 'Sea of Sorrow', la primera gran expansión de contenido para Hollow Knight: Silksong",
-        "summary": "El aclamado metroidvania amplía su mapa de forma gratuita con nuevas zonas oceánicas, jefes y mecánicas para el personaje de Hornet.",
+        "headline": "Crystal Dynamics desvela 'The Lord of the Rings: Legolas' como una aventura de acción fiel al canon de Tolkien",
+        "summary": "Los creadores de Tomb Raider desarrollan un juego en tercera persona que explorará los orígenes del príncipe elfo de la Tierra Media.",
         "fullArticle": [
-          "El estudio independiente Team Cherry ha hecho público el estreno inmediato de 'Sea of Sorrow', la esperada primera gran expansión gratuita para Hollow Knight: Silksong, disponible para todas las plataformas en las que se encuentra disponible la aventura.",
-          "La actualización traslada a la protagonista Hornet a explorar una vasta región oceánica inexplorada que incluye escenarios sumergidos, nuevos patrones de combate, enemigos diseñados específicamente para el entorno acuático y secretos que expanden el trasfondo argumental.",
-          "De acuerdo con las guías facilitadas por los desarrolladores, el acceso al nuevo contenido se activa una vez alcanzado el nudo argumental situado a mitad del segundo acto de la campaña principal, integrándose de forma orgánica en la progresión del título.",
-          "La llegada de esta ampliación consolida la posición del juego como uno de los títulos de acción y plataformas más influyentes del panorama independiente contemporáneo, satisfaciendo las demandas de una comunidad muy activa de jugadores."
+          "Una de las mayores sorpresas surgidas de la gala de The Game Awards ha sido la presentación oficial de The Lord of the Rings: Legolas. El nuevo proyecto corre a cargo de Crystal Dynamics, veterano estudio californiano responsable de las entregas modernas de la saga Tomb Raider, que ahora asume la traslación del universo de J.R.R. Tolkien.",
+          "El título se define como una aventura de acción en tercera persona centrada en combates acrobáticos y exploración vertical. La trama se ubicará en una época previa a los acontecimientos narrados en El Señor de los Anillos, explorando los orígenes y la juventud del príncipe de los elfos silvanos en el Gran Bosque Verde.",
+          "Los responsables de Crystal Dynamics han enfatizado su compromiso estricto con el canon literario de Tolkien, trabajando en coordinación con los albaceas del legado del escritor británico para representar fielmente las culturas élficas y los conflictos territoriales poco explorados en las adaptaciones cinematográficas.",
+          "La recepción entre la comunidad de aficionados ha oscilado entre la expectación por el dinamismo jugable que promete el estudio y la cautela habitual que rodea a cualquier adaptación de la literatura fantástica clásica en la industria interactiva."
         ],
-        "whatHappened": "Team Cherry lanzó por sorpresa y sin coste adicional la expansión 'Sea of Sorrow' para Hollow Knight: Silksong.",
-        "whyItMatters": "Añade contenido sustancial sin coste en un mercado caracterizado a menudo por microtransacciones y pases de pago.",
-        "perspectives": "La crítica y la comunidad celebran la fidelidad al modelo clásico de expansiones gratuitas impulsado por el estudio australiano."
+        "whatHappened": "Crystal Dynamics anunció un nuevo juego de acción en tercera persona centrado en los orígenes de Legolas en el universo de Tolkien.",
+        "whyItMatters": "Supone la primera gran producción de alto presupuesto centrada exclusivamente en el personaje élfico y promete rigor literario.",
+        "perspectives": "Los desarrolladores defienden el potencial de contar historias que Tolkien solo esbozó, mientras los seguidores vigilan el respeto al canon original."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026345058/ya-esta-disponible-sea-of-sorrow-la-gran-expansion-gratuita-de-hollow-knight-silksong-novedades-y-como-acceder/",
-          "originalTitle": "Ya est disponible Sea of Sorrow, la gran expansin gratuita de Hollow Knight: Silksong: novedades y cmo acceder"
+          "url": "https://vandal.elespanol.com/noticia/2026345056/the-lord-of-the-rings-legolas-desvela-sus-primeros-detalles-y-promete-ser-fiel-a-la-obra-de-tolkien/",
+          "originalTitle": "The Lord of the Rings: Legolas desvela sus primeros detalles y promete ser fiel a la obra de Tolkien"
         },
         {
           "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/hollow-knight-silksong/guias-y-trucos/como-acceder-al-dlc-sea-of-sorrow-hollow-knight-silksong",
-          "originalTitle": "Cómo acceder al DLC Sea of Sorrow en Hollow Knight Silksong"
+          "url": "https://www.3djuegos.com/juegos/the-lord-of-the-rings-legolas/noticias/muchos-creen-conocer-a-legolas-gracias-a-peliculas-senor-anillos-tolkien-apenas-hablo-ahi-esta-potencial-su-nuevo-juego",
+          "originalTitle": "Muchos creen conocer a Legolas gracias a las películas de El Señor de los Anillos. Tolkien apenas habló de él y ahí está el potencial de su nuevo juego"
         }
       ]
     },
     {
       "id": "tec-1",
       "category": "tecnologia",
-      "importance": 5,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -547,19 +571,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura institucional y económica contrastada sobre el acuerdo legal alcanzado entre el Consejo de la Unión Europea y el Parlamento Europeo en torno a la moneda digital comunitaria.",
+      "biasAnalysis": "Acuerdo institucional vinculante cerrado entre el Consejo de la UE y el Parlamento Europeo tras años de deliberaciones formales.",
       "es": {
-        "headline": "La Unión Europea aprueba el marco regulatorio vinculante para el euro digital",
-        "summary": "Tras tres años de negociación, el Parlamento y el Consejo cierran el acuerdo que regulará la versión electrónica del efectivo respaldada por el BCE.",
+        "headline": "La Unión Europea aprueba el euro digital y sienta las bases para su entrada en vigor",
+        "summary": "Los negociadores comunitarios cierran el marco legal para emitir la versión electrónica del efectivo del Banco Central Europeo.",
         "fullArticle": [
-          "Las instituciones de la Unión Europea han concluido esta madrugada un acuerdo político vinculante entre el Consejo de la UE y el Parlamento Europeo que allana definitivamente el camino para la emisión e implantación del euro digital.",
-          "El proyecto, que ha requerido más de tres años de negociaciones técnicas y legislativas, tiene como objetivo dotar a los ciudadanos y empresas de la eurozona de una alternativa pública y electrónica al dinero en efectivo, respaldada de manera directa por el Banco Central Europeo y libre de comisiones básicas de uso.",
-          "El texto acordado presta especial atención a la salvaguarda de la privacidad individual y a los pagos fuera de línea (offline), garantizando niveles de anonimato comparables al papel moneda en transacciones de bajo importe, al tiempo que fija límites a la acumulación de depósitos digitales para proteger la estabilidad del sistema bancario comercial.",
-          "Una vez ratificado formalmente por el pleno de la Eurocámara y los Estados miembros, el Banco Central Europeo podrá iniciar la fase técnica de despliegue piloto, proyectando su disponibilidad al público general en los próximos ejercicios."
+          "Tras más de tres años de complejas deliberaciones técnicas y políticas, los equipos negociadores del Consejo de la Unión Europea y el Parlamento Europeo han alcanzado un acuerdo vinculante sobre la implantación del euro digital. La moneda electrónica respaldada por el Banco Central Europeo (BCE) encara de este modo su fase definitiva de desarrollo legal.",
+          "El euro digital está concebido para actuar como un complemento electrónico del dinero en efectivo tradicional, permitiendo transacciones minoristas instantáneas, gratuitas y accesibles para todos los ciudadanos y empresas dentro de la eurozona, tanto con conexión a la red como en modalidades sin conectividad.",
+          "Uno de los puntos clave del pacto legislativo ha sido la protección de la privacidad del usuario, equiparándola en la medida de lo técnicamente posible a la confidencialidad que ofrece el dinero metálico, así como el establecimiento de límites máximos de depósito para evitar fugas repentinas de liquidez en las entidades bancarias comerciales.",
+          "El BCE y los reguladores comunitarios comenzarán ahora las pruebas operativas de infraestructura informática antes de su despliegue progresivo, que busca salvaguardar la soberanía monetaria europea frente a gigantes tecnológicos y sistemas de pago extracomunitarios."
         ],
-        "whatHappened": "Las instituciones comunitarias pactaron el marco legal definitivo para la entrada en vigor del euro digital.",
-        "whyItMatters": "Permitirá realizar pagos electrónicos directos con respaldo del banco central sin dependencia obligatoria de emisores privados de tarjetas.",
-        "perspectives": "Los reguladores destacan la soberanía financiera europea frente a gigantes tecnológicos, mientras el sector financiero vigila el impacto sobre los depósitos."
+        "whatHappened": "Las instituciones de la UE pactaron la normativa definitiva para lanzar el euro digital como alternativa pública y electrónica al efectivo.",
+        "whyItMatters": "Cambiará la forma de realizar pagos cotidianos y garantiza un medio de pago soberano frente a plataformas privadas extranjeras.",
+        "perspectives": "Las autoridades comunitarias defienden la inclusión financiera y la soberanía del euro, mientras la banca comercial vigila los topes de tenencia para evitar tensiones de liquidez."
       },
       "sources": [
         {
@@ -577,80 +601,74 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://i.blogs.es/772160/2026-12-10-00_00_2026-12-10-23_59_sentinel-2_l2a_true_color/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información sobre estándares técnicos de trazabilidad de imágenes y vídeo digital desarrollada a partir de la actualización de herramientas de Google y el consorcio C2PA en The Verge.",
+      "biasAnalysis": "Datos científicos y de observación de la Tierra contrastados a través de las imágenes de alta resolución del programa satelital europeo Copernicus.",
       "es": {
-        "headline": "Google integra el estándar C2PA en SynthID para certificar imágenes y vídeos generados por IA",
-        "summary": "La herramienta de detección incorpora credenciales de procedencia abiertas para identificar contenidos sintéticos y ediciones en la red.",
+        "headline": "Los satélites de Copernicus detectan una mancha de 20 kilómetros cuadrados en el Mar Menor",
+        "summary": "Las imágenes del Sentinel-2 muestran una turbidez anómala que amenaza con frenar la luz que necesitan las praderas marinas.",
         "fullArticle": [
-          "Google ha anunciado una actualización clave en su herramienta de detección SynthID al incorporar la lectura y validación de metadatos del estándar C2PA (Coalition for Content Provenance and Authenticity), ampliando su capacidad para certificar la procedencia de archivos multimedia.",
-          "Hasta la fecha, SynthID operaba principalmente a través de marcas de agua digitales imperceptibles aplicadas por los propios modelos desarrollados por Google. Con la adhesión activa al estándar abierto C2PA, el detector podrá cotejar credenciales criptográficas añadidas por dispositivos de captura y software de terceros.",
-          "Esta convergencia tecnológica pretende dar respuesta a la proliferación masiva de montajes hiperrealistas y desinformación generada por inteligencia artificial, permitiendo a plataformas informativas y usuarios auditar de manera inmediata la cadena de custodia de una imagen.",
-          "Pese al avance técnico, los especialistas en ciberseguridad advierten que las credenciales de procedencia aún pueden ser vulneradas si las imágenes son recomprimidas o capturadas directamente desde la pantalla, subrayando la necesidad de estándares defensivos multicapa."
+          "Los satélites del programa europeo de observación de la Tierra, Copernicus, han detectado una llamativa mancha blanquecina de unos 20 kilómetros cuadrados en el interior de la laguna litoral del Mar Menor, en la Región de Murcia. Las imágenes capturadas por el sensor Sentinel-2 muestran la extensión de este fenómeno en capas de color real.",
+          "La formación de esta anomalía en las aguas lagunares ha generado inquietud entre la comunidad científica y los ecólogos marinos. El principal riesgo asociado radica en la reducción de la penetración de la luz solar hacia el fondo, lo que podría impedir la fotosíntesis y asfixiar las praderas de vegetación subacuática que sostienen el equilibrio biológico del enclave.",
+          "Los expertos analizan el origen de la mancha, evaluando si responde a una resuspensión de sedimentos de carbonato cálcico provocada por corrientes de viento o a nuevos desequilibrios químicos relacionados con aportes de agua dulce o escorrentías agrícolas.",
+          "La detección satelital temprana permite a las administraciones públicas y centros de investigación monitorizar en tiempo real la dispersión del fenómeno antes de adoptar eventuales medidas de mitigación para preservar este frágil ecosistema costero."
         ],
-        "whatHappened": "Google habilitó la compatibilidad con el estándar abierto C2PA dentro de su tecnología SynthID para auditar orígenes y manipulaciones de IA.",
-        "whyItMatters": "Facilita herramientas técnicas estandarizadas para verificar si una imagen o vídeo informativo ha sido alterado digitalmente.",
-        "perspectives": "Las grandes tecnológicas defienden los estándares de consenso, mientras expertos independientes recuerdan los límites de la criptografía frente a capturas manuales."
+        "whatHappened": "El satélite Sentinel-2 de Copernicus captó una gran mancha blanquecina de 20 km² en las aguas del Mar Menor que amenaza las praderas marinas.",
+        "whyItMatters": "La falta de luz en el fondo puede reactivar crisis de anoxia y degradar aún más la biodiversidad del ecosistema lagunar.",
+        "perspectives": "Los científicos investigan si se trata de un fenómeno geológico natural o de un nuevo episodio de estrés ambiental por escorrentías."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-          "originalTitle": "Google’s SynthID Detector is checking for C2PA metadata now"
+          "url": "https://www.xataka.com/ecologia-y-naturaleza/mancha-blanca-20-kilometros-cuadrados-avanza-mar-menor-amenaza-ahogar-sus-praderas-submarinas",
+          "originalTitle": "Una mancha blanca de 20 kilómetros cuadrados avanza en el Mar Menor: amenaza con ahogar sus praderas submarinas"
         }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/KTSVO4PIMRGY3MGFZC3IMCGCQU.jpg?auth=2af308f676604e3caf22df11992ae229c8e4f6c672aebb6380ffa8afe5a430c7",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/ON32DKUIAZOVBEI6PU6N7GTTU4.jpg?auth=45d14be24c9546d548dc628f22466165fd6044a24ddb71fb34d600d08dcff9f1",
       "biasDistribution": {
         "left": 0,
-        "center": 3,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen polideportivo neutral que compila la jornada continental de baloncesto y fútbol a partir de las crónicas de los diarios Marca y AS.",
+      "biasAnalysis": "Crónica polideportiva basada en la final disputada de la Copa NBA y las declaraciones públicas de Valentino Rossi recogidas en medios deportivos.",
       "es": {
-        "headline": "El Barcelona tropieza en Belgrado en Euroliga y queda fijado el cuadro de España en el Mundial femenino",
-        "summary": "Quinta derrota consecutiva de los azulgranas en Europa mientras la selección femenina de fútbol conoce a sus rivales de grupo en Brasil.",
+        "headline": "Los Celtics se alzan con la Copa NBA y Valentino Rossi reabre la polémica histórica de MotoGP",
+        "summary": "Boston conquista el torneo de Copa liderado por Jayson Tatum mientras el piloto italiano vuelve a culpar a Márquez del desenlace del Mundial de 2015.",
         "fullArticle": [
-          "La jornada deportiva deja el bache continuado del FC Barcelona de baloncesto en la Euroliga tras encajar en Belgrado ante el Partizán su quinta derrota consecutiva en la competición continental. Pese a un inicio equilibrado, el conjunto dirigido por Sekulic cedió terreno en el último cuarto frente a la solidez táctica de los locales liderados por Carlik Jones.",
-          "Por su parte, en el panorama futbolístico, la selección española femenina ya conoce su itinerario para la Copa del Mundo de Brasil del próximo verano: el sorteo celebrado determinó que el combinado nacional compartirá el Grupo B junto a las selecciones de Australia, Argentina y Malaui, disputando la fase inicial con el objetivo de revalidar su cetro internacional.",
-          "Asimismo, en la competición liguera masculina, el Elche estrenó nueva etapa en el banquillo con un empate sin goles frente al Sevilla, mientras el Atlético de Madrid confirmó avances defensivos en sus últimos compromisos europeos.",
-          "El fin de semana polideportivo continuará con la disputa de las jornadas de LaLiga EA Sports y los encuentros decisivos de la jornada 16 de la Euroliga para Real Madrid y Baskonia."
+          "La jornada deportiva deja el éxito de Boston Celtics, que sumaron un nuevo título a sus vitrinas al proclamarse campeones de la Copa NBA tras derrotar a los San Antonio Spurs en el emblemático parqué de Indiana. Con Jayson Tatum galardonado como Jugador Más Valioso (MVP) de la fase final y una sólida actuación colectiva, los de Massachusetts confirmaron su dominio competitivo.",
+          "En el panorama del motor, la actualidad ha venido marcada por el regreso de la discordia histórica en MotoGP. En unas controvertidas declaraciones públicas, Valentino Rossi insistió en no haber superado lo ocurrido en el campeonato del mundo de 2015, señalando que la intervención de Marc Márquez fue inaceptable y le privó de alcanzar su décimo entorchado mundial.",
+          "El fútbol europeo, por su parte, se prepara para el inédito derbi de la capital francesa entre el Paris Saint-Germain y el emergente Paris FC, un duelo entre el primer y tercer clasificado de la liga gala que pone a prueba la hegemonía del proyecto parisino tradicional.",
+          "En el fútbol español, los clubes de Primera División afinan su preparación táctica para la próxima jornada del campeonato con especial atención a las ruedas de prensa previas y los ajustes en las alineaciones titulares."
         ],
-        "whatHappened": "El Barça de baloncesto cayó en Belgrado en Euroliga y la selección femenina de fútbol conoció a sus rivales mundialistas: Australia, Argentina y Malaui.",
-        "whyItMatters": "Marca la trayectoria de los clubes españoles en Europa y despeja el camino competitivo de España hacia el Mundial femenino de Brasil.",
-        "perspectives": "Autocrítica en el cuerpo técnico azulgrana por la racha negativa, mientras en la federación de fútbol existe optimismo cauto tras el sorteo."
+        "whatHappened": "Boston Celtics ganó la Copa NBA con Tatum de MVP y Valentino Rossi revivió sus críticas a Marc Márquez por el título de 2015.",
+        "whyItMatters": "Combina el palmarés del torneo de baloncesto estadounidense con el debate latente sobre una de las rivalidades más intensas del motociclismo.",
+        "perspectives": "La afición de Boston celebra un nuevo trofeo para su dinastía mientras el entorno del motociclismo se divide ante la persistencia de las quejas de Rossi."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/baloncesto/la-venganza-de-penarroya-f202612-n/",
-          "originalTitle": "La venganza de Peñarroya"
+          "url": "https://as.com/baloncesto/nba/los-celtics-diversifican-su-palmares-f202612-n/",
+          "originalTitle": "Los Celtics diversifican su palmarés"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/femenino/grupazo-en-el-mundial-una-historica-una-cenicienta-y-argentina-f202612-n/",
-          "originalTitle": "Grupazo Mundial: una histórica, una cenicienta y Argentina"
-        },
-        {
-          "name": "Marca",
-          "bias": "center",
-          "url": "https://www.marca.com/futbol/atletico/2026/12/10/paso-frente.html",
-          "originalTitle": "Un paso al frente"
+          "url": "https://as.com/motor/motociclismo/si-marquez-no-me-hubiera-hecho-perder-yo-tambien-tendria-10-titulos-f202612-n/",
+          "originalTitle": "“Si Márquez no me hubiera hecho perder, yo también tendría 10 títulos”"
         }
       ]
     }
