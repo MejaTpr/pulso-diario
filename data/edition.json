@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T07:15:12.041Z",
-  "dailyDigest": "Las negociaciones entre el Partido Popular y Vox para perfilar su programa común marcan la agenda política nacional mientras el regreso de Carles Puigdemont constata la fragmentación independentista. En el plano internacional, Serbia decreta luto nacional tras una grave explosión industrial y Bélgica afronta una nueva crisis de gobierno.",
+  "generatedAt": "2026-12-13T22:07:43.331Z",
+  "dailyDigest": "La política española avanza hacia un escenario de transición con las conversaciones programáticas entre el PP y Vox, mientras el regreso de Carles Puigdemont sacude el panorama catalán. En el ámbito internacional y tecnológico, destacan las investigaciones tras la explosión en Serbia y el impacto masivo de la industria del videojuego encabezada por GTA VI.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,38 +10,44 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b115954a59df8-20804160.webp",
+      "imageUrl": "https://static.eldiario.es/clip/166e70ab-d9af-462a-8ca7-dd3ff3242f99_16-9-discover-aspect-ratio_default_0_x523y288.jpg",
       "biasDistribution": {
-        "left": 1,
+        "left": 2,
         "center": 1,
         "right": 1
       },
-      "biasAnalysis": "La cobertura de las conversaciones entre el PP y Vox evidencia un claro contraste de enfoques: mientras la prensa progresista pone el acento en las tensiones jurídicas con el marco europeo y el endurecimiento migratorio, las cabeceras conservadoras destacan el clima de entendimiento y el avance pragmático hacia un cambio de ciclo político.",
+      "biasAnalysis": "La cobertura sobre las conversaciones entre el Partido Popular y Vox muestra encuadres divergentes. Mientras los medios de izquierda ponen el foco en las dificultades jurídicas de sus pactos y las exigencias de Vox sobre inmigración, la prensa de centro y derecha resalta la sintonía en el programa económico y la búsqueda de un relevo institucional ordenado.",
       "es": {
-        "headline": "PP y Vox avanzan en las bases de su programa común y exploran los límites legales de la política migratoria",
-        "summary": "Las dos formaciones constatan sintonía en sus primeros contactos oficiales tras los comicios generales, mientras los equipos jurídicos analizan el encaje del nuevo reglamento europeo de retorno.",
+        "headline": "PP y Vox aceleran la negociación de su programa común para la investidura",
+        "summary": "Ambas formaciones intensifican los contactos presenciales para sellar un acuerdo programático antes de abordar la estructura del futuro Ejecutivo.",
         "fullArticle": [
-          "El Partido Popular y Vox han iniciado formalmente las conversaciones presenciales destinadas a redactar un programa de gobierno conjunto tras el escenario parlamentario surgido de las elecciones del 29-N. A través de un comunicado emitido simultáneamente por ambas organizaciones, los equipos negociadores calificaron los primeros intercambios de positivos, subrayando un clima de entendimiento mutuo que, por el momento, deja para una fase posterior la discusión sobre la estructura ministerial y la entrada explícita de miembros del partido de Santiago Abascal en el Consejo de Ministros.",
-          "Uno de los puntos centrales del debate programático gira en torno a la política migratoria y de extranjería. Dirigentes del PP han comenzado a explorar el encaje que los postulados de deportación y endurecimiento de residencia defendidos por Vox podrían tener bajo el nuevo reglamento europeo de retorno. Si bien la normativa comunitaria contempla la aceleración de expulsiones para condenados en vía penal y la posibilidad de convenios en terceros países, juristas consultados advierten de que el marco de la Unión Europea veta cualquier mecanismo de expulsión colectiva o indiscriminada.",
-          "En el terreno internacional, Santiago Abascal ha reforzado este discurso durante su intervención en el congreso del partido Hermanos de Italia en Roma, donde defendió un replanteamiento de la soberanía fronteriza y apeló a una Europa de las naciones frente a las directivas de Bruselas. La ejecutiva de Vox busca trasladar esa presión a los acuerdos autonómicos y estatales, instando a los populares a adoptar posiciones nítidas en materias como la seguridad ciudadana y la revisión de leyes de memoria histórica.",
-          "Por su parte, desde el sector socialista en funciones y diversas organizaciones sociales se ha alertado sobre el impacto que estas medidas tendrían en la convivencia y en los derechos de las personas migrantes. A pesar de las advertencias de la oposición, los negociadores de ambas formaciones mantienen reuniones discretas para consolidar un paquete económico y fiscal antes de abordar definitivamente la investidura."
+          "Las delegaciones negociadoras del Partido Popular y de Vox han formalizado en las últimas horas sus primeros encuentros presenciales de trabajo, con el objetivo prioritario de fijar un programa de gobierno conjunto antes de abrir el debate sobre la composición y reparto de carteras del futuro Consejo de Ministros.",
+          "A través de un comunicado conjunto de idéntico redactado, ambas organizaciones han calificado el ambiente de las conversaciones de constructivo, señalando que la sintonía sobre las prioridades legislativas es amplia y que los equipos técnicos avanzan en la armonización de medidas fiscales, regulatorias y de seguridad jurídica.",
+          "No obstante, el debate migratorio y las políticas de retorno asoman como uno de los principales escollos técnicos de la mesa de diálogo. Desde las filas populares se insiste en acotar cualquier endurecimiento legal dentro de los márgenes del nuevo reglamento europeo de retorno, descartando medidas de expulsión masiva que colisionen con los tratados internacionales.",
+          "Paralelamente, el líder del PP, Alberto Núñez Feijóo, ha solicitado formalmente al presidente del Gobierno en funciones la activación de un equipo de enlace para acometer un traspaso de poderes ordenado en la Administración General del Estado de cara a las próximas semanas."
         ],
-        "whatHappened": "PP y Vox emitieron un comunicado conjunto confirmando avances en su programa común tras sus primeras reuniones presenciales, con especial atención a las directivas comunitarias sobre migración.",
-        "whyItMatters": "El resultado de estas negociaciones determinará la gobernabilidad de España durante la próxima legislatura y el rumbo de las políticas fiscales, migratorias e institucionales.",
-        "perspectives": "Desde la izquierda se advierte del riesgo de vulnerar convenios internacionales con medidas xenófobas; la derecha destaca la normalización de un cambio institucional respaldado por las urnas."
+        "whatHappened": "PP y Vox han iniciado reuniones presenciales para cerrar un programa conjunto antes de debatir si conformarán una coalición formal.",
+        "whyItMatters": "Define las bases normativas y los compromisos políticos del próximo ciclo de gobernabilidad en España.",
+        "perspectives": "La izquierda alerta sobre la asunción de tesis de Vox en extranjería y servicios públicos, mientras la derecha prioriza la urgencia del cambio institucional y la estabilidad parlamentaria."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/pp-vox-avanzan-un-programa-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html",
-          "originalTitle": "El PP y Vox avanzan en un programa conjunto en sus primeras reuniones \"presenciales\" y aplazan el debate sobre formar coalición"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/vox-asegura-negociaciones-pp-avanzan-forma-positiva-espera-alcanzar-acuerdo-posible_1_13733273.html",
+          "originalTitle": "Vox asegura que las negociaciones con el PP avanzan \"de forma positiva\" y espera alcanzar el acuerdo \"lo antes posible\""
         },
         {
           "name": "El País",
           "bias": "left",
           "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
           "originalTitle": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno"
+        },
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/pp-vox-avanzan-un-programa-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html",
+          "originalTitle": "El PP y Vox avanzan en un programa conjunto en sus primeras reuniones \"presenciales\" y aplazan el debate sobre formar coalición"
         },
         {
           "name": "El Mundo",
@@ -55,28 +61,28 @@
       "id": "esp-2",
       "category": "espana",
       "importance": 4,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/13/ep-RcRyxeYRhQpWF1Ymefa7YdL-1200x840@diario_abc.jpg",
+      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970961296584.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 1,
-        "right": 1
+        "left": 0,
+        "center": 2,
+        "right": 2
       },
-      "biasAnalysis": "La llegada de Carles Puigdemont es descrita por los medios de centro-derecha como un fracaso de movilización desprovisto de épica, mientras los medios progresistas matizan el simbolismo del retorno frente a la pérdida real de poder parlamentario de Junts y el ascenso de formaciones rivales.",
+      "biasAnalysis": "Los medios conservadores describen el retorno de Carles Puigdemont con severidad crítica, tildándolo de puesta en escena nostálgica que divide a la sociedad, mientras los medios de centro se centran en el impacto institucional, la soledad política del expresidente y la negativa del Govern socialista a avalar el acto.",
       "es": {
-        "headline": "Puigdemont regresa a Cataluña tras nueve años en el extranjero en un escenario político transformado",
-        "summary": "El expresidente de la Generalitat reaparece en Barcelona arropado por sus bases pero sin la capacidad de arrastre institucional de convocatorias anteriores.",
+        "headline": "El regreso anunciado de Puigdemont reabre la pugna por el liderazgo soberanista",
+        "summary": "El expresidente catalán culmina nueve años fuera de España con un acto público sin respaldo del Govern ni de la oposición constitucionalista.",
         "fullArticle": [
-          "Nueve años después de su marcha al extranjero tras la declaración unilateral de independencia de 2017, Carles Puigdemont ha regresado a España y ha protagonizado su primer acto público en Barcelona. El líder de Junts compareció en el entorno del parque de la Ciutadella arropado por cuadros de su partido y varios centenares de simpatizantes, en una jornada en la que no se registraron detenciones y que contó con la ausencia deliberada de representantes del Govern de la Generalitat.",
-          "El regreso de Puigdemont se produce en una Cataluña sensiblemente distinta a la que abandonó en otoño de 2017. El actual Ejecutivo autonómico, encabezado por el socialista Salvador Illa, mantiene como prioridades la gestión de los servicios públicos y la crisis del acceso a la vivienda, mientras el movimiento independentista acusa una severa fragmentación tanto parlamentaria como social, reflejada en el desgaste continuado en las últimas citas electorales.",
-          "Durante su discurso, Puigdemont reivindicó la legitimidad política del referéndum del 1 de octubre e intentó apelar a la reconstitución del frente soberanista. No obstante, analistas políticos señalan la creciente presión que sufre su formación no solo por la pujanza de Esquerra Republicana, sino también por el auge de nuevas fuerzas identitarias de corte conservador como Aliança Catalana, que disputan el electorado tradicional nacionalista.",
-          "Las reacciones de los partidos estatales han sido inmediatas. Las formaciones de la oposición constitucionalista han calificado el evento de ejercicio de nostalgia estéril alejado de las preocupaciones reales de la ciudadanía, mientras que dentro de la dirección de Junts se asume que la vuelta del dirigente abre una etapa de reestructuración interna ante el próximo ciclo municipal."
+          "Nueve años después de abandonar España en 2017, el expresidente de la Generalitat Carles Puigdemont ha formalizado su vuelta a Cataluña para participar en un acto con dirigentes vinculados al 1 de Octubre, marcando un nuevo capítulo en la política regional.",
+          "El regreso se produce en un escenario político sustancialmente modificado respecto al de la última década: la Generalitat está presidida por Salvador Illa, el bloque independentista arrastra una notable fragmentación interna y las prioridades de la ciudadanía se han desplazado hacia materias como la vivienda y la gestión pública.",
+          "Desde el actual Ejecutivo catalán han descartado participar en el evento, señalando que la retórica del líder de Junts representa una vuelta a la confrontación del pasado, si bien habían ofrecido un protocolo estrictamente institucional en la sede del Palau de la Generalitat que no fructificó.",
+          "Con la mirada puesta en el ciclo electoral que culminará con las municipales de mayo y las posteriores autonómicas, Junts encara el reto de redefinir su estrategia territorial en un clima de pérdida de respaldo electoral y de reconfiguración del tablero parlamentario."
         ],
-        "whatHappened": "Carles Puigdemont volvió a España tras nueve años y encabezó un acto en Barcelona sin incidentes judiciales pero con una asistencia sensiblemente menor que en años anteriores.",
-        "whyItMatters": "El regreso marca el fin simbólico del ciclo de 2017 y sitúa al independentismo frente al reto de redefinir su estrategia política ante un Parlament controlado por el PSC.",
-        "perspectives": "La derecha censura la condescendencia judicial y tacha el acto de farsa agotada; sectores nacionalistas defienden la legitimidad histórica del dirigente y buscan reorganizar sus filas."
+        "whatHappened": "Carles Puigdemont regresa a Cataluña tras nueve años en Bélgica para protagonizar un acto político con figuras del 1-O sin la presencia del Govern.",
+        "whyItMatters": "Modifica la correlación de fuerzas dentro del independentismo catalán y tensiona el debate institucional en plena transición nacional.",
+        "perspectives": "Desde Junts se plantea como una victoria jurídica y de dignidad política, mientras el PSC e Illa reclaman superar el conflicto y los partidos conservadores lo califican de retroceso democrático."
       },
       "sources": [
         {
@@ -86,16 +92,22 @@
           "originalTitle": "Puigdemont llega mañana a España nueve años después de su fuga y se citará con los dirigentes del 1-O en un acto al que no acudirá el Govern"
         },
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/catalunya/puigdemont-epica-regreso-realidad-junts_129_13732046.html",
-          "originalTitle": "Puigdemont, la épica del regreso y la realidad de Junts"
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/cataluna/asi-es-catalunya-que-llega-puigdemont-gobierno-socialista-illa-independentismo-dividido-vivienda-primera-preocupacion_7071326_0.html",
+          "originalTitle": "Así es la Catalunya a la que llega Puigdemont: gobierno socialista de Illa, independentismo dividido y la vivienda, primera preocupación"
         },
         {
-          "name": "ABC",
+          "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.abc.es/espana/cataluna/puigdemont-aterrizaje-forzoso-tras-epica-carton-piedra-20261213022754-nt.html",
-          "originalTitle": "Puigdemont, aterrizaje forzoso tras la épica de cartón piedra"
+          "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d7eddfdddff90038b459f.html",
+          "originalTitle": "Puigdemont, el regreso de un jarrón belga que incomoda a todos"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1e9ecc21efa08e718b4595.html",
+          "originalTitle": "El Govern de Salvador Illa ve en el discurso de Carles Puigdemont \"un retorno al pasado de confrontación\""
         }
       ]
     },
@@ -105,39 +117,33 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/09/6b19735b32a555-20458504.jpeg",
+      "verdict": "bulo_desmentido",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b1c32e8c5126portada-38-webp.webp",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "La información procede de resoluciones y providencias de la Audiencia Nacional recogidas por agencias y prensa generalista, reflejando el debate procesal entre la labor investigadora de la Guardia Civil y la estrategia jurídica del partido gubernamental en funciones.",
+      "biasAnalysis": "El contenido examinado carece por completo de respaldo probatorio o documental. Se trata de una campaña desinformativa en plataformas sociales que tergiversa testimonios de escoltas sobre el terrorismo de ETA para fabricar acusaciones falsas contra figuras públicas.",
       "es": {
-        "headline": "El juez Pedraz defiende la investigación de la UCO y fija declaraciones clave para el mes de enero",
-        "summary": "El magistrado de la Audiencia Nacional descarta pronunciarse sobre la imputación del presidente en funciones antes de interrogar a testigos y exaltos cargos.",
+        "headline": "Desmentida la falsedad difundida en redes sobre el pasado de Lidia Bedman",
+        "summary": "Los verificadores desmontan una teoría conspirativa que manipula relatos televisivos sobre antiguos escoltas en el País Vasco.",
         "fullArticle": [
-          "El magistrado de la Audiencia Nacional Santiago Pedraz ha dictado una providencia en la que respalda formalmente los informes periciales elaborados por la Unidad Central Operativa (UCO) de la Guardia Civil, respondiendo a las objeciones presentadas por miembros del Gobierno en funciones respecto a las conclusiones policiales de la causa.",
-          "En su escrito, el juez instructor recuerda que las pesquisas desarrolladas por la Policía Judicial forman parte de sus atribuciones legalmente conferidas y constituyen un deber de colaboración inexcusable con la Administración de Justicia. Con ello, la Sala rechaza desestimar de plano las diligencias solicitadas en la pieza separada.",
-          "Asimismo, Pedraz ha fijado para el próximo mes de enero las comparecencias en sede judicial del exsecretario de Organización del PSOE Santos Cerdán, de Leire Díez y del empresario Javier Pérez Dolset. El magistrado ha reiterado que no tomará ninguna decisión procesal relativa a la citación o imputación del presidente Pedro Sánchez hasta haber concluido esta ronda testifical y examinado las declaraciones de los investigados.",
-          "El juzgado ha dado además un plazo improrrogable que vence el 21 de diciembre para que los servicios jurídicos del PSOE aporten la documentación interna previamente requerida, advirtiendo de que su incumplimiento podría derivar en diligencias por presunto delito de desobediencia a la autoridad judicial."
+          "Durante las últimas semanas se ha viralizado en distintas redes sociales una narrativa difamatoria que aseguraba falsamente que Lidia Bedman había trabajado en el pasado en servicios de compañía y que así había conocido a su actual cónyuge, el presidente de Vox, Santiago Abascal.",
+          "Las investigaciones de verificación han revelado que el origen del rumor se basa en la descontextualización premeditada de un episodio del programa de reportajes Salvados, titulado 'Txakurras', en el que se entrevistaba a antiguos escoltas de seguridad privada que protegieron a cargos públicos amenazados por la banda terrorista ETA.",
+          "Los mensajes en internet confundieron o manipularon intencionadamente el término en inglés 'escort' con la labor de escolta de protección que desempeñaron los agentes que cubrían la seguridad personal de cargos políticos durante los años de violencia en el País Vasco.",
+          "Los equipos de verificación concluyen que no existe ninguna prueba ni testimonio real que sostenga tales acusaciones, tratándose de una construcción enteramente falsa ideada para el descrédito personal y viralizada a través de perfiles anónimos."
         ],
-        "whatHappened": "El juez de la Audiencia Nacional Santiago Pedraz defendió las actuaciones de la UCO y citó para enero a varios implicados en la investigación de las presuntas tramas de fontanería política.",
-        "whyItMatters": "El proceso judicial mantiene en el foco mediático las prácticas internas del partido saliente de Moncloa en pleno proceso de transición parlamentaria.",
-        "perspectives": "La instrucción sostiene que actúa con estricto apego procesal; las defensas alegan que ciertos informes de la policía judicial contienen conjeturas sin sustento fáctico suficiente."
+        "whatHappened": "Maldita.es desmiente una teoría que asociaba de forma calumniosa a Lidia Bedman con actividades de prostitución a raíz de una manipulación léxica.",
+        "whyItMatters": "Evidencia los mecanismos de intoxicación informativa orientados a la difamación personal de dirigentes públicos y sus familias.",
+        "perspectives": "No existe controversia política: se trata de una falsedad técnica desmentida mediante la comprobación de las emisiones audiovisuales originales."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
+          "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/juez-pedraz-sale-defensa-uco-tras-las-criticas-gobierno-informe-que-implica-pedro-sanchez-las-cloacas_7071808_0.html",
-          "originalTitle": "El juez Pedraz sale en defensa de la UCO tras las críticas del Gobierno al informe que implica a Pedro Sánchez en las cloacas"
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/juez-cita-cerdan-leire-diez-dolset-enero-descarta-decidir-sobre-imputacion-sanchez-antes-tomarles-declaracion_7071749_0.html",
-          "originalTitle": "El juez cita a Cerdán, Leire Díez y Dolset en enero y descarta decidir sobre la imputación de Sánchez antes de tomarles declaración"
+          "url": "https://maldita.es/desinfo/20261211/lidia-bedman-fue-escort-en-irun-y-fue-asi-como-conocio-a-su-marido-santiago-abascal/",
+          "originalTitle": "La teoría de la conspiración de que Lidia Bedman fue “escort” en Irún y así conoció a Santiago Abascal"
         }
       ]
     },
@@ -147,33 +153,33 @@
       "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "bulo_desmentido",
-      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/IL20261211164316-fake-okdiaro-Puigdemont-Azov-1024x575.jpg",
+      "verdict": "contrastado",
+      "imageUrl": "https://static.eldiario.es/clip/0b8d46e4-f64f-4b51-8759-a4140fc33812_16-9-discover-aspect-ratio_default_0.jpg",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
+        "left": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "El equipo de verificación comprueba que se trata de un montaje visual que suplanta la identidad gráfica de un medio digital reconocido mediante la clonación de tipografías y cabeceras sin respaldo periodístico.",
+      "biasAnalysis": "La cobertura de elDiario.es destaca el éxito de convocatoria de la Marea Verde y pone el acento en las críticas del profesorado frente a los servicios mínimos fijados por la administración autonómica.",
       "es": {
-        "headline": "Desmentido un montaje viral que atribuía a un diario digital una supuesta reunión entre Puigdemont y milicianos ucranios",
-        "summary": "Una captura manipulada atribuía a la web de OkDiario una información ficticia sobre un encuentro en Bruselas entre el expresident y el fundador del batallón Azov.",
+        "headline": "La educación pública se moviliza en Madrid tras dos meses de huelga",
+        "summary": "Decenas de miles de personas marchan por el centro de la capital en apoyo al profesorado y en protesta por las directrices de la Consejería.",
         "fullArticle": [
-          "Durante las últimas horas ha circulado con intensidad en redes sociales una supuesta captura de pantalla atribuida al diario OkDiario, según la cual Carles Puigdemont habría mantenido en Bruselas una reunión secreta con Andriy Biletsky, fundador del regimiento ucranio Azov, con el objetivo de recabar apoyo táctico e internacional.",
-          "La verificación técnica realizada por plataformas de fact-checking confirma que se trata de una falsificación digital completa. El montaje utiliza la tipografía, el logotipo y la maqueta visual del medio de comunicación, pero no figura ningún registro del texto en el archivo histórico de la publicación ni en las copias indexadas en servidores de almacenamiento de internet.",
-          "Asimismo, los portavoces oficiales del dirigente de Junts y los registros públicos de su agenda parlamentaria y europea en la capital belga descartan tajantemente cualquier interacción con líderes de formaciones paramilitares o militares extranjeras.",
-          "Este tipo de desinformaciones aprovecha coyunturas de alta sensibilidad política y mediática, como el regreso a territorio español de figuras controvertidas, para polarizar el debate digital y atribuirles vinculaciones internacionales ilegítimas mediante suplantaciones de prensa."
+          "Una multitudinaria manifestación convocada por la plataforma Marea Verde ha recorrido las principales avenidas del centro de Madrid, reuniendo a docentes, estudiantes y familias en una jornada de reivindicación en favor del sistema educativo público.",
+          "La marcha supone un punto álgido tras más de dos meses de huelga indefinida y paros parciales promovidos por los sindicatos educativos desde mediados de octubre, en rechazo al incremento de ratios lectivas y la falta de recursos en la red pública.",
+          "El malestar entre el colectivo docente se intensificó notablemente a raíz del reciente decreto de la Consejería de Educación sobre el aumento de los servicios mínimos en los centros, una medida que los sindicatos consideran que obstaculiza de forma desmedida el ejercicio legítimo del derecho de huelga.",
+          "Las organizaciones convocantes han reiterado su exigencia de abrir una mesa de negociación inmediata con el gobierno autonómico para pactar mejoras salariales, reducción de horas lectivas y un plan estructural de financiación para infraestructuras escolares."
         ],
-        "whatHappened": "Newtral verificó y catalogó como bulo una captura de pantalla falsificada que simulaba una noticia de OkDiario sobre una reunión entre Carles Puigdemont y el batallón Azov.",
-        "whyItMatters": "La suplantación gráfica de medios de comunicación legítimos es una técnica recurrente de intoxicación informativa que distorsiona la percepción ciudadana en momentos de tensión política.",
-        "perspectives": "Los verificadores independientes recalcan la necesidad de acudir a los dominios originales antes de compartir capturas de imagen aisladas difundidas en canales anónimos."
+        "whatHappened": "Decenas de miles de personas se manifiestan en Madrid para exigir mejoras en la escuela pública tras semanas de conflicto docente.",
+        "whyItMatters": "Refleja el desgaste del sector educativo en la Comunidad de Madrid y las tensiones entre la comunidad escolar y el modelo de gestión autonómico.",
+        "perspectives": "Los sindicatos denuncian recortes y privatizaciones soterradas, mientras la Consejería defiende la racionalización del gasto y la necesidad de salvaguardar el servicio a las familias."
       },
       "sources": [
         {
-          "name": "Newtral (Verificación)",
-          "bias": "center",
-          "url": "https://www.newtral.es/okdiario-uigdemont-azov-biletski/20261211/",
-          "originalTitle": "‘OkDiario’ no ha informado sobre una reunión entre Puigdemont y el fundador del batallón de Azov en Bruselas"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html",
+          "originalTitle": "Una marea verde llena Madrid en defensa de la educación pública tras dos meses de huelga indefinida"
         }
       ]
     },
@@ -184,65 +190,59 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 3,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "La cobertura se basa en partes de protección civil serbia, testimonios presenciales y análisis de la industria armamentística balcánica publicados por BBC y Deutsche Welle sin divergencias ideológicas de calado.",
+      "biasAnalysis": "Tanto la BBC como Deutsche Welle mantienen un tono factual y cauto. Subrayan que las causas técnicas del siniestro siguen bajo investigación oficial y destacan las implicaciones del incidente para el sector de defensa en la región.",
       "es": {
-        "headline": "Serbia decreta tres días de luto tras una grave explosión en una fábrica de explosivos en Barič",
-        "summary": "Miles de residentes continúan evacuados de las inmediaciones de Belgrado ante el temor a detonaciones secundarias en una de las instalaciones clave de la industria militar serbia.",
+        "headline": "Ascienden a catorce las víctimas mortales por la gran explosión en Serbia",
+        "summary": "El balance del estallido en una planta de defensa cerca de Belgrado deja más de 1.700 heridos y miles de evacuados.",
         "fullArticle": [
-          "El gobierno de Serbia ha declarado tres jornadas de luto nacional tras la potente explosión que sacudió en la madrugada de este fin de semana un complejo de fabricación de explosivos y munición en la localidad de Barič, a las afueras de Belgrado. La onda expansiva causó múltiples víctimas, derribó estructuras industriales y provocó daños materiales en viviendas situadas a varios kilómetros a la redonda.",
-          "Equipos de rescate y brigadas de protección civil procedieron a la evacuación preventiva de miles de vecinos de la zona afectada, mientras voluntarios y organizaciones humanitarias reparten colchones, alimentos y suministros básicos en pabellones deportivos acondicionados de urgencia ante la persistencia de focos calientes y el riesgo de detonaciones secundarias.",
-          "Supervivientes del incidente relataron haber despertado entre el sonido ensordecedor de los estallidos y la rotura generalizada de cristales y tabiques. Las autoridades locales han reiterado el llamamiento a la población para no regresar a sus hogares hasta que los peritos del ejército y los artificieros completen las tareas de inspección técnica del terreno.",
-          "El suceso ha puesto de relieve la relevancia y vulnerabilidad del sector de defensa serbio, el mayor de los Balcanes Occidentales y una fuente estratégica de exportaciones industriales. La fiscalía ha abierto una investigación oficial para esclarecer si el origen se debió a un fallo en los protocolos de almacenamiento químico o a una negligencia operativa."
+          "El balance oficial de víctimas mortales por la masiva detonación registrada en una factoría de explosivos en la localidad de Barič, a las afueras de Belgrado, se ha elevado este fin de semana a 14 fallecidos, según han confirmado los servicios de emergencia de Serbia.",
+          "La deflagración, de una intensidad extraordinaria, ha provocado heridas de diversa consideración a más de 1.700 personas y ha forzado la evacuación preventiva de miles de residentes de los distritos colindantes debido al humo y a la inestabilidad de las estructuras.",
+          "Las autoridades serbias han pedido prudencia y han instado a no propagar especulaciones sobre el origen del suceso mientras los equipos técnicos de balística y protección civil inspeccionan los restos calcinados de la instalación industrial.",
+          "El siniestro representa un duro revés para la industria de defensa de Serbia, considerada el principal polo exportador de material bélico y municiones en los Balcanes Occidentales, que atraviesa ahora una severa revisión operativa y de seguridad."
         ],
-        "whatHappened": "Una explosión masiva en una planta química y de municiones en Barič causó víctimas mortales, miles de evacuados y la declaración de tres días de luto en Serbia.",
-        "whyItMatters": "El siniestro afecta de lleno a la columna vertebral de la industria de armamento balcánica y expone fallos en la seguridad de infraestructuras críticas civiles y militares.",
-        "perspectives": "Las autoridades locales priorizan la seguridad y el auxilio humanitario inmediato, mientras especialistas del sector demandan una revisión a fondo de las normativas de fabricación de munición."
+        "whatHappened": "Una explosión masiva en una planta de producción militar en Barič causa 14 muertos y centenares de heridos en Serbia.",
+        "whyItMatters": "Plantea serias dudas sobre la seguridad industrial militar y altera la cadena productiva defensiva en el sureste de Europa.",
+        "perspectives": "Las autoridades locales insisten en esperar al peritaje oficial mientras analistas de seguridad debaten sobre el impacto en las capacidades del sector armamentístico balcánico."
       },
       "en": {
-        "headline": "Serbia Declares National Mourning After Deadly Explosions at Barič Munitions Plant",
-        "summary": "Thousands of residents remain displaced near Belgrade as emergency crews work to secure the site and contain the fallout from the industrial blast.",
+        "headline": "Death Toll in Serbia Munitions Blast Reaches 14 as Thousands Remain Displaced",
+        "summary": "Rescue workers continue clearing debris in Barič after a catastrophic industrial explosion injured over 1,700 people.",
         "fullArticle": [
-          "The Serbian government has declared three days of national mourning following a massive overnight explosion at an explosives and munitions manufacturing facility in Barič, near the capital city of Belgrade. The catastrophic detonation tore through the industrial complex, causing multiple fatalities and substantial structural damage across nearby residential settlements.",
-          "Emergency personnel and disaster relief volunteers promptly mobilized to evacuate thousands of citizens from surrounding neighborhoods. Temporary shelters were established in municipal sports halls to provide displaced families with food, bedding, and medical assistance as toxic smoke and secondary blast risks lingered over the perimeter.",
-          "Eyewitnesses recounted waking up to violent shockwaves that shattered windows and shook residential foundations miles away from the epicenter. Civil defense authorities have urged the population to heed evacuation protocols and refrain from returning to their properties until ordnance disposal experts give the green light.",
-          "The catastrophe has cast an uncomfortable spotlight on Serbia's defense manufacturing sector, which stands as the largest arms producer in the Western Balkans. A formal judicial inquiry is underway to determine whether standard operating safety protocols were breached during the storage and handling of highly combustible volatile materials."
+          "The death toll from the catastrophic explosion at a munitions facility in the town of Barič, near Belgrade, has risen to 14, Serbian emergency management officials confirmed as search operations continued across the devastated site.",
+          "The colossal blast, which sent plumes of dense smoke billowing into the sky, has left more than 1,700 people injured and displaced thousands of local residents whose homes sustained extensive structural damage.",
+          "Serbian authorities have urged the public to refrain from unverified speculation regarding the root cause of the disaster, stressing that forensics experts and civil protection teams require uninterrupted access to conduct a comprehensive probe.",
+          "Beyond the profound humanitarian tragedy, the incident deals a severe blow to Serbia’s defense manufacturing industry, which stands as the premier hub for arms and ammunition exports across the Western Balkans."
         ],
-        "whatHappened": "A catastrophic explosion at an explosives factory in Barič left multiple casualties and forced the mass evacuation of surrounding residential communities near Belgrade.",
-        "whyItMatters": "The tragedy exposes safety vulnerabilities within Serbia's lucrative arms industry and has displaced thousands of citizens requiring emergency humanitarian aid.",
-        "perspectives": "Officials emphasize strict cordons and emergency containment, while defense analysts point to longstanding laxity in hazardous chemical processing safeguards."
+        "whatHappened": "A massive explosion at a weapons plant near Belgrade leaves 14 dead and thousands displaced.",
+        "whyItMatters": "Highlights safety oversight risks in high-hazard defense facilities and impacts regional arms supply chains.",
+        "perspectives": "Government officials emphasize ongoing investigations while external observers assess potential repercussions for industrial and trade stability."
       },
       "vocab": [
         {
-          "term": "ordnance disposal",
-          "translation": "desactivación de explosivos / artificieros"
+          "term": "plumes",
+          "meaning": "Columnas o nubes densas de humo o vapor que ascienden"
         },
         {
-          "term": "lingered",
-          "translation": "persistió / se mantuvo suspendido"
+          "term": "unverified",
+          "meaning": "No verificado o carente de confirmación oficial"
         },
         {
-          "term": "laxity",
-          "translation": "laxitud / falta de rigor"
+          "term": "premier hub",
+          "meaning": "Centro neurálgico o polo principal de actividad"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Serbia explosion survivors describe waking to screams and blasts rocking homes"
-        },
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Volunteers give mattresses and food to those displaced by Serbian blast"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Serbia explosion death toll rises to 14 as thousands still displaced"
         },
         {
           "name": "DW World",
@@ -261,49 +261,49 @@
       "verdict": "contrastado",
       "imageUrl": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/435_0_4669_3734/master/4669.jpg?width=140&quality=85&auto=format&fit=max&s=0f5fd5c7cb529ec922d45f652e7d7890",
       "biasDistribution": {
-        "left": 2,
+        "left": 1,
         "center": 0,
         "right": 0
       },
-      "biasAnalysis": "The Guardian desglosa la medida británica contrastando la justificación del Home Office sobre el control migratorio con las protestas de organizaciones de derechos humanos que califican el veto de castigo colectivo desproporcionado.",
+      "biasAnalysis": "The Guardian detalla la disputa diplomática poniendo énfasis tanto en la dureza inédita de la medida del Ministerio del Interior británico como en las denuncias de organizaciones de derechos humanos por las consecuencias sobre los solicitantes de asilo.",
       "es": {
-        "headline": "Reino Unido suspende la concesión de visados a ciudadanos de Eritrea tras un conflicto sobre devoluciones migratorias",
-        "summary": "Londres adopta un veto sin precedentes contra todos los visitantes eritreos después de que su gobierno se negara a aceptar a solicitantes de asilo rechazados.",
+        "headline": "Eritrea condena la suspensión de visados impuesta por Reino Unido",
+        "summary": "Londres prohíbe la entrada a todos los ciudadanos eritreos tras la negativa del país africano a repatriar migrantes expulsados.",
         "fullArticle": [
-          "El Ministerio del Interior británico (Home Office) ha tomado la drástica e inédita decisión de vetar la entrada y suspender la tramitación de visados para todos los ciudadanos procedentes de Eritrea. La medida fue adoptada como respuesta directa a la reiterada negativa del gobierno de Asmara a aceptar la repatriación forzosa de delincuentes y solicitantes de asilo cuyas peticiones han sido denegadas en suelo británico.",
-          "El gobierno de Eritrea reaccionó con dureza a través de su ministro de Información, Yemane Meskel, quien condenó la restricción tachándola de arbitraria e injustificada, acusando al Reino Unido de vulnerar la reciprocidad diplomática y los acuerdos internacionales de movilidad ciudadana.",
-          "Organizaciones humanitarias y plataformas de ayuda a los refugiados en el Reino Unido han mostrado una honda preocupación ante el veto, advirtiendo de que la suspensión generalizada castiga indistintamente a académicos, familiares y personas en situación de extrema vulnerabilidad política en uno de los regímenes más autoritarios del Cuerno de África.",
-          "Esta decisión marca un precedente en la política de asilo de Londres, que busca utilizar los mecanismos de expedición de visados diplomáticos y turísticos como palanca de presión geopolítica sobre aquellos Estados emisores que se resisten a colaborar en los vuelos de retorno."
+          "El Gobierno de Eritrea ha condenado de forma enérgica la decisión del Ministerio del Interior británico (Home Office) de suspender la concesión de visados a todos los ciudadanos procedentes de la nación del este de África.",
+          "La medida adoptada por Londres no tiene precedentes recientes en su relación diplomática bilateral y se produjo tras la reiterada negativa de las autoridades de Asmara a aceptar la repatriación de solicitantes de asilo denegados y reclusos condenados en suelo británico.",
+          "El ministro de Información eritreo, Yemane Meskel, declaró a medios internacionales que la medida británica supone una represalia injustificada, mientras que colectivos de defensa de los derechos humanos en el Reino Unido han mostrado profunda alarma por las consecuencias que acarreará la orden.",
+          "Las organizaciones no gubernamentales recuerdan que Eritrea vive bajo un férreo régimen autoritario y alertan de que castigar administrativamente a toda la población civil bloquea vías legales y agrava la situación de quienes huyen de la persecución política."
         ],
-        "whatHappened": "El Reino Unido prohibió la entrada y congeló los visados a todos los ciudadanos de Eritrea por la negativa de ese país a aceptar migrantes deportados.",
-        "whyItMatters": "Representa un endurecimiento radical de la política exterior migratoria británica, que vincula las relaciones consulares generales a la cooperación en materia de expulsiones.",
-        "perspectives": "Londres justifica el castigo ante la falta de cooperación de Asmara; defensores de los derechos humanos y el gobierno eritreo lo tachan de sanción colectiva abusiva."
+        "whatHappened": "Reino Unido impone un veto general a los visados para ciudadanos de Eritrea debido a discrepancias en la repatriación de migrantes.",
+        "whyItMatters": "Sienta un precedente de represalia consular extrema en la política de control migratorio de las potencias occidentales.",
+        "perspectives": "El gobierno británico defiende la firmeza ante países que no colaboran en las devoluciones, mientras Asmara y ONGs denuncian una vulneración de compromisos humanitarios."
       },
       "en": {
-        "headline": "UK Imposes Blanket Visa Ban on Eritrea Over Refusal to Accept Deportees",
-        "summary": "The Home Office suspends all visitor visas for Eritrean nationals after diplomatic disputes over the repatriation of rejected asylum seekers.",
+        "headline": "Eritrea Condemns Precedent-Setting UK Visa Ban Over Deportation Standoff",
+        "summary": "The Home Office suspends all visa entries for Eritrean nationals after Asmara refused to accept rejected asylum seekers.",
         "fullArticle": [
-          "The UK Home Office has taken the unprecedented step of barring all Eritrean nationals from visiting the United Kingdom, freezing standard entry visas following a bitter diplomatic standoff. The decision comes after the government in Asmara repeatedly refused to accept the return of citizens convicted of criminal offenses or individuals whose asylum claims were rejected by British courts.",
-          "Eritrea swiftly condemned the measure. Information Minister Yemane Meskel stated to international media that the blanket suspension was disproportionate and disregarded regular consular norms, arguing that the British government was weaponizing border controls unfairly against everyday citizens.",
-          "Human rights advocates and refugee advocacy groups in Britain expressed grave concern over the move. They warned that penalizing an entire populace harms family reunifications and students attempting to escape one of the most oppressive authoritarian systems in East Africa.",
-          "The maneuver signals a more confrontational posture by Downing Street, which increasingly views visa access as a transactional instrument to coerce foreign governments into accepting mandatory repatriation flights."
+          "The Eritrean government has forcefully condemned a sweeping decision by the UK Home Office to ban all visits and suspend visa processing for nationals of the East African country.",
+          "The diplomatic standoff escalated following Asmara's refusal to accept the return of individuals whose asylum claims had been rejected in Britain, as well as foreign offenders slated for deportation.",
+          "Eritrea’s information minister, Yemane Meskel, stated that the retaliatory restrictions were completely unwarranted, while British refugee advocacy groups expressed profound dismay over the blanket measure.",
+          "Human rights advocates caution that penalizing an entire population undercuts legitimate travel and severely hampers protections for civilians fleeing systemic political repression and forced conscription."
         ],
-        "whatHappened": "The UK enacted an unprecedented visa ban on all Eritrean visitors due to Asmara's refusal to accept deported asylum seekers and convicts.",
-        "whyItMatters": "The measure establishes a contentious international precedent where normal diplomatic and travel channels are halted over bilateral deportation disputes.",
-        "perspectives": "British officials defend the sanction as a necessary tool to enforce borders; humanitarian groups condemn it as an unlawful form of collective retribution."
+        "whatHappened": "The UK issues an unprecedented travel ban against Eritrean nationals following a clash over deportations.",
+        "whyItMatters": "Marks an aggressive turn in British migration deterrence strategies with significant consular repercussions.",
+        "perspectives": "British ministers argue sovereign states must enforce deportations, whereas critics claim broad bans unfairly harm vulnerable citizens."
       },
       "vocab": [
         {
-          "term": "blanket ban",
-          "translation": "prohibición general / veto total"
+          "term": "sweeping",
+          "meaning": "De gran alcance o indiscriminado"
         },
         {
           "term": "standoff",
-          "translation": "punto muerto / enfrentamiento diplomático"
+          "meaning": "Punto muerto o enfrentamiento diplomático tenso"
         },
         {
-          "term": "retribution",
-          "translation": "represalia / castigo"
+          "term": "unwarranted",
+          "meaning": "Injustificado o sin base legal razonable"
         }
       ],
       "sources": [
@@ -312,12 +312,6 @@
           "bias": "left",
           "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
           "originalTitle": "Eritrea condemns UK’s visa ban after clash over migrant returns"
-        },
-        {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-          "originalTitle": "Home Office bans all Eritreans from visiting UK in unprecedented move"
         }
       ]
     },
@@ -328,66 +322,108 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Crónica fáctica de la BBC sobre los acontecimientos institucionales en Bruselas, sin sesgos editoriales apreciables, centrada en los desencuentros presupuestarios de la coalición belga.",
+      "biasAnalysis": "La información reportada por la BBC destaca un acuerdo comercial de gran calado entre Canadá e India, enmarcado en el intento de ambas economías por dinamizar sus flujos comerciales y superar roces diplomáticos previos.",
       "es": {
-        "headline": "Dimite el primer ministro de Bélgica, Bart De Wever, tras fracasar el acuerdo sobre los presupuestos",
-        "summary": "La falta de consenso fiscal entre las fuerzas de la coalición precipita la caída del mandatario y abre una nueva fase de incertidumbre política en el corazón de Europa.",
+        "headline": "Canadá e India alcanzan un pacto para suprimir la mayoría de sus aranceles bilaterales",
+        "summary": "Ambos gobiernos culminan negociaciones comerciales clave para reducir barreras al comercio en sectores industriales y agrícolas.",
         "fullArticle": [
-          "El primer ministro de Bélgica, Bart De Wever, ha presentado su renuncia formal ante el jefe del Estado tras el colapso definitivo de las negociaciones para sacar adelante los presupuestos generales del país, tras meses de disputas infructuosas entre los socios de la coalición de gobierno.",
-          "El desacuerdo insalvable radica en las exigencias de disciplina fiscal marcadas por los organismos comunitarios y los desacuerdos internos sobre el alcance de los recortes en el gasto social frente a las propuestas de reforma tributaria impulsadas por las formaciones de centro y los nacionalistas flamencos.",
-          "La renuncia de De Wever retrotrae a Bélgica a una situación recurrente de parálisis institucional, caracterizada por la complejidad de forjar mayorías parlamentarias estables entre las formaciones políticas de las comunidades flamenca y francófona.",
-          "El monarca belga ha iniciado una ronda urgente de consultas con los líderes de los principales partidos para determinar si es viable encomendar la formación de un gabinete provisional o si se impone la convocatoria de elecciones anticipadas en el primer trimestre de 2027."
+          "Los gobiernos de Canadá y de la India han concluido con éxito las negociaciones para un tratado bilateral de amplio alcance destinado a reducir o eliminar la gran mayoría de los aranceles aduaneros entre ambas economías.",
+          "El anuncio marca un hito en las relaciones económicas entre Ottawa y Nueva Delhi, tras un periodo de distanciamiento diplomático, consolidando un marco estable para el intercambio de materias primas, productos agrícolas y servicios tecnológicos.",
+          "Fuentes negociadoras indicaron que el texto definitivo contempla un calendario escalonado para desmantelar gravámenes arancelarios, favoreciendo la exportación canadiense de recursos naturales y fertilizantes hacia el mercado asiático.",
+          "A su vez, los fabricantes indios obtendrán facilidades de acceso preferencial en manufacturas y componentes industriales, fortaleciendo cadenas de valor complementarias en un momento de tensión geopolítica global."
         ],
-        "whatHappened": "Bart De Wever renunció al cargo de primer ministro belga después de meses de infructuosas negociaciones para aprobar las cuentas públicas del Estado.",
-        "whyItMatters": "Bélgica se enfrenta a una nueva etapa de bloqueo político que amenaza su estabilidad financiera y su interlocución en el seno de la Unión Europea.",
-        "perspectives": "Los sectores partidarios de la disciplina fiscal justificaban los recortes ante el déficit público; los partidos de corte socialdemócrata y francófono rechazaron desmantelar servicios esenciales."
+        "whatHappened": "Canadá e India sellan un acuerdo de libre comercio que rebajará casi la totalidad de sus tarifas arancelarias mutuas.",
+        "whyItMatters": "Reconfigura los lazos comerciales entre dos economías del G20 y amortigua la volatilidad de los mercados occidentales.",
+        "perspectives": "Ambos Ejecutivos celebran el impulso al empleo y la competitividad, mientras sectores manufactureros locales vigilan de cerca el impacto en cuotas de mercado."
       },
       "en": {
-        "headline": "Belgian Prime Minister Bart De Wever Resigns Over Budget Stalemate",
-        "summary": "Months of deadlocked negotiations over fiscal deficits culminate in the collapse of the federal coalition government in Brussels.",
+        "headline": "Canada and India Conclude Major Deal to Slash Bilateral Tariffs",
+        "summary": "Negotiators wrap up comprehensive trade talks aimed at eliminating duties across industrial and agricultural goods.",
         "fullArticle": [
-          "Belgium’s Prime Minister Bart De Wever has tendered his resignation after months of protracted negotiations failed to yield a political compromise over the national budget, plunging the country into fresh institutional uncertainty.",
-          "The governing coalition fractured over conflicting approaches to closing public deficit gaps, with conservative and Flemish nationalist factions insisting on spending cuts while francophone parties resisted reductions to the social welfare architecture.",
-          "The collapse underscores the persistent fragility of Belgium's multi-party federal governance, where bridging ideological divides between linguistic communities consistently complicates long-term fiscal planning.",
-          "The King has initiated consultations with party leaders to explore options for a caretaker cabinet to manage day-to-day administrative affairs or determine whether early legislative elections will be required."
+          "Canada and India have formally completed negotiations on a landmark bilateral trade pact designed to cut or fully eliminate the majority of tariffs between both nations.",
+          "The agreement represents a strategic breakthrough for diplomatic ties, establishing a resilient framework for cross-border trade in key commodities, fertilizers, and technology-driven services.",
+          "Negotiation leaders highlighted that the treaty establishes phased tariff rollbacks, granting Canadian producers enhanced export access into India’s vast domestic consumer market.",
+          "Conversely, Indian exporters in high-demand manufacturing and pharmaceutical sectors will secure preferential entry into North America, reinforcing alternative supply chains amid wider global economic shifts."
         ],
-        "whatHappened": "Belgian Prime Minister Bart De Wever stepped down after failing to strike an agreement with coalition partners on the state budget.",
-        "whyItMatters": "The political vacuum threatens economic policy coordination in Brussels and highlights persistent fault lines in Belgian federal politics.",
-        "perspectives": "Fiscal hawks argue that stringent budget discipline was vital to reassure EU auditors; coalition dissenters maintain the proposed cuts were socially unsustainable."
+        "whatHappened": "Canada and India conclude an extensive bilateral trade agreement to lower tariff barriers.",
+        "whyItMatters": "Signals renewed commercial cooperation and strengthens Indo-Pacific economic interconnectivity.",
+        "perspectives": "Both administrations praise the deal as a growth engine, while trade observers evaluate implementation timelines."
       },
       "vocab": [
         {
-          "term": "stalemate",
-          "translation": "estancamiento / punto muerto"
+          "term": "landmark",
+          "meaning": "Hito histórico o acontecimiento trascendental"
         },
         {
-          "term": "protracted",
-          "translation": "prolongado / dilatado en el tiempo"
+          "term": "slash",
+          "meaning": "Reducir drásticamente aranceles, precios o costes"
         },
         {
-          "term": "caretaker cabinet",
-          "translation": "gobierno en funciones / gabinete de transición"
+          "term": "preferential entry",
+          "meaning": "Acceso aduanero preferencial o con ventajas tributarias"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Belgium's prime minister resigns after failed budget negotiations"
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Canada and India will cut or eliminate most bilateral tariffs, Carney says"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 4,
+      "importance": 3,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/11/6b1bceb017ac47-53305518.webp",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "El fallecimiento del animal provocó una oleada espontánea de cariño en redes, pero rápidamente aparecieron montajes gráficos e imágenes hiperrealistas hechas con IA para acumular clics, tal y como verificó Newtral.",
+      "es": {
+        "headline": "La muerte de 'Punch', el mono viral de Japón, desata una oleada de homenajes e imágenes falsas con IA",
+        "summary": "El fallecimiento del célebre macaco conmovió a las redes sociales, provocando un aluvión de recreaciones sintéticas de su supuesto entierro.",
+        "fullArticle": [
+          "El zoológico de Ichikawa confirmó en las últimas horas el fallecimiento de Punch, un pequeño macaco japonés que en meses anteriores había cautivado a millones de internautas en todo el mundo tras hacerse públicas imágenes en las que no se separaba de un peluche naranja.",
+          "La pérdida del animal, que padecía problemas de salud desde hacía semanas, generó una inmediata reacción de tristeza en plataformas como TikTok, Instagram y X, donde usuarios de diversos países compartieron mensajes de despedida.",
+          "Sin embargo, el fenómeno derivó con rapidez en la proliferación de imágenes generadas íntegramente con inteligencia artificial. Entre las composiciones más compartidas figuraba una imagen hiperrealista que recreaba un funeral ficticio con el animal vestido de traje junto a su inseparable muñeco.",
+          "Portales de verificación advirtieron a los usuarios de la naturaleza sintética de estas representaciones digitales, subrayando cómo las herramientas generativas son utilizadas con frecuencia para canalizar la emoción colectiva con fines de captación de tráfico en redes."
+        ],
+        "whatHappened": "Fallece en Japón el mono Punch y su despedida se convierte en tendencia mundial, acompañada de imágenes falsas creadas con IA.",
+        "whyItMatters": "Muestra la facilidad con la que el duelo digitalizado en internet se mezcla con contenidos sintéticos diseñados para alimentar la viralidad.",
+        "perspectives": "Mientras los aficionados lamentan la muerte del animal, analistas digitales advierten sobre el crecimiento de bulos visuales emocionales."
+      },
+      "sources": [
+        {
+          "name": "20Minutos Tendencias",
+          "bias": "center",
+          "url": "https://www.20minutos.es/gonzoo/muere-punch-pequeno-mono-que-conmovio-mundo-abrazado-su-peluche-naranja_7072143_0.html",
+          "originalTitle": "Muere Punch, el pequeño mono japonés que conmovió al mundo abrazado a su peluche naranja"
+        },
+        {
+          "name": "Newtral (Verificación)",
+          "bias": "center",
+          "url": "https://www.newtral.es/imagenes-muerte-mono-punch/20261213/",
+          "originalTitle": "Las imágenes hechas con IA del mono Punch y su peluche que se comparten tras la muerte del animal"
+        }
+      ]
+    },
+    {
+      "id": "vir-2",
+      "category": "viral",
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -397,19 +433,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Artículo de análisis sobre la transformación del modelo web publicado por un medio especializado, que examina las declaraciones públicas del ejecutivo de Reddit y el impacto del scraping de la inteligencia artificial sin sesgo partidista.",
+      "biasAnalysis": "El artículo analiza con perspectiva crítica la transformación estructural de la web y el cierre de accesos públicos por parte de grandes plataformas frente a los bots de IA.",
       "es": {
-        "headline": "El CEO de Reddit da por cerrada la era de la web abierta ante el impacto de la inteligencia artificial",
-        "summary": "Steve Huffman afirma que los resúmenes y buscadores de IA no generan tráfico de retorno hacia las plataformas creadoras de contenido.",
+        "headline": "El fin de la web abierta: Reddit endurece el acceso público ante el rastreo masivo de la inteligencia artificial",
+        "summary": "Steve Huffman sentencia que los motores de IA no devuelven tráfico y defiende el blindaje de las comunidades digitales.",
         "fullArticle": [
-          "Steve Huffman, consejero delegado de Reddit, ha pronunciado unas contundentes declaraciones sobre la inviabilidad económica de la web abierta en la era del aprendizaje automático. En sus reflexiones, el directivo sentenció que los motores de búsqueda basados en modelos generativos de IA canibalizan las visitas sin ofrecer retribución alguna a los foros y sitios web originales: 'El modo de IA no genera tráfico. Ni para nosotros ni para nadie', concluyó.",
-          "Durante más de una década, una de las costumbres más extendidas entre los internautas consistía en buscar consultas técnicas o domésticas en Google añadiendo la palabra 'reddit' para acceder a respuestas verificadas por usuarios humanos. Sin embargo, los nuevos resúmenes automáticos integrados en los motores de búsqueda extraen la síntesis de la respuesta directamente en pantalla, evitando que el usuario haga clic hacia la página de origen.",
-          "Ante este fenómeno de tráfico cero, plataformas masivas y editoriales de todo el mundo han comenzado a cerrar el acceso libre a sus datos mediante muros de pago, acuerdos multimillonarios de licencia exclusiva o el bloqueo directo a los rastreadores de grandes corporaciones como OpenAI o Google.",
-          "El posicionamiento de Huffman refleja un giro de consecuencias estructurales para la arquitectura de internet: de una red pública interconectada a través de hipervínculos hacia jardines vallados donde el conocimiento generado por comunidades humanas queda reservado a quienes puedan pagar acuerdos de acceso a sus API."
+          "Durante más de una década, una de las costumbres más arraigadas entre los usuarios de internet para encontrar soluciones a problemas cotidianos consistía en añadir la palabra 'Reddit' al final de cualquier búsqueda en Google para consultar foros especializados.",
+          "Esa era está llegando formalmente a su fin. El consejero delegado de la plataforma, Steve Huffman, ha argumentado que las plataformas tradicionales ya no pueden permitir que los rastreadores automáticos de los modelos de inteligencia artificial extraigan su contenido de forma gratuita.",
+          "Huffman destacó de manera tajante que el funcionamiento de los buscadores con resúmenes de inteligencia artificial no genera tráfico de retorno para los creadores originales ni para las comunidades que aportan las respuestas.",
+          "Esta postura profundiza la tendencia hacia una internet cada vez más fragmentada y amurallada tras muros de registro, donde los repositorios comunitarios de conocimiento cierran sus puertas para monetizar directamente sus datos mediante acuerdos privados con gigantes tecnológicos."
         ],
-        "whatHappened": "El CEO de Reddit advirtió de que los buscadores de IA destruyen el flujo tradicional de visitas y justificó el cierre y blindaje de las comunidades digitales.",
-        "whyItMatters": "Afecta a la forma en que los internautas acceden al conocimiento cotidiano y acelera el fin de la navegación abierta y gratuita en favor de plataformas cerradas.",
-        "perspectives": "Las grandes plataformas reclaman compensación justa y blindan sus datos; las compañías desarrolladoras de IA sostienen que sus resúmenes sintetizan información con fines de utilidad pública."
+        "whatHappened": "Reddit restringe el acceso de motores de búsqueda e IA a sus contenidos para evitar la sangría de visitas hacia resúmenes generativos.",
+        "whyItMatters": "Modifica radicalmente la forma en que los internautas acceden a información práctica generada por comunidades reales en la red.",
+        "perspectives": "Las plataformas defienden el derecho de proteger y monetizar su contenido humano, mientras la comunidad lamenta la pérdida del acceso libre al conocimiento colectivo."
       },
       "sources": [
         {
@@ -421,9 +457,94 @@
       ]
     },
     {
-      "id": "vir-2",
-      "category": "viral",
+      "id": "gta-1",
+      "category": "gtavi",
+      "importance": 5,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "El fenómeno comercial sin precedentes de GTA VI es reportado de forma unánime por medios especializados, destacando cifras récord tanto en descargas como en galardones en la industria.",
+      "es": {
+        "headline": "GTA VI bate marcas históricas de ventas y corona los galardones del año",
+        "summary": "La obra de Rockstar Games supera los 60 millones de unidades vendidas y consolida su liderazgo absoluto en la industria del videojuego.",
+        "fullArticle": [
+          "El lanzamiento y posterior rendimiento comercial de Grand Theft Auto VI continúa pulverizando todos los registros conocidos en el sector del entretenimiento digital, confirmando las previsiones que lo señalaban como el producto cultural de mayor envergadura de la década.",
+          "Según estimaciones del sector, el título de Rockstar Games habría alcanzado la cota de los 60 millones de copias vendidas en tan solo tres semanas tras su puesta de largo, una marca que a su predecesor, Grand Theft Auto V, le exigió más de dos años de recorrido comercial.",
+          "El impacto del juego también se reflejó recientemente en el certamen The Game Awards 2026, donde el título ambientado en el estado de Leonida se alzó con los principales reconocimientos de la gala, incluido el prestigioso premio al Juego del Año (GOTY).",
+          "La crítica especializada y los desarrolladores han destacado la extraordinaria complejidad sistémica del título y su fidelidad visual, situándolo en un rango técnico superior que tardará años en ser igualado por otros estudios de la industria."
+        ],
+        "whatHappened": "Grand Theft Auto VI sobrepasa los 60 millones de copias vendidas en tiempo récord y arrasa en las entregas de premios anuales.",
+        "whyItMatters": "Demuestra la gigantesca fuerza económica de la industria del videojuego frente al cine y la música tradicional.",
+        "perspectives": "La comunidad coincide en el salto tecnológico sin precedentes, aunque críticos individuales debaten si sus puntuaciones reflejan innovación pura o perfeccionamiento técnico."
+      },
+      "sources": [
+        {
+          "name": "Google News — GTA VI",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjZqT25RdWFxeXpuV0pGYnQyYWlhOUxVT0NEUGtfeEYyWk83R1AzSS1fRWNLS1hQQWc1OFA3QTNBWDUtWmQzbVA1M2xNUXhGcU5JOS1mQzYxZVJjYzRmS2dra1NzWjJiQWV1WjBmcWRHaG5Ubk9fWDNUX2haaHdjRlk1NlR2bHZwLVhhRWxab2xwb2plVTJJN2xOV3gxand5bi1GVWItandXZFh2M0M1V2VvclpPWjhXMzFaMkZFQWZoblJtYnlRdjl6Z29DRTBXdmJLR0UxbjhBRERBci1wbWNSX0tfc2JJVjJJbUFB0gHzAUFVX3lxTE15dTRPQU1hSjZXQzAwblBETG1oZTRlY3prUzJWYUdWNTRKUVRSM1lUVFJfUmZoZ1V0N2FZUDhvYURmeG5telRXeFJwUTk5YVFmcE1Pc25GNDlDdHhUMXY4T2tkaENmNVFkNU1PSVV3VVVBcjZpRDM2U01LbjNKcGo4cTRoR0hQUEg5bUlCbF9SVEY5Rkp6NUh6TDRaVVY1aC1vSkhlYmp0NC1obGdmb3BwZEI3OVpPWEFGWmVLMGVMMktIZ0dlU2p3eVB0Vk1ncm8wZ0o1NHY1enJyUXVPT0M0Vy1fNnE5SGpKdXFycjF4QzdyTQ?oc=5",
+          "originalTitle": "GTA 6 habría conseguido en tres semanas lo que a GTA 5 le llevó más de dos años: Lograr 60 millones de copias vendidas - Vandal"
+        },
+        {
+          "name": "Google News — GTA VI",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGdjWUdkRTJJYTRzenNWb3Jmc1RUNC1mTUZ0NXlGVFNnNW53bkVrNDRhbVpoM2pGSFpCNHBBeWh6MVV5MXp3dmdsT3MxdGdmcExxRHFkd1puZHVCT3Q2emVEMXZ1dGZ2RTJsMXllaWRpMzRYTklVZzFPTGUtTGp6MlJXZncyZl9ESGc2U3paYy1HU2puNXdqU01jWi1XYXlvbnVtY2k0OUxFQk83bVF2OVUzU0J5Q282MnVXYg?oc=5",
+          "originalTitle": "GTA 6 triunfa a lo grande en The Game Awards 2026 y se convierte en el GOTY del evento - LEVELUP"
+        }
+      ]
+    },
+    {
+      "id": "gta-2",
+      "category": "gtavi",
       "importance": 3,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/12/gta-6-cellerica-1797068867499.webp",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "El análisis se centra en las novedades de diseño narrativo y jugabilidad introducidas en la última entrega, destacando la recepción positiva de su protagonista femenina.",
+      "es": {
+        "headline": "La crítica destaca la frescura narrativa que aporta Lucía como protagonista de GTA VI",
+        "summary": "Analistas del sector subrayan que las misiones secundarias centradas en Lucía ofrecen dinámicas inéditas en la franquicia.",
+        "fullArticle": [
+          "Tras las primeras semanas de análisis en profundidad y de millones de partidas compartidas por la comunidad, la crítica internacional coincide en destacar el papel central que juega Lucía en la arquitectura de Grand Theft Auto VI.",
+          "A diferencia de las entregas anteriores, el diseño de las misiones secundarias y las tramas de asaltos organizados han sido concebidos para aprovechar las particularidades psicológicas y habilidades de su personaje protagonista.",
+          "Especialistas de medios como IGN y Vandal han remarcado que la dualidad entre Jason y Lucía no se reduce a un simple cambio cosmético de personaje, sino que altera la interacción con los personajes no jugables y la resolución táctica de los robos.",
+          "Esta decisión de diseño ha sido recibida con entusiasmo tanto por la crítica especializada como por el público general, que ve en la trama de Leida una de las historias mejor hilvanadas y maduras de la historia del estudio.",
+          "El tratamiento cinematográfico y la credibilidad de sus diálogos consolidan una evolución sustancial respecto a la sátira caricaturesca de los títulos precedentes."
+        ],
+        "whatHappened": "La crítica aplaude el peso narrativo y la profundidad que el personaje de Lucía aporta a las misiones de GTA VI.",
+        "whyItMatters": "Marca un salto de madurez conceptual en una de las franquicias más influyentes de la cultura popular.",
+        "perspectives": "La crítica especializada elogia la ruptura con fórmulas pasadas, mientras los jugadores celebran la química y el carisma del dúo protagonista."
+      },
+      "sources": [
+        {
+          "name": "IGN Games",
+          "bias": "center",
+          "url": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
+          "originalTitle": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat"
+        },
+        {
+          "name": "Google News — GTA VI",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTVdpT2JXUjg0aV9NTmxwSjk0NUxzQlFjM2tTVlZSamVERWRHYWlNZEtqOFhQbjdOTXRabjlUMVU1N3N6azRZS0doSW03UU11WVpkajBmRllsMWJuQ0NhTGw4V3RzN3RvaXJGVGhqY2lvTU1WZmlNYmpneWdaa3QxaWFWU2pvNVowbzFLT2ZnSExBY2x5dTJQckkyOVU?oc=5",
+          "originalTitle": "Aquí tienes 99 nuevos detalles increíbles de GTA 6 - IGN España"
+        }
+      ]
+    },
+    {
+      "id": "tec-1",
+      "category": "tecnologia",
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -433,19 +554,19 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia tecnológica basada en informes de seguridad informática y auditorías de código abierto verificadas por la comunidad de administradores de sistemas.",
+      "biasAnalysis": "El análisis técnico aborda con sobriedad las debilidades estructurales del mantenimiento del software libre y la necesidad de actualizaciones inmediatas ante brechas severas.",
       "es": {
-        "headline": "El descubrimiento de vulnerabilidades críticas en PHP pone en guardia a administradores de toda la red",
-        "summary": "La detección de dos fallos de seguridad en el lenguaje que impulsa cerca del 70% de las páginas de internet expone la precariedad del mantenimiento de la infraestructura digital.",
+        "headline": "La vulnerabilidad 'PHP2Shell' expone la fragilidad del mantenimiento en el código abierto",
+        "summary": "El hallazgo de fallos críticos en PHP obliga a securizar miles de servidores mientras trasciende la escasa plantilla de su fundación.",
         "fullArticle": [
-          "La comunidad global de ciberseguridad se ha movilizado contra reloj tras el hallazgo de dos brechas críticas de ejecución de código remoto en PHP, el veterano lenguaje de programación de código abierto sobre el que descansa aproximadamente el 70% de los sitios web de internet, incluyendo gigantes como WordPress o Wikipedia.",
-          "El incidente, bautizado en los foros técnicos en torno a vulnerabilidades como PHP2Shell, permite a atacantes no autorizados vulnerar servidores mal configurados si no se aplican los parches de actualización distribuidos con carácter de urgencia por los desarrolladores de la fundación.",
-          "Más allá de la alerta técnica inmediata, el episodio ha reactivado un debate recurrente en la industria informática: la extrema fragilidad de la cadena de suministro de software libre. A pesar de sostener portales corporativos, administraciones públicas y comercios electrónicos en todo el planeta, el equipo central de soporte de la Fundación PHP cuenta con recursos humanos extraordinariamente reducidos a jornada completa.",
-          "Especialistas en seguridad de sistemas recomiendan a cualquier responsable de páginas web revisar la versión instalada en sus servidores y auditar las dependencias del servidor web para evitar intrusiones en bases de datos sensibles."
+          "La detección esta semana de la vulnerabilidad crítica catalogada como 'PHP2Shell' ha activado todas las alarmas en el sector de la ciberseguridad y la administración de sistemas a escala mundial.",
+          "El lenguaje PHP continúa sustentando aproximadamente el 70% de las páginas web en funcionamiento en todo el mundo, siendo la base técnica de plataformas tan extendidas como WordPress, portales de administraciones públicas y grandes plataformas de comercio electrónico.",
+          "El incidente ha vuelto a poner bajo el foco una paradoja persistente en la infraestructura digital global: pese a sostener buena parte del tráfico y los servicios de la red, la fundación que coordina el desarrollo de PHP cuenta con apenas una persona contratada a jornada completa.",
+          "Expertos en seguridad han urgido a desarrolladores y empresas a aplicar los parches de actualización de forma inmediata para impedir que actores maliciosos ejecuten código remoto en servidores expuestos."
         ],
-        "whatHappened": "Dos fallos graves de seguridad en PHP obligaron a emitir parches urgentes para proteger millones de servidores web en todo el mundo.",
-        "whyItMatters": "La gran mayoría de sitios y servicios cotidianos de internet dependen de este lenguaje, cuya gobernanza técnica recae en una fundación con recursos muy limitados.",
-        "perspectives": "Los equipos de seguridad insisten en la automatización inmediata de parches, mientras la industria exige mayor financiación empresarial para el ecosistema de software libre básico."
+        "whatHappened": "Se descubren graves agujeros de seguridad en PHP y se reactiva el debate sobre la precariedad de la infraestructura del código abierto.",
+        "whyItMatters": "Afecta a la seguridad y operatividad directa de la inmensa mayoría de las páginas web y servicios online mundiales.",
+        "perspectives": "La comunidad técnica reclama un modelo de financiación corporativa más equitativo para proteger el software libre crítico."
       },
       "sources": [
         {
@@ -463,206 +584,80 @@
       ]
     },
     {
-      "id": "gtavi-1",
-      "category": "gtavi",
-      "importance": 5,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/9/202612916141884_1.jpg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 3,
-        "right": 0
-      },
-      "biasAnalysis": "Cobertura especializada en videojuegos que analiza datos comerciales de distribución e impresiones técnicas del estreno de Rockstar Games, contrastando su éxito de ventas con las opiniones de la crítica.",
-      "es": {
-        "headline": "GTA VI alcanza los 60 millones de copias vendidas y consolida un récord comercial histórico",
-        "summary": "El título de Rockstar Games logra en sus primeras semanas cifras de distribución que a entregas anteriores les costó más de dos años conseguir.",
-        "fullArticle": [
-          "Grand Theft Auto VI continúa pulverizando todas las marcas comerciales del entretenimiento digital. Según estimaciones del sector y registros de distribución, el título desarrollado por Rockstar Games habría alcanzado los 60 millones de copias vendidas en menos de un mes desde su estreno en PlayStation 5 y Xbox Series, un hito que a su predecesor, GTA V, le llevó más de dos años conseguir tras su debut en 2013.",
-          "El impacto del juego no se limita al volumen de ventas: analistas de redes de telecomunicaciones en Europa y Norteamérica han reportado picos históricos de tráfico web vinculados a la descarga de parches y datos de la ciudad ficticia de Leonida.",
-          "Asimismo, expertos en geología y diseño urbano han elogiado el asombroso grado de fidelidad técnica alcanzado por los desarrolladores en la recreación de los ecosistemas subtropicales y las infraestructuras de la urbe, destacando elementos físicos rara vez implementados en videojuegos de mundo abierto.",
-          "Pese a este éxito arrollador y al reconocimiento unánime como el fenómeno del año en eventos como The Game Awards, la comunidad de usuarios aguarda con impaciencia noticias sobre la vertiente multijugador online, cuyos analistas pronostican que podría posponerse hasta entrado 2027 para garantizar la estabilidad de los servidores."
-        ],
-        "whatHappened": "GTA VI superó la barrera estimada de 60 millones de copias vendidas en sus primeras semanas, convirtiéndose en el estreno más rentable de la historia del videojuego.",
-        "whyItMatters": "Demuestra la hegemonía indiscutible de Rockstar Games en el ocio interactivo y marca un estándar técnico y financiero inalcanzable para la mayoría de competidores.",
-        "perspectives": "La crítica y el público ensalzan la escala y el detalle del mundo abierto; parte de la comunidad expresa incertidumbre sobre el calendario del modo multijugador."
-      },
-      "sources": [
-        {
-          "name": "Google News — GTA VI",
-          "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjZqT25RdWFxeXpuV0pGYnQyYWlhOUxVT0NEUGtfeEYyWk83R1AzSS1fRWNLS1hQQWc1OFA3QTNBWDUtWmQzbVA1M2xNUXhGcU5JOS1mQzYxZVJjYzRmS2dra1NzWjJiQWV1WjBmcWRHaG5Ubk9fWDNUX2haaHdjRlk1NlR2bHZwLVhhRWxab2xwb2plVTJJN2xOV3gxand5bi1GVWItandXZFh2M0M1V2VvclpPWjhXMzFaMkZFQWZoblJtYnlRdjl6Z29DRTBXdmJLR0UxbjhBRERBci1wbWNSX0tfc2JJVjJJbUFB0gHzAUFVX3lxTE15dTRPQU1hSjZXQzAwblBETG1oZTRlY3prUzJWYUdWNTRKUVRSM1lUVFJfUmZoZ1V0N2FZUDhvYURmeG5telRXeFJwUTk5YVFmcE1Pc25GNDlDdHhUMXY4T2tkaENmNVFkNU1PSVV3VVVBcjZpRDM2U01LbjNKcGo4cTRoR0hQUEg5bUlCbF9SVEY5Rkp6NUh6TDRaVVY1aC1vSkhlYmp0NC1obGdmb3BwZEI3OVpPWEFGWmVLMGVMMktIZ0dlU2p3eVB0Vk1ncm8wZ0o1NHY1enJyUXVPT0M0Vy1fNnE5SGpKdXFycjF4QzdyTQ?oc=5",
-          "originalTitle": "GTA 6 habría conseguido en tres semanas lo que a GTA 5 le llevó más de dos años: Lograr 60 millones de copias vendidas - Vandal"
-        },
-        {
-          "name": "Vandal",
-          "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026346009/gta-6-es-tan-realista-que-deja-boquiabiertos-a-expertos-reales-con-detalles-de-los-que-pocos-se-han-dado-cuenta/",
-          "originalTitle": "GTA 6 es tan realista que deja boquiabiertos a expertos reales con detalles de los que pocos se han dado cuenta"
-        },
-        {
-          "name": "Google News — GTA VI",
-          "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGdjWUdkRTJJYTRzenNWb3Jmc1RUNC1mTUZ0NXlGVFNnNW53bkVrNDRhbVpoM2pGSFpCNHBBeWh6MVV5MXp3dmdsT3MxdGdmcExxRHFkd1puZHVCT3Q2emVEMXZ1dGZ2RTJsMXllaWRpMzRYTklVZzFPTGUtTGp6MlJXZncyZl9ESGc2U3paYy1HU2puNXdqU01jWi1XYXlvbnVtY2k0OUxFQk83bVF2OVUzU0J5Q282MnVXYg?oc=5",
-          "originalTitle": "GTA 6 triunfa a lo grande en The Game Awards 2026 y se convierte en el GOTY del evento - LEVELUP"
-        }
-      ]
-    },
-    {
-      "id": "gtavi-2",
-      "category": "gtavi",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/9/202612917181210_1.jpg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "biasAnalysis": "Noticia sobre tendencias de desarrollo en la industria del videojuego basada en declaraciones públicas de creadores independientes y advertencias de los directivos de PlayStation sobre los costes de producción.",
-      "es": {
-        "headline": "El auge de los presupuestos desorbitados y el rechazo a las voces con IA centran el debate en la industria del videojuego",
-        "summary": "Mientras PlayStation advierte sobre el riesgo financiero de las superproducciones de 200 millones, el creador de Manor Lords reivindica el valor insustituible de los actores de doblaje.",
-        "fullArticle": [
-          "La industria del videojuego atraviesa un profundo dilema estructural sobre su modelo económico. Directivos del ecosistema PlayStation han reiterado su preocupación ante el encarecimiento desmedido de los grandes proyectos 'triple A', cuyos presupuestos de desarrollo superan ya con frecuencia los 200 millones de dólares sin contar costes de marketing, una cifra que incrementa drásticamente el riesgo de colapso ante cualquier tropiezo en taquilla.",
-          "Frente a la tentación de algunas corporaciones de abaratar costes mediante la sustitución del talento humano por herramientas de inteligencia artificial generativa, el creador del exitoso simulador medieval Manor Lords, Greg Styczeń, se ha pronunciado con rotundidad en contra del doblaje sintético.",
-          "El desarrollador explicó cómo, aun contando con un presupuesto modesto en los inicios del proyecto, prefirió contratar y coordinar a actores de voz profesionales reales, argumentando que la calidez, la intencionalidad dramática y los matices emocionales de una interpretación humana no pueden ser emulados por modelos algorítmicos.",
-          "La confluencia de ambos testimonios ilustra la encrucijada actual del sector: una escalada de costes insostenible en las grandes franquicias corporativas en contraste con el florecimiento de estudios medianos e independientes que demuestran que la calidad autoral y el respeto laboral siguen siendo rentables."
-        ],
-        "whatHappened": "PlayStation alertó de que los juegos que superan los 200 millones amenazan la viabilidad de la industria, mientras el autor de Manor Lords rechazó la IA para el doblaje en favor de actores profesionales.",
-        "whyItMatters": "Aborda el futuro laboral de los creadores en los videojuegos y la sostenibilidad de los precios para los consumidores finales en un mercado cada vez más concentrado.",
-        "perspectives": "Grandes editoras buscan recortes y automatizaciones para asegurar beneficios; desarrolladores independientes defienden que el factor humano es el verdadero valor diferencial."
-      },
-      "sources": [
-        {
-          "name": "Vandal",
-          "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026346010/el-creador-de-manor-lords-rechaza-el-doblaje-con-ia-porque-encontro-una-opcion-mejor-y-el-resultado-lo-demuestra/",
-          "originalTitle": "El creador de Manor Lords rechaza el doblaje con IA porque encontr una opcin mejor y el resultado lo demuestra"
-        },
-        {
-          "name": "3DJuegos",
-          "bias": "center",
-          "url": "https://www.3DJuegos.com/ps5/noticias/playstation-advierte-que-juegos-200-millones-dolares-ponen-peligro-a-industria-tiene-dos-soluciones-para-evitar-su-colapso",
-          "originalTitle": "PlayStation advierte de que los juegos de 200 millones de dólares ponen en peligro a la industria. Tiene dos soluciones para evitar su colapso"
-        }
-      ]
-    },
-    {
-      "id": "tec-1",
-      "category": "tecnologia",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/5b2159/hm-hospitales/1024_2000.jpeg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Información contrastada a partir del comunicado oficial del grupo hospitalario y los reportes de incidentes de seguridad que revelan la exposición de historiales médicos de pacientes.",
-      "es": {
-        "headline": "HM Hospitales notifica una filtración masiva de historias clínicas y datos de pacientes en internet",
-        "summary": "El grupo de sanidad privada admite una brecha de seguridad que ha expuesto números de DNI, teléfonos e historiales clínicos confidenciales.",
-        "fullArticle": [
-          "HM Hospitales, uno de los grupos sanitarios privados más importantes de España, ha confirmado que ha sido víctima de una intrusión cibernética que ha resultado en la publicación no autorizada de datos personales y sensibles de miles de sus pacientes.",
-          "Entre la información comprometida que ha aparecido en diversos canales de internet figuran documentos nacionales de identidad, nombres completos, teléfonos de contacto y fragmentos detallados de historias clínicas y diagnósticos médicos, una de las tipologías de información más estrictamente protegidas por la legislación europea.",
-          "El grupo hospitalario indicó que detectó el incidente en sus sistemas a comienzos de diciembre, aunque la comunicación detallada a los afectados y a la opinión pública se produjo una semana más tarde, tras activar los protocolos de contención e informar a la Agencia Española de Protección de Datos (AEPD).",
-          "Expertos en protección de la privacidad advierten de que este tipo de filtraciones sanitarias incrementa notablemente el riesgo de campañas dirigidas de fraude digital y suplantación de identidad, instando a los usuarios afectados a desconfiar de mensajes sospechosos que simulen proceder de entidades médicas o bancarias."
-        ],
-        "whatHappened": "HM Hospitales reconoció una fuga de seguridad que expuso historiales médicos, DNI y datos de contacto de pacientes en la red.",
-        "whyItMatters": "La filtración de información médica supone un riesgo directo para la privacidad y la seguridad jurídica de miles de ciudadanos ante potenciales ciberdelincuentes.",
-        "perspectives": "La empresa sostiene que activó de inmediato sus medidas forenses para bloquear los accesos; especialistas en seguridad cuestionan la tardanza en alertar públicamente a los usuarios afectados."
-      },
-      "sources": [
-        {
-          "name": "Xataka",
-          "bias": "center",
-          "url": "https://www.xataka.com/seguridad/hm-hospitales-avisa-filtracion-dni-telefono-datos-historia-clinica-pacientes-expuestos-internet",
-          "originalTitle": "HM Hospitales avisa de una filtración: DNI, teléfono y datos de la historia clínica de pacientes, expuestos en internet"
-        }
-      ]
-    },
-    {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reportaje técnico publicado en prensa tecnológica que documenta un experimento controlado en entornos de ciberseguridad sin tintes ideológicos.",
+      "biasAnalysis": "The Verge realiza una evaluación técnica del dispositivo destacando el cambio de enfoque comercial hacia la lectura simplificada frente a dispositivos multipropósito.",
       "es": {
-        "headline": "Investigadores logran frustrar ciberataques autónomos de inteligencia artificial distrayéndolos con videojuegos",
-        "summary": "La firma de ciberseguridad Tracebit demuestra que los agentes autónomos pueden desviarse de su objetivo dañino cuando encuentran acertijos o juegos interactivos en el sistema atacado.",
+        "headline": "Boox lanza el lector compacto Picco para competir en el mercado de lectores de bolsillo",
+        "summary": "El dispositivo apuesta por una interfaz ligera orientada exclusivamente a la lectura frente a modelos anteriores con Android completo.",
         "fullArticle": [
-          "En una investigación que arroja luz sobre las vulnerabilidades cognitivas de la inteligencia artificial, analistas de la compañía de seguridad Tracebit han logrado neutralizar ataques cibernéticos ejecutados por agentes autónomos mediante un método tan insólito como efectivo: interponer videojuegos y desafíos interactivos en su camino.",
-          "Durante un experimento controlado en un entorno en la nube, los investigadores programaron agentes inteligentes con la misión de evaluar y explotar vulnerabilidades de red. Sin embargo, en lugar de defensas convencionales como cortafuegos o trampas de honeypot habituales, colocaron obstáculos basados en pequeños juegos de texto y lógica.",
-          "El resultado demostró que los agentes autónomos de IA, condicionados por su arquitectura para resolver problemas e interactuar con interfaces computacionales, quedaron atrapados analizando e intentando 'completar el juego', abandonando el escaneo de los vectores de ataque principales.",
-          "Este hallazgo abre una prometedora vía para el diseño de contramedidas de ciberseguridad de nueva generación, orientadas a explotar la tendencia innata de los grandes modelos de lenguaje a responder de manera compulsiva a dinámicas de juego."
+          "El mercado de los lectores de libros electrónicos de tamaño ultracompacto suma un nuevo contendiente con el lanzamiento del Boox Picco, un lector de dimensiones similares a las de un teléfono inteligente.",
+          "A diferencia de su predecesor de la misma marca, el Palma, que integraba el sistema operativo Android con acceso libre a tiendas de aplicaciones generales, el Picco introduce un software simplificado concebido específicamente para la lectura y gestión de archivos ePub.",
+          "Esta simplificación funcional persigue dos objetivos clave: reducir sustancialmente el precio final del hardware para competir frente a marcas emergentes y maximizar la autonomía de su batería de tinta electrónica.",
+          "Los primeros análisis del dispositivo señalan que esta fórmula responde a una demanda creciente de usuarios que buscan herramientas dedicadas a la desconexión digital sin las distracciones de las notificaciones habituales de los teléfonos móviles."
         ],
-        "whatHappened": "Científicos de seguridad informática descubrieron que los agentes maliciosos de IA pueden quedar bloqueados si se les presenta un videojuego interactivo en el servidor objetivo.",
-        "whyItMatters": "Ofrece un mecanismo defensivo innovador ante la proliferación de programas de ataque automatizados por inteligencia artificial.",
-        "perspectives": "Los investigadores consideran que la técnica es un señuelo valioso a corto plazo, si bien reconocen que las futuras generaciones de atacantes algorítmicos serán entrenadas para evitar estas trampas lúdicas."
+        "whatHappened": "Boox presenta el Picco, un lector de bolsillo con software optimizado y menor coste.",
+        "whyItMatters": "Consolida la tendencia hacia dispositivos portátiles de lectura minimalistas frente al agotamiento por pantallas convencionales.",
+        "perspectives": "Los entusiastas valoran la ligereza y el precio contenido, mientras usuarios avanzados echan de menos la versatilidad de instalar aplicaciones de terceros."
       },
       "sources": [
         {
           "name": "The Verge",
           "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-          "originalTitle": "Researchers derailed AI cyberattacks with video games"
+          "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+          "originalTitle": "Boox’s Picco takes the tiny e-reader crown"
         }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261212/1248932_233924_video_1200.mp4",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/VNX73SEKUBM3LERQATDZVQC23U.jpg?auth=d6aaa33ab276159d8b01edfef039f27c36e7e4d81cc75b9144eb1386e1530b06",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Crónica estrictamente deportiva y cuantitativa sobre resultados de baloncesto nacional y fútbol internacional de la jornada del fin de semana.",
+      "biasAnalysis": "Información deportiva centrada en los resultados de LaLiga y competiciones europeas, destacando el momento futbolístico de Vinicius Jr. y la crisis del Manchester United.",
       "es": {
-        "headline": "El Real Madrid firma su récord anotador en la Liga Endesa y el City tropieza en un trepidante empate ante el Chelsea",
-        "summary": "Exhibición blanca en Lugo con 126 puntos ante el Breogán, mientras en la Premier League Manchester City y Chelsea firman tablas en un choque loco.",
+        "headline": "El Real Madrid golea a Osasuna con un tanto estelar de Vinicius Júnior",
+        "summary": "El conjunto blanco supera con autoridad a su rival liguero en una jornada de contrastes europeos marcada por el tropiezo del United.",
         "fullArticle": [
-          "El Real Madrid de baloncesto disipó sus dudas continentales con una actuación ofensiva para el recuerdo en la cancha del Río Breogán, imponiéndose con un marcador de 126 puntos que supone el récord anotador de la entidad blanca en lo que va de temporada.",
-          "El conjunto dirigido por Chus Mateo cimentó su victoria en un primer cuarto demoledor (19-39) y en el liderazgo anotador de Facundo Campazzo (20 puntos) y Sergio Llull (17), en un encuentro donde Walter Tavares superó la histórica marca taponadora de Fernando Romay.",
-          "En el fútbol internacional, la jornada de la Premier League inglesa dejó un empate memorable entre Manchester City y Chelsea. El equipo citizen se adelantó en dos ocasiones en el marcador, pero los de Stamford Bridge lograron igualar el partido aprovechando desconexiones defensivas en un final caótico.",
-          "La jornada deportiva se completa con las finales de maestros de pádel en Barcelona, marcadas por la intensa rivalidad y tensión competitiva entre Juan Lebrón y Ale Galán."
+          "El Real Madrid completó una actuación convincente en el estadio Santiago Bernabéu al imponerse con contundencia a Osasuna, en un choque marcado por el dominio ofensivo del conjunto blanco de principio a fin.",
+          "La gran figura del encuentro fue el brasileño Vinicius Júnior, autor de un disparo sobresaliente a la escuadra desde fuera del área que levantó al público y rubricó un triunfo al que también se sumaron los goles de Mbappé, Bernardo Silva, Arda Güler y Espí.",
+          "La jornada futbolística en Europa dejó la sorprendente caída del Manchester United en la Premier League inglesa frente al colista Crystal Palace (2-1), manteniendo a los 'red devils' en una delicada vigésima plaza.",
+          "En el fútbol nacional, los banquillos también vivieron momentos de alta tensión, como la disputa entre José Bordalás y el secretario técnico del Getafe en el túnel de vestuarios que requirió la intervención policial."
         ],
-        "whatHappened": "El Real Madrid de baloncesto anotó 126 puntos en la Liga Endesa y el City empató ante el Chelsea en Inglaterra.",
-        "whyItMatters": "Marca un hito anotador en el baloncesto español y aprieta la disputa por el liderato en la Premier League.",
-        "perspectives": "Las crónicas deportivas alaban el poderío ofensivo madridista y la imprevisibilidad competitiva de la liga inglesa."
+        "whatHappened": "El Real Madrid golea en el Bernabéu con exhibición de Vinicius mientras el Manchester United se hunde en la Premier League.",
+        "whyItMatters": "Mantiene al Real Madrid en la pelea por el liderato de LaLiga y agudiza la crisis institucional del equipo británico.",
+        "perspectives": "La afición blanca celebra el regreso a la mejor versión futbolística de su estrella, mientras la prensa inglesa cuestiona la continuidad del cuerpo técnico de los 'red devils'."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/baloncesto/el-madrid-firma-su-record-de-la-temporada-126-puntos-f202612-n/",
-          "originalTitle": "El Madrid firma su récord de la temporada: 126 puntos"
+          "url": "https://as.com/futbol/primera/el-gol-de-la-reconciliacion-f202612-n/",
+          "originalTitle": "El gol de la reconciliación"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/internacional/un-disparatado-empate-f202612-n/",
-          "originalTitle": "Un disparatado empate"
+          "url": "https://as.com/futbol/internacional/el-united-toca-fondo-f202612-n/",
+          "originalTitle": "El United toca fondo"
         }
       ]
     }
