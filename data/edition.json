@@ -1,113 +1,101 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T22:07:43.331Z",
-  "dailyDigest": "La política española avanza hacia un escenario de transición con las conversaciones programáticas entre el PP y Vox, mientras el regreso de Carles Puigdemont sacude el panorama catalán. En el ámbito internacional y tecnológico, destacan las investigaciones tras la explosión en Serbia y el impacto masivo de la industria del videojuego encabezada por GTA VI.",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T07:25:36.302Z",
+  "dailyDigest": "La política española afronta una jornada decisiva marcada por la reunión del traspaso de poderes entre Pedro Sánchez y Alberto Núñez Feijóo, mientras el país despide al expresidente catalán Pasqual Maragall. En el ámbito internacional, la atención se centra en las labores de rescate tras un mortífero seísmo en China y los movimientos económicos de EE. UU. en Venezuela.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/166e70ab-d9af-462a-8ca7-dd3ff3242f99_16-9-discover-aspect-ratio_default_0_x523y288.jpg",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/ABTOB5WRBNB2HDOJJA6FBMZOLY.jpg?auth=62fd065e35ebbbafc3e8986d0749f501f672989e0f178761165a70d1702f1167",
       "biasDistribution": {
         "left": 2,
         "center": 1,
-        "right": 1
+        "right": 0
       },
-      "biasAnalysis": "La cobertura sobre las conversaciones entre el Partido Popular y Vox muestra encuadres divergentes. Mientras los medios de izquierda ponen el foco en las dificultades jurídicas de sus pactos y las exigencias de Vox sobre inmigración, la prensa de centro y derecha resalta la sintonía en el programa económico y la búsqueda de un relevo institucional ordenado.",
+      "biasAnalysis": "La cobertura refleja la máxima tensión institucional ante el traspaso de poderes. Los medios de izquierda enfatizan el bloqueo del PP a los canales formales en funciones, mientras que las cabeceras de centro señalan las exigencias de transparencia planteadas por la oposición.",
       "es": {
-        "headline": "PP y Vox aceleran la negociación de su programa común para la investidura",
-        "summary": "Ambas formaciones intensifican los contactos presenciales para sellar un acuerdo programático antes de abordar la estructura del futuro Ejecutivo.",
+        "headline": "Sánchez y Feijóo se reúnen en La Moncloa para activar el traspaso de poderes en un clima de alta tensión institucional",
+        "summary": "El presidente en funciones y el líder de la oposición retoman el contacto directo dos años después para coordinar la transición de gobierno.",
         "fullArticle": [
-          "Las delegaciones negociadoras del Partido Popular y de Vox han formalizado en las últimas horas sus primeros encuentros presenciales de trabajo, con el objetivo prioritario de fijar un programa de gobierno conjunto antes de abrir el debate sobre la composición y reparto de carteras del futuro Consejo de Ministros.",
-          "A través de un comunicado conjunto de idéntico redactado, ambas organizaciones han calificado el ambiente de las conversaciones de constructivo, señalando que la sintonía sobre las prioridades legislativas es amplia y que los equipos técnicos avanzan en la armonización de medidas fiscales, regulatorias y de seguridad jurídica.",
-          "No obstante, el debate migratorio y las políticas de retorno asoman como uno de los principales escollos técnicos de la mesa de diálogo. Desde las filas populares se insiste en acotar cualquier endurecimiento legal dentro de los márgenes del nuevo reglamento europeo de retorno, descartando medidas de expulsión masiva que colisionen con los tratados internacionales.",
-          "Paralelamente, el líder del PP, Alberto Núñez Feijóo, ha solicitado formalmente al presidente del Gobierno en funciones la activación de un equipo de enlace para acometer un traspaso de poderes ordenado en la Administración General del Estado de cara a las próximas semanas."
+          "El Palacio de La Moncloa acoge este lunes una cita clave entre el presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo. Se trata del primer encuentro formal entre ambos dirigentes tras casi dos años de incomunicación, condicionado por los resultados del reciente proceso electoral del 29-N y las negociaciones paralelas para la investidura.",
+          "El objetivo prioritario de la reunión es acordar los equipos técnicos de transición encargados del intercambio de información de Estado. Fuentes del Ejecutivo confirman que el ministro de Economía, Carlos Cuerpo, encabezará la delegación del Gobierno saliente para coordinar la entrega de expedientes económicos, de fondos europeos y de política exterior.",
+          "Por su parte, la dirección del Partido Popular ha calificado de ineludible la designación formal de una comisión negociadora antes de la celebración del pleno de investidura. Desde Génova se insiste en tener acceso inmediato a la documentación oficial, mientras que el entorno de La Moncloa recuerda los plazos y procedimientos legales de la administración en funciones.",
+          "La cita se produce en medio de un clima crispado, alimentado por discrepancias sobre indultos pendientes y expedientes diplomáticos. El desarrollo de estas comisiones bilaterales determinará el grado de estabilidad y normalidad institucional en las próximas semanas de transición."
         ],
-        "whatHappened": "PP y Vox han iniciado reuniones presenciales para cerrar un programa conjunto antes de debatir si conformarán una coalición formal.",
-        "whyItMatters": "Define las bases normativas y los compromisos políticos del próximo ciclo de gobernabilidad en España.",
-        "perspectives": "La izquierda alerta sobre la asunción de tesis de Vox en extranjería y servicios públicos, mientras la derecha prioriza la urgencia del cambio institucional y la estabilidad parlamentaria."
+        "whatHappened": "Sánchez y Feijóo se reúnen en Moncloa para diseñar los equipos de trabajo del traspaso de poderes tras los comicios.",
+        "whyItMatters": "Garantiza el funcionamiento ordenado de las instituciones y la gestión de expedientes comunitarios y económicos clave.",
+        "perspectives": "El Ejecutivo apela al rigor de los plazos constitucionales, mientras que la oposición exige acceso inmediato a la contabilidad y asuntos de Estado."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/vox-asegura-negociaciones-pp-avanzan-forma-positiva-espera-alcanzar-acuerdo-posible_1_13733273.html",
-          "originalTitle": "Vox asegura que las negociaciones con el PP avanzan \"de forma positiva\" y espera alcanzar el acuerdo \"lo antes posible\""
-        },
-        {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
-          "originalTitle": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno"
+          "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html",
+          "originalTitle": "Sánchez y Feijóo mantienen las espadas en alto hasta el final"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/sanchez-feijoo-citan-moncloa-traspaso-poderes-marcado-ataques-pp_1_13730042.html",
+          "originalTitle": "Sánchez y Feijóo se citan en Moncloa para un traspaso de poderes marcado por los ataques del PP"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/pp-vox-avanzan-un-programa-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html",
-          "originalTitle": "El PP y Vox avanzan en un programa conjunto en sus primeras reuniones \"presenciales\" y aplazan el debate sobre formar coalición"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html",
-          "originalTitle": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\""
+          "url": "https://www.20minutos.es/nacional/sanchez-feijoo-se-reunen-moncloa-con-transicion-ya-marcada-por-tension-desconfianza_7072364_0.html",
+          "originalTitle": "Sánchez y Feijóo se reúnen hoy para una transición ya marcada por la tensión y la desconfianza"
         }
       ]
     },
     {
       "id": "esp-2",
       "category": "espana",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970961296584.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/70a280ef-2d7b-46c3-b506-82b1d543298f_16-9-discover-aspect-ratio_default_0_x623y383.jpg",
       "biasDistribution": {
-        "left": 0,
-        "center": 2,
-        "right": 2
+        "left": 1,
+        "center": 1,
+        "right": 1
       },
-      "biasAnalysis": "Los medios conservadores describen el retorno de Carles Puigdemont con severidad crítica, tildándolo de puesta en escena nostálgica que divide a la sociedad, mientras los medios de centro se centran en el impacto institucional, la soledad política del expresidente y la negativa del Govern socialista a avalar el acto.",
+      "biasAnalysis": "Coincidencia unánime en todo el arco editorial al ensalzar la figura institucional de Pasqual Maragall, destacando tanto su proyección internacional de Barcelona como su impulso a la investigación médica en su etapa final.",
       "es": {
-        "headline": "El regreso anunciado de Puigdemont reabre la pugna por el liderazgo soberanista",
-        "summary": "El expresidente catalán culmina nueve años fuera de España con un acto público sin respaldo del Govern ni de la oposición constitucionalista.",
+        "headline": "Fallece Pasqual Maragall, referente político de la transformación de Barcelona y expresidente de la Generalitat",
+        "summary": "El histórico dirigente socialista muere a los 85 años tras dos décadas de lucha contra el alzhéimer, dejando un relevante legado urbanístico y científico.",
         "fullArticle": [
-          "Nueve años después de abandonar España en 2017, el expresidente de la Generalitat Carles Puigdemont ha formalizado su vuelta a Cataluña para participar en un acto con dirigentes vinculados al 1 de Octubre, marcando un nuevo capítulo en la política regional.",
-          "El regreso se produce en un escenario político sustancialmente modificado respecto al de la última década: la Generalitat está presidida por Salvador Illa, el bloque independentista arrastra una notable fragmentación interna y las prioridades de la ciudadanía se han desplazado hacia materias como la vivienda y la gestión pública.",
-          "Desde el actual Ejecutivo catalán han descartado participar en el evento, señalando que la retórica del líder de Junts representa una vuelta a la confrontación del pasado, si bien habían ofrecido un protocolo estrictamente institucional en la sede del Palau de la Generalitat que no fructificó.",
-          "Con la mirada puesta en el ciclo electoral que culminará con las municipales de mayo y las posteriores autonómicas, Junts encara el reto de redefinir su estrategia territorial en un clima de pérdida de respaldo electoral y de reconfiguración del tablero parlamentario."
+          "Pasqual Maragall, una de las figuras más determinantes de la política catalana y española de las últimas décadas, ha fallecido a los 85 años de edad. El político socialista llevaba 19 años diagnosticado de alzhéimer, una condición que afrontó públicamente convirtiéndose en símbolo de la visibilización y la investigación de las enfermedades neurodegenerativas.",
+          "Como alcalde de Barcelona entre 1982 y 1997, Maragall lideró la profunda remodelación urbanística y social de la capital catalana con motivo de los Juegos Olímpicos de 1992. Posteriormente, al frente de la Generalitat entre 2003 y 2006, impulsó el proceso de reforma del Estatut y consolidó la vía de consensos de la izquierda catalana.",
+          "Tras su retirada de la primera línea política, fundó la Fundación Pasqual Maragall, entidad que actualmente cuenta con más de 120.000 socios y lidera redes internacionales de investigación contra el alzhéimer desde Barcelona.",
+          "Las muestras de condolencia han llegado de manera transversal desde todas las fuerzas políticas e instituciones. La capilla ardiente se instalará este miércoles en el Saló Sant Jordi del Palau de la Generalitat para permitir el último adiós de la ciudadanía."
         ],
-        "whatHappened": "Carles Puigdemont regresa a Cataluña tras nueve años en Bélgica para protagonizar un acto político con figuras del 1-O sin la presencia del Govern.",
-        "whyItMatters": "Modifica la correlación de fuerzas dentro del independentismo catalán y tensiona el debate institucional en plena transición nacional.",
-        "perspectives": "Desde Junts se plantea como una victoria jurídica y de dignidad política, mientras el PSC e Illa reclaman superar el conflicto y los partidos conservadores lo califican de retroceso democrático."
+        "whatHappened": "Fallece Pasqual Maragall tras casi dos décadas conviviendo con la enfermedad de alzhéimer.",
+        "whyItMatters": "Muere una figura clave en la historia democrática, impulsora de la Barcelona olímpica y pionera en la mecenas científica contra el alzhéimer.",
+        "perspectives": "Todas las corrientes políticas subrayan su visión de Estado, su talante europeísta y su valiente labor social para investigar el alzhéimer."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/cataluna/puigdemont-vuelve-catalunya-9-anos-despues-para-reencontrarse-con-dirigentes-1-un-acto-sin-govern_7071765_0.html",
-          "originalTitle": "Puigdemont llega mañana a España nueve años después de su fuga y se citará con los dirigentes del 1-O en un acto al que no acudirá el Govern"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
+          "originalTitle": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/cataluna/asi-es-catalunya-que-llega-puigdemont-gobierno-socialista-illa-independentismo-dividido-vivienda-primera-preocupacion_7071326_0.html",
-          "originalTitle": "Así es la Catalunya a la que llega Puigdemont: gobierno socialista de Illa, independentismo dividido y la vivienda, primera preocupación"
+          "url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
+          "originalTitle": "Muere Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d7eddfdddff90038b459f.html",
-          "originalTitle": "Puigdemont, el regreso de un jarrón belga que incomoda a todos"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1e9ecc21efa08e718b4595.html",
-          "originalTitle": "El Govern de Salvador Illa ve en el discurso de Carles Puigdemont \"un retorno al pasado de confrontación\""
+          "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1ef2f9fdddffa36f8b4587.html",
+          "originalTitle": "El cardenal Omella se despide en la Sagrada Familia tras 11 años como arzobispo de Barcelona"
         }
       ]
     },
@@ -115,7 +103,43 @@
       "id": "esp-3",
       "category": "espana",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 2,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2022/10/18/fotografo-jorge-paris-hernandez-previsiones-20m-tema-recursos-inmobiliarias-vivienda-se-vende-se-alquila-hipotecas-alquiler-venta-de-pisos-3.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Análisis estrictamente socioeconómico basado en datos oficiales sobre salarios y precios de compraventa. La información expone con neutralidad el desajuste del mercado inmobiliario para los jóvenes.",
+      "es": {
+        "headline": "Los jóvenes necesitan tres años de salario íntegro para costear únicamente la entrada de una vivienda",
+        "summary": "El encarecimiento del 27% en los pisos durante los últimos tres trienios desborda el incremento salarial de los trabajadores de 25 a 34 años.",
+        "fullArticle": [
+          "El acceso a la vivienda propia se consolida como uno de los mayores cuellos de botella económicos para la población joven en España. Los datos más recientes del mercado inmobiliario revelan que un comprador promedio de entre 25 y 34 años necesita destinar el 100% de su sueldo durante al menos tres años consecutivos para abonar el 20% inicial de entrada y los gastos asociados en el 60% de los inmuebles ofertados.",
+          "A pesar de que el salario medio de esta franja de edad ha experimentado un incremento acumulado del 18,2% en los últimos tres años, dicho avance resulta insuficiente frente a la revalorización media de los pisos, que escala un 27% en el mismo periodo.",
+          "El endurecimiento de las condiciones hipotecarias no ha frenado el crecimiento de los precios de venta, sosteniendo una inercia al alza impulsada por la escasez de oferta residencial en los grandes núcleos urbanos.",
+          "Diversos analistas apuntan a que esta brecha prolongará la edad de emancipación y elevará la demanda sobre el mercado del alquiler, ejerciendo mayor presión sobre las rentas mensuales de las familias jóvenes."
+        ],
+        "whatHappened": "Los precios inmobiliarios crecen a un ritmo significativamente mayor que los salarios de los jóvenes de 25 a 34 años.",
+        "whyItMatters": "Evidencia las barreras estructurales para el ahorro y el acceso a la propiedad de las nuevas generaciones.",
+        "perspectives": "Expertos del sector atribuyen la situación a la falta de suelo y vivienda pública, mientras colectivos sociales demandan regulación estricta."
+      },
+      "sources": [
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html",
+          "originalTitle": "Los jóvenes necesitan al menos tres años de sueldo íntegro para pagar la entrada del 60% de las viviendas a la venta"
+        }
+      ]
+    },
+    {
+      "id": "esp-4",
+      "category": "espana",
+      "importance": 4,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
       "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b1c32e8c5126portada-38-webp.webp",
@@ -124,19 +148,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El contenido examinado carece por completo de respaldo probatorio o documental. Se trata de una campaña desinformativa en plataformas sociales que tergiversa testimonios de escoltas sobre el terrorismo de ETA para fabricar acusaciones falsas contra figuras públicas.",
+      "biasAnalysis": "Verificación que desombra un contenido injurioso difundido en redes sociales. El trabajo de fact-checking demuestra la alteración maliciosa de testimonios de un programa de televisión de 2024.",
       "es": {
-        "headline": "Desmentida la falsedad difundida en redes sobre el pasado de Lidia Bedman",
-        "summary": "Los verificadores desmontan una teoría conspirativa que manipula relatos televisivos sobre antiguos escoltas en el País Vasco.",
+        "headline": "Desmentida la falsa teoría difundida en redes sobre el pasado de Lidia Bedman y Santiago Abascal",
+        "summary": "Maldita.es verifica que el rumor difundido a partir de fragmentos manipulados de un programa de televisión carece de todo fundamento real.",
         "fullArticle": [
-          "Durante las últimas semanas se ha viralizado en distintas redes sociales una narrativa difamatoria que aseguraba falsamente que Lidia Bedman había trabajado en el pasado en servicios de compañía y que así había conocido a su actual cónyuge, el presidente de Vox, Santiago Abascal.",
-          "Las investigaciones de verificación han revelado que el origen del rumor se basa en la descontextualización premeditada de un episodio del programa de reportajes Salvados, titulado 'Txakurras', en el que se entrevistaba a antiguos escoltas de seguridad privada que protegieron a cargos públicos amenazados por la banda terrorista ETA.",
-          "Los mensajes en internet confundieron o manipularon intencionadamente el término en inglés 'escort' con la labor de escolta de protección que desempeñaron los agentes que cubrían la seguridad personal de cargos políticos durante los años de violencia en el País Vasco.",
-          "Los equipos de verificación concluyen que no existe ninguna prueba ni testimonio real que sostenga tales acusaciones, tratándose de una construcción enteramente falsa ideada para el descrédito personal y viralizada a través de perfiles anónimos."
+          "Durante los últimos días ha circulado con intensidad en plataformas sociales como X y TikTok una teoría de la conspiración que sostenía falsas afirmaciones sobre la vida profesional pasada de la creadora de contenido Lidia Bedman antes de conocer a su cónyuge, el dirigente político Santiago Abascal.",
+          "Las publicaciones virales utilizaban de forma descontextualizada capturas y fragmentos de un episodio del programa de televisión 'Salvados' emitido en septiembre de 2024, en el que se entrevistaba a antiguos escoltas que prestaron servicio de protección en Euskadi durante la etapa del terrorismo de ETA.",
+          "El equipo de verificación de Maldita.es ha cotejado el metraje original y la transcripción completa de la emisión, confirmando que las declaraciones vertidas en el vídeo manipulado no guardan relación alguna con la vida de Bedman ni con la manera en que la pareja se conoció.",
+          "Este desmentido pone de relieve el uso recurrente de la desinformación dirigida a la esfera personal de figuras públicas mediante el montaje arbitrario de archivos audiovisuales del pasado."
         ],
-        "whatHappened": "Maldita.es desmiente una teoría que asociaba de forma calumniosa a Lidia Bedman con actividades de prostitución a raíz de una manipulación léxica.",
-        "whyItMatters": "Evidencia los mecanismos de intoxicación informativa orientados a la difamación personal de dirigentes públicos y sus familias.",
-        "perspectives": "No existe controversia política: se trata de una falsedad técnica desmentida mediante la comprobación de las emisiones audiovisuales originales."
+        "whatHappened": "Maldita.es desmiente categóricamente un bulo difamatorio contra Lidia Bedman fabricado a partir de un programa de TV de 2024.",
+        "whyItMatters": "Ilustra el peligro de las narrativas falsas creadas descontextualizando material periodístico legítimo.",
+        "perspectives": "Los verificadores independientes alertan sobre el aumento de campañas de descrédito personal contra familiares de políticos."
       },
       "sources": [
         {
@@ -148,93 +172,120 @@
       ]
     },
     {
-      "id": "esp-4",
-      "category": "espana",
-      "importance": 3,
+      "id": "int-1",
+      "category": "internacional",
+      "importance": 5,
       "readMinutes": 3,
-      "bilingual": false,
+      "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/0b8d46e4-f64f-4b51-8759-a4140fc33812_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 0,
+        "left": 0,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "La cobertura de elDiario.es destaca el éxito de convocatoria de la Marea Verde y pone el acento en las críticas del profesorado frente a los servicios mínimos fijados por la administración autonómica.",
+      "biasAnalysis": "Reporte de urgencia basado en fuentes oficiales de los servicios de emergencia de China. Cobertura objetiva y focalizada en el impacto humano y el operativo de rescate.",
       "es": {
-        "headline": "La educación pública se moviliza en Madrid tras dos meses de huelga",
-        "summary": "Decenas de miles de personas marchan por el centro de la capital en apoyo al profesorado y en protesta por las directrices de la Consejería.",
+        "headline": "Un fuerte terremoto en la provincia china de Gansu deja al menos 61 muertos y decenas de atrapados",
+        "summary": "Los equipos de rescate operan en condiciones meteorológicas extremas bajo cero tras el colapso de numerosos edificios residenciales.",
         "fullArticle": [
-          "Una multitudinaria manifestación convocada por la plataforma Marea Verde ha recorrido las principales avenidas del centro de Madrid, reuniendo a docentes, estudiantes y familias en una jornada de reivindicación en favor del sistema educativo público.",
-          "La marcha supone un punto álgido tras más de dos meses de huelga indefinida y paros parciales promovidos por los sindicatos educativos desde mediados de octubre, en rechazo al incremento de ratios lectivas y la falta de recursos en la red pública.",
-          "El malestar entre el colectivo docente se intensificó notablemente a raíz del reciente decreto de la Consejería de Educación sobre el aumento de los servicios mínimos en los centros, una medida que los sindicatos consideran que obstaculiza de forma desmedida el ejercicio legítimo del derecho de huelga.",
-          "Las organizaciones convocantes han reiterado su exigencia de abrir una mesa de negociación inmediata con el gobierno autonómico para pactar mejoras salariales, reducción de horas lectivas y un plan estructural de financiación para infraestructuras escolares."
+          "Un violento terremoto sacudió en las últimas horas la provincia de Gansu, en el noroeste de China, provocando el colapso de decenas de viviendas y estructuras de obra pública. Las autoridades locales han confirmado hasta el momento la muerte de al menos 61 personas, mientras que los equipos de emergencia continúan retirando escombros en busca de supervivientes.",
+          "El temblor sorprendió a los residentes durante la madrugada, lo que impidió que muchos vecinos pudieran abandonar a tiempo sus inmuebles. Las labores de auxilio se están viendo severamente obstaculizadas por las temperaturas bajo cero que afectan a la región montañosa.",
+          "El gobierno central ha desplegado contingentes militares y brigadas médicas especializadas hacia las zonas rurales más aisladas, donde las comunicaciones telefónicas y el suministro eléctrico permanecen interrumpidos.",
+          "Las organizaciones humanitarias han advertido de que las próximas horas resultarán decisivas debido al riesgo extremo de hipotermia para las personas que continúan atrapadas bajo los cascotes."
         ],
-        "whatHappened": "Decenas de miles de personas se manifiestan en Madrid para exigir mejoras en la escuela pública tras semanas de conflicto docente.",
-        "whyItMatters": "Refleja el desgaste del sector educativo en la Comunidad de Madrid y las tensiones entre la comunidad escolar y el modelo de gestión autonómico.",
-        "perspectives": "Los sindicatos denuncian recortes y privatizaciones soterradas, mientras la Consejería defiende la racionalización del gasto y la necesidad de salvaguardar el servicio a las familias."
+        "whatHappened": "Un terremoto destruye viviendas en la provincia china de Gansu y causa decenas de fallecidos.",
+        "whyItMatters": "La combinación de derrumbes y frío extremo amenaza la vida de decenas de atrapados bajo los escombros.",
+        "perspectives": "Las autoridades chinas priorizan el despliegue del ejército mientras los meteorólogos alertan de heladas severas."
       },
+      "en": {
+        "headline": "China Earthquake Kills at Least 61 as Rescuers Search for Survivors in Freezing Weather",
+        "summary": "Emergency crews in Gansu province face sub-zero temperatures following the collapse of residential buildings.",
+        "fullArticle": [
+          "A powerful earthquake has struck Gansu province in northwestern China, leading to the collapse of dozens of homes and public infrastructure. Local officials have confirmed that at least 61 people have died, while rescue teams continue searching through rubble for survivors.",
+          "The tremor struck during the early hours, catching many residents unprepared in their sleep. Rescue operations are severely hindered by freezing temperatures across the mountainous region.",
+          "China's central government has dispatched military units and specialized medical teams to isolated rural communities where power lines and telecommunications remain cut off.",
+          "Humanitarian workers warn that the coming hours are critical, as trapped individuals face an extreme risk of hypothermia under the debris."
+        ],
+        "whatHappened": "A strong earthquake destroyed homes in Gansu, China, claiming at least 61 lives.",
+        "whyItMatters": "Severe winter weather threatens the lives of survivors trapped under collapsed buildings.",
+        "perspectives": "Government officials emphasize rapid military deployment, while rescue teams struggle against freezing weather."
+      },
+      "vocab": [
+        {
+          "word": "tremor",
+          "meaning": "temblor / sacudida sísmica"
+        },
+        {
+          "word": "rubble",
+          "meaning": "escombros / cascotes"
+        },
+        {
+          "word": "hindered",
+          "meaning": "dificultado / entorpecido"
+        }
+      ],
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html",
-          "originalTitle": "Una marea verde llena Madrid en defensa de la educación pública tras dos meses de huelga indefinida"
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "China earthquake kills 61 as rescuers search for survivors in freezing weather"
         }
       ]
     },
     {
-      "id": "int-1",
+      "id": "int-2",
       "category": "internacional",
-      "importance": 5,
-      "readMinutes": 4,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Tanto la BBC como Deutsche Welle mantienen un tono factual y cauto. Subrayan que las causas técnicas del siniestro siguen bajo investigación oficial y destacan las implicaciones del incidente para el sector de defensa en la región.",
+      "biasAnalysis": "Información contrastada que reporta los datos provisionales de víctimas tras una deflagración industrial en Serbia, manteniendo la prudencia sobre el origen del suceso.",
       "es": {
-        "headline": "Ascienden a catorce las víctimas mortales por la gran explosión en Serbia",
-        "summary": "El balance del estallido en una planta de defensa cerca de Belgrado deja más de 1.700 heridos y miles de evacuados.",
+        "headline": "Aumentan a 14 los muertos por una masiva explosión en Serbia mientras miles de vecinos siguen evacuados",
+        "summary": "La deflagración ocurrida en la localidad de Barič deja más de 1.700 heridos y obliga a mantener cordones de seguridad.",
         "fullArticle": [
-          "El balance oficial de víctimas mortales por la masiva detonación registrada en una factoría de explosivos en la localidad de Barič, a las afueras de Belgrado, se ha elevado este fin de semana a 14 fallecidos, según han confirmado los servicios de emergencia de Serbia.",
-          "La deflagración, de una intensidad extraordinaria, ha provocado heridas de diversa consideración a más de 1.700 personas y ha forzado la evacuación preventiva de miles de residentes de los distritos colindantes debido al humo y a la inestabilidad de las estructuras.",
-          "Las autoridades serbias han pedido prudencia y han instado a no propagar especulaciones sobre el origen del suceso mientras los equipos técnicos de balística y protección civil inspeccionan los restos calcinados de la instalación industrial.",
-          "El siniestro representa un duro revés para la industria de defensa de Serbia, considerada el principal polo exportador de material bélico y municiones en los Balcanes Occidentales, que atraviesa ahora una severa revisión operativa y de seguridad."
+          "La cifra de víctimas mortales registradas tras la grave explosión ocurrida en un complejo industrial de Barič, a las afueras de Belgrado, se ha elevado a 14 personas. Las autoridades sanitarias serbias confirman además que el balance de heridos supera los 1.700 lesionados de diversa consideración.",
+          "Varios días después del incidente, espesas columnas de humo continúan emergiendo de la planta siniestrada, lo que ha llevado a los servicios de extinción a mantener la prohibición de regreso para los miles de residentes evacuados de los distritos colindantes.",
+          "El gobierno de Serbia ha abierto una investigación penal para esclarecer la causa exacta de la explosión, solicitando a los medios de comunicación y a la ciudadanía evitar especulaciones irresponsables sobre un posible sabotaje o fallo de seguridad.",
+          "Equipos técnicos internacionales de inspección ambiental se desplazan a la zona para evaluar la calidad del aire y descartar presencia de químicos tóxicos en la atmósfera."
         ],
-        "whatHappened": "Una explosión masiva en una planta de producción militar en Barič causa 14 muertos y centenares de heridos en Serbia.",
-        "whyItMatters": "Plantea serias dudas sobre la seguridad industrial militar y altera la cadena productiva defensiva en el sureste de Europa.",
-        "perspectives": "Las autoridades locales insisten en esperar al peritaje oficial mientras analistas de seguridad debaten sobre el impacto en las capacidades del sector armamentístico balcánico."
+        "whatHappened": "Una gran explosión industrial en Barič (Serbia) causa 14 muertos y más de 1.700 heridos.",
+        "whyItMatters": "La magnitud del siniestro ha provocado la evacuación masiva de miles de ciudadanos y alerta ambiental.",
+        "perspectives": "El Gobierno pide cautela investigadora mientras la oposición demanda auditorías inmediatas sobre seguridad industrial."
       },
       "en": {
-        "headline": "Death Toll in Serbia Munitions Blast Reaches 14 as Thousands Remain Displaced",
-        "summary": "Rescue workers continue clearing debris in Barič after a catastrophic industrial explosion injured over 1,700 people.",
+        "headline": "Death Toll Rises to 14 in Major Serbia Blast as Thousands Remain Displaced",
+        "summary": "An explosion in Barič leaves over 1,700 injured while smoke continues to rise from the affected industrial site.",
         "fullArticle": [
-          "The death toll from the catastrophic explosion at a munitions facility in the town of Barič, near Belgrade, has risen to 14, Serbian emergency management officials confirmed as search operations continued across the devastated site.",
-          "The colossal blast, which sent plumes of dense smoke billowing into the sky, has left more than 1,700 people injured and displaced thousands of local residents whose homes sustained extensive structural damage.",
-          "Serbian authorities have urged the public to refrain from unverified speculation regarding the root cause of the disaster, stressing that forensics experts and civil protection teams require uninterrupted access to conduct a comprehensive probe.",
-          "Beyond the profound humanitarian tragedy, the incident deals a severe blow to Serbia’s defense manufacturing industry, which stands as the premier hub for arms and ammunition exports across the Western Balkans."
+          "The death toll from a massive explosion at an industrial facility in Barič, near Belgrade, has risen to 14. Serbian health authorities report that more than 1,700 people have sustained injuries of varying severity.",
+          "Thick smoke continues to billow from the site, prompting emergency officials to enforce strict evacuation orders for thousands of nearby residents who are still unable to return home.",
+          "Serbian authorities have launched a formal investigation into the root cause of the blast and warned the public against unverified speculation regarding industrial sabotage or negligence.",
+          "International environmental monitoring teams are arriving on location to test air quality and determine whether toxic substances pose a threat to public health."
         ],
-        "whatHappened": "A massive explosion at a weapons plant near Belgrade leaves 14 dead and thousands displaced.",
-        "whyItMatters": "Highlights safety oversight risks in high-hazard defense facilities and impacts regional arms supply chains.",
-        "perspectives": "Government officials emphasize ongoing investigations while external observers assess potential repercussions for industrial and trade stability."
+        "whatHappened": "An industrial explosion in Serbia left 14 dead and more than 1,700 injured.",
+        "whyItMatters": "Thousands of citizens remain displaced due to smoke and potential toxic risks.",
+        "perspectives": "Officials call for patience during the inquiry, while residents demand immediate answers about site safety."
       },
       "vocab": [
         {
-          "term": "plumes",
-          "meaning": "Columnas o nubes densas de humo o vapor que ascienden"
+          "word": "blast",
+          "meaning": "explosión / deflagración"
         },
         {
-          "term": "unverified",
-          "meaning": "No verificado o carente de confirmación oficial"
+          "word": "billow",
+          "meaning": "elevarse en oleadas / humareda"
         },
         {
-          "term": "premier hub",
-          "meaning": "Centro neurálgico o polo principal de actividad"
+          "word": "displaced",
+          "meaning": "evacuados / desplazados"
         }
       ],
       "sources": [
@@ -243,75 +294,6 @@
           "bias": "center",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
           "originalTitle": "Serbia explosion death toll rises to 14 as thousands still displaced"
-        },
-        {
-          "name": "DW World",
-          "bias": "center",
-          "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Serbia: Is the Balkans' arms powerhouse in trouble?"
-        }
-      ]
-    },
-    {
-      "id": "int-2",
-      "category": "internacional",
-      "importance": 4,
-      "readMinutes": 4,
-      "bilingual": true,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/435_0_4669_3734/master/4669.jpg?width=140&quality=85&auto=format&fit=max&s=0f5fd5c7cb529ec922d45f652e7d7890",
-      "biasDistribution": {
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "biasAnalysis": "The Guardian detalla la disputa diplomática poniendo énfasis tanto en la dureza inédita de la medida del Ministerio del Interior británico como en las denuncias de organizaciones de derechos humanos por las consecuencias sobre los solicitantes de asilo.",
-      "es": {
-        "headline": "Eritrea condena la suspensión de visados impuesta por Reino Unido",
-        "summary": "Londres prohíbe la entrada a todos los ciudadanos eritreos tras la negativa del país africano a repatriar migrantes expulsados.",
-        "fullArticle": [
-          "El Gobierno de Eritrea ha condenado de forma enérgica la decisión del Ministerio del Interior británico (Home Office) de suspender la concesión de visados a todos los ciudadanos procedentes de la nación del este de África.",
-          "La medida adoptada por Londres no tiene precedentes recientes en su relación diplomática bilateral y se produjo tras la reiterada negativa de las autoridades de Asmara a aceptar la repatriación de solicitantes de asilo denegados y reclusos condenados en suelo británico.",
-          "El ministro de Información eritreo, Yemane Meskel, declaró a medios internacionales que la medida británica supone una represalia injustificada, mientras que colectivos de defensa de los derechos humanos en el Reino Unido han mostrado profunda alarma por las consecuencias que acarreará la orden.",
-          "Las organizaciones no gubernamentales recuerdan que Eritrea vive bajo un férreo régimen autoritario y alertan de que castigar administrativamente a toda la población civil bloquea vías legales y agrava la situación de quienes huyen de la persecución política."
-        ],
-        "whatHappened": "Reino Unido impone un veto general a los visados para ciudadanos de Eritrea debido a discrepancias en la repatriación de migrantes.",
-        "whyItMatters": "Sienta un precedente de represalia consular extrema en la política de control migratorio de las potencias occidentales.",
-        "perspectives": "El gobierno británico defiende la firmeza ante países que no colaboran en las devoluciones, mientras Asmara y ONGs denuncian una vulneración de compromisos humanitarios."
-      },
-      "en": {
-        "headline": "Eritrea Condemns Precedent-Setting UK Visa Ban Over Deportation Standoff",
-        "summary": "The Home Office suspends all visa entries for Eritrean nationals after Asmara refused to accept rejected asylum seekers.",
-        "fullArticle": [
-          "The Eritrean government has forcefully condemned a sweeping decision by the UK Home Office to ban all visits and suspend visa processing for nationals of the East African country.",
-          "The diplomatic standoff escalated following Asmara's refusal to accept the return of individuals whose asylum claims had been rejected in Britain, as well as foreign offenders slated for deportation.",
-          "Eritrea’s information minister, Yemane Meskel, stated that the retaliatory restrictions were completely unwarranted, while British refugee advocacy groups expressed profound dismay over the blanket measure.",
-          "Human rights advocates caution that penalizing an entire population undercuts legitimate travel and severely hampers protections for civilians fleeing systemic political repression and forced conscription."
-        ],
-        "whatHappened": "The UK issues an unprecedented travel ban against Eritrean nationals following a clash over deportations.",
-        "whyItMatters": "Marks an aggressive turn in British migration deterrence strategies with significant consular repercussions.",
-        "perspectives": "British ministers argue sovereign states must enforce deportations, whereas critics claim broad bans unfairly harm vulnerable citizens."
-      },
-      "vocab": [
-        {
-          "term": "sweeping",
-          "meaning": "De gran alcance o indiscriminado"
-        },
-        {
-          "term": "standoff",
-          "meaning": "Punto muerto o enfrentamiento diplomático tenso"
-        },
-        {
-          "term": "unwarranted",
-          "meaning": "Injustificado o sin base legal razonable"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-          "originalTitle": "Eritrea condemns UK’s visa ban after clash over migrant returns"
         }
       ]
     },
@@ -322,59 +304,59 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/86f0539ab34d85f08fbc08f9bac74f82262820d3/542_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=2cfb7099c3e20c1cb006c576361214df",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
+        "left": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "La información reportada por la BBC destaca un acuerdo comercial de gran calado entre Canadá e India, enmarcado en el intento de ambas economías por dinamizar sus flujos comerciales y superar roces diplomáticos previos.",
+      "biasAnalysis": "Cobertura basada en investigaciones financieras sobre los flujos de divisas estadounidenses tras la captura de Nicolás Maduro. El medio de izquierda pone el foco en la opacidad del control monetario internacional.",
       "es": {
-        "headline": "Canadá e India alcanzan un pacto para suprimir la mayoría de sus aranceles bilaterales",
-        "summary": "Ambos gobiernos culminan negociaciones comerciales clave para reducir barreras al comercio en sectores industriales y agrícolas.",
+        "headline": "Estados Unidos envió más de 500 millones de dólares en efectivo al Banco Central de Venezuela",
+        "summary": "Los envíos en aviones de carga proceden de la venta de petróleo tras asumir Washington la tutela de los fondos venezolanos.",
         "fullArticle": [
-          "Los gobiernos de Canadá y de la India han concluido con éxito las negociaciones para un tratado bilateral de amplio alcance destinado a reducir o eliminar la gran mayoría de los aranceles aduaneros entre ambas economías.",
-          "El anuncio marca un hito en las relaciones económicas entre Ottawa y Nueva Delhi, tras un periodo de distanciamiento diplomático, consolidando un marco estable para el intercambio de materias primas, productos agrícolas y servicios tecnológicos.",
-          "Fuentes negociadoras indicaron que el texto definitivo contempla un calendario escalonado para desmantelar gravámenes arancelarios, favoreciendo la exportación canadiense de recursos naturales y fertilizantes hacia el mercado asiático.",
-          "A su vez, los fabricantes indios obtendrán facilidades de acceso preferencial en manufacturas y componentes industriales, fortaleciendo cadenas de valor complementarias en un momento de tensión geopolítica global."
+          "El Departamento del Tesoro de Estados Unidos transfirió entre los meses de julio y septiembre más de 500 millones de dólares en efectivo al Banco Central de Venezuela. La operación, realizada mediante transporte aéreo militar y comercial, forma parte del nuevo esquema de gestión financiera tras la detención de Nicolás Maduro.",
+          "Los fondos depositados corresponden a los rendimientos obtenidos por la comercialización internacional del crudo venezolano, cuyo control de cuentas fue asumido por la administración estadounidense en el marco de la transición política.",
+          "Fuentes diplomáticas señalan que el objetivo del envío físico de billetes es inyectar liquidez a la maltrecha economía venezolana y estabilizar el tipo de cambio oficial frente a la inflación desbocada.",
+          "Sin embargo, defensores de los derechos humanos y analistas financieros cuestionan la falta de mecanismos claros de auditoría pública sobre el destino final de este dinero en metálico entregado al sistema bancario de Caracas."
         ],
-        "whatHappened": "Canadá e India sellan un acuerdo de libre comercio que rebajará casi la totalidad de sus tarifas arancelarias mutuas.",
-        "whyItMatters": "Reconfigura los lazos comerciales entre dos economías del G20 y amortigua la volatilidad de los mercados occidentales.",
-        "perspectives": "Ambos Ejecutivos celebran el impulso al empleo y la competitividad, mientras sectores manufactureros locales vigilan de cerca el impacto en cuotas de mercado."
+        "whatHappened": "EE. UU. envió medio billón de dólares en efectivo a Venezuela procedente de ventas petroleras bajo su tutela.",
+        "whyItMatters": "Muestra el grado de injerencia directa de EE. UU. en la economía de transición venezolana.",
+        "perspectives": "Washington defiende la medida para sostener el consumo básico; críticos denuncian opacidad en el manejo del efectivo."
       },
       "en": {
-        "headline": "Canada and India Conclude Major Deal to Slash Bilateral Tariffs",
-        "summary": "Negotiators wrap up comprehensive trade talks aimed at eliminating duties across industrial and agricultural goods.",
+        "headline": "US Shipped Over $500 Million in Cash to Venezuela Following Maduro's Arrest",
+        "summary": "Air shipments funded by oil revenues follow Washington's takeover of Venezuelan financial assets.",
         "fullArticle": [
-          "Canada and India have formally completed negotiations on a landmark bilateral trade pact designed to cut or fully eliminate the majority of tariffs between both nations.",
-          "The agreement represents a strategic breakthrough for diplomatic ties, establishing a resilient framework for cross-border trade in key commodities, fertilizers, and technology-driven services.",
-          "Negotiation leaders highlighted that the treaty establishes phased tariff rollbacks, granting Canadian producers enhanced export access into India’s vast domestic consumer market.",
-          "Conversely, Indian exporters in high-demand manufacturing and pharmaceutical sectors will secure preferential entry into North America, reinforcing alternative supply chains amid wider global economic shifts."
+          "The United States government transferred more than $500 million in physical cash to Venezuela's central bank between July and September. The operation was carried out via cargo flights following the capture of President Nicolás Maduro.",
+          "The delivered funds represent proceeds generated from international sales of Venezuelan crude oil, which fell under US financial management during the ongoing political transition.",
+          "Diplomatic sources indicate that physical banknotes were delivered to inject immediate liquidity into the struggling local economy and stabilize exchange rates against soaring inflation.",
+          "However, human rights campaigners and financial analysts have raised concerns regarding the lack of transparent auditing mechanisms governing how the cash is distributed."
         ],
-        "whatHappened": "Canada and India conclude an extensive bilateral trade agreement to lower tariff barriers.",
-        "whyItMatters": "Signals renewed commercial cooperation and strengthens Indo-Pacific economic interconnectivity.",
-        "perspectives": "Both administrations praise the deal as a growth engine, while trade observers evaluate implementation timelines."
+        "whatHappened": "The US delivered half a billion dollars in cash to Venezuela from tutored oil sales.",
+        "whyItMatters": "Highlights direct US control over Venezuela's monetary and transition policies.",
+        "perspectives": "US officials claim the liquidity prevents total economic collapse, while observers warn of low transparency."
       },
       "vocab": [
         {
-          "term": "landmark",
-          "meaning": "Hito histórico o acontecimiento trascendental"
+          "word": "proceeds",
+          "meaning": "ganancias / ingresos recaudados"
         },
         {
-          "term": "slash",
-          "meaning": "Reducir drásticamente aranceles, precios o costes"
+          "word": "crude oil",
+          "meaning": "petróleo crudo"
         },
         {
-          "term": "preferential entry",
-          "meaning": "Acceso aduanero preferencial o con ventajas tributarias"
+          "word": "auditing",
+          "meaning": "auditoría / fiscalización"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Canada and India will cut or eliminate most bilateral tariffs, Carney says"
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "originalTitle": "US shipped more than half a billion in cash to Venezuela after Maduro seizure"
         }
       ]
     },
@@ -382,41 +364,41 @@
       "id": "vir-1",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/11/6b1bceb017ac47-53305518.webp",
+      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/plantilla-NPP-1200-x-675-px-5-1024x576.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "El fallecimiento del animal provocó una oleada espontánea de cariño en redes, pero rápidamente aparecieron montajes gráficos e imágenes hiperrealistas hechas con IA para acumular clics, tal y como verificó Newtral.",
+      "biasAnalysis": "Fenómeno viral originado por el duelo colectivo en redes sociales tras la muerte del animal, aprovechado posteriormente por cuentas automatizadas para difundir imágenes generadas por IA.",
       "es": {
-        "headline": "La muerte de 'Punch', el mono viral de Japón, desata una oleada de homenajes e imágenes falsas con IA",
-        "summary": "El fallecimiento del célebre macaco conmovió a las redes sociales, provocando un aluvión de recreaciones sintéticas de su supuesto entierro.",
+        "headline": "La muerte del mono Punch conmueve a las redes mientras proliferan imágenes falsas generadas por IA",
+        "summary": "El fallecimiento del icónico macaco del zoo de Ichikawa desencadena una ola global de homenajes y desinformación visual.",
         "fullArticle": [
-          "El zoológico de Ichikawa confirmó en las últimas horas el fallecimiento de Punch, un pequeño macaco japonés que en meses anteriores había cautivado a millones de internautas en todo el mundo tras hacerse públicas imágenes en las que no se separaba de un peluche naranja.",
-          "La pérdida del animal, que padecía problemas de salud desde hacía semanas, generó una inmediata reacción de tristeza en plataformas como TikTok, Instagram y X, donde usuarios de diversos países compartieron mensajes de despedida.",
-          "Sin embargo, el fenómeno derivó con rapidez en la proliferación de imágenes generadas íntegramente con inteligencia artificial. Entre las composiciones más compartidas figuraba una imagen hiperrealista que recreaba un funeral ficticio con el animal vestido de traje junto a su inseparable muñeco.",
-          "Portales de verificación advirtieron a los usuarios de la naturaleza sintética de estas representaciones digitales, subrayando cómo las herramientas generativas son utilizadas con frecuencia para canalizar la emoción colectiva con fines de captación de tráfico en redes."
+          "El zoológico japonés de Ichikawa anunció este fin de semana el fallecimiento de Punch, un macaco de corta edad que se convirtió en una celebridad mundial de internet tras ser grabado abrazando de forma inseparable a un peluche de orangután naranja.",
+          "La noticia del deceso del animal, que llevaba varios días bajo tratamiento veterinario intensivo, desencadenó de inmediato millones de mensajes de pésame y tributos de usuarios en TikTok, X e Instagram.",
+          "No obstante, la conmoción digital coincidió con la difusión masiva de fotomontajes hiperrealistas creados mediante inteligencia artificial. En ellos se recreaba un supuesto sepelio multitudinario donde el primate aparecía con traje y acompañado por su peluche.",
+          "Verificadores internacionales han advertido del uso creciente de la empatía animal en redes para mover algoritmos mediante imágenes sintéticas que confunden al público sobre hechos reales."
         ],
-        "whatHappened": "Fallece en Japón el mono Punch y su despedida se convierte en tendencia mundial, acompañada de imágenes falsas creadas con IA.",
-        "whyItMatters": "Muestra la facilidad con la que el duelo digitalizado en internet se mezcla con contenidos sintéticos diseñados para alimentar la viralidad.",
-        "perspectives": "Mientras los aficionados lamentan la muerte del animal, analistas digitales advierten sobre el crecimiento de bulos visuales emocionales."
+        "whatHappened": "Fallece el famoso primate Punch y las redes se llenan de imágenes de luto real combinadas con montajes de IA.",
+        "whyItMatters": "Muestra cómo los sucesos emotivos virales son explotados rápidamente por contenidos sintéticos desinformativos.",
+        "perspectives": "La comunidad online lamenta la pérdida del animal mientras los verificadores identifican la falsedad de las imágenes del supuesto velatorio."
       },
       "sources": [
-        {
-          "name": "20Minutos Tendencias",
-          "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/muere-punch-pequeno-mono-que-conmovio-mundo-abrazado-su-peluche-naranja_7072143_0.html",
-          "originalTitle": "Muere Punch, el pequeño mono japonés que conmovió al mundo abrazado a su peluche naranja"
-        },
         {
           "name": "Newtral (Verificación)",
           "bias": "center",
           "url": "https://www.newtral.es/imagenes-muerte-mono-punch/20261213/",
           "originalTitle": "Las imágenes hechas con IA del mono Punch y su peluche que se comparten tras la muerte del animal"
+        },
+        {
+          "name": "20Minutos Tendencias",
+          "bias": "center",
+          "url": "https://www.20minutos.es/gonzoo/muere-punch-pequeno-mono-que-conmovio-mundo-abrazado-su-peluche-naranja_7072143_0.html",
+          "originalTitle": "Muere Punch, el pequeño mono japonés que conmovió al mundo abrazado a su peluche naranja"
         }
       ]
     },
@@ -424,7 +406,7 @@
       "id": "vir-2",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
@@ -433,19 +415,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El artículo analiza con perspectiva crítica la transformación estructural de la web y el cierre de accesos públicos por parte de grandes plataformas frente a los bots de IA.",
+      "biasAnalysis": "Tratamiento técnico y directo sobre el conflicto de la propiedad intelectual y el tráfico web entre las plataformas sociales tradicionales y los nuevos motores de búsqueda basados en IA.",
       "es": {
-        "headline": "El fin de la web abierta: Reddit endurece el acceso público ante el rastreo masivo de la inteligencia artificial",
-        "summary": "Steve Huffman sentencia que los motores de IA no devuelven tráfico y defiende el blindaje de las comunidades digitales.",
+        "headline": "El consejero delegado de Reddit arremete contra los buscadores de IA y cuestiona el futuro de la web abierta",
+        "summary": "Steve Huffman asegura que los resúmenes automatizados de las IA destruyen el tráfico saliente hacia las comunidades de origen.",
         "fullArticle": [
-          "Durante más de una década, una de las costumbres más arraigadas entre los usuarios de internet para encontrar soluciones a problemas cotidianos consistía en añadir la palabra 'Reddit' al final de cualquier búsqueda en Google para consultar foros especializados.",
-          "Esa era está llegando formalmente a su fin. El consejero delegado de la plataforma, Steve Huffman, ha argumentado que las plataformas tradicionales ya no pueden permitir que los rastreadores automáticos de los modelos de inteligencia artificial extraigan su contenido de forma gratuita.",
-          "Huffman destacó de manera tajante que el funcionamiento de los buscadores con resúmenes de inteligencia artificial no genera tráfico de retorno para los creadores originales ni para las comunidades que aportan las respuestas.",
-          "Esta postura profundiza la tendencia hacia una internet cada vez más fragmentada y amurallada tras muros de registro, donde los repositorios comunitarios de conocimiento cierran sus puertas para monetizar directamente sus datos mediante acuerdos privados con gigantes tecnológicos."
+          "Steve Huffman, consejero delegado de la popular plataforma de foros Reddit, ha realizado unas contundentes declaraciones sobre la transformación del consumo de información en internet tras la irrupción de los motores de búsqueda impulsados por inteligencia artificial.",
+          "El ejecutivo señaló que las respuestas sintetizadas que ofrecen los nuevos asistentes impiden que los usuarios pinchen en los enlaces originales, interrumpiendo el flujo tradicional de visitas de la web abierta.",
+          "\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\", enfatizó Huffman durante una intervención donde defendió el bloqueo de rastreadores no autorizados que extraen contenido generado por humanos sin compensación.",
+          "Sus palabras abren un nuevo capítulo en la batalla tecnológica por el derecho de uso de las grandes bases de datos comunitarias frente al entrenamiento masivo de modelos lingüísticos."
         ],
-        "whatHappened": "Reddit restringe el acceso de motores de búsqueda e IA a sus contenidos para evitar la sangría de visitas hacia resúmenes generativos.",
-        "whyItMatters": "Modifica radicalmente la forma en que los internautas acceden a información práctica generada por comunidades reales en la red.",
-        "perspectives": "Las plataformas defienden el derecho de proteger y monetizar su contenido humano, mientras la comunidad lamenta la pérdida del acceso libre al conocimiento colectivo."
+        "whatHappened": "El CEO de Reddit critica duramente el modelo de los motores de IA por devorar el tráfico web tradicional.",
+        "whyItMatters": "Anticipa un cierre masivo de datos en las grandes plataformas para proteger su modelo de negocio frente a la IA.",
+        "perspectives": "Las grandes tecnológicas defienden los resúmenes por eficiencia; los creadores de foros denuncian expolio de contenidos."
       },
       "sources": [
         {
@@ -459,42 +441,36 @@
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 5,
-      "readMinutes": 3,
+      "importance": 4,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El fenómeno comercial sin precedentes de GTA VI es reportado de forma unánime por medios especializados, destacando cifras récord tanto en descargas como en galardones en la industria.",
+      "biasAnalysis": "Noticia de la industria del videojuego respaldada por datos de volumen de red de las principales operadoras de telecomunicaciones.",
       "es": {
-        "headline": "GTA VI bate marcas históricas de ventas y corona los galardones del año",
-        "summary": "La obra de Rockstar Games supera los 60 millones de unidades vendidas y consolida su liderazgo absoluto en la industria del videojuego.",
+        "headline": "La descarga previa de Grand Theft Auto VI satura las redes de telecomunicaciones y registra récords de tráfico",
+        "summary": "La apertura de la precarga digital del esperado título de Rockstar provoca picos históricos de consumo en los servidores de consola.",
         "fullArticle": [
-          "El lanzamiento y posterior rendimiento comercial de Grand Theft Auto VI continúa pulverizando todos los registros conocidos en el sector del entretenimiento digital, confirmando las previsiones que lo señalaban como el producto cultural de mayor envergadura de la década.",
-          "Según estimaciones del sector, el título de Rockstar Games habría alcanzado la cota de los 60 millones de copias vendidas en tan solo tres semanas tras su puesta de largo, una marca que a su predecesor, Grand Theft Auto V, le exigió más de dos años de recorrido comercial.",
-          "El impacto del juego también se reflejó recientemente en el certamen The Game Awards 2026, donde el título ambientado en el estado de Leonida se alzó con los principales reconocimientos de la gala, incluido el prestigioso premio al Juego del Año (GOTY).",
-          "La crítica especializada y los desarrolladores han destacado la extraordinaria complejidad sistémica del título y su fidelidad visual, situándolo en un rango técnico superior que tardará años en ser igualado por otros estudios de la industria."
+          "La industria del entretenimiento digital vive un hito sin precedentes con la apertura formal del periodo de descarga previa de Grand Theft Auto VI en las plataformas PlayStation y Xbox.",
+          "Diversos operadores de redes en Europa y Norteamérica han reportado incrementos extraordinarios en el tráfico de datos en tiempo real, registrando picos que superan cualquier lanzamiento de videojuego o evento deportivo previo.",
+          "Con un tamaño de almacenamiento que roza los 200 gigabytes, la infraestructura de banda ancha ha tenido que aplicar protocolos de gestión de tráfico para evitar cuellos de botella en los servicios de fibra óptica residencial.",
+          "El fenómeno confirma las previsiones de la industria que sitúan a esta entrega como el mayor lanzamiento comercial de la historia del sector del videojuego."
         ],
-        "whatHappened": "Grand Theft Auto VI sobrepasa los 60 millones de copias vendidas en tiempo récord y arrasa en las entregas de premios anuales.",
-        "whyItMatters": "Demuestra la gigantesca fuerza económica de la industria del videojuego frente al cine y la música tradicional.",
-        "perspectives": "La comunidad coincide en el salto tecnológico sin precedentes, aunque críticos individuales debaten si sus puntuaciones reflejan innovación pura o perfeccionamiento técnico."
+        "whatHappened": "La precarga de GTA VI provoca aumentos récord de tráfico de datos en las redes globales.",
+        "whyItMatters": "Demuestra la magnitud social y económica del juego frente a otros sectores del entretenimiento.",
+        "perspectives": "Las compañías de telecomunicaciones han destacado la solidez de sus infraestructuras ante el volumen de descargas."
       },
       "sources": [
         {
-          "name": "Google News — GTA VI",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjZqT25RdWFxeXpuV0pGYnQyYWlhOUxVT0NEUGtfeEYyWk83R1AzSS1fRWNLS1hQQWc1OFA3QTNBWDUtWmQzbVA1M2xNUXhGcU5JOS1mQzYxZVJjYzRmS2dra1NzWjJiQWV1WjBmcWRHaG5Ubk9fWDNUX2haaHdjRlk1NlR2bHZwLVhhRWxab2xwb2plVTJJN2xOV3gxand5bi1GVWItandXZFh2M0M1V2VvclpPWjhXMzFaMkZFQWZoblJtYnlRdjl6Z29DRTBXdmJLR0UxbjhBRERBci1wbWNSX0tfc2JJVjJJbUFB0gHzAUFVX3lxTE15dTRPQU1hSjZXQzAwblBETG1oZTRlY3prUzJWYUdWNTRKUVRSM1lUVFJfUmZoZ1V0N2FZUDhvYURmeG5telRXeFJwUTk5YVFmcE1Pc25GNDlDdHhUMXY4T2tkaENmNVFkNU1PSVV3VVVBcjZpRDM2U01LbjNKcGo4cTRoR0hQUEg5bUlCbF9SVEY5Rkp6NUh6TDRaVVY1aC1vSkhlYmp0NC1obGdmb3BwZEI3OVpPWEFGWmVLMGVMMktIZ0dlU2p3eVB0Vk1ncm8wZ0o1NHY1enJyUXVPT0M0Vy1fNnE5SGpKdXFycjF4QzdyTQ?oc=5",
-          "originalTitle": "GTA 6 habría conseguido en tres semanas lo que a GTA 5 le llevó más de dos años: Lograr 60 millones de copias vendidas - Vandal"
-        },
-        {
-          "name": "Google News — GTA VI",
-          "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRGdjWUdkRTJJYTRzenNWb3Jmc1RUNC1mTUZ0NXlGVFNnNW53bkVrNDRhbVpoM2pGSFpCNHBBeWh6MVV5MXp3dmdsT3MxdGdmcExxRHFkd1puZHVCT3Q2emVEMXZ1dGZ2RTJsMXllaWRpMzRYTklVZzFPTGUtTGp6MlJXZncyZl9ESGc2U3paYy1HU2puNXdqU01jWi1XYXlvbnVtY2k0OUxFQk83bVF2OVUzU0J5Q282MnVXYg?oc=5",
-          "originalTitle": "GTA 6 triunfa a lo grande en The Game Awards 2026 y se convierte en el GOTY del evento - LEVELUP"
+          "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
+          "originalTitle": "Si hay un videojuego que pueda romper internet, ese es GTA VI: su precarga está dejando picos de récord en tráfico"
         }
       ]
     },
@@ -502,42 +478,35 @@
       "id": "gta-2",
       "category": "gtavi",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/12/gta-6-cellerica-1797068867499.webp",
+      "imageUrl": "https://media.vandal.net/m/12-2026/9/20261291053712_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El análisis se centra en las novedades de diseño narrativo y jugabilidad introducidas en la última entrega, destacando la recepción positiva de su protagonista femenina.",
+      "biasAnalysis": "Curiosidad estadística basada en comunicados policiales de EE. UU. que analizan el comportamiento social tras grandes estrenos de ocio en el hogar.",
       "es": {
-        "headline": "La crítica destaca la frescura narrativa que aporta Lucía como protagonista de GTA VI",
-        "summary": "Analistas del sector subrayan que las misiones secundarias centradas en Lucía ofrecen dinámicas inéditas en la franquicia.",
+        "headline": "Departamentos de policía en EE. UU. detectan un descenso en las llamadas de emergencia tras el lanzamiento de GTA VI",
+        "summary": "Estadísticas locales muestran una bajada temporal en delitos menores de vía pública durante el primer fin de semana del juego.",
         "fullArticle": [
-          "Tras las primeras semanas de análisis en profundidad y de millones de partidas compartidas por la comunidad, la crítica internacional coincide en destacar el papel central que juega Lucía en la arquitectura de Grand Theft Auto VI.",
-          "A diferencia de las entregas anteriores, el diseño de las misiones secundarias y las tramas de asaltos organizados han sido concebidos para aprovechar las particularidades psicológicas y habilidades de su personaje protagonista.",
-          "Especialistas de medios como IGN y Vandal han remarcado que la dualidad entre Jason y Lucía no se reduce a un simple cambio cosmético de personaje, sino que altera la interacción con los personajes no jugables y la resolución táctica de los robos.",
-          "Esta decisión de diseño ha sido recibida con entusiasmo tanto por la crítica especializada como por el público general, que ve en la trama de Leida una de las historias mejor hilvanadas y maduras de la historia del estudio.",
-          "El tratamiento cinematográfico y la credibilidad de sus diálogos consolidan una evolución sustancial respecto a la sátira caricaturesca de los títulos precedentes."
+          "Durante décadas, la saga Grand Theft Auto ha estado en el centro de debates mediáticos por su representación de actividades delictivas en entornos urbanos virtuales.",
+          "Sin embargo, varios departamentos de policía de ciudades estadounidenses han hecho públicos informes curiosos que muestran una reducción perceptible en el número de avisos por incidentes menores en las calles durante las primeras 72 horas tras el estreno del juego.",
+          "Criminólogos locales atribuyen este fenómeno al denominado 'efecto reclusión voluntaria', donde grandes segmentos de la población joven permanecen en sus hogares consumiendo el producto de ocio recién estrenado.",
+          "Aunque los mandos policiales matizan que se trata de una alteración puramente coyuntural, los datos desmontan de nuevo el mito simplista de la causalidad inmediata entre violencia virtual y criminalidad real."
         ],
-        "whatHappened": "La crítica aplaude el peso narrativo y la profundidad que el personaje de Lucía aporta a las misiones de GTA VI.",
-        "whyItMatters": "Marca un salto de madurez conceptual en una de las franquicias más influyentes de la cultura popular.",
-        "perspectives": "La crítica especializada elogia la ruptura con fórmulas pasadas, mientras los jugadores celebran la química y el carisma del dúo protagonista."
+        "whatHappened": "Las llamadas a emergencias por incidentes menores caen temporalmente tras la salida al mercado de GTA VI.",
+        "whyItMatters": "Aporta datos sociológicos reales en contraposición a las teorías clásicas sobre videojuegos y conducta.",
+        "perspectives": "Expertos señalan que cualquier gran evento de entretenimiento de masas altera temporalmente los hábitos delictivos urbanos."
       },
       "sources": [
         {
-          "name": "IGN Games",
+          "name": "Vandal",
           "bias": "center",
-          "url": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
-          "originalTitle": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat"
-        },
-        {
-          "name": "Google News — GTA VI",
-          "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTVdpT2JXUjg0aV9NTmxwSjk0NUxzQlFjM2tTVlZSamVERWRHYWlNZEtqOFhQbjdOTXRabjlUMVU1N3N6azRZS0doSW03UU11WVpkajBmRllsMWJuQ0NhTGw4V3RzN3RvaXJGVGhqY2lvTU1WZmlNYmpneWdaa3QxaWFWU2pvNVowbzFLT2ZnSExBY2x5dTJQckkyOVU?oc=5",
-          "originalTitle": "Aquí tienes 99 nuevos detalles increíbles de GTA 6 - IGN España"
+          "url": "https://vandal.elespanol.com/noticia/2026347009/el-efecto-gta-6-en-la-vida-real-la-policia-registra-una-caida-en-las-llamadas-por-delitos-tras-su-estreno/",
+          "originalTitle": "El efecto GTA 6 en la vida real: la polica registra una cada en las llamadas por delitos tras su estreno"
         }
       ]
     },
@@ -548,38 +517,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/0c23a3/pexels-divinetechygirl-1181354/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/f5857c/alerta-cibernetica-en-el-ministerio-de-finanzas/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El análisis técnico aborda con sobriedad las debilidades estructurales del mantenimiento del software libre y la necesidad de actualizaciones inmediatas ante brechas severas.",
+      "biasAnalysis": "Noticia de ciberseguridad gubernamental informada directamente sobre comunicados oficiales del Gobierno francés.",
       "es": {
-        "headline": "La vulnerabilidad 'PHP2Shell' expone la fragilidad del mantenimiento en el código abierto",
-        "summary": "El hallazgo de fallos críticos en PHP obliga a securizar miles de servidores mientras trasciende la escasa plantilla de su fundación.",
+        "headline": "Francia desconecta de urgencia los servidores del Tesoro tras detectar una intrusión informática crítica",
+        "summary": "El Ministerio de Economía galo aplica protocolos de aislamiento informático para salvaguardar datos financieros sensibles.",
         "fullArticle": [
-          "La detección esta semana de la vulnerabilidad crítica catalogada como 'PHP2Shell' ha activado todas las alarmas en el sector de la ciberseguridad y la administración de sistemas a escala mundial.",
-          "El lenguaje PHP continúa sustentando aproximadamente el 70% de las páginas web en funcionamiento en todo el mundo, siendo la base técnica de plataformas tan extendidas como WordPress, portales de administraciones públicas y grandes plataformas de comercio electrónico.",
-          "El incidente ha vuelto a poner bajo el foco una paradoja persistente en la infraestructura digital global: pese a sostener buena parte del tráfico y los servicios de la red, la fundación que coordina el desarrollo de PHP cuenta con apenas una persona contratada a jornada completa.",
-          "Expertos en seguridad han urgido a desarrolladores y empresas a aplicar los parches de actualización de forma inmediata para impedir que actores maliciosos ejecuten código remoto en servidores expuestos."
+          "El Ministerio de Economía y Finanzas de Francia ordenó el apagado preventivo de urgencia de los sistemas informáticos pertenecientes a la Dirección General del Tesoro tras registrarse un acceso no autorizado en la red gubernamental.",
+          "Según los primeros análisis técnicos, los atacantes explotaron una vulnerabilidad crítica recién descubierta en el software de gestión para penetrar en la infraestructura de almacenamiento de expedientes fiscales y presupuestarios.",
+          "Equipos de la Agencia Nacional de Seguridad de los Sistemas de Información (ANSSI) trabajan contra reloj para verificar la integridad de las bases de datos e investigar si ha existido filtración masiva de información confidencial de empresas o contribuyentes.",
+          "El incidente se suma a una serie de ataques cibernéticos de alta sofisticación sufridos por instituciones públicas europeas en las últimas semanas, elevando el nivel de alerta nacional."
         ],
-        "whatHappened": "Se descubren graves agujeros de seguridad en PHP y se reactiva el debate sobre la precariedad de la infraestructura del código abierto.",
-        "whyItMatters": "Afecta a la seguridad y operatividad directa de la inmensa mayoría de las páginas web y servicios online mundiales.",
-        "perspectives": "La comunidad técnica reclama un modelo de financiación corporativa más equitativo para proteger el software libre crítico."
+        "whatHappened": "Francia desconecta la red informática del Tesoro tras sufrir un ciberataque aprovechando un fallo de seguridad.",
+        "whyItMatters": "Pon de manifiesto la vulnerabilidad de las infraestructuras financieras críticas de la Unión Europea.",
+        "perspectives": "Las autoridades galas priman el aislamiento para contener posibles daños mientras expertos exigen mayor auditoría previa."
       },
       "sources": [
         {
-          "name": "Xataka Magnet",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/aplicaciones/mayoria-internet-se-apoya-php-resulta-que-su-fundacion-solo-trabaja-persona-a-jornada-completa",
-          "originalTitle": "PHP sostiene casi todo internet. Resulta que en su fundación solo trabaja una persona a jornada completa"
-        },
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/seguridad/php2shell-vulnerabilidad-critica-para-tu-web-como-comprobar-que-tu-sitio-seguro",
-          "originalTitle": "PHP2Shell es una vulnerabilidad crítica para tu web: cómo comprobar que tu sitio es seguro"
+          "url": "https://www.xataka.com/seguridad/francia-apaga-sistemas-informaticos-tesoro-ciberataque",
+          "originalTitle": "Francia desconecta de urgencia los sistemas informáticos del Tesoro tras sufrir un ciberataque"
         }
       ]
     },
@@ -587,35 +550,35 @@
       "id": "tec-2",
       "category": "tecnologia",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "imageUrl": "https://i.blogs.es/a7ae4b/4214834972_fe4a4e9e97_k/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "The Verge realiza una evaluación técnica del dispositivo destacando el cambio de enfoque comercial hacia la lectura simplificada frente a dispositivos multipropósito.",
+      "biasAnalysis": "Divulgación científica rigurosa que sintetiza resultados contradictorios entre la neurología molecular y las mediciones por resonancia magnética.",
       "es": {
-        "headline": "Boox lanza el lector compacto Picco para competir en el mercado de lectores de bolsillo",
-        "summary": "El dispositivo apuesta por una interfaz ligera orientada exclusivamente a la lectura frente a modelos anteriores con Android completo.",
+        "headline": "Un estudio revela discrepancias internas en el cerebro sobre las horas exactas de sueño idóneas",
+        "summary": "Las métricas proteicas señalan un óptimo de 7,8 horas de reposo, mientras que la estructura cerebral medida por resonancia sugiere 6,5 horas.",
         "fullArticle": [
-          "El mercado de los lectores de libros electrónicos de tamaño ultracompacto suma un nuevo contendiente con el lanzamiento del Boox Picco, un lector de dimensiones similares a las de un teléfono inteligente.",
-          "A diferencia de su predecesor de la misma marca, el Palma, que integraba el sistema operativo Android con acceso libre a tiendas de aplicaciones generales, el Picco introduce un software simplificado concebido específicamente para la lectura y gestión de archivos ePub.",
-          "Esta simplificación funcional persigue dos objetivos clave: reducir sustancialmente el precio final del hardware para competir frente a marcas emergentes y maximizar la autonomía de su batería de tinta electrónica.",
-          "Los primeros análisis del dispositivo señalan que esta fórmula responde a una demanda creciente de usuarios que buscan herramientas dedicadas a la desconexión digital sin las distracciones de las notificaciones habituales de los teléfonos móviles."
+          "Determinar con precisión cuántas horas debemos dormir cada noche sigue siendo un reto de la neurociencia contemporánea. Una exhaustiva investigación médica revela que diferentes indicadores del propio cerebro ofrecen respuestas contradictorias.",
+          "Por un lado, el análisis del aclaramiento de proteínas neurotóxicas sitúa el punto dulce de recuperación celular en 7,8 horas de descanso nocturno continuado.",
+          "Por otro lado, los escáneres estructurales por resonancia magnética muestran que el volumen de la masa gris y la salud sináptica se conservan en niveles óptimos con 6,5 horas de sueño diario en adultos.",
+          "Los investigadores concluyen que no existe una cifra universal estricta y recomiendan personalizar las pautas de descanso ajustándolas a las exigencias biológicas de cada individuo."
         ],
-        "whatHappened": "Boox presenta el Picco, un lector de bolsillo con software optimizado y menor coste.",
-        "whyItMatters": "Consolida la tendencia hacia dispositivos portátiles de lectura minimalistas frente al agotamiento por pantallas convencionales.",
-        "perspectives": "Los entusiastas valoran la ligereza y el precio contenido, mientras usuarios avanzados echan de menos la versatilidad de instalar aplicaciones de terceros."
+        "whatHappened": "Estudios médicos hallan divergencias entre la química y la estructura del cerebro sobre las horas ideales de descanso.",
+        "whyItMatters": "Ayuda a relativizar la obsesión por métricas fijas de sueño a través de relojes o aplicaciones biométricas.",
+        "perspectives": "Comunidad médica aboga por escuchar las señales físicas individuales frente al seguimiento de promedios rígidos."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-          "originalTitle": "Boox’s Picco takes the tiny e-reader crown"
+          "url": "https://www.xataka.com/medicina-y-salud/siquiera-cerebro-se-pone-acuerdo-cuanto-hay-que-dormir-sus-proteinas-piden-7-8-horas-resonancia-6-5",
+          "originalTitle": "Ni siquiera el cerebro se pone de acuerdo sobre cuánto hay que dormir: sus proteínas piden 7,8 horas y la resonancia, 6,5"
         }
       ]
     },
@@ -626,25 +589,25 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/VNX73SEKUBM3LERQATDZVQC23U.jpg?auth=d6aaa33ab276159d8b01edfef039f27c36e7e4d81cc75b9144eb1386e1530b06",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/X452XRSHMJK2XF44TFSJWDWDCE.jpg?auth=9d5561ad2cc660f77e2adc1396c74ad9b1870c594a945f2d9a0783b1168d416a",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información deportiva centrada en los resultados de LaLiga y competiciones europeas, destacando el momento futbolístico de Vinicius Jr. y la crisis del Manchester United.",
+      "biasAnalysis": "Resumen deportivo neutro centrado en el resultado técnico, las estadísticas del partido de LaLiga y las valoraciones oficiales de los entrenadores.",
       "es": {
-        "headline": "El Real Madrid golea a Osasuna con un tanto estelar de Vinicius Júnior",
-        "summary": "El conjunto blanco supera con autoridad a su rival liguero en una jornada de contrastes europeos marcada por el tropiezo del United.",
+        "headline": "El Real Madrid firma una contundente goleada (5-0) frente a Osasuna con un brillante Vinicius",
+        "summary": "El conjunto blanco domina plácidamente en el Bernabéu en una noche donde José Mourinho alcanzó sus 100 victorias en Liga.",
         "fullArticle": [
-          "El Real Madrid completó una actuación convincente en el estadio Santiago Bernabéu al imponerse con contundencia a Osasuna, en un choque marcado por el dominio ofensivo del conjunto blanco de principio a fin.",
-          "La gran figura del encuentro fue el brasileño Vinicius Júnior, autor de un disparo sobresaliente a la escuadra desde fuera del área que levantó al público y rubricó un triunfo al que también se sumaron los goles de Mbappé, Bernardo Silva, Arda Güler y Espí.",
-          "La jornada futbolística en Europa dejó la sorprendente caída del Manchester United en la Premier League inglesa frente al colista Crystal Palace (2-1), manteniendo a los 'red devils' en una delicada vigésima plaza.",
-          "En el fútbol nacional, los banquillos también vivieron momentos de alta tensión, como la disputa entre José Bordalás y el secretario técnico del Getafe en el túnel de vestuarios que requirió la intervención policial."
+          "El Real Madrid completó este domingo una de sus actuaciones más sólidas de la temporada al imponerse por 5-0 al CA Osasuna en el Estadio Santiago Bernabéu, reafirmando sus opciones en la lucha por el título liguero.",
+          "El gran protagonista del encuentro fue el atacante brasileño Vinicius Jr., autor de un gol sobresaliente y dos asistencias. Mbappé, Bernardo Silva, Arda Güler y Espí completaron el abultado marcador en una noche redonda para la delantera madridista.",
+          "Con este resultado, el técnico José Mourinho se convierte en el entrenador que ha tardado menos partidos en lograr 100 victorias en la historia de la competición española.",
+          "En la rueda de prensa posterior, el entrenador portugués elogió el compromiso defensivo del bloque y pidió públicamente un clima de tranquilidad mediática para consolidar la racha del equipo."
         ],
-        "whatHappened": "El Real Madrid golea en el Bernabéu con exhibición de Vinicius mientras el Manchester United se hunde en la Premier League.",
-        "whyItMatters": "Mantiene al Real Madrid en la pelea por el liderato de LaLiga y agudiza la crisis institucional del equipo británico.",
-        "perspectives": "La afición blanca celebra el regreso a la mejor versión futbolística de su estrella, mientras la prensa inglesa cuestiona la continuidad del cuerpo técnico de los 'red devils'."
+        "whatHappened": "El Real Madrid vence 5-0 a Osasuna en el Bernabéu con gran actuación de Vinicius.",
+        "whyItMatters": "Mantiene al Real Madrid en la pelea por la cabeza de la tabla y bate récords de victorias para su entrenador.",
+        "perspectives": "La prensa deportiva destaca el buen momento del ataque madridista frente a la desorientación de la zaga navarra."
       },
       "sources": [
         {
@@ -656,8 +619,8 @@
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/internacional/el-united-toca-fondo-f202612-n/",
-          "originalTitle": "El United toca fondo"
+          "url": "https://as.com/futbol/primera/real-madrid-osasuna-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
+          "originalTitle": "Real Madrid 5-0 Osasuna: resumen, goles y resultado"
         }
       ]
     }
