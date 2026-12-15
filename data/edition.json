@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T02:31:41.184Z",
-  "dailyDigest": "La política española abre la fase de transición institucional con la primera reunión formal entre Sánchez y Feijóo para pactar el traspaso de poderes. Mientras tanto, en el ámbito tecnológico destaca la revelación de Skydive por parte de OpenAI y la confirmación de un ciberataque masivo a la red de pagos Redsys.",
+  "generatedAt": "2026-12-15T13:40:14.669Z",
+  "dailyDigest": "La actualidad nacional viene marcada por el debate sobre la política migratoria en la negociación de investidura y la suspensión cautelar de la ley madrileña del concebido no nacido. En el ámbito internacional, destaca el anuncio del mayor intercambio de prisioneros entre Rusia y Ucrania desde el inicio de la guerra.",
   "articles": [
     {
       "id": "esp-1",
@@ -9,63 +9,45 @@
       "importance": 5,
       "readMinutes": 4,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/14/6b1fb423440117-61454373.jpeg",
+      "verdict": "opinativo",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/66XOTQUC6BFXLADYWTFJZG7ODY.jpg?auth=0d0eb7bf440fe676e8a4e284ebaee4deebaefd35e7c166bd8f012bada9e77ebd",
       "biasDistribution": {
         "left": 2,
-        "center": 2,
-        "right": 2
+        "center": 1,
+        "right": 0
       },
-      "biasAnalysis": "La cobertura sobre el traspaso de poderes evidencia el choque narrativo habitual. Los medios de izquierda enfatizan las presiones de Vox y la legalidad del proceso institucional en funciones, mientras que la cabecera conservadora destaca la falta de información previa y el liderazgo firme del PP en la interlocución.",
+      "biasAnalysis": "El término 'remigración' suscita un intenso debate doctrinal y político. Mientras la izquierda denuncia la terminología por considerar que alienta la discriminación, el centro y la derecha matizan las propuestas vinculando las expulsiones únicamente a la delincuencia reincidente o irregularidad severa.",
       "es": {
-        "headline": "Sánchez y Feijóo inician el traspaso de poderes con la incorporación de interlocutores de Vox",
-        "summary": "El presidente del Gobierno en funciones y el líder de la oposición mantienen un encuentro en La Moncloa para fijar los equipos encargados de dirigir la transición ejecutiva.",
+        "headline": "Las exigencias migratorias de Vox tensan el diálogo con el Partido Popular y la réplica del Ejecutivo",
+        "summary": "El debate alrededor de los planes de repatriación e inhabilitación de ayudas públicas monopoliza las negociaciones parlamentarias mientras el Gobierno tacha el concepto de inaceptable.",
         "fullArticle": [
-          "El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo, se reunieron este lunes en el Palacio de La Moncloa para fijar las bases de la transición gubernamental. Tras casi dos años sin mantener una interlocución fluida, el encuentro se desarrolló en un clima de corrección institucional, aunque marcado por la desconfianza mutua acumulada tras el resultado de las recientes elecciones generales.",
-          "Durante la reunión se acordó la composición de los equipos técnicos y políticos encargados de coordinar el traspaso de carteras. Por parte del Ejecutivo saliente, las conversaciones estarán lideradas por el ministro de la Presidencia, Félix Bolaños, y el director del Gabinete de la Presidencia, Diego Rubio. Por el lado del Partido Popular, Feijóo ha delegado la responsabilidad en la eurodiputada Alma Ezcurra y en su jefa de gabinete, Marta Varela.",
-          "Una de las novedades de esta negociación es el papel indirecto pero explícito otorgado a Vox. Al haber alcanzado una condición determinante para la conformación de la futura mayoría parlamentaria, el Partido Popular incluirá a un representante de la formación de Santiago Abascal en sus mesas de trabajo. Esta decisión ha generado reacciones encontradas en el bloque progresista, que alerta sobre la influencia de la extrema derecha en áreas sensibles como la política exterior.",
-          "Por su parte, la dirección del Partido Popular ha centrado sus exigencias iniciales en acceder al estado real de las cuentas públicas y a los compromisos de España ante la Unión Europea para el próximo marco presupuestario plurianual. Las reuniones de los equipos designados comenzarán esta misma semana con el objetivo de agilizar el proceso antes de la constitución de las nuevas Cortes Generales."
+          "El debate en torno a la política migratoria y las condiciones para la formación del futuro Gobierno ha cobrado especial intensidad este martes. Las pretensiones formuladas por Vox para incluir cláusulas relativas a la expulsión de extranjeros en situación irregular o con antecedentes penales han generado una dura controversia en el ámbito parlamentario.",
+          "Desde la dirección del Partido Popular se ha intentado matizar el alcance de los términos empleados durante las conversaciones formales. Portavoces de la formación conservadora precisan que las medidas contempladas se ajustan estrictamente al marco legal y comunitario vigente, rechazando que se promuevan deportaciones masivas y circunscribiendo las acciones a devoluciones administrativas o repatriaciones voluntarias.",
+          "Por su parte, el Ejecutivo en funciones ha reaccionado de forma contundente frente a los planteamientos del bloque conservador. Portavoces gubernamentales han calificado de inasumibles las propuestas y han invocado posicionamientos de líderes democristianos europeos para alertar sobre los riesgos de legitimar discursos de exclusión social.",
+          "El ámbito empresarial tampoco ha quedado al margen del intercambio de posiciones. Representantes de las principales organizaciones patronales han recordado la contribución del colectivo migrante a la economía nacional y el déficit de mano de obra en sectores estratégicos, instando a desvincular el debate laboral de la delincuencia."
         ],
-        "whatHappened": "Sánchez y Feijóo acordaron designar a sus respectivos equipos para coordinar la transición de gobierno en La Moncloa.",
-        "whyItMatters": "Establece el marco institucional para la alternancia de poder y la continuidad en la gestión de las finanzas y compromisos internacionales.",
-        "perspectives": "La izquierda denuncia la entrada de Vox en las mesas de traspaso; la derecha exige transparencia económica al Gobierno saliente."
+        "whatHappened": "Vox exige acordar criterios de expulsión de inmigrantes irregulares mientras el PP busca encuadrar las conversaciones dentro de la legalidad ordinaria y el Gobierno critica con dureza el lenguaje empleado.",
+        "whyItMatters": "La política migratoria constituye un eje neurálgico en las negociaciones para estructurar las mayorías parlamentarias y condicionará el futuro marco socioeconómico del país.",
+        "perspectives": "La izquierda denuncia la adopción de terminología radical de extrema derecha; la derecha defiende el cumplimiento estricto de la ley frente a la inmigración ilegal y la delincuencia."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html",
-          "originalTitle": "Sánchez y Feijóo mantienen las espadas en alto hasta el final"
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html",
+          "originalTitle": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”"
         },
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/sanchez-confirma-feijoo-bolanos-diego-rubio-seran-coordinen-traspaso-poderes_1_13734615.html",
-          "originalTitle": "Feijóo mete a Vox en el traspaso de poderes con el Gobierno"
+          "url": "https://www.eldiario.es/politica/gobierno-tacha-abominable-remigracion-pp-vox-secunda-definicion-limpieza-etnica-mertz_1_13737719.html",
+          "originalTitle": "El Gobierno tacha de “abominable” la remigración de PP y Vox y secunda la definición de “limpieza étnica” de Merz"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/sanchez-encarga-diego-rubio-felix-bolanos-traspaso-con-pp-moncloa-tilda-su-reunion-con-feijoo-cordial_7073164_0.html",
-          "originalTitle": "Feijóo y Sánchez designan sus equipos para el traspaso de poderes y el PP incluye a Vox en las conversaciones"
-        },
-        {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-14/quien-es-alma-ezcurra-encargada-transicion-gobierno-pp-1qrt_4441648/",
-          "originalTitle": "Quién es Alma Ezcurra, la elegida por Feijóo para liderar la transición de gobierno que ya redactó su programa electoral"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b2036df21efa001438b4594.html",
-          "originalTitle": "Feijóo, \"sin ninguna información\" a un mes de la cumbre europea en la que tendrá que defender 12.000 millones anuales para España hasta 2034"
-        },
-        {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/presencia-vox-traspaso-poderes-allana-camino-coalicion-20261215012718-nt.html",
-          "originalTitle": "La presencia de Vox en el traspaso de poderes allana el camino a la coalición"
+          "url": "https://www.20minutos.es/nacional/feijoo-ve-voluntad-acuerdo-vox-defiende-que-mayoria-espanoles-apoya-expulsar-los-inmigrantes-que-delincan_7073198_0.html",
+          "originalTitle": "Feijóo ve \"voluntad de acuerdo\" en Vox y defiende que la \"mayoría\" de españoles apoya \"expulsar\" a los inmigrantes que delincan"
         }
       ]
     },
@@ -76,44 +58,44 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/bcc309cc-3d41-4fc3-b18e-88b5ac289983_16-9-discover-aspect-ratio_default_0_x1077y447.jpg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/14/6b201bd66b5702-29801048.r_d.1109-295-15000.jpeg",
       "biasDistribution": {
-        "left": 2,
-        "center": 0,
+        "left": 0,
+        "center": 2,
         "right": 1
       },
-      "biasAnalysis": "Los medios de izquierda destacan la posición cauta de las autoridades europeas para facilitar negociaciones multilaterales, mientras que los medios conservadores señalan la maniobra parlamentaria como un intento de condicionar la futura política exterior del PP.",
+      "biasAnalysis": "Cobertura predominantemente institucional centrada en los aspectos procedimentales de la transición política. Las fuentes conservadoras destacan la eficacia y firmeza opositora, mientras que las de centro remarcan el tono institucional de las reuniones de trabajo.",
       "es": {
-        "headline": "La Unión Europea pospone el debate sobre las sanciones a Delcy Rodríguez a petición de España",
-        "summary": "El Consejo de Asuntos Exteriores de la UE aplaza la votación sobre las restricciones al régimen venezolano hasta la formación del nuevo Ejecutivo en Madrid.",
+        "headline": "El traspaso de poderes entre Gobierno y PP arranca con la inclusión de Vox en la interlocución",
+        "summary": "Los equipos negociadores inician los contactos formales para articular la transición en materias clave como la política exterior y el equilibrio presupuestario.",
         "fullArticle": [
-          "El Consejo de Asuntos Exteriores de la Unión Europea aceptó este lunes posponer la deliberación sobre el levantamiento de sanciones diplomáticas y financieras que pesan sobre dirigentes del gobierno venezolano, incluida la vicepresidenta Delcy Rodríguez. El aplazamiento responde a una solicitud formal formulada por la diplomacia española en funciones.",
-          "La iniciativa de paralizar la votación se produce tras las discrepancias públicas entre la administración saliente y el Partido Popular. La Alta Representante de la UE para Asuntos Exteriores, Kaja Kallas, señaló que el diálogo técnico continuará en Bruselas, recordando que la revisión del marco punitivo busca incentivar la liberación de presos políticos y afianzar la estabilidad democrática en la región.",
-          "Desde las filas del PP se había instado al Gobierno en funciones a no flexibilizar las sanciones europeas antes del cambio de mandato en España. Los populares defienden que levantar estas restricciones resta presión al régimen de Caracas y mina el compromiso multilateral de la Unión en materia de derechos humanos.",
-          "El expediente quedará congelado hasta los primeros meses de 2027, cuando el nuevo equipo gubernamental formalice la postura oficial de España en las instituciones europeas, un trámite imprescindible al requerirse unanimidad entre los Estados miembros para este tipo de decisiones."
+          "Las delegaciones designadas por el Ejecutivo saliente y el Partido Popular han iniciado las sesiones formales orientadas a coordinar el traspaso de competencias institucionales. El proceso se desarrollará en paralelo a las negociaciones parlamentarias fijadas de cara a la constitución de las nuevas Cortes Generales.",
+          "Como novedad metodológica, la representación conservadora ha sumado al esquema de trabajo a interlocutores de Vox. La medida normaliza el contacto tripartito en los asuntos de Estado, rompiendo con la dinámica de interlocución previa mantenida durante los últimos cursos legislativos.",
+          "Entre las prioridades marcadas por el equipo entrante destacan la revisión detallada del estado de las cuentas públicas y el análisis de la posición española ante los próximos compromisos multilaterales y cumbres comunitarias programadas en la agenda europea.",
+          "Desde el Gobierno en funciones se ha reiterado el compromiso de garantizar un relevo ordenado, transparente y fluido, facilitando la información técnica requerida por las distintas comisiones de trabajo constituidas a tal efecto."
         ],
-        "whatHappened": "Bruselas aplazó el debate sobre levantar sanciones a cargos del gobierno venezolano a petición institucional de España.",
-        "whyItMatters": "Muestra el impacto directo del periodo de transición política española en las decisiones diplomáticas europeas.",
-        "perspectives": "La izquierda defiende el aplazamiento para evaluar la liberación de presos; la derecha exige mantener la firmeza frente a Caracas."
+        "whatHappened": "Comienzan las reuniones de traspaso de poderes entre el Gobierno en funciones y el Partido Popular, incorporando interlocutores de Vox a las conversaciones institucionales.",
+        "whyItMatters": "Un traspaso ordenado garantiza la continuidad en la gestión del Estado, la estabilidad económica y el cumplimiento de las obligaciones internacionales de España.",
+        "perspectives": "El PP busca asegurar el conocimiento previo de los dossiers de Estado; el Ejecutivo defiende su gestión en funciones y la plena transparencia del proceso."
       },
       "sources": [
         {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
-          "originalTitle": "Bruselas busca una solución para que no decaigan las sanciones contra casi 70 dirigentes del régimen venezolano"
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/feijoo-lleva-ya-negociacion-con-vox-terreno-institucional-con-un-traspaso-poderes-tres-bandas_7073344_0.html",
+          "originalTitle": "Feijóo lleva ya la negociación con Vox al terreno institucional con un traspaso de poderes a tres bandas"
         },
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/internacional/ue-pospone-debate-levantar-sanciones-delcy-rodriguez-cambio-gobierno-espana_1_13733891.html",
-          "originalTitle": "La UE pospone el debate sobre levantar las sanciones a Delcy Rodríguez hasta el cambio de Gobierno en España"
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/feijoo-concentra-politica-exterior-las-cuentas-publicas-sus-principales-exigencias-sanchez-para-traspaso_7073221_0.html",
+          "originalTitle": "Feijóo concentra en la política exterior y las cuentas públicas sus principales exigencias a Sánchez para el traspaso"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b201eabfdddff9e3d8b459d.html",
-          "originalTitle": "Los socialistas \"maniobraron\" en el Parlamento Europeo para tratar de forzar el voto sobre Gibraltar"
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b203088fdddff28108b4592.html",
+          "originalTitle": "Feijóo impone a Sánchez romper el 'cordón sanitario' a Vox tras seis años y La Moncloa asume: \"Van a tener mando en plaza\""
         }
       ]
     },
@@ -124,44 +106,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/14/6b205557da57a0-58938594.jpeg",
+      "imageUrl": "https://static.eldiario.es/clip/2fe86329-6b94-4dd4-a7a3-0afc4e640890_16-9-discover-aspect-ratio_default_0_x959y400.jpg",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 2
+        "left": 1,
+        "center": 0,
+        "right": 1
       },
-      "biasAnalysis": "Tratamiento uniforme de la relevancia histórica del personaje. La prensa conservadora remarca sus contradicciones entre su etapa municipal y autonómica, mientras los medios de centro ponen el foco en el consenso de las instituciones catalanas.",
+      "biasAnalysis": "Hecho jurídico indiscutible. El pronunciamiento cautelar del Tribunal Constitucional es abordado con objetividad procesal por ambos lados, destacando el marco de competencias autonómicas vs. estatales.",
       "es": {
-        "headline": "Cataluña despide al expresidente Pasqual Maragall con honores de Estado en el Parlament",
-        "summary": "Las instituciones catalanas instalan la capilla ardiente del exalcalde de Barcelona y expresidente de la Generalitat, fallecido a los 85 años.",
+        "headline": "El Tribunal Constitucional suspende cautelarmente la ley del 'concebido no nacido' de Madrid",
+        "summary": "El pleno admite a trámite el recurso gubernamental contra la norma autonómica que equiparaba los derechos del embrión en la concesión de ayudas familiares.",
         "fullArticle": [
-          "Las instituciones catalanas han organizado un funeral de país para rendir tributo a Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona, que falleció el pasado domingo a los 85 años. Su figura será homenajeada mediante una capilla ardiente abierta a la ciudadanía en el Parlament de Catalunya.",
-          "Maragall, transformador del perfil urbano e internacional de Barcelona con motivo de los Juegos Olímpicos de 1992, presidió el gobierno catalán entre 2003 y 2006. Su etapa en la Generalitat estuvo marcada por la elaboración y aprobación del nuevo Estatut de Autonomía, uno de los hitos legislativos más complejos de la historia autonómica reciente.",
-          "El actual presidente de la Generalitat, Salvador Illa, ha instado a la ciudadanía a 'fortalecer todo lo que une a los catalanes' como el legado principal de Maragall, destacando su visión de una sociedad plural y su aportación a las infraestructuras y a la proyección cultural de la comunidad.",
-          "A las exequias asistirán representantes de todo el arco parlamentario español e internacional. Sobre el féretro se dispondrá la Senyera y se le concederá a título póstumo la medalla de Macià en reconocimiento a sus décadas de dedicación al servicio público."
+          "El Pleno del Tribunal Constitucional ha acordado admitir a trámite el recurso de inconstitucionalidad promovido por el Gobierno central contra la norma aprobada por la Comunidad de Madrid conocida como ley de protección del concebido no nacido.",
+          "La admisión del recurso conlleva la suspensión cautelar de la vigencia de los preceptos impugnados en aplicación del artículo 161.2 de la Carta Magna, mecanismo activado de manera automática al ser invocado expresamente por la Abogacía del Estado.",
+          "La legislación autonómica pretendía considerar al embrión como un integrante más de la unidad familiar a la hora de baremar y computar los criterios de acceso a diversas subvenciones y beneficios de carácter social.",
+          "El tribunal de garantías dispondrá ahora de un plazo máximo de cinco meses para resolver el fondo del asunto o ratificar la suspensión provisional mientras concluye la deliberación jurídica."
         ],
-        "whatHappened": "Falleció Pasqual Maragall a los 85 años y las instituciones catalanas le rinden homenaje con honores póstumos en el Parlament.",
-        "whyItMatters": "Despedida de una figura fundamental de la política española y autonómica, clave en la transformación urbana de Barcelona y el debate territorial.",
-        "perspectives": "Consenso generalizado en torno a su legado municipalista, con matices sobre las consecuencias de la reforma estatutaria que impulsó."
+        "whatHappened": "El Tribunal Constitucional paraliza la aplicación de la ley madrileña que reconocía derechos al concebido a efectos de ayudas sociales tras admitir el recurso del Ejecutivo central.",
+        "whyItMatters": "La decisión delimita el alcance regulatorio de las comunidades autónomas en materia de derechos civiles y protección de la familia frente a las competencias del Estado.",
+        "perspectives": "El Ejecutivo sostiene que la norma vulnera la jerarquía constitucional; la Administración madrileña defiende su competencia para promover medidas de fomento de la natalidad."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/cataluna/catalunya-despedira-pasqual-maragall-con-un-funeral-pais-que-empezara-martes-parlament_7073031_0.html",
-          "originalTitle": "Catalunya despedirá a Pasqual Maragall con un \"funeral de país\" que empezará el martes en el Parlament"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/madrid/constitucional-suspende-ley-concebido-no-nacido-ayuso-recurso-gobierno_1_13737475.html",
+          "originalTitle": "El Constitucional suspende la ley del 'concebido no nacido' de Ayuso tras un recurso del Gobierno"
         },
         {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/cataluna/adios-maragall-trastoca-protagonismo-reservado-puigdemont-regreso-20261215012203-nt.html",
-          "originalTitle": "El adiós a Maragall trastoca el protagonismo que se había reservado Puigdemont para su regreso"
-        },
-        {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/cataluna/jordi-canal-dos-catalunas-maragall-20261215012141-nt.html",
-          "originalTitle": "Las dos Cataluñas de Maragall"
+          "url": "https://www.abc.es/espana/madrid/tc-suspende-ley-ayuso-concedido-nacido-20261215130905-nt.html",
+          "originalTitle": "El TC suspende la ley de Ayuso del 'concebido no nacido'"
         }
       ]
     },
@@ -169,35 +145,35 @@
       "id": "esp-4",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b201f3d54054mejorar-fondo-de-foto-5-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b212662c60a7navidad-cancelada-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia desmentida objetivamente por plataformas de verificación de hechos. Se confirma la emisión habitual del programa sin modificaciones contractuales o de plató.",
+      "biasAnalysis": "Verificación estricta de hechos. El análisis de las imágenes y comunicados oficiales desmiente los rumores virales que afirmaban falsamente la suspensión de actos festivos de fin de año en varias capitales internacionales.",
       "es": {
-        "headline": "Es falso que RTVE haya despedido a Silvia Intxaurrondo para ser sustituida por Joaquín Prat",
-        "summary": "Las verificaciones confirman que las publicaciones virales sobre el relevo de la presentadora en 'La hora de La 1' carecen de fundamento oficial.",
+        "headline": "Es falso que se hayan cancelado los festejos de Año Nuevo en Australia, Francia y Alemania",
+        "summary": "Plataformas de verificación desmienten la difusión de vídeos manipulados que atribuían falsamente la anulación de los espectáculos navideños a motivos de seguridad.",
         "fullArticle": [
-          "Durante las últimas horas ha circulado con intensidad en redes sociales y foros digitales la afirmación de que la periodista Silvia Intxaurrondo habría sido apartada de RTVE de forma inminente, señalando además que el comunicador Joaquín Prat asumiría la conducción de las mañanas de la televisión pública.",
-          "La información original partió de una especulación radiofónica sobre posibles proyectos de productoras privadas en el sector televisivo, que fue sacada de contexto y transformada en un titular categórico sobre un despido ya ejecutado.",
-          "El equipo de verificación de Maldita.es ha comprobado que Silvia Intxaurrondo continúa desempeñando su trabajo con normalidad al frente de 'La hora de La 1'. La corporación pública no ha emitido comunicación alguna de rescisión contractual ni existen cambios en la parrilla televisiva anunciada.",
-          "Este tipo de narrativas desinformativas suelen aprovechar periodos de incertidumbre política o cambios en las administraciones para generar confusión sobre el funcionamiento de los medios de comunicación públicos."
+          "Durante los últimos días ha vuelto a difundirse en redes sociales una serie de publicaciones en vídeo que afirman falsamente la anulación de los eventos de Nochevieja y espectáculos pirotécnicos en ciudades de Australia, Francia y Alemania.",
+          "Las verificaciones realizadas por plataformas especializadas demuestran que los contenidos audiovisuales compartidos corresponden a grabaciones fuera de contexto y narraciones manipuladas que reciclan un bulo detectado ya a finales de 2025.",
+          "Las autoridades municipales y policiales de los países mencionados han confirmado que los programas festivos se mantienen con total normalidad dentro de los planes de seguridad habituales organizados para estas fechas.",
+          "Este tipo de desinformación recurrente busca generar desconfianza institucional al atribuir hipotéticas suspensiones a supuestas tensiones de convivencia cultural desmentidas por los hechos reales."
         ],
-        "whatHappened": "Plataformas de verificación desmintieron el supuesto despido de Silvia Intxaurrondo en RTVE.",
-        "whyItMatters": "Combate la desinformación dirigida a menoscabar la credibilidad de la televisión pública y sus profesionales.",
-        "perspectives": "Verificadores independientes confirman que la periodista mantiene su labor al frente del espacio matinal."
+        "whatHappened": "Es falso que se hayan cancelado los fuegos artificiales ni las fiestas de Nochevieja en Australia, Francia o Alemania; los vídeos virales son manipulaciones ya desmentidas previamente.",
+        "whyItMatters": "La propagación no verificada de bulos busca alterar la percepción pública sobre la seguridad en grandes eventos comunitarios durante el periodo navideño.",
+        "perspectives": "Los equipos de verificación confirman la falsedad de la noticia mediante la consulta directa con las autoridades policiales y municipales encargadas del operativo festivo."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261214/silvia-intxaurrondo-es-despedida-de-rtve-y-sera-sustituida-por-joaquin-prat-de-la-mano-de-la-productora-de-ana-rosa/",
-          "originalTitle": "Cuidado con el contenido que afirma que Silvia Intxaurrondo ha sido despedida de RTVE y que la sustituirá Joaquín Prat"
+          "url": "https://maldita.es/desinfo/20261215/australia-francia-y-alemania-cancelan-eventos-de-navidad-y-fuegos-artificiales-de-nochevieja-por-los-inmigrantes-que-no-comparten-los-valores-navidenos/",
+          "originalTitle": "No, no es cierto que se hayan cancelado las celebraciones de Año Nuevo en Australia, Francia y Alemania: es falso y ya circuló en 2025"
         }
       ]
     },
@@ -208,51 +184,177 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0043/live/d52c8a30-f889-11f1-9640-53a78e398cb4.png",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Información diplomática y humanitaria confirmada por agencias internacionales a partir de las mediaciones alcanzadas en Abu Dabi.",
+      "es": {
+        "headline": "Rusia y Ucrania pactan el mayor intercambio de prisioneros de guerra desde el inicio de la invasión",
+        "summary": "Más de 3.000 combatientes y civiles detenidos serán liberados en una operación humanitaria acordada mediante la mediación diplomática.",
+        "fullArticle": [
+          "Rusia y Ucrania iniciarán este martes un masivo intercambio de prisioneros que implicará la liberación de más de 3.000 personas de ambos lados de la contienda. La medida representa la mayor operación humanitaria de esta naturaleza acordada desde que comenzó el conflicto bélico.",
+          "El acuerdo definitivo se estructuró tras prolongadas negociaciones confidenciales celebradas el mes pasado en Abu Dabi con la facilitación diplomática de Emiratos Árabes Unidos.",
+          "El proceso de transferencia se extenderá a lo largo de dos jornadas bajo la supervisión de personal humanitario independiente para asegurar el cumplimiento de las condiciones de entrega pactadas entre las partes.",
+          "El pacto ha sido recibido con moderado optimismo por los organismos internacionales, coincidiendo con las reuniones multilaterales del G20 donde diversos líderes insisten en la búsqueda de vías diplomáticas sostenibles."
+        ],
+        "whatHappened": "Rusia y Ucrania ejecutan la liberación acordada de más de 3.000 prisioneros de guerra durante el martes y el miércoles tras mediación de EAU.",
+        "whyItMatters": "Constituye el mayor avance de carácter humanitario entre ambos países en medio de la parálisis general de los diálogos de paz formales.",
+        "perspectives": "Las delegaciones de ambos países destacan el cumplimiento de lo acordado en Abu Dabi, mientras los mediadores esperan que sirva de precedente para futuros gestos de distensión."
+      },
+      "en": {
+        "headline": "Russia and Ukraine Agree to Largest Prisoner Exchange of the Conflict",
+        "summary": "More than 3,000 prisoners are set to be released in a major humanitarian agreement reached through international mediation.",
+        "fullArticle": [
+          "Russia and Ukraine are set to begin their largest prisoner exchange of the war, with over 3,000 individuals expected to be freed from both sides. The milestone operation marks a rare moment of humanitarian cooperation amidst ongoing military operations.",
+          "The diplomatic breakthrough was finalized following weeks of quiet negotiations hosted in Abu Dhabi under the auspices of the United Arab Emirates mediator teams.",
+          "The logistics of the swap will unfold over two consecutive days, strictly monitored by neutral international observers to guarantee the safety and well-being of returning personnel.",
+          "Global leaders attending the G20 summit welcomed the announcement, renewing calls for sustained diplomatic channels capable of lowering regional tension."
+        ],
+        "whatHappened": "Russia and Ukraine are swapping over 3,000 prisoners in a two-day operation negotiated in Abu Dhabi.",
+        "whyItMatters": "It marks the largest successful humanitarian agreement between the two warring nations since the beginning of the full-scale conflict.",
+        "perspectives": "Mediators hope the operational success of the swap can foster trust for subsequent humanitarian negotiations."
+      },
+      "vocab": [
+        {
+          "word": "breakthrough",
+          "meaning": "Avance significativo o logro diplomático tras duras negociaciones."
+        },
+        {
+          "word": "swap",
+          "meaning": "Intercambio o canje recíproco de bienes o personas."
+        },
+        {
+          "word": "auspices",
+          "meaning": "Patrocinio, auspicio o marco protector de un organismo o país."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Russia and Ukraine set to hold biggest prisoner swap of the war"
+        }
+      ]
+    },
+    {
+      "id": "int-2",
+      "category": "internacional",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": true,
+      "verdict": "contrastado",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Noticia gubernamental e institucional confirmada por organizaciones de derechos humanos y fuentes diplomáticas en Caracas.",
+      "es": {
+        "headline": "Venezuela promulga la medida de gracia para más de 1.000 personas procesadas por protestas políticas",
+        "summary": "Decenas de encarcelados han comenzado a abandonar los centros penitenciarios tras la publicación del decreto de amnistía.",
+        "fullArticle": [
+          "Las autoridades de Venezuela han puesto en marcha el proceso de excarcelación de más de un millar de ciudadanos procesados o condenados en el marco de movilizaciones políticas vividas en el país.",
+          "La medida fue anunciada previamente como parte de un plan de distensión institucional y ha comenzado a materializarse con la salida de los primeros 141 detenidos confirmados por organizaciones de derechos humanos.",
+          "Familiares y representantes de la sociedad civil se concentraron a las puertas de varios penales para recibir a los liberados tras confirmarse la validez jurídica de las amnistías concedidas.",
+          "El alcance definitivo del proceso continuará supervisándose a lo largo de las próximas semanas por observadores judiciales e instituciones defensoras de las libertades públicas."
+        ],
+        "whatHappened": "Las autoridades venezolanas inician la excarcelación de más de 1.000 personas vinculadas al conflicto político tras aprobar un decreto de amnistía.",
+        "whyItMatters": "Representa una señal relevante en el panorama interno venezolano orientada a rebajar la polarización social y abrir vías de interlocución.",
+        "perspectives": "Organizaciones civiles celebran la salida de los detenidos aunque reclaman la liberación total y sin condiciones de todos los procesados políticos."
+      },
+      "en": {
+        "headline": "Venezuela Grants Pardons to More Than 1,000 Detained Protesters",
+        "summary": "Dozens of political detainees have begun leaving prison facilities following the release of an official amnesty decree.",
+        "fullArticle": [
+          "Venezuelan authorities have officially launched the release process for more than 1,000 individuals prosecuted or imprisoned in connection with political demonstrations.",
+          "The measure, framed as part of an institutional easing strategy, saw its first cohort of 141 political prisoners set free within hours of the decree's publication.",
+          "Families and advocacy groups gathered outside several detention facilities across the nation to welcome home relatives after legal teams verified their discharge papers.",
+          "Human rights organizations stressed they will closely monitor the execution of the decree in the coming weeks to ensure complete compliance across all provinces."
+        ],
+        "whatHappened": "Venezuela is releasing over 1,000 political detainees following the signing of an official pardon decree.",
+        "whyItMatters": "The broad amnesty could lower domestic political confrontation and reshape international diplomatic dialogue with Caracas.",
+        "perspectives": "Advocacy groups welcome the release of prisoners while urging full judicial rehabilitation for all affected citizens."
+      },
+      "vocab": [
+        {
+          "word": "pardon",
+          "meaning": "Indulto o medida gubernamental de amnistía procesal."
+        },
+        {
+          "word": "cohort",
+          "meaning": "Grupo o conjunto determinado de personas procesadas en una misma fase."
+        },
+        {
+          "word": "discharge",
+          "meaning": "Puesta en libertad formal o remisión oficial de cargos."
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Venezuela pardons more than 1,000 people detained over political protests"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "category": "internacional",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": true,
+      "verdict": "contrastado",
       "imageUrl": "https://i.guim.co.uk/img/media/bb212c36759f77a79b80dbb24c13a071c44633af/0_0_6240_4994/master/6240.jpg?width=140&quality=85&auto=format&fit=max&s=cc32b5d3f07989d619eb9dca379790ba",
       "biasDistribution": {
         "left": 1,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El tratamiento mediático internacional refleja consenso respetuoso sobre la trayectoria del líder indígena y la dimensión ambiental de su causa.",
+      "biasAnalysis": "Cobertura unánime de reconocimiento histórico sobre la figura de Raoni Metuktire en la defensa medioambiental y territorial de los pueblos originarios.",
       "es": {
-        "headline": "Muere en Brasil el histórico líder indígena amazónico Raoni Metuktire",
-        "summary": "El eminente defensor de la Amazonia y de los derechos de las comunidades originarias fallece tras más de seis décadas de activismo internacional.",
+        "headline": "Fallece Raoni Metuktire, figura histórica del ecologismo y referente de los pueblos indígenas del Amazonas",
+        "summary": "El reconocido líder del pueblo Kayapó fallece tras décadas al frente de la resistencia contra la deforestación de la selva brasileña.",
         "fullArticle": [
-          "El emblemático líder indígena brasileño Raoni Metuktire, figura fundamental en la defensa de la selva amazónica y de los derechos de los pueblos originarios, ha fallecido en Brasil a una edad estimada entre los 89 y los 94 años. Conocido mundialmente por su característico disco labial y su inconfundible tocado de plumas amarillas, Raoni dedicó su vida a combatir la deforestación desmedida.",
-          "Su relevancia internacional se consolidó a finales de los años ochenta, cuando inició una célebre gira mundial junto al músico británico Sting para denunciar la destrucción de la cuenca amazónica y recabar apoyos institucionales para la demarcación formal de las tierras indígenas en Brasil.",
-          "A lo largo de las décadas, el anciano cacique del pueblo Kayapó se enfrentó abiertamente a sucesivos gobiernos brasileños, oponiéndose con firmeza a proyectos de grandes presas hidroeléctricas, a la minería ilegal y a la expansión de la frontera agropecuaria sobre territorios protegidos.",
-          "Líderes medioambientales y organizaciones de derechos humanos de todo el planeta han expresado sus condolencias, recordando que el trabajo de Raoni sentó precedentes éticos e institucionales para la preservación de los ecosistemas más vulnerables de la Tierra frente a la crisis climática."
+          "El referente histórico del movimiento indígena brasileño y defensor de la selva amazónica, Raoni Metuktire, ha fallecido a una edad estimada entre los 89 y 94 años.",
+          "Reconocido internacionalmente por su característico disco labial y su incansable labor pública, Raoni dedicó su vida a combatir la deforestación ilegal y asegurar el reconocimiento legal de los territorios originarios.",
+          "Su figura cobró dimensión mundial en la década de 1980 tras colaborar con diversas personalidades de la cultura en campañas globales de concienciación climática.",
+          "Organizaciones ecologistas de todo el mundo han expresado su pesar por la pérdida de un líder fundamental para la preservación de la biodiversidad de la cuenca amazónica."
         ],
-        "whatHappened": "Falleció Raoni Metuktire, el más influyente defensor indígena de la selva amazónica.",
-        "whyItMatters": "Su desaparición marca el fin de una era en el activismo climático y la protección de los derechos de los pueblos originarios.",
-        "perspectives": "Organizaciones ecológicas y gobiernos coinciden en elogiar su determinación frente a la explotación ilegal de recursos."
+        "whatHappened": "Fallece en Brasil el célebre líder indígena Raoni Metuktire, símbolo internacional de la lucha ecologista y los derechos de los pueblos originarios.",
+        "whyItMatters": "Su legado ha sido determinante para la consolidación de reservas protegidas en el Amazonas y la visibilidad climática global.",
+        "perspectives": "Líderes internacionales y movimientos ambientales destacan su figura como referente ético incuestionable en la defensa del medio ambiente."
       },
       "en": {
-        "headline": "Revered Indigenous Amazonian Leader Raoni Metuktire Dies in Brazil",
-        "summary": "The prominent defender of the Amazon rainforest and Indigenous land rights has passed away after decades of global environmental advocacy.",
+        "headline": "Raoni Metuktire, Iconic Indigenous Leader and Amazon Defender, Dies in Brazil",
+        "summary": "The revered Kayapó chief passes away after decades of campaigning against deforestation and protecting native territories.",
         "fullArticle": [
-          "Revered Brazilian Indigenous leader Raoni Metuktire, an iconic figure in the struggle to protect the Amazon rainforest and secure land rights for native communities, has died in Brazil at an estimated age of 89 to 94. Instantly recognizable by his lip plate and yellow feather headdress, Raoni spent over six decades campaigning against illegal deforestation.",
-          "His global prominence expanded dramatically during the late 1980s when he embarked on a worldwide tour alongside British musician Sting. The campaign raised international awareness about the destruction of the Amazon basin and catalyzed diplomatic pressure to legally demarcate tribal territories.",
-          "Throughout his long life, the elder chief of the Kayapó people confronted successive Brazilian administrations. He steadfastly opposed large-scale hydroelectric dams, wildcat mining, and the aggressive expansion of industrial agriculture into protected forest reserves.",
-          "Environmental campaigners and human rights organizations across the globe have paid tribute to his legacy, noting that Raoni's fierce determination helped frame Amazonian preservation as a crucial element in the worldwide fight against global climate change."
+          "Raoni Metuktire, Brazil’s most celebrated Indigenous leader and an internationally recognized defender of the Amazon rainforest, has died at an estimated age of 94.",
+          "Known worldwide for his distinctive lip plate and tireless advocacy, Chief Raoni spent his life fighting environmental encroachment and securing land rights for native peoples.",
+          "He rose to global prominence in the late 1980s by partnering with international artists and institutions to raise awareness about tropical deforestation.",
+          "Environmental groups globally have paid tribute to his historic efforts in protecting biodiversity across the Amazon basin."
         ],
-        "whatHappened": "Indigenous Amazonian leader Raoni Metuktire has died in Brazil after a lifetime of environmental activism.",
-        "whyItMatters": "His work was pivotal in establishing protected Indigenous territories and raising global awareness on Amazon conservation.",
-        "perspectives": "Global leaders and climate advocates universally praise his historic efforts against deforestation."
+        "whatHappened": "Revered Brazilian Indigenous chief Raoni Metuktire has died after a life dedicated to protecting the Amazon.",
+        "whyItMatters": "His leadership helped preserve millions of hectares of rainforest and elevated Indigenous rights to the global stage.",
+        "perspectives": "Global leaders and climate institutions mourn his passing, describing his life's work as a cornerstone of Amazon conservation."
       },
       "vocab": [
         {
-          "word": "demarcate",
-          "meaning": "Delimitar o fijar oficialmente los límites de un territorio."
+          "word": "encroachment",
+          "meaning": "Invasión gradual o intrusión ilegítima en territorios protegidos."
         },
         {
-          "word": "advocacy",
-          "meaning": "Defensa o promoción activa de una causa o política pública."
+          "word": "revered",
+          "meaning": "Venerado, profundamente respetado y admirado."
         },
         {
-          "word": "wildcat mining",
-          "meaning": "Extracción minera informal o ilegal realizada sin permisos regulatorios."
+          "word": "prominence",
+          "meaning": "Relevancia internacional o posición de gran visibilidad pública."
         }
       ],
       "sources": [
@@ -271,135 +373,45 @@
       ]
     },
     {
-      "id": "int-2",
-      "category": "internacional",
-      "importance": 4,
+      "id": "vir-1",
+      "category": "viral",
+      "importance": 3,
       "readMinutes": 3,
-      "bilingual": true,
+      "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg",
+      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Informativo neutral centrado en los acuerdos políticos institucionales en Tel Aviv tras la formación de la nueva coalición.",
+      "biasAnalysis": "Análisis especializado de la industria tecnológica. Refleja las tensiones económicas entre las plataformas de contenido colaborativo y los agregadores de respuesta impulsados por IA.",
       "es": {
-        "headline": "El nuevo gabinete de Israel aprueba una comisión de investigación sobre los fallos del 7 de octubre",
-        "summary": "El Ejecutivo israelí da luz verde a la indagación oficial sobre las negligencias de seguridad que permitieron los ataques de Hamás.",
+        "headline": "El CEO de Reddit advierte del cambio de modelo en la web ante el auge de las respuestas por IA",
+        "summary": "Steve Huffman afirma que los nuevos motores de búsqueda integrados con modelos de lenguaje no devuelven tráfico a las fuentes originales.",
         "fullArticle": [
-          "El recién constituido gabinete del Gobierno israelí aprobó este lunes la creación de una comisión independiente de investigación destinada a esclarecer los fallos de inteligencia y de despliegue militar que permitieron la inmersión armada de Hamás el 7 de octubre de 2023.",
-          "Es la primera vez que la estructura ejecutiva del país autoriza formalmente un órgano con competencias para citar a mandos militares, responsables de inteligencia y representantes políticos en el cargo durante la jornada del ataque.",
-          "La puesta en marcha de esta investigación había sido demandada reiteradamente por colectivos de familiares de las víctimas y sectores de la oposición, que acusaban al poder político de postergar la asunción de responsabilidades tras la grave crisis de seguridad.",
-          "Se prevé que los trabajos del panel examinador se prolonguen durante varios meses y abarquen tanto las decisiones estratégicas de los años previos como la cadena de mando operativa desplegada durante las primeras horas del incidente."
+          "El consejero delegado de Reddit, Steve Huffman, ha puesto en cuestión el futuro del ecosistema web abierto al señalar cómo la integración de respuestas automáticas mediante inteligencia artificial en los buscadores tradicionales distorsiona el tráfico hacia los creadores de contenido.",
+          "Hasta la fecha, millones de usuarios recurrían a búsquedas específicas acopladas a la etiqueta del foro para consultar soluciones redactadas por comunidades humanas. Sin embargo, los nuevos agentes condensan esa información sin derivar al usuario al enlace de origen.",
+          "La directiva de la plataforma sostiene que esta dinámica destruye el incentivo económico de publicar y mantener comunidades abiertas si el tráfico orgánico cae de forma drástica.",
+          "La posición de Reddit refleja una tendencia creciente entre grandes repositories de información que sopesan restringir el acceso a sus datos frente a la indexación gratuita de grandes modelos de lenguaje."
         ],
-        "whatHappened": "El Gobierno de Israel dio luz verde a la investigación oficial sobre los fallos de inteligencia del 7 de octubre.",
-        "whyItMatters": "Responde a una demanda clave de la sociedad israelí para exigir transparencia institucional tras la mayor brecha de seguridad en décadas.",
-        "perspectives": "Familiares y oposición celebran el paso, mientras algunos sectores del gabinete piden delimitar los plazos de las citaciones."
+        "whatHappened": "Steve Huffman (CEO de Reddit) alerta de que los buscadores con IA no derivan visitas a los sitios donde se genera el conocimiento.",
+        "whyItMatters": "Plantea un debate de fondo sobre la sostenibilidad económica de la web abierta y los derechos sobre el contenido compartido por comunidades en internet.",
+        "perspectives": "Las grandes plataformas reclaman compensación o reciprocidad de tráfico; las desarrolladoras de IA defienden el valor del resumen automático para el usuario."
       },
-      "en": {
-        "headline": "Israel's New Cabinet Approves State Inquiry into October 7 Security Failures",
-        "summary": "The Israeli government has formally authorized an official state commission to investigate the security oversights surrounding the 2023 attacks.",
-        "fullArticle": [
-          "Israel's newly sworn-in cabinet approved on Monday the establishment of an official state commission of inquiry into the intelligence and military oversights that allowed the Hamas-led attacks on October 7, 2023.",
-          "This decision marks the first time since the events occurred that the national executive has formally authorized an independent panel endowed with legal power to subpoena political, military, and intelligence figures.",
-          "The launching of an official investigation had been heavily demanded by victims' families and opposition lawmakers. Critics previously argued that senior leadership was delaying accountability regarding the breaches prior to the tragedy.",
-          "The commission's proceedings are expected to span several months, focusing on policy decisions in the years leading up to the attack as well as the immediate operational response by military personnel."
-        ],
-        "whatHappened": "The Israeli cabinet approved an independent inquiry into the October 7 security failures.",
-        "whyItMatters": "It establishes a legal mechanism to assess political and military responsibility regarding the tragedy.",
-        "perspectives": "Advocates demand complete independence for the panel, while officials stress the need to maintain national unity."
-      },
-      "vocab": [
-        {
-          "word": "inquiry",
-          "meaning": "Investigación o averiguación oficial efectuada por una comisión o tribunal."
-        },
-        {
-          "word": "subpoena",
-          "meaning": "Orden judicial o requerimiento legal para citar a declarar a un testigo."
-        },
-        {
-          "word": "oversight",
-          "meaning": "Descuido, omisión o falta de supervisión adecuada sobre un asunto."
-        }
-      ],
       "sources": [
         {
-          "name": "BBC News World",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Israel's new cabinet approves inquiry into 7 October 2023 attack"
+          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
+          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
         }
       ]
     },
     {
-      "id": "int-3",
-      "category": "internacional",
-      "importance": 3,
-      "readMinutes": 3,
-      "bilingual": true,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/8c1378114a6fcda31427c319936026d6d1ee2539/816_65_2381_1904/master/2381.jpg?width=140&quality=85&auto=format&fit=max&s=c947ddb78985e95e936772a0c94ed54f",
-      "biasDistribution": {
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "biasAnalysis": "Enfoque periodístico centrado en los aspectos de reconstrucción económica e infraestructural tras décadas de conflicto armado.",
-      "es": {
-        "headline": "La aerolínea nacional de Somalia reanuda sus vuelos 35 años después del inicio de la guerra civil",
-        "summary": "Somali Airlines vuelve a operar comercialmente con un trayecto inaugural entre Mogadiscio y Nairobi.",
-        "fullArticle": [
-          "La compañía aérea de bandera estatal Somali Airlines ha retomado oficialmente sus operaciones comerciales tras una interrupción de 35 años ocasionada por el colapso institucional y el conflicto bélico iniciado a comienzos de la década de 1990.",
-          "El hito se celebró con un acto institucional en el Aeropuerto Internacional Aden Abdulle de Mogadiscio, desde donde despegó el vuelo inaugural con destino a Nairobi, la capital de Kenia.",
-          "Las autoridades de aviación civil somalíes han calificado la reactivación de la aerolínea como un paso simbólico y práctico fundamental para la estabilización de las rutas comerciales y la atracción de inversiones internacionales.",
-          "La hoja de ruta de la compañía contempla la progresiva expansión de conexiones regionales hacia los países vecinos del Cuerno de África antes de explorar la reapertura de trayectos de larga distancia."
-        ],
-        "whatHappened": "Somali Airlines reanudó sus vuelos de pasajeros tras permanecer inactiva durante 35 años.",
-        "whyItMatters": "Simboliza la paulatina normalización de los servicios públicos e infraestructuras en el país africano.",
-        "perspectives": "Analistas destacan la mejora del espacio aéreo somalí, aunque advierten sobre la necesidad de consolidar la seguridad."
-      },
-      "en": {
-        "headline": "Somalia's National Airline Relaunches Flights After 35-Year Hiatus",
-        "summary": "Somali Airlines resumes commercial operations with an inaugural passenger flight from Mogadishu to Nairobi.",
-        "fullArticle": [
-          "Somalia's flag carrier, Somali Airlines, has officially resumed commercial flight operations following a 35-year suspension brought on by the outbreak of civil conflict in the early 1990s.",
-          "The relaunch was marked by a ceremony at Aden Abdulle International Airport in Mogadishu, followed by the departure of an inaugural passenger service bound for Nairobi, Kenya.",
-          "Civil aviation officials in Somalia described the airline's return as a critical milestone for economic recovery, intended to improve regional connectivity and encourage international investment.",
-          "The carrier's management plans to expand routes gradually across East Africa before assessing options for long-haul international destinations over the coming years."
-        ],
-        "whatHappened": "Somali Airlines returned to service with its first flight in 35 years.",
-        "whyItMatters": "Marks a major step in restoring national infrastructure and commercial aviation capabilities in Somalia.",
-        "perspectives": "Regional experts view the development as a positive signal for trade despite ongoing economic challenges."
-      },
-      "vocab": [
-        {
-          "word": "hiatus",
-          "meaning": "Pausa, interrupción o periodo de inactividad en una actividad."
-        },
-        {
-          "word": "flag carrier",
-          "meaning": "Compañía aérea de transporte internacional registrada o respaldada por un Estado."
-        },
-        {
-          "word": "long-haul",
-          "meaning": "Trayecto o vuelo comercial de gran distancia."
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-          "originalTitle": "Somalia’s national airline takes off again 35 years after outbreak of civil war"
-        }
-      ]
-    },
-    {
-      "id": "vir-1",
+      "id": "vir-2",
       "category": "viral",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -409,19 +421,19 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis técnico de la fragilidad del software libre que sostiene las infraestructuras web globales.",
+      "biasAnalysis": "Crónica técnica sobre el mantenimiento de infraestructuras críticas de software libre. Se analiza con rigor el impacto y la dependencia de desarrolladores individuales.",
       "es": {
-        "headline": "Dos fallos graves en PHP exponen la fragilidad del código que sostiene la web mundial",
-        "summary": "El descubrimiento de vulnerabilidades críticas en el lenguaje de programación vuelve a situar el foco en el escaso personal dedicado al desarrollo de software abierto.",
+        "headline": "La vulnerabilidad en PHP reaviva la alerta sobre la fragilidad del mantenimiento del software libre",
+        "summary": "El descubrimiento de fallos de seguridad críticos en el lenguaje que impulsa cerca del 70% de los sitios web pone en evidencia los escasos recursos de su fundación.",
         "fullArticle": [
-          "La detección de dos importantes fallos de seguridad denominados 'PHP2Shell' ha desencadenado una alerta técnica global para la actualización urgente de millones de servidores web en todo el mundo. El lenguaje PHP sostiene aproximadamente el 70% de las páginas activas en la red, incluyendo plataformas como WordPress y Wikipedia.",
-          "La brecha permitía la ejecución remota de código arbitrario en servidores vulnerables, dejando al descubierto la dependencia masiva que el comercio electrónico y la administración pública mantienen respecto a este componente técnico veterano.",
-          "El incidente ha puesto de relieve una realidad incómoda en la industria tecnológica: la fundación encargada de velar por el mantenimiento básico de este lenguaje vital cuenta únicamente con un desarrollador contratado a jornada completa.",
-          "La comunidad de ciberseguridad insiste en la necesidad de que las grandes corporaciones informáticas aporten financiación estable a las iniciativas de código abierto de las que depende el funcionamiento ordinario de internet."
+          "La reciente localización de dos vulnerabilidades críticas en PHP ha obligado a miles de administradores de sistemas a realizar parches de emergencia para proteger servidores corporativos, portales institucionales y sistemas de comercio electrónico.",
+          "El incidente ha vuelto a sacar a la luz la paradoja estructural que sostiene buena parte de la infraestructura digital planetaria: pese a estar presente en cerca del 70% de las páginas web operativas, la fundación encargada de mantener el código básico apenas cuenta con personal a jornada completa.",
+          "Especialistas en ciberseguridad advierten que el modelo de desarrollo abierto requiere una mayor implicación financiera por parte de las corporaciones privadas que construyen sus negocios sobre estas tecnologías gratuitas.",
+          "Las actualizaciones de corrección ya se encuentran disponibles y se recomienda su despliegue inmediato para evitar ejecuciones remotas de código no autorizado."
         ],
-        "whatHappened": "Se descubrieron dos vulnerabilidades críticas en PHP que han obligado a parchear millones de páginas web a nivel global.",
-        "whyItMatters": "Muestra cómo gran parte de la infraestructura digital del planeta depende del trabajo no remunerado o infrafinanciado.",
-        "perspectives": "Expertos reclaman un fondo de apoyo empresarial para auditar el código abierto estratégico."
+        "whatHappened": "Se detectan dos brechas críticas de seguridad en PHP, el lenguaje en el que se basan la mayoría de webs mundiales, reabriendo el debate sobre el apoyo al código abierto.",
+        "whyItMatters": "Evidencia cómo infraestructuras esenciales para la economía digital global dependen de equipos de desarrollo desproporcionadamente reducidos.",
+        "perspectives": "Expertos en seguridad piden a las empresas multinacionales destinar fondos a la auditoría continuada de los proyectos de software libre esenciales."
       },
       "sources": [
         {
@@ -439,80 +451,38 @@
       ]
     },
     {
-      "id": "vir-2",
-      "category": "viral",
-      "importance": 2,
-      "readMinutes": 2,
+      "id": "gta-1",
+      "category": "gtavi",
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/14/6b1fff855e49d9-09961715.png",
+      "imageUrl": "https://media.vandal.net/m/12-2026/15/20261215146534_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de tendencia digital tratada con enfoque ameno sobre retos virales de creación de contenido en plataformas de vídeo.",
+      "biasAnalysis": "Cobertura especializada del sector del videojuego centrada en la evolución de métricas de usuarios simultáneos en Steam y el impacto comercial de Rockstar Games.",
       "es": {
-        "headline": "Una creadora de contenido recrea la casa voladora de 'Up' con 600 globos",
-        "summary": "El proyecto requirió más de un año y medio de planificación para lograr un vuelo tripulado de ocho horas de duración.",
+        "headline": "El fenómeno de GTA VI revitaliza el consumo y las cifras de jugadores de entregas anteriores en PC",
+        "summary": "Títulos históricos del catálogo de Rockstar Games registran nuevos picos absolutos de usuarios activos en la plataforma Steam.",
         "fullArticle": [
-          "Una creadora de contenido especializada en retos aeronáuticos ha acaparado la atención en plataformas de vídeo tras lograr suspender en el aire una réplica a escala de la emblemática casa de la película de animación 'Up'.",
-          "El experimento requirió 18 meses de preparación técnica, cálculo de pesos y obtención de autorizaciones de navegación aérea para poder emplear un enjambre formado por más de 600 globos de helio de alta resistencia.",
-          "La travesía duró algo más de ocho horas, alcanzando una altitud segura supervisada por equipos de apoyo en tierra. El vídeo con el resumen de la hazaña acumula millones de reproducciones en redes.",
-          "Pese a lo llamativo del desafío, los organizadores han destacado las severas restricciones medioambientales y de seguridad necesarias para evitar riesgos en el espacio aéreo o la pérdida de materiales en el entorno natural."
+          "El impacto generado por la llegada de Grand Theft Auto VI a las consolas de nueva generación está teniendo una repercusión directa e inusual en el mercado de juegos para ordenador.",
+          "Según los registros de la plataforma Steam, entregas anteriores de la saga como Grand Theft Auto IV o Red Dead Redemption 2 han pulverizado sus propios récords históricos de jugadores simultáneos durante las últimas semanas.",
+          "Analistas del sector atribuyen esta tendencia al deseo de la comunidad de usuarios de PC de amenizar la espera hasta la futura confirmación comercial del lanzamiento oficial del título en ordenadores.",
+          "El fenómeno demuestra la capacidad de arrastre comercial que posee la franquicia, impulsando la actividad general dentro del sector del entretenimiento interactivo."
         ],
-        "whatHappened": "Una 'youtuber' construyó una estructura flotante inspirada en la película 'Up' mediante cientos de globos.",
-        "whyItMatters": "Refleja el nivel de complejidad logística que alcanzan los retos virales orientados a las audiencias digitales masivas.",
-        "perspectives": "Atracción mediática entre los usuarios frente a advertencias sobre la seguridad en ensayos aerostáticos caseros."
+        "whatHappened": "Los juegos anteriores de la saga registran récords históricos de jugadores en Steam impulsados por la expectativa global en torno a GTA VI.",
+        "whyItMatters": "Ilustra el impacto cultural y económico transversal que genera la franquicia en toda la industria del videojuego.",
+        "perspectives": "Analistas de la industria señalan la solidez del catálogo clásico de Rockstar como amortiguador comercial en el mercado del juego en PC."
       },
       "sources": [
         {
-          "name": "20Minutos Tendencias",
+          "name": "Vandal",
           "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/vivienda-esta-por-las-nubes-una-youtuber-recrea-casa-voladora-pelicula-pixar-up-con-mas-600-globos_7073231_0.html",
-          "originalTitle": "La vivienda está por las nubes: una 'youtuber' recrea la casa voladora de la película de Pixar 'Up' con más de 600 globos"
-        }
-      ]
-    },
-    {
-      "id": "gta-1",
-      "category": "gtavi",
-      "importance": 5,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "biasAnalysis": "Cobertura especializada sobre la industria del videojuego destacando el rendimiento comercial sin parangón del título comercializado por Rockstar.",
-      "es": {
-        "headline": "GTA VI alcanza 60 millones de copias vendidas en sus primeras semanas en el mercado",
-        "summary": "El título de Rockstar Games bate todos los récords de la industria del entretenimiento y pone a prueba el tráfico global de las operadoras de red.",
-        "fullArticle": [
-          "El lanzamiento de Grand Theft Auto VI se ha consolidado como el mayor hito comercial en la historia del entretenimiento digital. Según estimaciones del sector, el videojuego desarrollado por Rockstar Games ha superado los 60 millones de unidades vendidas en apenas tres semanas.",
-          "Para poner la cifra en contexto, a su predecesor (GTA V) le llevó más de dos años alcanzar ese volumen de distribución comercial tras su estreno original. La demanda masiva ha pulverizado además las marcas de consumo de banda ancha en los servicios de descarga de PlayStation y Xbox.",
-          "Las principales operadoras de telecomunicaciones en Europa registraron picos históricos de tráfico coincidiendo con el periodo de precarga del producto, obligando a reforzar los nodos de distribución digital.",
-          "El título ha recibido valoraciones sobresalientes por parte de la prensa especializada, que destaca su nivel de fidedignidad gráfica y la complejidad de los sistemas informáticos integrados en la simulación de la ciudad."
-        ],
-        "whatHappened": "GTA VI comercializó 60 millones de copias en tiempo récord, generando un impacto masivo en redes de datos.",
-        "whyItMatters": "Demuestra la hegemonía económica del sector de los videojuegos respecto a otras industrias culturales como el cine o la música.",
-        "perspectives": "Analistas prevén un impulso continuado en las ventas de consolas de última generación a raíz de este lanzamiento."
-      },
-      "sources": [
-        {
-          "name": "Google News — GTA VI",
-          "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjZqT25RdWFxeXpuV0pGYnQyYWlhOUxVT0NEUGtfeEYyWk83R1AzSS1fRWNLS1hQQWc1OFA3QTNBWDUtWmQzbVA1M2xNUXhGcU5JOS1mQzYxZVJjYzRmS2dra1NzWjJiQWV1WjBmcWRHaG5Ubk9fWDNUX2haaHdjRlk1NlR2bHZwLVhhRWxab2xwb2plVTJJN2xOV3gxand5bi1GVWItandXZFh2M0M1V2VvclpPWjhXMzFaMkZFQWZoblJtYnlRdjl6Z29DRTBXdmJLR0UxbjhBRERBci1wbWNSX0tfc2JJVjJJbUFB0gHzAUFVX3lxTE15dTRPQU1hSjZXQzAwblBETG1oZTRlY3prUzJWYUdWNTRKUVRSM1lUVFJfUmZoZ1V0N2FZUDhvYURmeG5telRXeFJwUTk5YVFmcE1Pc25GNDlDdHhUMXY4T2tkaENmNVFkNU1PSVV3VVVBcjZpRDM2U01LbjNKcGo4cTRoR0HPPg?oc=5",
-          "originalTitle": "GTA 6 habría conseguido en tres semanas lo que a GTA 5 le llevó más de dos años: Lograr 60 millones de copias vendidas"
-        },
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
-          "originalTitle": "Si hay un videojuego que pueda romper internet, ese es GTA VI: su precarga está dejando picos de récord en tráfico"
+          "url": "https://vandal.elespanol.com/noticia/2026349013/gta-6-impulso-el-numero-de-jugadores-de-gta-4-y-red-dead-redemption-2-en-steam-batieron-sus-records-historicos/",
+          "originalTitle": "GTA 6 impulsó el número de jugadores de GTA 4 y Red Dead Redemption 2 en Steam: batieron sus récords históricos"
         }
       ]
     },
@@ -520,119 +490,113 @@
       "id": "gta-2",
       "category": "gtavi",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/14/202612141995452_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/15/202612151216355_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre un problema técnico verificado en las plataformas de moderación automatizada de contenidos.",
+      "biasAnalysis": "Información corporativa de desarrollo de software interactivo basada en declaraciones oficiales emitidas durante los Game Awards.",
       "es": {
-        "headline": "Un logro de GTA VI provoca bloqueos automáticos por error en cuentas de Xbox",
-        "summary": "El sistema de moderación mediante inteligencia artificial sancionó por equivocación a jugadores que desbloquearon el trofeo 'Tits Ass Drug Money'.",
+        "headline": "Saber Interactive reafirma la ambición técnica del remake de Star Wars: Knights of the Old Republic",
+        "summary": "El equipo de desarrollo defiende la magnitud del proyecto tras la publicación de un nuevo avance técnico durante las galas del sector.",
         "fullArticle": [
-          "Diversos usuarios de la plataforma Xbox sufrieron suspensiones temporales involuntarias de sus perfiles tras desbloquear un logro específico durante la fase inicial de su partida en Grand Theft Auto VI.",
-          "El problema surgió con la notificación del trofeo titulado 'Tits Ass Drug Money', otorgado al completar las misiones del Capítulo 2. Los filtros automatizados de revisión de contenidos por IA interpretaron erróneamente el texto promocional como una infracción de los términos de conducta sobre violencia o lenguaje adulto.",
-          "Tras los reportes masivos vertidos por la comunidad en redes sociales y foros oficiales, el equipo técnico de Microsoft reconoció el fallo en el algoritmo de moderación automática.",
-          "La compañía procedió a la restitución inmediata de los perfiles afectados y al ajuste de sus herramientas de filtrado para evitar que los títulos de logros oficiales vuelvan a desencadenar bloqueos automáticos."
+          "Tras meses de incerteza sobre el estado de producción, el estudio Saber Interactive ha reiterado su compromiso con la revisión integral del clásico del rol ambientado en el universo de Star Wars.",
+          "Portavoces del estudio de desarrollo han asegurado que el proyecto busca convertirse en una de las reediciones más ambiciosas jamás abordadas en el ámbito del videojuego de gran presupuesto.",
+          "La actualización técnica incluirá una reconstrucción completa de los entornos gráficos, los sistemas de combate y el apartado sonoro, respetando la narrativa original alabada por los aficionados.",
+          "Con esta presentación, la editora disipa los rumores sobre una hipotética cancelación y fija las bases para su lanzamiento multiplataforma."
         ],
-        "whatHappened": "Filtros automatizados de moderación en Xbox suspendieron por error a usuarios que consiguieron un logro de GTA VI.",
-        "whyItMatters": "Evidencia las fallas cotidianas derivadas de la automatización rígida en la moderación de contenido digital.",
-        "perspectives": "Jugadores exigieron la revisión de las políticas de baneo automático; la plataforma corrigió el algoritmo."
+        "whatHappened": "Saber Interactive reafirma que el remake de Star Wars KOTOR sigue en marcha con elevadas ambiciones técnicas.",
+        "whyItMatters": "Tranquiliza a la comunidad de jugadores tras las dudas planteadas por el cambio de estudio de desarrollo durante la producción del título.",
+        "perspectives": "Los desarrolladores apuestan por la máxima fidelidad al clásico elevando los estándares de producción de la generación actual."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026348020/un-logro-de-gta-6-provoco-que-xbox-suspendiera-a-jugadores-por-una-automatizacion-de-ia/",
-          "originalTitle": "Un logro de GTA 6 provocó que XBOX suspendiera a jugadores por una automatización de IA"
+          "url": "https://vandal.elespanol.com/noticia/2026349010/star-wars-kotor-remake-recupera-a-un-clasico-y-en-saber-prometen-que-sera-el-mayor-remake-de-la-historia/",
+          "originalTitle": "Star Wars KOTOR Remake recupera a un clásico y en Saber prometen que será 'el mayor remake de la historia'"
         }
       ]
     },
     {
       "id": "tec-1",
       "category": "tecnologia",
-      "importance": 5,
-      "readMinutes": 4,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://i.blogs.es/8d1b7b/captura-de-pantalla-2026-12-15-a-las-12.55.09/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Seguimiento riguroso del lanzamiento de software. Los medios técnicos destacan el potencial de la función al tiempo que recuerdan la distancia con el marco regulatorio europeo.",
+      "biasAnalysis": "Noticia de producto tecnológico. Se expone de forma objetiva la competencia comercial entre gigantes tecnológicos por dominar la ejecución proactiva de tareas informáticas.",
       "es": {
-        "headline": "OpenAI lanza Skydive, el sistema de IA que controla ordenadores de forma autónoma",
-        "summary": "La nueva actualización de ChatGPT permite a la aplicación realizar clics y gestionar aplicaciones complejas en entornos de escritorio.",
+        "headline": "Google y OpenAI presentan asistentes capaces de operar ordenadores mediante instrucciones de voz",
+        "summary": "El lanzamiento de Gemini Agent y Skydive marca la transición desde los chats tradicionales hacia agentes proactivos que ejecutan tareas complejas.",
         "fullArticle": [
-          "OpenAI ha presentado oficialmente Skydive, una importante actualización sobre su plataforma que otorga al modelo de inteligencia artificial la capacidad de interactuar directamente con la interfaz de los ordenadores personales.",
-          "La función se apoya en la nueva arquitectura GPT-6.1 Terra y permite al sistema ejecutar tareas complejas en la pantalla: desde completar formularios y gestionar archivos hasta navegar entre distintas aplicaciones de escritorio sin intervención humana continuada.",
-          "Según la firma desarrolladora, el objetivo es acelerar procesos administrativos repetitivos 'en una fracción del tiempo que requeriría un usuario'. Sin embargo, de momento el despliegue inicial se ha restringido fuera del mercado europeo a la espera de auditar el cumplimiento del nuevo marco normativo sobre IA de la UE.",
-          "Expertos en ciberseguridad han advertido sobre la necesidad de establecer permisos estrictos de ejecución para evitar que sistemas automatizados puedan manipular datos sensibles o ser vulnerados mediante ataques de inyección de instrucciones en webs de terceros."
+          "La industria de la inteligencia artificial ha dado un paso decisivo hacia los denominados 'agentes autónomos' con las recientes presentaciones de Google y OpenAI.",
+          "Por un lado, Google ha anunciado el despliegue de Gemini Agent, una herramienta integrada orientada a gestionar de forma proactiva el correo electrónico, la agenda personal y las compras del usuario a través de un único hilo de interacción.",
+          "Por otro lado, la tecnología Skydive de OpenAI propone la navegación y el control directo del sistema operativo del ordenador mediante órdenes de voz en lenguaje natural, prescindiendo del ratón tradicional.",
+          "Ambas propuestas abren un nuevo frente competitivo centrado en reducir la fricción entre la intención del usuario y la ejecución técnica en entornos de escritorio."
         ],
-        "whatHappened": "OpenAI desplegó Skydive, un modelo avanzado capaz de tomar el control del ratón y teclado para operar el sistema operativo.",
-        "whyItMatters": "Supone un paso decisivo hacia los agentes informáticos autónomos integrados en la informática cotidiana.",
-        "perspectives": "Entusiasmo por las ganancias de productividad frente a reservas sobre la privacidad de datos y la normativa europea."
+        "whatHappened": "Las grandes tecnológicas lanzan herramientas de inteligencia artificial diseñadas para tomar el control proactivo de agendas y sistemas operativos mediante la voz.",
+        "whyItMatters": "Modifica radicalmente la interacción hombre-máquina al convertir al software en un operador ejecutor y no solo en un asistente conversacional.",
+        "perspectives": "Las compañías destacan las ganancias de productividad mientras expertos en privacidad urgen a verificar los permisos de ejecución delegados a las IA."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
-          "originalTitle": "OpenAI acaba de dar uno de los mayores saltos desde ChatGPT: Skydive (de momento, lejos de Europa)"
+          "url": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
+          "originalTitle": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras"
         },
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-          "originalTitle": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive"
+          "url": "https://www.xataka.com/robotica-e-ia/como-activar-chatgpt-skydive-espana-requisitos-pasos-para-controlar-mac-solo-voz",
+          "originalTitle": "Cómo activar ChatGPT Skydive en España: requisitos y pasos para controlar el Mac solo con la voz"
         }
       ]
     },
     {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/4d1e3b/redsys-tarjetas-brecha/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/b1e9d6/android-auto/1024_2000.png",
       "biasDistribution": {
-        "left": 1,
+        "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de seguridad bancaria confirmada por la entidad afectada y reportada con objetividad en cabeceras digitales.",
+      "biasAnalysis": "Actualización de software de consumo tratada con transparencia descriptiva sobre las novedades estéticas y funcionales introducidas en el vehículo.",
       "es": {
-        "headline": "Redsys confirma un ciberataque con medio millón de tarjetas de crédito afectadas en España",
-        "summary": "La intrusión informática afectó a operaciones de comercio electrónico realizadas durante el periodo de ventas del Black Friday.",
+        "headline": "Android Auto inicia el despliegue de su mayor rediseño visual enfocado en la usabilidad al volante",
+        "summary": "La nueva versión introduce la opción de modo claro, navegación en pantalla completa y una integración de la IA menos intrusiva para el conductor.",
         "fullArticle": [
-          "La pasarela de pagos Redsys, que procesa la gran mayoría de las transacciones electrónicas del sistema bancario español, ha confirmado un ciberataque que ha comprometido los datos de al menos 500.000 tarjetas de crédito y débito.",
-          "La filtración afectó a operaciones tramitadas entre el 27 y el 30 de noviembre pasados, coincidiendo con las fechas de mayores transacciones del Black Friday y el Cyber Monday.",
-          "Las entidades financieras asociadas han comenzado a bloquear preventivamente los plásticos afectados y a emitir nuevos duplificados de forma gratuita para los clientes perjudicados, asegurando que los fondos sustraídos fraudulentamente serán restituidos.",
-          "Los equipos de la Oficina de Seguridad del Internauta y los supervisores bancarios mantienen abiertas las investigaciones para esclarecer el vector de entrada utilizado por las ciberbandas y verificar si se han filtrado credenciales de autenticación reforzada."
+          "Google ha comenzado la distribución de la actualización de la interfaz de Android Auto que renovará la experiencia visual en las pantallas de los vehículos compatibles.",
+          "Entre las novedades más destacadas se incluye por primera vez la opción de seleccionar un tema claro para la navegación diurna, así como la posibilidad de expandir los mapas a pantalla completa minimizando las barras secundarias.",
+          "Asimismo, la compañía ha ajustado las interacciones de su asistente inteligente para evitar distracciones innecesarias durante la conducción, dando prioridad a las notificaciones de tráfico y seguridad.",
+          "La versión se encuentra disponible inicialmente para usuarios del programa beta de pruebas antes de iniciar su despliegue general para el gran público."
         ],
-        "whatHappened": "Redsys sufrió un ciberataque que expuso datos de medio millón de tarjetas utilizadas en el Black Friday.",
-        "whyItMatters": "Representa una de las brechas de seguridad bancaria más relevantes registradas en el ecosistema de pagos digital español.",
-        "perspectives": "Las entidades financieras garantizan el reembolso integral a los clientes mientras se refuerzan los protocolos de cifrado."
+        "whatHappened": "Android Auto renueva su diseño incorporando modo claro, mapas expandidos e interacciones de IA simplificadas.",
+        "whyItMatters": "Mejora la legibilidad y la seguridad vial de millones de conductores que utilizan el sistema de infotenimiento a diario.",
+        "perspectives": "Los usuarios valoran positivamente la opción de personalizar el contraste del mapa en función de la visibilidad diurna."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
-          "originalTitle": "Un ciberataque contra Redsys roba los datos de al menos medio millón de tarjetas de crédito españolas"
-        },
-        {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
-          "originalTitle": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España"
+          "url": "https://www.xataka.com/automovil/android-auto-despliega-su-mayor-rediseno-anos-modo-claro-mapas-a-pantalla-completa-gemini-invasivo",
+          "originalTitle": "Android Auto despliega su mayor rediseño en años: modo claro, mapas a pantalla completa y un Gemini menos invasivo"
         }
       ]
     },
@@ -643,38 +607,32 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261214/1249592_215129_video_1200.mp4",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/PDGWH54IFFBGFOTJAN2ZMFKCEU.jpg?auth=533047557a8a3c3f87f4bdc9b0de91298e4b0f06d8d90c4c5f2744e1a832160d",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo institucional centrado en la entrega de reconocimientos del año.",
+      "biasAnalysis": "Crónica de la actualidad deportiva mundial con foco en las iniciativas de gobernanza institucional de la sindicación de futbolistas profesionales.",
       "es": {
-        "headline": "La Selección Española y Kylian Mbappé capitanean los Premios AS del Deporte 2026",
-        "summary": "La 20ª edición de la gala reconoce los triunfos del fútbol nacional, la hazaña histórica en La Vuelta y el rendimiento de los deportistas olímpicos.",
+        "headline": "FIFPRO propone trasladar a la FIFA la redistribución del 1% de los ingresos mundiales del fútbol",
+        "summary": "El sindicato de futbolistas plantea la creación de un fondo de solidaridad global destinado a mejorar la estabilidad de los profesionales modestos.",
         "fullArticle": [
-          "La gala de los Premios AS del Deporte 2026 celebró su vigésima edición premiando a las figuras más destacadas del panorama deportivo nacional e internacional.",
-          "El seleccionador Luis de la Fuente recogió el galardón principal otorgado al combinado masculino tras un año marcado por los éxitos en alta competición. Asimismo, el delantero francés Kylian Mbappé recibió una mención especial por sus registros goleadores en la Liga y la Champions.",
-          "En el apartado ciclista se vivió un momento inédito con el reconocimiento conjunto a Enric Mas y Paula Blasi, vencedores de las ediciones masculina y femenina de La Vuelta a España.",
-          "La velada sirvió también para rendir homenaje a veteranos de la máxima competición como Pedro Rodríguez, César Azpilicueta y Santi Cazorla por sus trayectorias profesionales."
+          "La organización mundial de futbolistas (FIFPRO) trasladará esta semana al Consejo de la FIFA una propuesta calificada de estructural por los representantes de los deportistas.",
+          "La iniciativa plantea detraer el 1% de los ingresos totales generados por la industria del fútbol mundial para crear un fondo común de solidaridad.",
+          "Según los cálculos del propio colectivo, la medida beneficiaría directamente al 97% de los futbolistas profesionales del planeta, especialmente en ligas con menores recursos financieros o inestabilidad salarial.",
+          "La propuesta busca paliar las acusadas brechas económicas existentes entre la elite del fútbol internacional y la realidad cotidiana de miles de profesionales de categorías inferiores."
         ],
-        "whatHappened": "Se entregaron los Premios AS del Deporte 2026 a los deportistas y equipos más destacados del año.",
-        "whyItMatters": "Punto de encuentro anual de la élite deportiva española para balance de la temporada.",
-        "perspectives": "Unanimidad en el reconocimiento al momento dulce del deporte español en diversas disciplinas."
+        "whatHappened": "FIFPRO presenta a la FIFA un proyecto para redistribuir el 1% de los recursos del fútbol entre la gran mayoría de futbolistas modestos.",
+        "whyItMatters": "Plantea un modelo de reparto más equitativo para respaldar la estabilidad financiera de los profesionales en ligas menores.",
+        "perspectives": "Los representantes de los jugadores defienden el carácter redistributivo del fondo frente a la concentración de recursos en la elite."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/masdeporte/polideportivo/premios-as-2026-una-noche-con-estrella-f202612-n/",
-          "originalTitle": "Premios AS 2026: una noche con estrella"
-        },
-        {
-          "name": "AS Deportes",
-          "bias": "center",
-          "url": "https://as.com/futbol/mbappe-reconocido-en-los-premios-as-del-deporte-2026-f202612-n/",
-          "originalTitle": "Mbappé, reconocido en los Premios AS del Deporte 2026"
+          "url": "https://as.com/futbol/internacional/medida-revolucionaria-de-los-futbolistas-con-fifa-f202612-n/",
+          "originalTitle": "Medida revolucionaria de los futbolistas con FIFA"
         }
       ]
     }
