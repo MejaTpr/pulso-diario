@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T07:25:36.302Z",
-  "dailyDigest": "La política española afronta una jornada decisiva marcada por la reunión del traspaso de poderes entre Pedro Sánchez y Alberto Núñez Feijóo, mientras el país despide al expresidente catalán Pasqual Maragall. En el ámbito internacional, la atención se centra en las labores de rescate tras un mortífero seísmo en China y los movimientos económicos de EE. UU. en Venezuela.",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T02:31:41.184Z",
+  "dailyDigest": "La política española abre la fase de transición institucional con la primera reunión formal entre Sánchez y Feijóo para pactar el traspaso de poderes. Mientras tanto, en el ámbito tecnológico destaca la revelación de Skydive por parte de OpenAI y la confirmación de un ciberataque masivo a la red de pagos Redsys.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/ABTOB5WRBNB2HDOJJA6FBMZOLY.jpg?auth=62fd065e35ebbbafc3e8986d0749f501f672989e0f178761165a70d1702f1167",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/14/6b1fb423440117-61454373.jpeg",
       "biasDistribution": {
         "left": 2,
-        "center": 1,
-        "right": 0
+        "center": 2,
+        "right": 2
       },
-      "biasAnalysis": "La cobertura refleja la máxima tensión institucional ante el traspaso de poderes. Los medios de izquierda enfatizan el bloqueo del PP a los canales formales en funciones, mientras que las cabeceras de centro señalan las exigencias de transparencia planteadas por la oposición.",
+      "biasAnalysis": "La cobertura sobre el traspaso de poderes evidencia el choque narrativo habitual. Los medios de izquierda enfatizan las presiones de Vox y la legalidad del proceso institucional en funciones, mientras que la cabecera conservadora destaca la falta de información previa y el liderazgo firme del PP en la interlocución.",
       "es": {
-        "headline": "Sánchez y Feijóo se reúnen en La Moncloa para activar el traspaso de poderes en un clima de alta tensión institucional",
-        "summary": "El presidente en funciones y el líder de la oposición retoman el contacto directo dos años después para coordinar la transición de gobierno.",
+        "headline": "Sánchez y Feijóo inician el traspaso de poderes con la incorporación de interlocutores de Vox",
+        "summary": "El presidente del Gobierno en funciones y el líder de la oposición mantienen un encuentro en La Moncloa para fijar los equipos encargados de dirigir la transición ejecutiva.",
         "fullArticle": [
-          "El Palacio de La Moncloa acoge este lunes una cita clave entre el presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo. Se trata del primer encuentro formal entre ambos dirigentes tras casi dos años de incomunicación, condicionado por los resultados del reciente proceso electoral del 29-N y las negociaciones paralelas para la investidura.",
-          "El objetivo prioritario de la reunión es acordar los equipos técnicos de transición encargados del intercambio de información de Estado. Fuentes del Ejecutivo confirman que el ministro de Economía, Carlos Cuerpo, encabezará la delegación del Gobierno saliente para coordinar la entrega de expedientes económicos, de fondos europeos y de política exterior.",
-          "Por su parte, la dirección del Partido Popular ha calificado de ineludible la designación formal de una comisión negociadora antes de la celebración del pleno de investidura. Desde Génova se insiste en tener acceso inmediato a la documentación oficial, mientras que el entorno de La Moncloa recuerda los plazos y procedimientos legales de la administración en funciones.",
-          "La cita se produce en medio de un clima crispado, alimentado por discrepancias sobre indultos pendientes y expedientes diplomáticos. El desarrollo de estas comisiones bilaterales determinará el grado de estabilidad y normalidad institucional en las próximas semanas de transición."
+          "El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo, se reunieron este lunes en el Palacio de La Moncloa para fijar las bases de la transición gubernamental. Tras casi dos años sin mantener una interlocución fluida, el encuentro se desarrolló en un clima de corrección institucional, aunque marcado por la desconfianza mutua acumulada tras el resultado de las recientes elecciones generales.",
+          "Durante la reunión se acordó la composición de los equipos técnicos y políticos encargados de coordinar el traspaso de carteras. Por parte del Ejecutivo saliente, las conversaciones estarán lideradas por el ministro de la Presidencia, Félix Bolaños, y el director del Gabinete de la Presidencia, Diego Rubio. Por el lado del Partido Popular, Feijóo ha delegado la responsabilidad en la eurodiputada Alma Ezcurra y en su jefa de gabinete, Marta Varela.",
+          "Una de las novedades de esta negociación es el papel indirecto pero explícito otorgado a Vox. Al haber alcanzado una condición determinante para la conformación de la futura mayoría parlamentaria, el Partido Popular incluirá a un representante de la formación de Santiago Abascal en sus mesas de trabajo. Esta decisión ha generado reacciones encontradas en el bloque progresista, que alerta sobre la influencia de la extrema derecha en áreas sensibles como la política exterior.",
+          "Por su parte, la dirección del Partido Popular ha centrado sus exigencias iniciales en acceder al estado real de las cuentas públicas y a los compromisos de España ante la Unión Europea para el próximo marco presupuestario plurianual. Las reuniones de los equipos designados comenzarán esta misma semana con el objetivo de agilizar el proceso antes de la constitución de las nuevas Cortes Generales."
         ],
-        "whatHappened": "Sánchez y Feijóo se reúnen en Moncloa para diseñar los equipos de trabajo del traspaso de poderes tras los comicios.",
-        "whyItMatters": "Garantiza el funcionamiento ordenado de las instituciones y la gestión de expedientes comunitarios y económicos clave.",
-        "perspectives": "El Ejecutivo apela al rigor de los plazos constitucionales, mientras que la oposición exige acceso inmediato a la contabilidad y asuntos de Estado."
+        "whatHappened": "Sánchez y Feijóo acordaron designar a sus respectivos equipos para coordinar la transición de gobierno en La Moncloa.",
+        "whyItMatters": "Establece el marco institucional para la alternancia de poder y la continuidad en la gestión de las finanzas y compromisos internacionales.",
+        "perspectives": "La izquierda denuncia la entrada de Vox en las mesas de traspaso; la derecha exige transparencia económica al Gobierno saliente."
       },
       "sources": [
         {
@@ -40,62 +40,80 @@
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/sanchez-feijoo-citan-moncloa-traspaso-poderes-marcado-ataques-pp_1_13730042.html",
-          "originalTitle": "Sánchez y Feijóo se citan en Moncloa para un traspaso de poderes marcado por los ataques del PP"
+          "url": "https://www.eldiario.es/politica/sanchez-confirma-feijoo-bolanos-diego-rubio-seran-coordinen-traspaso-poderes_1_13734615.html",
+          "originalTitle": "Feijóo mete a Vox en el traspaso de poderes con el Gobierno"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/sanchez-feijoo-se-reunen-moncloa-con-transicion-ya-marcada-por-tension-desconfianza_7072364_0.html",
-          "originalTitle": "Sánchez y Feijóo se reúnen hoy para una transición ya marcada por la tensión y la desconfianza"
+          "url": "https://www.20minutos.es/nacional/sanchez-encarga-diego-rubio-felix-bolanos-traspaso-con-pp-moncloa-tilda-su-reunion-con-feijoo-cordial_7073164_0.html",
+          "originalTitle": "Feijóo y Sánchez designan sus equipos para el traspaso de poderes y el PP incluye a Vox en las conversaciones"
+        },
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-14/quien-es-alma-ezcurra-encargada-transicion-gobierno-pp-1qrt_4441648/",
+          "originalTitle": "Quién es Alma Ezcurra, la elegida por Feijóo para liderar la transición de gobierno que ya redactó su programa electoral"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b2036df21efa001438b4594.html",
+          "originalTitle": "Feijóo, \"sin ninguna información\" a un mes de la cumbre europea en la que tendrá que defender 12.000 millones anuales para España hasta 2034"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/presencia-vox-traspaso-poderes-allana-camino-coalicion-20261215012718-nt.html",
+          "originalTitle": "La presencia de Vox en el traspaso de poderes allana el camino a la coalición"
         }
       ]
     },
     {
       "id": "esp-2",
       "category": "espana",
-      "importance": 5,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/70a280ef-2d7b-46c3-b506-82b1d543298f_16-9-discover-aspect-ratio_default_0_x623y383.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/bcc309cc-3d41-4fc3-b18e-88b5ac289983_16-9-discover-aspect-ratio_default_0_x1077y447.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 1,
+        "left": 2,
+        "center": 0,
         "right": 1
       },
-      "biasAnalysis": "Coincidencia unánime en todo el arco editorial al ensalzar la figura institucional de Pasqual Maragall, destacando tanto su proyección internacional de Barcelona como su impulso a la investigación médica en su etapa final.",
+      "biasAnalysis": "Los medios de izquierda destacan la posición cauta de las autoridades europeas para facilitar negociaciones multilaterales, mientras que los medios conservadores señalan la maniobra parlamentaria como un intento de condicionar la futura política exterior del PP.",
       "es": {
-        "headline": "Fallece Pasqual Maragall, referente político de la transformación de Barcelona y expresidente de la Generalitat",
-        "summary": "El histórico dirigente socialista muere a los 85 años tras dos décadas de lucha contra el alzhéimer, dejando un relevante legado urbanístico y científico.",
+        "headline": "La Unión Europea pospone el debate sobre las sanciones a Delcy Rodríguez a petición de España",
+        "summary": "El Consejo de Asuntos Exteriores de la UE aplaza la votación sobre las restricciones al régimen venezolano hasta la formación del nuevo Ejecutivo en Madrid.",
         "fullArticle": [
-          "Pasqual Maragall, una de las figuras más determinantes de la política catalana y española de las últimas décadas, ha fallecido a los 85 años de edad. El político socialista llevaba 19 años diagnosticado de alzhéimer, una condición que afrontó públicamente convirtiéndose en símbolo de la visibilización y la investigación de las enfermedades neurodegenerativas.",
-          "Como alcalde de Barcelona entre 1982 y 1997, Maragall lideró la profunda remodelación urbanística y social de la capital catalana con motivo de los Juegos Olímpicos de 1992. Posteriormente, al frente de la Generalitat entre 2003 y 2006, impulsó el proceso de reforma del Estatut y consolidó la vía de consensos de la izquierda catalana.",
-          "Tras su retirada de la primera línea política, fundó la Fundación Pasqual Maragall, entidad que actualmente cuenta con más de 120.000 socios y lidera redes internacionales de investigación contra el alzhéimer desde Barcelona.",
-          "Las muestras de condolencia han llegado de manera transversal desde todas las fuerzas políticas e instituciones. La capilla ardiente se instalará este miércoles en el Saló Sant Jordi del Palau de la Generalitat para permitir el último adiós de la ciudadanía."
+          "El Consejo de Asuntos Exteriores de la Unión Europea aceptó este lunes posponer la deliberación sobre el levantamiento de sanciones diplomáticas y financieras que pesan sobre dirigentes del gobierno venezolano, incluida la vicepresidenta Delcy Rodríguez. El aplazamiento responde a una solicitud formal formulada por la diplomacia española en funciones.",
+          "La iniciativa de paralizar la votación se produce tras las discrepancias públicas entre la administración saliente y el Partido Popular. La Alta Representante de la UE para Asuntos Exteriores, Kaja Kallas, señaló que el diálogo técnico continuará en Bruselas, recordando que la revisión del marco punitivo busca incentivar la liberación de presos políticos y afianzar la estabilidad democrática en la región.",
+          "Desde las filas del PP se había instado al Gobierno en funciones a no flexibilizar las sanciones europeas antes del cambio de mandato en España. Los populares defienden que levantar estas restricciones resta presión al régimen de Caracas y mina el compromiso multilateral de la Unión en materia de derechos humanos.",
+          "El expediente quedará congelado hasta los primeros meses de 2027, cuando el nuevo equipo gubernamental formalice la postura oficial de España en las instituciones europeas, un trámite imprescindible al requerirse unanimidad entre los Estados miembros para este tipo de decisiones."
         ],
-        "whatHappened": "Fallece Pasqual Maragall tras casi dos décadas conviviendo con la enfermedad de alzhéimer.",
-        "whyItMatters": "Muere una figura clave en la historia democrática, impulsora de la Barcelona olímpica y pionera en la mecenas científica contra el alzhéimer.",
-        "perspectives": "Todas las corrientes políticas subrayan su visión de Estado, su talante europeísta y su valiente labor social para investigar el alzhéimer."
+        "whatHappened": "Bruselas aplazó el debate sobre levantar sanciones a cargos del gobierno venezolano a petición institucional de España.",
+        "whyItMatters": "Muestra el impacto directo del periodo de transición política española en las decisiones diplomáticas europeas.",
+        "perspectives": "La izquierda defiende el aplazamiento para evaluar la liberación de presos; la derecha exige mantener la firmeza frente a Caracas."
       },
       "sources": [
         {
-          "name": "elDiario.es",
+          "name": "El País",
           "bias": "left",
-          "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html",
-          "originalTitle": "Muere Pasqual Maragall, el president del cambio en Catalunya y el alcalde que transformó Barcelona"
+          "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+          "originalTitle": "Bruselas busca una solución para que no decaigan las sanciones contra casi 70 dirigentes del régimen venezolano"
         },
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/cataluna/muere-anos-pasqual-maragall-expresidente-generalitat-exalcalde-barcelona_7072916_0.html",
-          "originalTitle": "Muere Pasqual Maragall, expresidente de la Generalitat catalana y exalcalde de Barcelona"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/internacional/ue-pospone-debate-levantar-sanciones-delcy-rodriguez-cambio-gobierno-espana_1_13733891.html",
+          "originalTitle": "La UE pospone el debate sobre levantar las sanciones a Delcy Rodríguez hasta el cambio de Gobierno en España"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1ef2f9fdddffa36f8b4587.html",
-          "originalTitle": "El cardenal Omella se despide en la Sagrada Familia tras 11 años como arzobispo de Barcelona"
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b201eabfdddff9e3d8b459d.html",
+          "originalTitle": "Los socialistas \"maniobraron\" en el Parlamento Europeo para tratar de forzar el voto sobre Gibraltar"
         }
       ]
     },
@@ -103,71 +121,83 @@
       "id": "esp-3",
       "category": "espana",
       "importance": 4,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2022/10/18/fotografo-jorge-paris-hernandez-previsiones-20m-tema-recursos-inmobiliarias-vivienda-se-vende-se-alquila-hipotecas-alquiler-venta-de-pisos-3.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/14/6b205557da57a0-58938594.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
-        "right": 0
+        "right": 2
       },
-      "biasAnalysis": "Análisis estrictamente socioeconómico basado en datos oficiales sobre salarios y precios de compraventa. La información expone con neutralidad el desajuste del mercado inmobiliario para los jóvenes.",
+      "biasAnalysis": "Tratamiento uniforme de la relevancia histórica del personaje. La prensa conservadora remarca sus contradicciones entre su etapa municipal y autonómica, mientras los medios de centro ponen el foco en el consenso de las instituciones catalanas.",
       "es": {
-        "headline": "Los jóvenes necesitan tres años de salario íntegro para costear únicamente la entrada de una vivienda",
-        "summary": "El encarecimiento del 27% en los pisos durante los últimos tres trienios desborda el incremento salarial de los trabajadores de 25 a 34 años.",
+        "headline": "Cataluña despide al expresidente Pasqual Maragall con honores de Estado en el Parlament",
+        "summary": "Las instituciones catalanas instalan la capilla ardiente del exalcalde de Barcelona y expresidente de la Generalitat, fallecido a los 85 años.",
         "fullArticle": [
-          "El acceso a la vivienda propia se consolida como uno de los mayores cuellos de botella económicos para la población joven en España. Los datos más recientes del mercado inmobiliario revelan que un comprador promedio de entre 25 y 34 años necesita destinar el 100% de su sueldo durante al menos tres años consecutivos para abonar el 20% inicial de entrada y los gastos asociados en el 60% de los inmuebles ofertados.",
-          "A pesar de que el salario medio de esta franja de edad ha experimentado un incremento acumulado del 18,2% en los últimos tres años, dicho avance resulta insuficiente frente a la revalorización media de los pisos, que escala un 27% en el mismo periodo.",
-          "El endurecimiento de las condiciones hipotecarias no ha frenado el crecimiento de los precios de venta, sosteniendo una inercia al alza impulsada por la escasez de oferta residencial en los grandes núcleos urbanos.",
-          "Diversos analistas apuntan a que esta brecha prolongará la edad de emancipación y elevará la demanda sobre el mercado del alquiler, ejerciendo mayor presión sobre las rentas mensuales de las familias jóvenes."
+          "Las instituciones catalanas han organizado un funeral de país para rendir tributo a Pasqual Maragall, expresidente de la Generalitat y exalcalde de Barcelona, que falleció el pasado domingo a los 85 años. Su figura será homenajeada mediante una capilla ardiente abierta a la ciudadanía en el Parlament de Catalunya.",
+          "Maragall, transformador del perfil urbano e internacional de Barcelona con motivo de los Juegos Olímpicos de 1992, presidió el gobierno catalán entre 2003 y 2006. Su etapa en la Generalitat estuvo marcada por la elaboración y aprobación del nuevo Estatut de Autonomía, uno de los hitos legislativos más complejos de la historia autonómica reciente.",
+          "El actual presidente de la Generalitat, Salvador Illa, ha instado a la ciudadanía a 'fortalecer todo lo que une a los catalanes' como el legado principal de Maragall, destacando su visión de una sociedad plural y su aportación a las infraestructuras y a la proyección cultural de la comunidad.",
+          "A las exequias asistirán representantes de todo el arco parlamentario español e internacional. Sobre el féretro se dispondrá la Senyera y se le concederá a título póstumo la medalla de Macià en reconocimiento a sus décadas de dedicación al servicio público."
         ],
-        "whatHappened": "Los precios inmobiliarios crecen a un ritmo significativamente mayor que los salarios de los jóvenes de 25 a 34 años.",
-        "whyItMatters": "Evidencia las barreras estructurales para el ahorro y el acceso a la propiedad de las nuevas generaciones.",
-        "perspectives": "Expertos del sector atribuyen la situación a la falta de suelo y vivienda pública, mientras colectivos sociales demandan regulación estricta."
+        "whatHappened": "Falleció Pasqual Maragall a los 85 años y las instituciones catalanas le rinden homenaje con honores póstumos en el Parlament.",
+        "whyItMatters": "Despedida de una figura fundamental de la política española y autonómica, clave en la transformación urbana de Barcelona y el debate territorial.",
+        "perspectives": "Consenso generalizado en torno a su legado municipalista, con matices sobre las consecuencias de la reforma estatutaria que impulsó."
       },
       "sources": [
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/los-jovenes-necesitan-menos-tres-anos-sueldo-integro-para-pagar-entrada-60-las-viviendas-venta_7071965_0.html",
-          "originalTitle": "Los jóvenes necesitan al menos tres años de sueldo íntegro para pagar la entrada del 60% de las viviendas a la venta"
+          "url": "https://www.20minutos.es/cataluna/catalunya-despedira-pasqual-maragall-con-un-funeral-pais-que-empezara-martes-parlament_7073031_0.html",
+          "originalTitle": "Catalunya despedirá a Pasqual Maragall con un \"funeral de país\" que empezará el martes en el Parlament"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/cataluna/adios-maragall-trastoca-protagonismo-reservado-puigdemont-regreso-20261215012203-nt.html",
+          "originalTitle": "El adiós a Maragall trastoca el protagonismo que se había reservado Puigdemont para su regreso"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/cataluna/jordi-canal-dos-catalunas-maragall-20261215012141-nt.html",
+          "originalTitle": "Las dos Cataluñas de Maragall"
         }
       ]
     },
     {
       "id": "esp-4",
       "category": "espana",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b1c32e8c5126portada-38-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b201f3d54054mejorar-fondo-de-foto-5-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación que desombra un contenido injurioso difundido en redes sociales. El trabajo de fact-checking demuestra la alteración maliciosa de testimonios de un programa de televisión de 2024.",
+      "biasAnalysis": "Noticia desmentida objetivamente por plataformas de verificación de hechos. Se confirma la emisión habitual del programa sin modificaciones contractuales o de plató.",
       "es": {
-        "headline": "Desmentida la falsa teoría difundida en redes sobre el pasado de Lidia Bedman y Santiago Abascal",
-        "summary": "Maldita.es verifica que el rumor difundido a partir de fragmentos manipulados de un programa de televisión carece de todo fundamento real.",
+        "headline": "Es falso que RTVE haya despedido a Silvia Intxaurrondo para ser sustituida por Joaquín Prat",
+        "summary": "Las verificaciones confirman que las publicaciones virales sobre el relevo de la presentadora en 'La hora de La 1' carecen de fundamento oficial.",
         "fullArticle": [
-          "Durante los últimos días ha circulado con intensidad en plataformas sociales como X y TikTok una teoría de la conspiración que sostenía falsas afirmaciones sobre la vida profesional pasada de la creadora de contenido Lidia Bedman antes de conocer a su cónyuge, el dirigente político Santiago Abascal.",
-          "Las publicaciones virales utilizaban de forma descontextualizada capturas y fragmentos de un episodio del programa de televisión 'Salvados' emitido en septiembre de 2024, en el que se entrevistaba a antiguos escoltas que prestaron servicio de protección en Euskadi durante la etapa del terrorismo de ETA.",
-          "El equipo de verificación de Maldita.es ha cotejado el metraje original y la transcripción completa de la emisión, confirmando que las declaraciones vertidas en el vídeo manipulado no guardan relación alguna con la vida de Bedman ni con la manera en que la pareja se conoció.",
-          "Este desmentido pone de relieve el uso recurrente de la desinformación dirigida a la esfera personal de figuras públicas mediante el montaje arbitrario de archivos audiovisuales del pasado."
+          "Durante las últimas horas ha circulado con intensidad en redes sociales y foros digitales la afirmación de que la periodista Silvia Intxaurrondo habría sido apartada de RTVE de forma inminente, señalando además que el comunicador Joaquín Prat asumiría la conducción de las mañanas de la televisión pública.",
+          "La información original partió de una especulación radiofónica sobre posibles proyectos de productoras privadas en el sector televisivo, que fue sacada de contexto y transformada en un titular categórico sobre un despido ya ejecutado.",
+          "El equipo de verificación de Maldita.es ha comprobado que Silvia Intxaurrondo continúa desempeñando su trabajo con normalidad al frente de 'La hora de La 1'. La corporación pública no ha emitido comunicación alguna de rescisión contractual ni existen cambios en la parrilla televisiva anunciada.",
+          "Este tipo de narrativas desinformativas suelen aprovechar periodos de incertidumbre política o cambios en las administraciones para generar confusión sobre el funcionamiento de los medios de comunicación públicos."
         ],
-        "whatHappened": "Maldita.es desmiente categóricamente un bulo difamatorio contra Lidia Bedman fabricado a partir de un programa de TV de 2024.",
-        "whyItMatters": "Ilustra el peligro de las narrativas falsas creadas descontextualizando material periodístico legítimo.",
-        "perspectives": "Los verificadores independientes alertan sobre el aumento de campañas de descrédito personal contra familiares de políticos."
+        "whatHappened": "Plataformas de verificación desmintieron el supuesto despido de Silvia Intxaurrondo en RTVE.",
+        "whyItMatters": "Combate la desinformación dirigida a menoscabar la credibilidad de la televisión pública y sus profesionales.",
+        "perspectives": "Verificadores independientes confirman que la periodista mantiene su labor al frente del espacio matinal."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261211/lidia-bedman-fue-escort-en-irun-y-fue-asi-como-conocio-a-su-marido-santiago-abascal/",
-          "originalTitle": "La teoría de la conspiración de que Lidia Bedman fue “escort” en Irún y así conoció a Santiago Abascal"
+          "url": "https://maldita.es/desinfo/20261214/silvia-intxaurrondo-es-despedida-de-rtve-y-sera-sustituida-por-joaquin-prat-de-la-mano-de-la-productora-de-ana-rosa/",
+          "originalTitle": "Cuidado con el contenido que afirma que Silvia Intxaurrondo ha sido despedida de RTVE y que la sustituirá Joaquín Prat"
         }
       ]
     },
@@ -175,62 +205,68 @@
       "id": "int-1",
       "category": "internacional",
       "importance": 5,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/bb212c36759f77a79b80dbb24c13a071c44633af/0_0_6240_4994/master/6240.jpg?width=140&quality=85&auto=format&fit=max&s=cc32b5d3f07989d619eb9dca379790ba",
       "biasDistribution": {
-        "left": 0,
+        "left": 1,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reporte de urgencia basado en fuentes oficiales de los servicios de emergencia de China. Cobertura objetiva y focalizada en el impacto humano y el operativo de rescate.",
+      "biasAnalysis": "El tratamiento mediático internacional refleja consenso respetuoso sobre la trayectoria del líder indígena y la dimensión ambiental de su causa.",
       "es": {
-        "headline": "Un fuerte terremoto en la provincia china de Gansu deja al menos 61 muertos y decenas de atrapados",
-        "summary": "Los equipos de rescate operan en condiciones meteorológicas extremas bajo cero tras el colapso de numerosos edificios residenciales.",
+        "headline": "Muere en Brasil el histórico líder indígena amazónico Raoni Metuktire",
+        "summary": "El eminente defensor de la Amazonia y de los derechos de las comunidades originarias fallece tras más de seis décadas de activismo internacional.",
         "fullArticle": [
-          "Un violento terremoto sacudió en las últimas horas la provincia de Gansu, en el noroeste de China, provocando el colapso de decenas de viviendas y estructuras de obra pública. Las autoridades locales han confirmado hasta el momento la muerte de al menos 61 personas, mientras que los equipos de emergencia continúan retirando escombros en busca de supervivientes.",
-          "El temblor sorprendió a los residentes durante la madrugada, lo que impidió que muchos vecinos pudieran abandonar a tiempo sus inmuebles. Las labores de auxilio se están viendo severamente obstaculizadas por las temperaturas bajo cero que afectan a la región montañosa.",
-          "El gobierno central ha desplegado contingentes militares y brigadas médicas especializadas hacia las zonas rurales más aisladas, donde las comunicaciones telefónicas y el suministro eléctrico permanecen interrumpidos.",
-          "Las organizaciones humanitarias han advertido de que las próximas horas resultarán decisivas debido al riesgo extremo de hipotermia para las personas que continúan atrapadas bajo los cascotes."
+          "El emblemático líder indígena brasileño Raoni Metuktire, figura fundamental en la defensa de la selva amazónica y de los derechos de los pueblos originarios, ha fallecido en Brasil a una edad estimada entre los 89 y los 94 años. Conocido mundialmente por su característico disco labial y su inconfundible tocado de plumas amarillas, Raoni dedicó su vida a combatir la deforestación desmedida.",
+          "Su relevancia internacional se consolidó a finales de los años ochenta, cuando inició una célebre gira mundial junto al músico británico Sting para denunciar la destrucción de la cuenca amazónica y recabar apoyos institucionales para la demarcación formal de las tierras indígenas en Brasil.",
+          "A lo largo de las décadas, el anciano cacique del pueblo Kayapó se enfrentó abiertamente a sucesivos gobiernos brasileños, oponiéndose con firmeza a proyectos de grandes presas hidroeléctricas, a la minería ilegal y a la expansión de la frontera agropecuaria sobre territorios protegidos.",
+          "Líderes medioambientales y organizaciones de derechos humanos de todo el planeta han expresado sus condolencias, recordando que el trabajo de Raoni sentó precedentes éticos e institucionales para la preservación de los ecosistemas más vulnerables de la Tierra frente a la crisis climática."
         ],
-        "whatHappened": "Un terremoto destruye viviendas en la provincia china de Gansu y causa decenas de fallecidos.",
-        "whyItMatters": "La combinación de derrumbes y frío extremo amenaza la vida de decenas de atrapados bajo los escombros.",
-        "perspectives": "Las autoridades chinas priorizan el despliegue del ejército mientras los meteorólogos alertan de heladas severas."
+        "whatHappened": "Falleció Raoni Metuktire, el más influyente defensor indígena de la selva amazónica.",
+        "whyItMatters": "Su desaparición marca el fin de una era en el activismo climático y la protección de los derechos de los pueblos originarios.",
+        "perspectives": "Organizaciones ecológicas y gobiernos coinciden en elogiar su determinación frente a la explotación ilegal de recursos."
       },
       "en": {
-        "headline": "China Earthquake Kills at Least 61 as Rescuers Search for Survivors in Freezing Weather",
-        "summary": "Emergency crews in Gansu province face sub-zero temperatures following the collapse of residential buildings.",
+        "headline": "Revered Indigenous Amazonian Leader Raoni Metuktire Dies in Brazil",
+        "summary": "The prominent defender of the Amazon rainforest and Indigenous land rights has passed away after decades of global environmental advocacy.",
         "fullArticle": [
-          "A powerful earthquake has struck Gansu province in northwestern China, leading to the collapse of dozens of homes and public infrastructure. Local officials have confirmed that at least 61 people have died, while rescue teams continue searching through rubble for survivors.",
-          "The tremor struck during the early hours, catching many residents unprepared in their sleep. Rescue operations are severely hindered by freezing temperatures across the mountainous region.",
-          "China's central government has dispatched military units and specialized medical teams to isolated rural communities where power lines and telecommunications remain cut off.",
-          "Humanitarian workers warn that the coming hours are critical, as trapped individuals face an extreme risk of hypothermia under the debris."
+          "Revered Brazilian Indigenous leader Raoni Metuktire, an iconic figure in the struggle to protect the Amazon rainforest and secure land rights for native communities, has died in Brazil at an estimated age of 89 to 94. Instantly recognizable by his lip plate and yellow feather headdress, Raoni spent over six decades campaigning against illegal deforestation.",
+          "His global prominence expanded dramatically during the late 1980s when he embarked on a worldwide tour alongside British musician Sting. The campaign raised international awareness about the destruction of the Amazon basin and catalyzed diplomatic pressure to legally demarcate tribal territories.",
+          "Throughout his long life, the elder chief of the Kayapó people confronted successive Brazilian administrations. He steadfastly opposed large-scale hydroelectric dams, wildcat mining, and the aggressive expansion of industrial agriculture into protected forest reserves.",
+          "Environmental campaigners and human rights organizations across the globe have paid tribute to his legacy, noting that Raoni's fierce determination helped frame Amazonian preservation as a crucial element in the worldwide fight against global climate change."
         ],
-        "whatHappened": "A strong earthquake destroyed homes in Gansu, China, claiming at least 61 lives.",
-        "whyItMatters": "Severe winter weather threatens the lives of survivors trapped under collapsed buildings.",
-        "perspectives": "Government officials emphasize rapid military deployment, while rescue teams struggle against freezing weather."
+        "whatHappened": "Indigenous Amazonian leader Raoni Metuktire has died in Brazil after a lifetime of environmental activism.",
+        "whyItMatters": "His work was pivotal in establishing protected Indigenous territories and raising global awareness on Amazon conservation.",
+        "perspectives": "Global leaders and climate advocates universally praise his historic efforts against deforestation."
       },
       "vocab": [
         {
-          "word": "tremor",
-          "meaning": "temblor / sacudida sísmica"
+          "word": "demarcate",
+          "meaning": "Delimitar o fijar oficialmente los límites de un territorio."
         },
         {
-          "word": "rubble",
-          "meaning": "escombros / cascotes"
+          "word": "advocacy",
+          "meaning": "Defensa o promoción activa de una causa o política pública."
         },
         {
-          "word": "hindered",
-          "meaning": "dificultado / entorpecido"
+          "word": "wildcat mining",
+          "meaning": "Extracción minera informal o ilegal realizada sin permisos regulatorios."
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+          "originalTitle": "Revered Indigenous leader Raoni Metuktire dies in Brazil"
+        },
+        {
+          "name": "DW World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "China earthquake kills 61 as rescuers search for survivors in freezing weather"
+          "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies"
         }
       ]
     },
@@ -241,231 +277,237 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información contrastada que reporta los datos provisionales de víctimas tras una deflagración industrial en Serbia, manteniendo la prudencia sobre el origen del suceso.",
+      "biasAnalysis": "Informativo neutral centrado en los acuerdos políticos institucionales en Tel Aviv tras la formación de la nueva coalición.",
       "es": {
-        "headline": "Aumentan a 14 los muertos por una masiva explosión en Serbia mientras miles de vecinos siguen evacuados",
-        "summary": "La deflagración ocurrida en la localidad de Barič deja más de 1.700 heridos y obliga a mantener cordones de seguridad.",
+        "headline": "El nuevo gabinete de Israel aprueba una comisión de investigación sobre los fallos del 7 de octubre",
+        "summary": "El Ejecutivo israelí da luz verde a la indagación oficial sobre las negligencias de seguridad que permitieron los ataques de Hamás.",
         "fullArticle": [
-          "La cifra de víctimas mortales registradas tras la grave explosión ocurrida en un complejo industrial de Barič, a las afueras de Belgrado, se ha elevado a 14 personas. Las autoridades sanitarias serbias confirman además que el balance de heridos supera los 1.700 lesionados de diversa consideración.",
-          "Varios días después del incidente, espesas columnas de humo continúan emergiendo de la planta siniestrada, lo que ha llevado a los servicios de extinción a mantener la prohibición de regreso para los miles de residentes evacuados de los distritos colindantes.",
-          "El gobierno de Serbia ha abierto una investigación penal para esclarecer la causa exacta de la explosión, solicitando a los medios de comunicación y a la ciudadanía evitar especulaciones irresponsables sobre un posible sabotaje o fallo de seguridad.",
-          "Equipos técnicos internacionales de inspección ambiental se desplazan a la zona para evaluar la calidad del aire y descartar presencia de químicos tóxicos en la atmósfera."
+          "El recién constituido gabinete del Gobierno israelí aprobó este lunes la creación de una comisión independiente de investigación destinada a esclarecer los fallos de inteligencia y de despliegue militar que permitieron la inmersión armada de Hamás el 7 de octubre de 2023.",
+          "Es la primera vez que la estructura ejecutiva del país autoriza formalmente un órgano con competencias para citar a mandos militares, responsables de inteligencia y representantes políticos en el cargo durante la jornada del ataque.",
+          "La puesta en marcha de esta investigación había sido demandada reiteradamente por colectivos de familiares de las víctimas y sectores de la oposición, que acusaban al poder político de postergar la asunción de responsabilidades tras la grave crisis de seguridad.",
+          "Se prevé que los trabajos del panel examinador se prolonguen durante varios meses y abarquen tanto las decisiones estratégicas de los años previos como la cadena de mando operativa desplegada durante las primeras horas del incidente."
         ],
-        "whatHappened": "Una gran explosión industrial en Barič (Serbia) causa 14 muertos y más de 1.700 heridos.",
-        "whyItMatters": "La magnitud del siniestro ha provocado la evacuación masiva de miles de ciudadanos y alerta ambiental.",
-        "perspectives": "El Gobierno pide cautela investigadora mientras la oposición demanda auditorías inmediatas sobre seguridad industrial."
+        "whatHappened": "El Gobierno de Israel dio luz verde a la investigación oficial sobre los fallos de inteligencia del 7 de octubre.",
+        "whyItMatters": "Responde a una demanda clave de la sociedad israelí para exigir transparencia institucional tras la mayor brecha de seguridad en décadas.",
+        "perspectives": "Familiares y oposición celebran el paso, mientras algunos sectores del gabinete piden delimitar los plazos de las citaciones."
       },
       "en": {
-        "headline": "Death Toll Rises to 14 in Major Serbia Blast as Thousands Remain Displaced",
-        "summary": "An explosion in Barič leaves over 1,700 injured while smoke continues to rise from the affected industrial site.",
+        "headline": "Israel's New Cabinet Approves State Inquiry into October 7 Security Failures",
+        "summary": "The Israeli government has formally authorized an official state commission to investigate the security oversights surrounding the 2023 attacks.",
         "fullArticle": [
-          "The death toll from a massive explosion at an industrial facility in Barič, near Belgrade, has risen to 14. Serbian health authorities report that more than 1,700 people have sustained injuries of varying severity.",
-          "Thick smoke continues to billow from the site, prompting emergency officials to enforce strict evacuation orders for thousands of nearby residents who are still unable to return home.",
-          "Serbian authorities have launched a formal investigation into the root cause of the blast and warned the public against unverified speculation regarding industrial sabotage or negligence.",
-          "International environmental monitoring teams are arriving on location to test air quality and determine whether toxic substances pose a threat to public health."
+          "Israel's newly sworn-in cabinet approved on Monday the establishment of an official state commission of inquiry into the intelligence and military oversights that allowed the Hamas-led attacks on October 7, 2023.",
+          "This decision marks the first time since the events occurred that the national executive has formally authorized an independent panel endowed with legal power to subpoena political, military, and intelligence figures.",
+          "The launching of an official investigation had been heavily demanded by victims' families and opposition lawmakers. Critics previously argued that senior leadership was delaying accountability regarding the breaches prior to the tragedy.",
+          "The commission's proceedings are expected to span several months, focusing on policy decisions in the years leading up to the attack as well as the immediate operational response by military personnel."
         ],
-        "whatHappened": "An industrial explosion in Serbia left 14 dead and more than 1,700 injured.",
-        "whyItMatters": "Thousands of citizens remain displaced due to smoke and potential toxic risks.",
-        "perspectives": "Officials call for patience during the inquiry, while residents demand immediate answers about site safety."
+        "whatHappened": "The Israeli cabinet approved an independent inquiry into the October 7 security failures.",
+        "whyItMatters": "It establishes a legal mechanism to assess political and military responsibility regarding the tragedy.",
+        "perspectives": "Advocates demand complete independence for the panel, while officials stress the need to maintain national unity."
       },
       "vocab": [
         {
-          "word": "blast",
-          "meaning": "explosión / deflagración"
+          "word": "inquiry",
+          "meaning": "Investigación o averiguación oficial efectuada por una comisión o tribunal."
         },
         {
-          "word": "billow",
-          "meaning": "elevarse en oleadas / humareda"
+          "word": "subpoena",
+          "meaning": "Orden judicial o requerimiento legal para citar a declarar a un testigo."
         },
         {
-          "word": "displaced",
-          "meaning": "evacuados / desplazados"
+          "word": "oversight",
+          "meaning": "Descuido, omisión o falta de supervisión adecuada sobre un asunto."
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Serbia explosion death toll rises to 14 as thousands still displaced"
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Israel's new cabinet approves inquiry into 7 October 2023 attack"
         }
       ]
     },
     {
       "id": "int-3",
       "category": "internacional",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/86f0539ab34d85f08fbc08f9bac74f82262820d3/542_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=2cfb7099c3e20c1cb006c576361214df",
+      "imageUrl": "https://i.guim.co.uk/img/media/8c1378114a6fcda31427c319936026d6d1ee2539/816_65_2381_1904/master/2381.jpg?width=140&quality=85&auto=format&fit=max&s=c947ddb78985e95e936772a0c94ed54f",
       "biasDistribution": {
         "left": 1,
         "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Cobertura basada en investigaciones financieras sobre los flujos de divisas estadounidenses tras la captura de Nicolás Maduro. El medio de izquierda pone el foco en la opacidad del control monetario internacional.",
+      "biasAnalysis": "Enfoque periodístico centrado en los aspectos de reconstrucción económica e infraestructural tras décadas de conflicto armado.",
       "es": {
-        "headline": "Estados Unidos envió más de 500 millones de dólares en efectivo al Banco Central de Venezuela",
-        "summary": "Los envíos en aviones de carga proceden de la venta de petróleo tras asumir Washington la tutela de los fondos venezolanos.",
+        "headline": "La aerolínea nacional de Somalia reanuda sus vuelos 35 años después del inicio de la guerra civil",
+        "summary": "Somali Airlines vuelve a operar comercialmente con un trayecto inaugural entre Mogadiscio y Nairobi.",
         "fullArticle": [
-          "El Departamento del Tesoro de Estados Unidos transfirió entre los meses de julio y septiembre más de 500 millones de dólares en efectivo al Banco Central de Venezuela. La operación, realizada mediante transporte aéreo militar y comercial, forma parte del nuevo esquema de gestión financiera tras la detención de Nicolás Maduro.",
-          "Los fondos depositados corresponden a los rendimientos obtenidos por la comercialización internacional del crudo venezolano, cuyo control de cuentas fue asumido por la administración estadounidense en el marco de la transición política.",
-          "Fuentes diplomáticas señalan que el objetivo del envío físico de billetes es inyectar liquidez a la maltrecha economía venezolana y estabilizar el tipo de cambio oficial frente a la inflación desbocada.",
-          "Sin embargo, defensores de los derechos humanos y analistas financieros cuestionan la falta de mecanismos claros de auditoría pública sobre el destino final de este dinero en metálico entregado al sistema bancario de Caracas."
+          "La compañía aérea de bandera estatal Somali Airlines ha retomado oficialmente sus operaciones comerciales tras una interrupción de 35 años ocasionada por el colapso institucional y el conflicto bélico iniciado a comienzos de la década de 1990.",
+          "El hito se celebró con un acto institucional en el Aeropuerto Internacional Aden Abdulle de Mogadiscio, desde donde despegó el vuelo inaugural con destino a Nairobi, la capital de Kenia.",
+          "Las autoridades de aviación civil somalíes han calificado la reactivación de la aerolínea como un paso simbólico y práctico fundamental para la estabilización de las rutas comerciales y la atracción de inversiones internacionales.",
+          "La hoja de ruta de la compañía contempla la progresiva expansión de conexiones regionales hacia los países vecinos del Cuerno de África antes de explorar la reapertura de trayectos de larga distancia."
         ],
-        "whatHappened": "EE. UU. envió medio billón de dólares en efectivo a Venezuela procedente de ventas petroleras bajo su tutela.",
-        "whyItMatters": "Muestra el grado de injerencia directa de EE. UU. en la economía de transición venezolana.",
-        "perspectives": "Washington defiende la medida para sostener el consumo básico; críticos denuncian opacidad en el manejo del efectivo."
+        "whatHappened": "Somali Airlines reanudó sus vuelos de pasajeros tras permanecer inactiva durante 35 años.",
+        "whyItMatters": "Simboliza la paulatina normalización de los servicios públicos e infraestructuras en el país africano.",
+        "perspectives": "Analistas destacan la mejora del espacio aéreo somalí, aunque advierten sobre la necesidad de consolidar la seguridad."
       },
       "en": {
-        "headline": "US Shipped Over $500 Million in Cash to Venezuela Following Maduro's Arrest",
-        "summary": "Air shipments funded by oil revenues follow Washington's takeover of Venezuelan financial assets.",
+        "headline": "Somalia's National Airline Relaunches Flights After 35-Year Hiatus",
+        "summary": "Somali Airlines resumes commercial operations with an inaugural passenger flight from Mogadishu to Nairobi.",
         "fullArticle": [
-          "The United States government transferred more than $500 million in physical cash to Venezuela's central bank between July and September. The operation was carried out via cargo flights following the capture of President Nicolás Maduro.",
-          "The delivered funds represent proceeds generated from international sales of Venezuelan crude oil, which fell under US financial management during the ongoing political transition.",
-          "Diplomatic sources indicate that physical banknotes were delivered to inject immediate liquidity into the struggling local economy and stabilize exchange rates against soaring inflation.",
-          "However, human rights campaigners and financial analysts have raised concerns regarding the lack of transparent auditing mechanisms governing how the cash is distributed."
+          "Somalia's flag carrier, Somali Airlines, has officially resumed commercial flight operations following a 35-year suspension brought on by the outbreak of civil conflict in the early 1990s.",
+          "The relaunch was marked by a ceremony at Aden Abdulle International Airport in Mogadishu, followed by the departure of an inaugural passenger service bound for Nairobi, Kenya.",
+          "Civil aviation officials in Somalia described the airline's return as a critical milestone for economic recovery, intended to improve regional connectivity and encourage international investment.",
+          "The carrier's management plans to expand routes gradually across East Africa before assessing options for long-haul international destinations over the coming years."
         ],
-        "whatHappened": "The US delivered half a billion dollars in cash to Venezuela from tutored oil sales.",
-        "whyItMatters": "Highlights direct US control over Venezuela's monetary and transition policies.",
-        "perspectives": "US officials claim the liquidity prevents total economic collapse, while observers warn of low transparency."
+        "whatHappened": "Somali Airlines returned to service with its first flight in 35 years.",
+        "whyItMatters": "Marks a major step in restoring national infrastructure and commercial aviation capabilities in Somalia.",
+        "perspectives": "Regional experts view the development as a positive signal for trade despite ongoing economic challenges."
       },
       "vocab": [
         {
-          "word": "proceeds",
-          "meaning": "ganancias / ingresos recaudados"
+          "word": "hiatus",
+          "meaning": "Pausa, interrupción o periodo de inactividad en una actividad."
         },
         {
-          "word": "crude oil",
-          "meaning": "petróleo crudo"
+          "word": "flag carrier",
+          "meaning": "Compañía aérea de transporte internacional registrada o respaldada por un Estado."
         },
         {
-          "word": "auditing",
-          "meaning": "auditoría / fiscalización"
+          "word": "long-haul",
+          "meaning": "Trayecto o vuelo comercial de gran distancia."
         }
       ],
       "sources": [
         {
           "name": "The Guardian World",
           "bias": "left",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-          "originalTitle": "US shipped more than half a billion in cash to Venezuela after Maduro seizure"
+          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+          "originalTitle": "Somalia’s national airline takes off again 35 years after outbreak of civil war"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/plantilla-NPP-1200-x-675-px-5-1024x576.jpg",
+      "imageUrl": "https://i.blogs.es/0c23a3/pexels-divinetechygirl-1181354/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Fenómeno viral originado por el duelo colectivo en redes sociales tras la muerte del animal, aprovechado posteriormente por cuentas automatizadas para difundir imágenes generadas por IA.",
+      "biasAnalysis": "Análisis técnico de la fragilidad del software libre que sostiene las infraestructuras web globales.",
       "es": {
-        "headline": "La muerte del mono Punch conmueve a las redes mientras proliferan imágenes falsas generadas por IA",
-        "summary": "El fallecimiento del icónico macaco del zoo de Ichikawa desencadena una ola global de homenajes y desinformación visual.",
+        "headline": "Dos fallos graves en PHP exponen la fragilidad del código que sostiene la web mundial",
+        "summary": "El descubrimiento de vulnerabilidades críticas en el lenguaje de programación vuelve a situar el foco en el escaso personal dedicado al desarrollo de software abierto.",
         "fullArticle": [
-          "El zoológico japonés de Ichikawa anunció este fin de semana el fallecimiento de Punch, un macaco de corta edad que se convirtió en una celebridad mundial de internet tras ser grabado abrazando de forma inseparable a un peluche de orangután naranja.",
-          "La noticia del deceso del animal, que llevaba varios días bajo tratamiento veterinario intensivo, desencadenó de inmediato millones de mensajes de pésame y tributos de usuarios en TikTok, X e Instagram.",
-          "No obstante, la conmoción digital coincidió con la difusión masiva de fotomontajes hiperrealistas creados mediante inteligencia artificial. En ellos se recreaba un supuesto sepelio multitudinario donde el primate aparecía con traje y acompañado por su peluche.",
-          "Verificadores internacionales han advertido del uso creciente de la empatía animal en redes para mover algoritmos mediante imágenes sintéticas que confunden al público sobre hechos reales."
+          "La detección de dos importantes fallos de seguridad denominados 'PHP2Shell' ha desencadenado una alerta técnica global para la actualización urgente de millones de servidores web en todo el mundo. El lenguaje PHP sostiene aproximadamente el 70% de las páginas activas en la red, incluyendo plataformas como WordPress y Wikipedia.",
+          "La brecha permitía la ejecución remota de código arbitrario en servidores vulnerables, dejando al descubierto la dependencia masiva que el comercio electrónico y la administración pública mantienen respecto a este componente técnico veterano.",
+          "El incidente ha puesto de relieve una realidad incómoda en la industria tecnológica: la fundación encargada de velar por el mantenimiento básico de este lenguaje vital cuenta únicamente con un desarrollador contratado a jornada completa.",
+          "La comunidad de ciberseguridad insiste en la necesidad de que las grandes corporaciones informáticas aporten financiación estable a las iniciativas de código abierto de las que depende el funcionamiento ordinario de internet."
         ],
-        "whatHappened": "Fallece el famoso primate Punch y las redes se llenan de imágenes de luto real combinadas con montajes de IA.",
-        "whyItMatters": "Muestra cómo los sucesos emotivos virales son explotados rápidamente por contenidos sintéticos desinformativos.",
-        "perspectives": "La comunidad online lamenta la pérdida del animal mientras los verificadores identifican la falsedad de las imágenes del supuesto velatorio."
+        "whatHappened": "Se descubrieron dos vulnerabilidades críticas en PHP que han obligado a parchear millones de páginas web a nivel global.",
+        "whyItMatters": "Muestra cómo gran parte de la infraestructura digital del planeta depende del trabajo no remunerado o infrafinanciado.",
+        "perspectives": "Expertos reclaman un fondo de apoyo empresarial para auditar el código abierto estratégico."
       },
       "sources": [
         {
-          "name": "Newtral (Verificación)",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.newtral.es/imagenes-muerte-mono-punch/20261213/",
-          "originalTitle": "Las imágenes hechas con IA del mono Punch y su peluche que se comparten tras la muerte del animal"
+          "url": "https://www.xataka.com/aplicaciones/mayoria-internet-se-apoya-php-resulta-que-su-fundacion-solo-trabaja-persona-a-jornada-completa",
+          "originalTitle": "PHP sostiene casi todo internet. Resulta que en su fundación solo trabaja una persona a jornada completa"
         },
         {
-          "name": "20Minutos Tendencias",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/muere-punch-pequeno-mono-que-conmovio-mundo-abrazado-su-peluche-naranja_7072143_0.html",
-          "originalTitle": "Muere Punch, el pequeño mono japonés que conmovió al mundo abrazado a su peluche naranja"
+          "url": "https://www.xataka.com/seguridad/php2shell-vulnerabilidad-critica-para-tu-web-como-comprobar-que-tu-sitio-seguro",
+          "originalTitle": "PHP2Shell es una vulnerabilidad crítica para tu web: cómo comprobar que tu sitio es seguro"
         }
       ]
     },
     {
       "id": "vir-2",
       "category": "viral",
-      "importance": 3,
+      "importance": 2,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/14/6b1fff855e49d9-09961715.png",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Tratamiento técnico y directo sobre el conflicto de la propiedad intelectual y el tráfico web entre las plataformas sociales tradicionales y los nuevos motores de búsqueda basados en IA.",
+      "biasAnalysis": "Noticia de tendencia digital tratada con enfoque ameno sobre retos virales de creación de contenido en plataformas de vídeo.",
       "es": {
-        "headline": "El consejero delegado de Reddit arremete contra los buscadores de IA y cuestiona el futuro de la web abierta",
-        "summary": "Steve Huffman asegura que los resúmenes automatizados de las IA destruyen el tráfico saliente hacia las comunidades de origen.",
+        "headline": "Una creadora de contenido recrea la casa voladora de 'Up' con 600 globos",
+        "summary": "El proyecto requirió más de un año y medio de planificación para lograr un vuelo tripulado de ocho horas de duración.",
         "fullArticle": [
-          "Steve Huffman, consejero delegado de la popular plataforma de foros Reddit, ha realizado unas contundentes declaraciones sobre la transformación del consumo de información en internet tras la irrupción de los motores de búsqueda impulsados por inteligencia artificial.",
-          "El ejecutivo señaló que las respuestas sintetizadas que ofrecen los nuevos asistentes impiden que los usuarios pinchen en los enlaces originales, interrumpiendo el flujo tradicional de visitas de la web abierta.",
-          "\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\", enfatizó Huffman durante una intervención donde defendió el bloqueo de rastreadores no autorizados que extraen contenido generado por humanos sin compensación.",
-          "Sus palabras abren un nuevo capítulo en la batalla tecnológica por el derecho de uso de las grandes bases de datos comunitarias frente al entrenamiento masivo de modelos lingüísticos."
+          "Una creadora de contenido especializada en retos aeronáuticos ha acaparado la atención en plataformas de vídeo tras lograr suspender en el aire una réplica a escala de la emblemática casa de la película de animación 'Up'.",
+          "El experimento requirió 18 meses de preparación técnica, cálculo de pesos y obtención de autorizaciones de navegación aérea para poder emplear un enjambre formado por más de 600 globos de helio de alta resistencia.",
+          "La travesía duró algo más de ocho horas, alcanzando una altitud segura supervisada por equipos de apoyo en tierra. El vídeo con el resumen de la hazaña acumula millones de reproducciones en redes.",
+          "Pese a lo llamativo del desafío, los organizadores han destacado las severas restricciones medioambientales y de seguridad necesarias para evitar riesgos en el espacio aéreo o la pérdida de materiales en el entorno natural."
         ],
-        "whatHappened": "El CEO de Reddit critica duramente el modelo de los motores de IA por devorar el tráfico web tradicional.",
-        "whyItMatters": "Anticipa un cierre masivo de datos en las grandes plataformas para proteger su modelo de negocio frente a la IA.",
-        "perspectives": "Las grandes tecnológicas defienden los resúmenes por eficiencia; los creadores de foros denuncian expolio de contenidos."
+        "whatHappened": "Una 'youtuber' construyó una estructura flotante inspirada en la película 'Up' mediante cientos de globos.",
+        "whyItMatters": "Refleja el nivel de complejidad logística que alcanzan los retos virales orientados a las audiencias digitales masivas.",
+        "perspectives": "Atracción mediática entre los usuarios frente a advertencias sobre la seguridad en ensayos aerostáticos caseros."
       },
       "sources": [
         {
-          "name": "Xataka Magnet",
+          "name": "20Minutos Tendencias",
           "bias": "center",
-          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
-          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
+          "url": "https://www.20minutos.es/gonzoo/vivienda-esta-por-las-nubes-una-youtuber-recrea-casa-voladora-pelicula-pixar-up-con-mas-600-globos_7073231_0.html",
+          "originalTitle": "La vivienda está por las nubes: una 'youtuber' recrea la casa voladora de la película de Pixar 'Up' con más de 600 globos"
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 4,
-      "readMinutes": 2,
+      "importance": 5,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia de la industria del videojuego respaldada por datos de volumen de red de las principales operadoras de telecomunicaciones.",
+      "biasAnalysis": "Cobertura especializada sobre la industria del videojuego destacando el rendimiento comercial sin parangón del título comercializado por Rockstar.",
       "es": {
-        "headline": "La descarga previa de Grand Theft Auto VI satura las redes de telecomunicaciones y registra récords de tráfico",
-        "summary": "La apertura de la precarga digital del esperado título de Rockstar provoca picos históricos de consumo en los servidores de consola.",
+        "headline": "GTA VI alcanza 60 millones de copias vendidas en sus primeras semanas en el mercado",
+        "summary": "El título de Rockstar Games bate todos los récords de la industria del entretenimiento y pone a prueba el tráfico global de las operadoras de red.",
         "fullArticle": [
-          "La industria del entretenimiento digital vive un hito sin precedentes con la apertura formal del periodo de descarga previa de Grand Theft Auto VI en las plataformas PlayStation y Xbox.",
-          "Diversos operadores de redes en Europa y Norteamérica han reportado incrementos extraordinarios en el tráfico de datos en tiempo real, registrando picos que superan cualquier lanzamiento de videojuego o evento deportivo previo.",
-          "Con un tamaño de almacenamiento que roza los 200 gigabytes, la infraestructura de banda ancha ha tenido que aplicar protocolos de gestión de tráfico para evitar cuellos de botella en los servicios de fibra óptica residencial.",
-          "El fenómeno confirma las previsiones de la industria que sitúan a esta entrega como el mayor lanzamiento comercial de la historia del sector del videojuego."
+          "El lanzamiento de Grand Theft Auto VI se ha consolidado como el mayor hito comercial en la historia del entretenimiento digital. Según estimaciones del sector, el videojuego desarrollado por Rockstar Games ha superado los 60 millones de unidades vendidas en apenas tres semanas.",
+          "Para poner la cifra en contexto, a su predecesor (GTA V) le llevó más de dos años alcanzar ese volumen de distribución comercial tras su estreno original. La demanda masiva ha pulverizado además las marcas de consumo de banda ancha en los servicios de descarga de PlayStation y Xbox.",
+          "Las principales operadoras de telecomunicaciones en Europa registraron picos históricos de tráfico coincidiendo con el periodo de precarga del producto, obligando a reforzar los nodos de distribución digital.",
+          "El título ha recibido valoraciones sobresalientes por parte de la prensa especializada, que destaca su nivel de fidedignidad gráfica y la complejidad de los sistemas informáticos integrados en la simulación de la ciudad."
         ],
-        "whatHappened": "La precarga de GTA VI provoca aumentos récord de tráfico de datos en las redes globales.",
-        "whyItMatters": "Demuestra la magnitud social y económica del juego frente a otros sectores del entretenimiento.",
-        "perspectives": "Las compañías de telecomunicaciones han destacado la solidez de sus infraestructuras ante el volumen de descargas."
+        "whatHappened": "GTA VI comercializó 60 millones de copias en tiempo récord, generando un impacto masivo en redes de datos.",
+        "whyItMatters": "Demuestra la hegemonía económica del sector de los videojuegos respecto a otras industrias culturales como el cine o la música.",
+        "perspectives": "Analistas prevén un impulso continuado en las ventas de consolas de última generación a raíz de este lanzamiento."
       },
       "sources": [
+        {
+          "name": "Google News — GTA VI",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZjZqT25RdWFxeXpuV0pGYnQyYWlhOUxVT0NEUGtfeEYyWk83R1AzSS1fRWNLS1hQQWc1OFA3QTNBWDUtWmQzbVA1M2xNUXhGcU5JOS1mQzYxZVJjYzRmS2dra1NzWjJiQWV1WjBmcWRHaG5Ubk9fWDNUX2haaHdjRlk1NlR2bHZwLVhhRWxab2xwb2plVTJJN2xOV3gxand5bi1GVWItandXZFh2M0M1V2VvclpPWjhXMzFaMkZFQWZoblJtYnlRdjl6Z29DRTBXdmJLR0UxbjhBRERBci1wbWNSX0tfc2JJVjJJbUFB0gHzAUFVX3lxTE15dTRPQU1hSjZXQzAwblBETG1oZTRlY3prUzJWYUdWNTRKUVRSM1lUVFJfUmZoZ1V0N2FZUDhvYURmeG5telRXeFJwUTk5YVFmcE1Pc25GNDlDdHhUMXY4T2tkaENmNVFkNU1PSVV3VVVBcjZpRDM2U01LbjNKcGo4cTRoR0HPPg?oc=5",
+          "originalTitle": "GTA 6 habría conseguido en tres semanas lo que a GTA 5 le llevó más de dos años: Lograr 60 millones de copias vendidas"
+        },
         {
           "name": "Xataka Magnet",
           "bias": "center",
@@ -481,146 +523,158 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/9/20261291053712_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/14/202612141995452_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Curiosidad estadística basada en comunicados policiales de EE. UU. que analizan el comportamiento social tras grandes estrenos de ocio en el hogar.",
+      "biasAnalysis": "Noticia sobre un problema técnico verificado en las plataformas de moderación automatizada de contenidos.",
       "es": {
-        "headline": "Departamentos de policía en EE. UU. detectan un descenso en las llamadas de emergencia tras el lanzamiento de GTA VI",
-        "summary": "Estadísticas locales muestran una bajada temporal en delitos menores de vía pública durante el primer fin de semana del juego.",
+        "headline": "Un logro de GTA VI provoca bloqueos automáticos por error en cuentas de Xbox",
+        "summary": "El sistema de moderación mediante inteligencia artificial sancionó por equivocación a jugadores que desbloquearon el trofeo 'Tits Ass Drug Money'.",
         "fullArticle": [
-          "Durante décadas, la saga Grand Theft Auto ha estado en el centro de debates mediáticos por su representación de actividades delictivas en entornos urbanos virtuales.",
-          "Sin embargo, varios departamentos de policía de ciudades estadounidenses han hecho públicos informes curiosos que muestran una reducción perceptible en el número de avisos por incidentes menores en las calles durante las primeras 72 horas tras el estreno del juego.",
-          "Criminólogos locales atribuyen este fenómeno al denominado 'efecto reclusión voluntaria', donde grandes segmentos de la población joven permanecen en sus hogares consumiendo el producto de ocio recién estrenado.",
-          "Aunque los mandos policiales matizan que se trata de una alteración puramente coyuntural, los datos desmontan de nuevo el mito simplista de la causalidad inmediata entre violencia virtual y criminalidad real."
+          "Diversos usuarios de la plataforma Xbox sufrieron suspensiones temporales involuntarias de sus perfiles tras desbloquear un logro específico durante la fase inicial de su partida en Grand Theft Auto VI.",
+          "El problema surgió con la notificación del trofeo titulado 'Tits Ass Drug Money', otorgado al completar las misiones del Capítulo 2. Los filtros automatizados de revisión de contenidos por IA interpretaron erróneamente el texto promocional como una infracción de los términos de conducta sobre violencia o lenguaje adulto.",
+          "Tras los reportes masivos vertidos por la comunidad en redes sociales y foros oficiales, el equipo técnico de Microsoft reconoció el fallo en el algoritmo de moderación automática.",
+          "La compañía procedió a la restitución inmediata de los perfiles afectados y al ajuste de sus herramientas de filtrado para evitar que los títulos de logros oficiales vuelvan a desencadenar bloqueos automáticos."
         ],
-        "whatHappened": "Las llamadas a emergencias por incidentes menores caen temporalmente tras la salida al mercado de GTA VI.",
-        "whyItMatters": "Aporta datos sociológicos reales en contraposición a las teorías clásicas sobre videojuegos y conducta.",
-        "perspectives": "Expertos señalan que cualquier gran evento de entretenimiento de masas altera temporalmente los hábitos delictivos urbanos."
+        "whatHappened": "Filtros automatizados de moderación en Xbox suspendieron por error a usuarios que consiguieron un logro de GTA VI.",
+        "whyItMatters": "Evidencia las fallas cotidianas derivadas de la automatización rígida en la moderación de contenido digital.",
+        "perspectives": "Jugadores exigieron la revisión de las políticas de baneo automático; la plataforma corrigió el algoritmo."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026347009/el-efecto-gta-6-en-la-vida-real-la-policia-registra-una-caida-en-las-llamadas-por-delitos-tras-su-estreno/",
-          "originalTitle": "El efecto GTA 6 en la vida real: la polica registra una cada en las llamadas por delitos tras su estreno"
+          "url": "https://vandal.elespanol.com/noticia/2026348020/un-logro-de-gta-6-provoco-que-xbox-suspendiera-a-jugadores-por-una-automatizacion-de-ia/",
+          "originalTitle": "Un logro de GTA 6 provocó que XBOX suspendiera a jugadores por una automatización de IA"
         }
       ]
     },
     {
       "id": "tec-1",
       "category": "tecnologia",
-      "importance": 4,
-      "readMinutes": 3,
+      "importance": 5,
+      "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/f5857c/alerta-cibernetica-en-el-ministerio-de-finanzas/1024_2000.jpeg",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia de ciberseguridad gubernamental informada directamente sobre comunicados oficiales del Gobierno francés.",
+      "biasAnalysis": "Seguimiento riguroso del lanzamiento de software. Los medios técnicos destacan el potencial de la función al tiempo que recuerdan la distancia con el marco regulatorio europeo.",
       "es": {
-        "headline": "Francia desconecta de urgencia los servidores del Tesoro tras detectar una intrusión informática crítica",
-        "summary": "El Ministerio de Economía galo aplica protocolos de aislamiento informático para salvaguardar datos financieros sensibles.",
+        "headline": "OpenAI lanza Skydive, el sistema de IA que controla ordenadores de forma autónoma",
+        "summary": "La nueva actualización de ChatGPT permite a la aplicación realizar clics y gestionar aplicaciones complejas en entornos de escritorio.",
         "fullArticle": [
-          "El Ministerio de Economía y Finanzas de Francia ordenó el apagado preventivo de urgencia de los sistemas informáticos pertenecientes a la Dirección General del Tesoro tras registrarse un acceso no autorizado en la red gubernamental.",
-          "Según los primeros análisis técnicos, los atacantes explotaron una vulnerabilidad crítica recién descubierta en el software de gestión para penetrar en la infraestructura de almacenamiento de expedientes fiscales y presupuestarios.",
-          "Equipos de la Agencia Nacional de Seguridad de los Sistemas de Información (ANSSI) trabajan contra reloj para verificar la integridad de las bases de datos e investigar si ha existido filtración masiva de información confidencial de empresas o contribuyentes.",
-          "El incidente se suma a una serie de ataques cibernéticos de alta sofisticación sufridos por instituciones públicas europeas en las últimas semanas, elevando el nivel de alerta nacional."
+          "OpenAI ha presentado oficialmente Skydive, una importante actualización sobre su plataforma que otorga al modelo de inteligencia artificial la capacidad de interactuar directamente con la interfaz de los ordenadores personales.",
+          "La función se apoya en la nueva arquitectura GPT-6.1 Terra y permite al sistema ejecutar tareas complejas en la pantalla: desde completar formularios y gestionar archivos hasta navegar entre distintas aplicaciones de escritorio sin intervención humana continuada.",
+          "Según la firma desarrolladora, el objetivo es acelerar procesos administrativos repetitivos 'en una fracción del tiempo que requeriría un usuario'. Sin embargo, de momento el despliegue inicial se ha restringido fuera del mercado europeo a la espera de auditar el cumplimiento del nuevo marco normativo sobre IA de la UE.",
+          "Expertos en ciberseguridad han advertido sobre la necesidad de establecer permisos estrictos de ejecución para evitar que sistemas automatizados puedan manipular datos sensibles o ser vulnerados mediante ataques de inyección de instrucciones en webs de terceros."
         ],
-        "whatHappened": "Francia desconecta la red informática del Tesoro tras sufrir un ciberataque aprovechando un fallo de seguridad.",
-        "whyItMatters": "Pon de manifiesto la vulnerabilidad de las infraestructuras financieras críticas de la Unión Europea.",
-        "perspectives": "Las autoridades galas priman el aislamiento para contener posibles daños mientras expertos exigen mayor auditoría previa."
+        "whatHappened": "OpenAI desplegó Skydive, un modelo avanzado capaz de tomar el control del ratón y teclado para operar el sistema operativo.",
+        "whyItMatters": "Supone un paso decisivo hacia los agentes informáticos autónomos integrados en la informática cotidiana.",
+        "perspectives": "Entusiasmo por las ganancias de productividad frente a reservas sobre la privacidad de datos y la normativa europea."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/seguridad/francia-apaga-sistemas-informaticos-tesoro-ciberataque",
-          "originalTitle": "Francia desconecta de urgencia los sistemas informáticos del Tesoro tras sufrir un ciberataque"
+          "url": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
+          "originalTitle": "OpenAI acaba de dar uno de los mayores saltos desde ChatGPT: Skydive (de momento, lejos de Europa)"
+        },
+        {
+          "name": "The Verge",
+          "bias": "center",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "originalTitle": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive"
         }
       ]
     },
     {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/a7ae4b/4214834972_fe4a4e9e97_k/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/4d1e3b/redsys-tarjetas-brecha/1024_2000.jpeg",
       "biasDistribution": {
-        "left": 0,
+        "left": 1,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Divulgación científica rigurosa que sintetiza resultados contradictorios entre la neurología molecular y las mediciones por resonancia magnética.",
+      "biasAnalysis": "Noticia de seguridad bancaria confirmada por la entidad afectada y reportada con objetividad en cabeceras digitales.",
       "es": {
-        "headline": "Un estudio revela discrepancias internas en el cerebro sobre las horas exactas de sueño idóneas",
-        "summary": "Las métricas proteicas señalan un óptimo de 7,8 horas de reposo, mientras que la estructura cerebral medida por resonancia sugiere 6,5 horas.",
+        "headline": "Redsys confirma un ciberataque con medio millón de tarjetas de crédito afectadas en España",
+        "summary": "La intrusión informática afectó a operaciones de comercio electrónico realizadas durante el periodo de ventas del Black Friday.",
         "fullArticle": [
-          "Determinar con precisión cuántas horas debemos dormir cada noche sigue siendo un reto de la neurociencia contemporánea. Una exhaustiva investigación médica revela que diferentes indicadores del propio cerebro ofrecen respuestas contradictorias.",
-          "Por un lado, el análisis del aclaramiento de proteínas neurotóxicas sitúa el punto dulce de recuperación celular en 7,8 horas de descanso nocturno continuado.",
-          "Por otro lado, los escáneres estructurales por resonancia magnética muestran que el volumen de la masa gris y la salud sináptica se conservan en niveles óptimos con 6,5 horas de sueño diario en adultos.",
-          "Los investigadores concluyen que no existe una cifra universal estricta y recomiendan personalizar las pautas de descanso ajustándolas a las exigencias biológicas de cada individuo."
+          "La pasarela de pagos Redsys, que procesa la gran mayoría de las transacciones electrónicas del sistema bancario español, ha confirmado un ciberataque que ha comprometido los datos de al menos 500.000 tarjetas de crédito y débito.",
+          "La filtración afectó a operaciones tramitadas entre el 27 y el 30 de noviembre pasados, coincidiendo con las fechas de mayores transacciones del Black Friday y el Cyber Monday.",
+          "Las entidades financieras asociadas han comenzado a bloquear preventivamente los plásticos afectados y a emitir nuevos duplificados de forma gratuita para los clientes perjudicados, asegurando que los fondos sustraídos fraudulentamente serán restituidos.",
+          "Los equipos de la Oficina de Seguridad del Internauta y los supervisores bancarios mantienen abiertas las investigaciones para esclarecer el vector de entrada utilizado por las ciberbandas y verificar si se han filtrado credenciales de autenticación reforzada."
         ],
-        "whatHappened": "Estudios médicos hallan divergencias entre la química y la estructura del cerebro sobre las horas ideales de descanso.",
-        "whyItMatters": "Ayuda a relativizar la obsesión por métricas fijas de sueño a través de relojes o aplicaciones biométricas.",
-        "perspectives": "Comunidad médica aboga por escuchar las señales físicas individuales frente al seguimiento de promedios rígidos."
+        "whatHappened": "Redsys sufrió un ciberataque que expuso datos de medio millón de tarjetas utilizadas en el Black Friday.",
+        "whyItMatters": "Representa una de las brechas de seguridad bancaria más relevantes registradas en el ecosistema de pagos digital español.",
+        "perspectives": "Las entidades financieras garantizan el reembolso integral a los clientes mientras se refuerzan los protocolos de cifrado."
       },
       "sources": [
         {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/economia/ciberataque-plataforma-pagos-redsys-roba-datos-tres-millones-tarjetas-credito-espanolas_1_13736423.html",
+          "originalTitle": "Un ciberataque contra Redsys roba los datos de al menos medio millón de tarjetas de crédito españolas"
+        },
+        {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/medicina-y-salud/siquiera-cerebro-se-pone-acuerdo-cuanto-hay-que-dormir-sus-proteinas-piden-7-8-horas-resonancia-6-5",
-          "originalTitle": "Ni siquiera el cerebro se pone de acuerdo sobre cuánto hay que dormir: sus proteínas piden 7,8 horas y la resonancia, 6,5"
+          "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
+          "originalTitle": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España"
         }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/X452XRSHMJK2XF44TFSJWDWDCE.jpg?auth=9d5561ad2cc660f77e2adc1396c74ad9b1870c594a945f2d9a0783b1168d416a",
+      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261214/1249592_215129_video_1200.mp4",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo neutro centrado en el resultado técnico, las estadísticas del partido de LaLiga y las valoraciones oficiales de los entrenadores.",
+      "biasAnalysis": "Resumen deportivo institucional centrado en la entrega de reconocimientos del año.",
       "es": {
-        "headline": "El Real Madrid firma una contundente goleada (5-0) frente a Osasuna con un brillante Vinicius",
-        "summary": "El conjunto blanco domina plácidamente en el Bernabéu en una noche donde José Mourinho alcanzó sus 100 victorias en Liga.",
+        "headline": "La Selección Española y Kylian Mbappé capitanean los Premios AS del Deporte 2026",
+        "summary": "La 20ª edición de la gala reconoce los triunfos del fútbol nacional, la hazaña histórica en La Vuelta y el rendimiento de los deportistas olímpicos.",
         "fullArticle": [
-          "El Real Madrid completó este domingo una de sus actuaciones más sólidas de la temporada al imponerse por 5-0 al CA Osasuna en el Estadio Santiago Bernabéu, reafirmando sus opciones en la lucha por el título liguero.",
-          "El gran protagonista del encuentro fue el atacante brasileño Vinicius Jr., autor de un gol sobresaliente y dos asistencias. Mbappé, Bernardo Silva, Arda Güler y Espí completaron el abultado marcador en una noche redonda para la delantera madridista.",
-          "Con este resultado, el técnico José Mourinho se convierte en el entrenador que ha tardado menos partidos en lograr 100 victorias en la historia de la competición española.",
-          "En la rueda de prensa posterior, el entrenador portugués elogió el compromiso defensivo del bloque y pidió públicamente un clima de tranquilidad mediática para consolidar la racha del equipo."
+          "La gala de los Premios AS del Deporte 2026 celebró su vigésima edición premiando a las figuras más destacadas del panorama deportivo nacional e internacional.",
+          "El seleccionador Luis de la Fuente recogió el galardón principal otorgado al combinado masculino tras un año marcado por los éxitos en alta competición. Asimismo, el delantero francés Kylian Mbappé recibió una mención especial por sus registros goleadores en la Liga y la Champions.",
+          "En el apartado ciclista se vivió un momento inédito con el reconocimiento conjunto a Enric Mas y Paula Blasi, vencedores de las ediciones masculina y femenina de La Vuelta a España.",
+          "La velada sirvió también para rendir homenaje a veteranos de la máxima competición como Pedro Rodríguez, César Azpilicueta y Santi Cazorla por sus trayectorias profesionales."
         ],
-        "whatHappened": "El Real Madrid vence 5-0 a Osasuna en el Bernabéu con gran actuación de Vinicius.",
-        "whyItMatters": "Mantiene al Real Madrid en la pelea por la cabeza de la tabla y bate récords de victorias para su entrenador.",
-        "perspectives": "La prensa deportiva destaca el buen momento del ataque madridista frente a la desorientación de la zaga navarra."
+        "whatHappened": "Se entregaron los Premios AS del Deporte 2026 a los deportistas y equipos más destacados del año.",
+        "whyItMatters": "Punto de encuentro anual de la élite deportiva española para balance de la temporada.",
+        "perspectives": "Unanimidad en el reconocimiento al momento dulce del deporte español en diversas disciplinas."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/el-gol-de-la-reconciliacion-f202612-n/",
-          "originalTitle": "El gol de la reconciliación"
+          "url": "https://as.com/masdeporte/polideportivo/premios-as-2026-una-noche-con-estrella-f202612-n/",
+          "originalTitle": "Premios AS 2026: una noche con estrella"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/real-madrid-osasuna-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
-          "originalTitle": "Real Madrid 5-0 Osasuna: resumen, goles y resultado"
+          "url": "https://as.com/futbol/mbappe-reconocido-en-los-premios-as-del-deporte-2026-f202612-n/",
+          "originalTitle": "Mbappé, reconocido en los Premios AS del Deporte 2026"
         }
       ]
     }
