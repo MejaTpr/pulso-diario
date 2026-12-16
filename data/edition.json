@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T13:40:14.669Z",
-  "dailyDigest": "La actualidad nacional viene marcada por el debate sobre la política migratoria en la negociación de investidura y la suspensión cautelar de la ley madrileña del concebido no nacido. En el ámbito internacional, destaca el anuncio del mayor intercambio de prisioneros entre Rusia y Ucrania desde el inicio de la guerra.",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T02:33:23.533Z",
+  "dailyDigest": "La condena de doce años a la cúpula de Interior del mandato de Rajoy sacude el tablero político español en plena recomposición de mayorías tras el 29N. En el plano internacional, Moscú y Kiev ejecutan su mayor canje de prisioneros mientras la industria de la IA debate la llegada de la singularidad tecnológica.",
   "articles": [
     {
       "id": "esp-1",
@@ -9,45 +9,63 @@
       "importance": 5,
       "readMinutes": 4,
       "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/66XOTQUC6BFXLADYWTFJZG7ODY.jpg?auth=0d0eb7bf440fe676e8a4e284ebaee4deebaefd35e7c166bd8f012bada9e77ebd",
+      "verdict": "contrastado",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/WE25WZGFCNB73PZW2BK3DKAA3M.jpg?auth=7f9eb54c0a63e103865f2fda2ab4c9101c356fff398be8137bdc982f3340f1ff",
       "biasDistribution": {
         "left": 2,
-        "center": 1,
-        "right": 0
+        "center": 2,
+        "right": 2
       },
-      "biasAnalysis": "El término 'remigración' suscita un intenso debate doctrinal y político. Mientras la izquierda denuncia la terminología por considerar que alienta la discriminación, el centro y la derecha matizan las propuestas vinculando las expulsiones únicamente a la delincuencia reincidente o irregularidad severa.",
+      "biasAnalysis": "La cobertura es unánime respecto a los hechos probados de la sentencia judicial, pero difiere en el foco político: la izquierda enfatiza la responsabilidad del PP y las ramificaciones institucionales, mientras la derecha recalca que el fallo no es firme y subraya el respeto procesal expresado por Génova.",
       "es": {
-        "headline": "Las exigencias migratorias de Vox tensan el diálogo con el Partido Popular y la réplica del Ejecutivo",
-        "summary": "El debate alrededor de los planes de repatriación e inhabilitación de ayudas públicas monopoliza las negociaciones parlamentarias mientras el Gobierno tacha el concepto de inaceptable.",
+        "headline": "La Audiencia Nacional condena a doce años de prisión al exministro Fernández Díaz por el 'caso Kitchen'",
+        "summary": "El tribunal considera probado que la cúpula del Ministerio del Interior orquestó un operativo con fondos reservados para arrebatarle pruebas comprometedoras a Luis Bárcenas.",
         "fullArticle": [
-          "El debate en torno a la política migratoria y las condiciones para la formación del futuro Gobierno ha cobrado especial intensidad este martes. Las pretensiones formuladas por Vox para incluir cláusulas relativas a la expulsión de extranjeros en situación irregular o con antecedentes penales han generado una dura controversia en el ámbito parlamentario.",
-          "Desde la dirección del Partido Popular se ha intentado matizar el alcance de los términos empleados durante las conversaciones formales. Portavoces de la formación conservadora precisan que las medidas contempladas se ajustan estrictamente al marco legal y comunitario vigente, rechazando que se promuevan deportaciones masivas y circunscribiendo las acciones a devoluciones administrativas o repatriaciones voluntarias.",
-          "Por su parte, el Ejecutivo en funciones ha reaccionado de forma contundente frente a los planteamientos del bloque conservador. Portavoces gubernamentales han calificado de inasumibles las propuestas y han invocado posicionamientos de líderes democristianos europeos para alertar sobre los riesgos de legitimar discursos de exclusión social.",
-          "El ámbito empresarial tampoco ha quedado al margen del intercambio de posiciones. Representantes de las principales organizaciones patronales han recordado la contribución del colectivo migrante a la economía nacional y el déficit de mano de obra en sectores estratégicos, instando a desvincular el debate laboral de la delincuencia."
+          "La Sección Séptima de la Sala de lo Penal de la Audiencia Nacional ha dictado sentencia sobre la denominada Operación Kitchen, imponiendo una condena de doce años y tres meses de prisión al que fuera ministro del Interior durante el mandato de Mariano Rajoy, Jorge Fernández Díaz, y a su número dos, Francisco Martínez. La resolución judicial considera acreditado que ambos dirigentes promovieron y coordinaron una estructura parapolicial destinada a sustraer información en poder del extesorero del Partido Popular, Luis Bárcenas, con el fin deliberado de entorpecer las pesquisas sobre la financiación opaca de la formación.",
+          "El fallo atribuye a los condenados delitos de descubrimiento y revelación de secretos agravado, encubrimiento continuado y malversación de caudales públicos, señalando que se destinaron partidas procedentes de fondos reservados para pagar informantes y realizar vigilancias ilícitas al entorno de Bárcenas. La sentencia también alcanza a varios altos mandos policiales de aquella época, como los comisarios Eugenio Pino y José Manuel Villarejo, mientras absuelve a cuatro de los diez procesados al no quedar demostrada su participación directa en la cadena de mando de la trama.",
+          "Las repercusiones políticas no se han hecho esperar en el Congreso y las sedes de los partidos. Desde el Gobierno y las formaciones de izquierda se ha subrayado la gravedad institucional que supone el uso del aparato del Estado para blindar intereses partidistas, exigiendo explicaciones directas a la actual dirección de los populares. Por su parte, el presidente del PP, Alberto Núñez Feijóo, se limitó a señalar que las resoluciones judiciales se acatan y respetan dentro del Estado de derecho, recordando que la sentencia carece de firmeza y que los estatutos de su organización contemplan la expulsión únicamente tras un pronunciamiento definitivo.",
+          "Las defensas de los principales encausados ya han confirmado que presentarán recurso de casación ante el Tribunal Supremo, argumentando vulneraciones procesales y falta de pruebas directas sobre la autoría intelectual de las órdenes. Mientras se resuelven las apelaciones, la Audiencia deberá determinar en una vista de medidas cautelares si decreta el ingreso inmediato en prisión provisional para los condenados o si les permite esperar la resolución definitiva en libertad bajo medidas de comparecencia periódica."
         ],
-        "whatHappened": "Vox exige acordar criterios de expulsión de inmigrantes irregulares mientras el PP busca encuadrar las conversaciones dentro de la legalidad ordinaria y el Gobierno critica con dureza el lenguaje empleado.",
-        "whyItMatters": "La política migratoria constituye un eje neurálgico en las negociaciones para estructurar las mayorías parlamentarias y condicionará el futuro marco socioeconómico del país.",
-        "perspectives": "La izquierda denuncia la adopción de terminología radical de extrema derecha; la derecha defiende el cumplimiento estricto de la ley frente a la inmigración ilegal y la delincuencia."
+        "whatHappened": "La Audiencia Nacional ha condenado a 12 años y 3 meses de cárcel al exministro de Interior Jorge Fernández Díaz y a su ex secretario de Estado por espiar a Luis Bárcenas usando fondos públicos.",
+        "whyItMatters": "Establece judicialmente la utilización indebida de recursos policiales y presupuestarios del Estado para interferir en causas de corrupción que afectaban al partido en el Gobierno.",
+        "perspectives": "Medios de izquierda destacan que fue una operación de Estado contra la justicia sin cerrar la depuración política, mientras la derecha se centra en los recursos pendientes y el distanciamiento de la actual ejecutiva del PP respecto a la era de Rajoy."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html",
-          "originalTitle": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”"
+          "url": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
+          "originalTitle": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’"
         },
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/gobierno-tacha-abominable-remigracion-pp-vox-secunda-definicion-limpieza-etnica-mertz_1_13737719.html",
-          "originalTitle": "El Gobierno tacha de “abominable” la remigración de PP y Vox y secunda la definición de “limpieza étnica” de Merz"
+          "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html",
+          "originalTitle": "La Audiencia Nacional condena a 12 años de cárcel al exministro del Interior del PP Fernández Díaz por la operación Kitchen"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/feijoo-ve-voluntad-acuerdo-vox-defiende-que-mayoria-espanoles-apoya-expulsar-los-inmigrantes-que-delincan_7073198_0.html",
-          "originalTitle": "Feijóo ve \"voluntad de acuerdo\" en Vox y defiende que la \"mayoría\" de españoles apoya \"expulsar\" a los inmigrantes que delincan"
+          "url": "https://www.20minutos.es/nacional/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-su-ex-numero-dos-por-caso-kitchen_7073768_0.html",
+          "originalTitle": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz y su ex número dos por el caso Kitchen"
+        },
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-15/pp-psoe-sentencia-caso-kitchen-lawfare_4484989/",
+          "originalTitle": "Feijóo defiende la independencia de los jueces y pide al PSOE \"callarse\""
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/15/6b21b1c3e4d4d81f608b45a5.html",
+          "originalTitle": "La Justicia encarcela a la cloaca de Estado del Gobierno de Rajoy"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/claves-kitchen-objetivo-recuperar-pruebas-barcenas-20261215172118-nt.html",
+          "originalTitle": "Las claves del caso Kitchen: objetivo recuperar las pruebas de Bárcenas"
         }
       ]
     },
@@ -58,44 +76,50 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/14/6b201bd66b5702-29801048.r_d.1109-295-15000.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/15/6b212acf1b71f8-08261197.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
-        "right": 1
+        "right": 2
       },
-      "biasAnalysis": "Cobertura predominantemente institucional centrada en los aspectos procedimentales de la transición política. Las fuentes conservadoras destacan la eficacia y firmeza opositora, mientras que las de centro remarcan el tono institucional de las reuniones de trabajo.",
+      "biasAnalysis": "El relato técnico de Adif sobre la reapertura es homogéneo. La prensa generalista de centro pone el acento en los plazos y la recuperación del servicio, mientras la cabecera conservadora ABC subraya el daño económico a los comercios de Atocha y las dudas de los maquinistas sobre la velocidad.",
       "es": {
-        "headline": "El traspaso de poderes entre Gobierno y PP arranca con la inclusión de Vox en la interlocución",
-        "summary": "Los equipos negociadores inician los contactos formales para articular la transición en materias clave como la política exterior y el equilibrio presupuestario.",
+        "headline": "Adif reabre de forma gradual la línea de Alta Velocidad Madrid-Sevilla tras el accidente de Urda",
+        "summary": "El gestor ferroviario restablece el servicio con restricciones de velocidad y prevé tardar dos meses en recuperar la capacidad operativa total.",
         "fullArticle": [
-          "Las delegaciones designadas por el Ejecutivo saliente y el Partido Popular han iniciado las sesiones formales orientadas a coordinar el traspaso de competencias institucionales. El proceso se desarrollará en paralelo a las negociaciones parlamentarias fijadas de cara a la constitución de las nuevas Cortes Generales.",
-          "Como novedad metodológica, la representación conservadora ha sumado al esquema de trabajo a interlocutores de Vox. La medida normaliza el contacto tripartito en los asuntos de Estado, rompiendo con la dinámica de interlocución previa mantenida durante los últimos cursos legislativos.",
-          "Entre las prioridades marcadas por el equipo entrante destacan la revisión detallada del estado de las cuentas públicas y el análisis de la posición española ante los próximos compromisos multilaterales y cumbres comunitarias programadas en la agenda europea.",
-          "Desde el Gobierno en funciones se ha reiterado el compromiso de garantizar un relevo ordenado, transparente y fluido, facilitando la información técnica requerida por las distintas comisiones de trabajo constituidas a tal efecto."
+          "El Administrador de Infraestructuras Ferroviarias (Adif) ha confirmado que este jueves 17 de diciembre se reanudará la circulación ferroviaria de alta velocidad en el corredor entre Madrid, Córdoba y el resto de capitales andaluzas. El trayecto se encontraba interrumpido desde hacía cincuenta días como consecuencia del grave siniestro ferroviario ocurrido en la localidad toledana de Urda, que paralizó por completo la arteria de transporte sur del país y obligó a una inspección estructural exhaustiva.",
+          "La reapertura se llevará a cabo bajo un esquema técnico de restablecimiento paulatino. Según han detallado los operadores Renfe, Iryo y Ouigo, inicialmente circulará en torno al 60% de los convoyes programados, mientras se mantienen limitaciones temporales de velocidad en varios puntos del trazado donde se han llevado a cabo trabajos de balastro, sustitución de carril y soldaduras auscultadas. Las previsiones del gestor sitúan en un plazo aproximado de dos meses la normalización del 100% de la malla habitual.",
+          "El cierre prolongado de la principal conexión con el sur ha generado severas quejas entre los usuarios habituales y ha dejado pérdidas significativas en el tejido comercial vinculado a las estaciones, particularmente en Madrid Puerta de Atocha, donde las tiendas y establecimientos de restauración han registrado caídas notables en su actividad ante el desplome del tráfico de viajeros.",
+          "Aunque las asociaciones de maquinistas han validado los trabajos de reparación sobre la plataforma de vía, mantienen peticiones de prudencia respecto a la señalización y a los tramos de frenado en curva. El Ministerio de Transportes y la Comisión de Investigación de Accidentes Ferroviarios continúan entretanto con las indagaciones para cerrar el dictamen definitivo sobre el origen del descarrilamiento en Urda."
         ],
-        "whatHappened": "Comienzan las reuniones de traspaso de poderes entre el Gobierno en funciones y el Partido Popular, incorporando interlocutores de Vox a las conversaciones institucionales.",
-        "whyItMatters": "Un traspaso ordenado garantiza la continuidad en la gestión del Estado, la estabilidad económica y el cumplimiento de las obligaciones internacionales de España.",
-        "perspectives": "El PP busca asegurar el conocimiento previo de los dossiers de Estado; el Ejecutivo defiende su gestión en funciones y la plena transparencia del proceso."
+        "whatHappened": "Adif retoma este 17 de diciembre la conexión en tren de alta velocidad entre Madrid y Andalucía con el 60% de frecuencia, tras casi dos meses de cierre forzado por el descarrilamiento en Urda.",
+        "whyItMatters": "Afecta a miles de viajeros diarios en vísperas de las fiestas navideñas y desbloquea el principal eje ferroviario de pasajeros del sur de España.",
+        "perspectives": "La administración enfatiza el rigor y los controles de seguridad realizados en vía antes de reabrir, mientras los colectivos comerciales y de usuarios destacan el coste económico y el retraso en alcanzar la plena normalidad operativa."
       },
       "sources": [
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/feijoo-lleva-ya-negociacion-con-vox-terreno-institucional-con-un-traspaso-poderes-tres-bandas_7073344_0.html",
-          "originalTitle": "Feijóo lleva ya la negociación con Vox al terreno institucional con un traspaso de poderes a tres bandas"
+          "url": "https://www.20minutos.es/nacional/adif-confirma-que-este-jueves-se-restablece-circulacion-linea-alta-velocidad-madrid-sevilla-tras-accidente-urda_7073547_0.html",
+          "originalTitle": "La Alta Velocidad entre Madrid y Andalucía reabre el 17 de diciembre de manera gradual y no estará al 100% hasta dentro de dos meses"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/feijoo-concentra-politica-exterior-las-cuentas-publicas-sus-principales-exigencias-sanchez-para-traspaso_7073221_0.html",
-          "originalTitle": "Feijóo concentra en la política exterior y las cuentas públicas sus principales exigencias a Sánchez para el traspaso"
+          "url": "https://www.20minutos.es/nacional/calidad-carril-balastro-control-soldaduras-mas-auscultaciones-adif-extrema-celo-madrid-sevilla-tras-urda_7073713_0.html",
+          "originalTitle": "Calidad del carril y del balastro, control de soldaduras y más auscultaciones: Adif extrema el celo en la Madrid-Sevilla tras Urda"
         },
         {
-          "name": "El Mundo",
+          "name": "ABC",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/14/6b203088fdddff28108b4592.html",
-          "originalTitle": "Feijóo impone a Sánchez romper el 'cordón sanitario' a Vox tras seis años y La Moncloa asume: \"Van a tener mando en plaza\""
+          "url": "https://www.abc.es/espana/desconfianza-cautela-ante-reapertura-ave-madridsevilla-20261216012548-nt.html",
+          "originalTitle": "Desconfianza y cautela ante la reapertura del AVE Madrid-Sevilla"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/madrid/atocha-pierde-ventas-tras-dias-ave-era-20261216012553-nt.html",
+          "originalTitle": "Los negocios de Atocha, al límite tras 51 días sin AVE: «Antes era un continuo trasiego de gente y ahora está casi vacío»"
         }
       ]
     },
@@ -105,39 +129,51 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/2fe86329-6b94-4dd4-a7a3-0afc4e640890_16-9-discover-aspect-ratio_default_0_x959y400.jpg",
+      "verdict": "opinativo",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/06/10/6a2983d225d6c5-44702710.webp",
       "biasDistribution": {
-        "left": 1,
-        "center": 0,
-        "right": 1
+        "left": 0,
+        "center": 1,
+        "right": 3
       },
-      "biasAnalysis": "Hecho jurídico indiscutible. El pronunciamiento cautelar del Tribunal Constitucional es abordado con objetividad procesal por ambos lados, destacando el marco de competencias autonómicas vs. estatales.",
+      "biasAnalysis": "El posible indulto a García Ortiz polariza el debate. Fuentes gubernamentales defienden su legalidad institucional en la recta final de legislatura, mientras la prensa conservadora destaca que los informes desfavorables del Tribunal Supremo llevan meses redactados.",
       "es": {
-        "headline": "El Tribunal Constitucional suspende cautelarmente la ley del 'concebido no nacido' de Madrid",
-        "summary": "El pleno admite a trámite el recurso gubernamental contra la norma autonómica que equiparaba los derechos del embrión en la concesión de ayudas familiares.",
+        "headline": "El Ejecutivo mantiene abierta la posibilidad de indultar al ex fiscal general Álvaro García Ortiz",
+        "summary": "La portavoz del Gobierno afirma que aún resta un Consejo de Ministros antes de fin de año, mientras el PP reitera su rechazo frontal a la medida de gracia.",
         "fullArticle": [
-          "El Pleno del Tribunal Constitucional ha acordado admitir a trámite el recurso de inconstitucionalidad promovido por el Gobierno central contra la norma aprobada por la Comunidad de Madrid conocida como ley de protección del concebido no nacido.",
-          "La admisión del recurso conlleva la suspensión cautelar de la vigencia de los preceptos impugnados en aplicación del artículo 161.2 de la Carta Magna, mecanismo activado de manera automática al ser invocado expresamente por la Abogacía del Estado.",
-          "La legislación autonómica pretendía considerar al embrión como un integrante más de la unidad familiar a la hora de baremar y computar los criterios de acceso a diversas subvenciones y beneficios de carácter social.",
-          "El tribunal de garantías dispondrá ahora de un plazo máximo de cinco meses para resolver el fondo del asunto o ratificar la suspensión provisional mientras concluye la deliberación jurídica."
+          "El Gobierno en funciones ha evitado descartar la concesión del indulto al ex fiscal general del Estado Álvaro García Ortiz durante las últimas reuniones del Consejo de Ministros del año. La ministra portavoz, Elma Saiz, declaró en rueda de prensa que el Ejecutivo mantiene la potestad reglamentaria sobre los expedientes en trámite y recordó que todavía queda una sesión plenaria antes del cierre del ejercicio presupuestario y político.",
+          "La hipótesis de una medida de gracia para García Ortiz ha sido objeto de controversia desde el adelanto electoral del 29 de noviembre, cuando el presidente en funciones Pedro Sánchez señaló en campaña que evaluaría la situación sin descartar opciones jurídicas para reparar lo que desde el entorno socialista se ha considerado una condena desproporcionada ligada a la filtración de datos fiscales.",
+          "Desde las filas del Partido Popular, su líder Alberto Núñez Feijóo ha trasladado su oposición tajante a cualquier tipo de condonación de penas para el exmandatario fiscal, exigiendo que se respeten los pronunciamientos emitidos por los tribunales ordinarios. Sectores de la oposición recuerdan que el informe preceptivo, aunque no vinculante, redactado por la Sala de lo Penal del Tribunal Supremo en junio se mostró contrario a la medida de gracia.",
+          "El debate político cobra especial sensibilidad institucional a escasos días de la sesión constitutiva de las nuevas Cortes Generales surgidas del 29N, con los socios parlamentarios del bloque progresista pendientes del alcance de las decisiones que adopte el gabinete ministerial en su última cita oficial."
         ],
-        "whatHappened": "El Tribunal Constitucional paraliza la aplicación de la ley madrileña que reconocía derechos al concebido a efectos de ayudas sociales tras admitir el recurso del Ejecutivo central.",
-        "whyItMatters": "La decisión delimita el alcance regulatorio de las comunidades autónomas en materia de derechos civiles y protección de la familia frente a las competencias del Estado.",
-        "perspectives": "El Ejecutivo sostiene que la norma vulnera la jerarquía constitucional; la Administración madrileña defiende su competencia para promover medidas de fomento de la natalidad."
+        "whatHappened": "El Gobierno en funciones mantiene sobre la mesa el posible indulto al ex fiscal general Álvaro García Ortiz a falta del último Consejo de Ministros de 2026.",
+        "whyItMatters": "Tensa la relación entre el poder judicial y el ejecutivo saliente y marca el clima de las negociaciones para la constitución del nuevo Parlamento.",
+        "perspectives": "El Ejecutivo defiende su atribución legal para ponderar razones de justicia material, mientras la oposición acusa a Moncloa de debilitar el respeto a las decisiones del Tribunal Supremo."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/madrid/constitucional-suspende-ley-concebido-no-nacido-ayuso-recurso-gobierno_1_13737475.html",
-          "originalTitle": "El Constitucional suspende la ley del 'concebido no nacido' de Ayuso tras un recurso del Gobierno"
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/gobierno-no-descarta-indultar-garcia-ortiz-semana-que-viene-pese-oposicion-expresa-feijoo-su-reunion-con-sanchez_7073692_0.html",
+          "originalTitle": "El Gobierno no descarta indultar a García Ortiz la semana que viene pese a la oposición expresa de Feijóo en su reunión con Sánchez"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
+          "originalTitle": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\""
         },
         {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/madrid/tc-suspende-ley-ayuso-concedido-nacido-20261215130905-nt.html",
-          "originalTitle": "El TC suspende la ley de Ayuso del 'concebido no nacido'"
+          "url": "https://www.abc.es/espana/gobierno-lleva-limite-indulto-exfiscal-general-estado-20261216011938-nt.html",
+          "originalTitle": "El Gobierno lleva al límite el indulto al ex fiscal general del Estado"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/informes-sobre-indulto-garcia-ortiz-dice-estudiar-20261215011907-nt.html",
+          "originalTitle": "Los informes sobre el indulto de García Ortiz que dice estudiar el Ejecutivo están listos hace meses"
         }
       ]
     },
@@ -148,32 +184,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b212662c60a7navidad-cancelada-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b2156f2ce332cotizantes-extranjeros-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación estricta de hechos. El análisis de las imágenes y comunicados oficiales desmiente los rumores virales que afirmaban falsamente la suspensión de actos festivos de fin de año en varias capitales internacionales.",
+      "biasAnalysis": "Análisis estrictamente basado en datos de la Seguridad Social y el INE frente a una publicación viral en la red X construida con datos tergiversados sobre la población extranjera residente en España.",
       "es": {
-        "headline": "Es falso que se hayan cancelado los festejos de Año Nuevo en Australia, Francia y Alemania",
-        "summary": "Plataformas de verificación desmienten la difusión de vídeos manipulados que atribuían falsamente la anulación de los espectáculos navideños a motivos de seguridad.",
+        "headline": "Desmentido el contenido viral sobre la cifra de cotizantes extranjeros en la Seguridad Social",
+        "summary": "Es falso que en España residan 10,4 millones de foráneos y que solo cotice un tercio: la tasa de afiliación supera el 50% entre quienes tienen edad de trabajar.",
         "fullArticle": [
-          "Durante los últimos días ha vuelto a difundirse en redes sociales una serie de publicaciones en vídeo que afirman falsamente la anulación de los eventos de Nochevieja y espectáculos pirotécnicos en ciudades de Australia, Francia y Alemania.",
-          "Las verificaciones realizadas por plataformas especializadas demuestran que los contenidos audiovisuales compartidos corresponden a grabaciones fuera de contexto y narraciones manipuladas que reciclan un bulo detectado ya a finales de 2025.",
-          "Las autoridades municipales y policiales de los países mencionados han confirmado que los programas festivos se mantienen con total normalidad dentro de los planes de seguridad habituales organizados para estas fechas.",
-          "Este tipo de desinformación recurrente busca generar desconfianza institucional al atribuir hipotéticas suspensiones a supuestas tensiones de convivencia cultural desmentidas por los hechos reales."
+          "Un mensaje ampliamente difundido a través de redes sociales en las últimas jornadas sostenía que en España residen 10,4 millones de extranjeros y que únicamente un tercio de ellos se encuentra en situación de alta laboral cotizando a la Seguridad Social. Los datos oficiales desmienten con rotundidad ambas afirmaciones, que mezclan conceptos demográficos y falsean los registros de empleo del Estado.",
+          "De acuerdo con las estadísticas públicas del Instituto Nacional de Estadística (INE), la cifra global que se utiliza incorrectamente para alcanzar los 10 millones incluye tanto a extranjeros sin nacionalidad española como a personas nacidas en el extranjero que ya han adquirido la nacionalidad española con pleno derecho de ciudadanía, un colectivo regulado bajo otro régimen legal y administrativo.",
+          "Asimismo, el desglose de los datos del Ministerio de Inclusión, Seguridad Social y Migraciones para 2026 evidencia que la población de nacionalidad extranjera residente en edad de trabajar (de 16 a 64 años) ronda los 5,8 millones de personas. De ese segmento poblacional activo, más del 50% figura cotizando de manera continuada en el sistema, lo que echa por tierra la ratio de pasividad atribuida en redes.",
+          "El propio creador del mensaje original en la plataforma X admitió con posterioridad, tras las rectificaciones aportadas por expertos economistas y el equipo de Maldita.es, que el cálculo planteado carecía de validez técnica y administrativa formal, confirmando la naturaleza desinformadora de la publicación."
         ],
-        "whatHappened": "Es falso que se hayan cancelado los fuegos artificiales ni las fiestas de Nochevieja en Australia, Francia o Alemania; los vídeos virales son manipulaciones ya desmentidas previamente.",
-        "whyItMatters": "La propagación no verificada de bulos busca alterar la percepción pública sobre la seguridad en grandes eventos comunitarios durante el periodo navideño.",
-        "perspectives": "Los equipos de verificación confirman la falsedad de la noticia mediante la consulta directa con las autoridades policiales y municipales encargadas del operativo festivo."
+        "whatHappened": "Las verificaciones de Maldita.es desmienten la narrativa viral según la cual hay 10,4 millones de extranjeros en España y solo un tercio trabaja.",
+        "whyItMatters": "La manipulación de cifras estadísticas sobre migración y cotización busca alimentar percepciones erróneas sobre la sostenibilidad del estado de bienestar.",
+        "perspectives": "La verificación confronta los datos del INE y la Seguridad Social con la publicación en redes, que manipuló el conteo de población nacionalizada para inflar las cifras."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261215/australia-francia-y-alemania-cancelan-eventos-de-navidad-y-fuegos-artificiales-de-nochevieja-por-los-inmigrantes-que-no-comparten-los-valores-navidenos/",
-          "originalTitle": "No, no es cierto que se hayan cancelado las celebraciones de Año Nuevo en Australia, Francia y Alemania: es falso y ya circuló en 2025"
+          "url": "https://maldita.es/desinfo/20261215/en-espana-residen-10-4-millones-de-extranjeros-y-de-ellos-3-6-cotizan-a-la-seguridad-social/",
+          "originalTitle": "No, en España no hay 10,4 millones de extranjeros ni sólo cotiza un tercio de ellos: en 2026 cotiza más del 50% de los 5,8 millones de extranjeros residentes en edad de trabajar"
         }
       ]
     },
@@ -184,51 +220,51 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0043/live/d52c8a30-f889-11f1-9640-53a78e398cb4.png",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información diplomática y humanitaria confirmada por agencias internacionales a partir de las mediaciones alcanzadas en Abu Dabi.",
+      "biasAnalysis": "Información confirmada por agencias internacionales y canales diplomáticos de ambos contendientes, con la mediación de Emiratos Árabes Unidos.",
       "es": {
-        "headline": "Rusia y Ucrania pactan el mayor intercambio de prisioneros de guerra desde el inicio de la invasión",
-        "summary": "Más de 3.000 combatientes y civiles detenidos serán liberados en una operación humanitaria acordada mediante la mediación diplomática.",
+        "headline": "Rusia y Ucrania inician el mayor canje de prisioneros de guerra desde el comienzo del conflicto",
+        "summary": "La primera fase del acuerdo mediado en Abu Dabi se ejecutó en territorio bielorruso con la liberación simultánea de centenares de militares.",
         "fullArticle": [
-          "Rusia y Ucrania iniciarán este martes un masivo intercambio de prisioneros que implicará la liberación de más de 3.000 personas de ambos lados de la contienda. La medida representa la mayor operación humanitaria de esta naturaleza acordada desde que comenzó el conflicto bélico.",
-          "El acuerdo definitivo se estructuró tras prolongadas negociaciones confidenciales celebradas el mes pasado en Abu Dabi con la facilitación diplomática de Emiratos Árabes Unidos.",
-          "El proceso de transferencia se extenderá a lo largo de dos jornadas bajo la supervisión de personal humanitario independiente para asegurar el cumplimiento de las condiciones de entrega pactadas entre las partes.",
-          "El pacto ha sido recibido con moderado optimismo por los organismos internacionales, coincidiendo con las reuniones multilaterales del G20 donde diversos líderes insisten en la búsqueda de vías diplomáticas sostenibles."
+          "Las autoridades de Rusia y Ucrania han dado comienzo este martes a la mayor operación de canje de prisioneros de guerra desde el estallido de la invasión a gran escala en febrero de 2022. La primera fase del operativo se ha escenificado en la frontera de Bielorrusia, después de varias semanas de discretas negociaciones diplomáticas celebradas en Abu Dabi bajo la mediación de los Emiratos Árabes Unidos.",
+          "Aunque los mandos de ambos ejércitos no han facilitado por el momento un cómputo global definitivo por razones de seguridad operativa, fuentes gubernamentales conocedoras del proceso señalan que el intercambio abarcará a varios centenares de combatientes de ambos bandos a lo largo de sucesivas tandas durante las próximas jornadas.",
+          "El acuerdo supone un inhabitual punto de encuentro humanitario en un momento de estancamiento de las conversaciones de paz sobre el frente terrestre, donde prosiguen las escaramuzas con artillería pesada y ataques no tripulados. Las delegaciones han pactado dar prioridad a los combatientes heridos de gravedad y a aquellos que llevaban mayor tiempo en cautiverio.",
+          "Organizaciones internacionales como el Comité Internacional de la Cruz Roja han celebrado la reanudación formal de los intercambios masivos y confían en que este pacto abra la puerta a visitas periódicas a los centros de detención y facilite la repatriación de restos mortales en ambas direcciones."
         ],
-        "whatHappened": "Rusia y Ucrania ejecutan la liberación acordada de más de 3.000 prisioneros de guerra durante el martes y el miércoles tras mediación de EAU.",
-        "whyItMatters": "Constituye el mayor avance de carácter humanitario entre ambos países en medio de la parálisis general de los diálogos de paz formales.",
-        "perspectives": "Las delegaciones de ambos países destacan el cumplimiento de lo acordado en Abu Dabi, mientras los mediadores esperan que sirva de precedente para futuros gestos de distensión."
+        "whatHappened": "Rusia y Ucrania comenzaron en Bielorrusia su mayor intercambio de prisioneros de guerra pactado el mes anterior en los Emiratos Árabes Unidos.",
+        "whyItMatters": "Supone el mayor avance humanitario y diplomático bilateral de los últimos meses en mitad del desgaste de la guerra.",
+        "perspectives": "Ambos gobiernos presentan el canje como una victoria humanitaria para devolver soldados a sus hogares sin modificar sus posturas militares sobre la soberanía del territorio."
       },
       "en": {
-        "headline": "Russia and Ukraine Agree to Largest Prisoner Exchange of the Conflict",
-        "summary": "More than 3,000 prisoners are set to be released in a major humanitarian agreement reached through international mediation.",
+        "headline": "Russia and Ukraine launch largest prisoner of war exchange since conflict began",
+        "summary": "The first phase of a landmark swap brokered in Abu Dhabi took place on Belarusian soil, returning hundreds of soldiers.",
         "fullArticle": [
-          "Russia and Ukraine are set to begin their largest prisoner exchange of the war, with over 3,000 individuals expected to be freed from both sides. The milestone operation marks a rare moment of humanitarian cooperation amidst ongoing military operations.",
-          "The diplomatic breakthrough was finalized following weeks of quiet negotiations hosted in Abu Dhabi under the auspices of the United Arab Emirates mediator teams.",
-          "The logistics of the swap will unfold over two consecutive days, strictly monitored by neutral international observers to guarantee the safety and well-being of returning personnel.",
-          "Global leaders attending the G20 summit welcomed the announcement, renewing calls for sustained diplomatic channels capable of lowering regional tension."
+          "Russian and Ukrainian authorities on Tuesday commenced the largest exchange of prisoners of war since Moscow launched its full-scale invasion in February 2022. The initial phase of the swap was carried out at the Belarusian border following weeks of sensitive negotiations facilitated by the United Arab Emirates in Abu Dhabi.",
+          "While officials from both militaries withheld the final aggregate headcounts for operational security reasons, sources familiar with the logistics confirmed that several hundred captured personnel will be repatriated across staggered stages over the coming days.",
+          "The diplomatic breakthrough represents a rare humanitarian milestone amid ongoing battlefield trench warfare, where territorial positions remain heavily contested. Mediators noted that priority was granted to critically wounded soldiers and those who had endured protracted captivity in internment facilities.",
+          "International monitors and the Red Cross hailed the initiative, expressing hope that sustained dialogue on humanitarian tracks could facilitate systemic prison inspections and accelerate the repatriation of fallen soldiers."
         ],
-        "whatHappened": "Russia and Ukraine are swapping over 3,000 prisoners in a two-day operation negotiated in Abu Dhabi.",
-        "whyItMatters": "It marks the largest successful humanitarian agreement between the two warring nations since the beginning of the full-scale conflict.",
-        "perspectives": "Mediators hope the operational success of the swap can foster trust for subsequent humanitarian negotiations."
+        "whatHappened": "Russia and Ukraine initiated their largest prisoner swap in Belarus following successful UAE-mediated talks in Abu Dhabi.",
+        "whyItMatters": "Demonstrates functioning diplomatic backchannels capable of delivering humanitarian relief despite entrenched frontline fighting.",
+        "perspectives": "Both administrations frame the repatriation as a moral duty to their troops while maintaining uncompromising military objectives regarding sovereign borders."
       },
       "vocab": [
         {
-          "word": "breakthrough",
-          "meaning": "Avance significativo o logro diplomático tras duras negociaciones."
+          "term": "staggered",
+          "meaning": "escalonado / distribuido en fases en el tiempo"
         },
         {
-          "word": "swap",
-          "meaning": "Intercambio o canje recíproco de bienes o personas."
+          "term": "headcount",
+          "meaning": "recuento de personas / número total de efectivos"
         },
         {
-          "word": "auspices",
-          "meaning": "Patrocinio, auspicio o marco protector de un organismo o país."
+          "term": "breakthrough",
+          "meaning": "avance clave / punto de inflexión significativo"
         }
       ],
       "sources": [
@@ -236,7 +272,7 @@
           "name": "BBC News World",
           "bias": "center",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Russia and Ukraine set to hold biggest prisoner swap of the war"
+          "originalTitle": "Russia and Ukraine begin largest prisoner exchange of the war"
         }
       ]
     },
@@ -244,62 +280,62 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": true,
-      "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg",
+      "verdict": "opinativo",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia gubernamental e institucional confirmada por organizaciones de derechos humanos y fuentes diplomáticas en Caracas.",
+      "biasAnalysis": "El artículo recoge una declaración prospectiva de un directivo del sector tecnológico. Aunque el desarrollo de modelos es verificable, calificar la llegada de la singularidad es una tesis teórica de la industria.",
       "es": {
-        "headline": "Venezuela promulga la medida de gracia para más de 1.000 personas procesadas por protestas políticas",
-        "summary": "Decenas de encarcelados han comenzado a abandonar los centros penitenciarios tras la publicación del decreto de amnistía.",
+        "headline": "Anthropic advierte de que el ritmo de evolución de la IA ya supera la capacidad de absorción humana",
+        "summary": "El cofundador Jack Clark afirma que la 'singularidad' teórica ha comenzado a manifestarse en los flujos de trabajo de los modelos avanzados.",
         "fullArticle": [
-          "Las autoridades de Venezuela han puesto en marcha el proceso de excarcelación de más de un millar de ciudadanos procesados o condenados en el marco de movilizaciones políticas vividas en el país.",
-          "La medida fue anunciada previamente como parte de un plan de distensión institucional y ha comenzado a materializarse con la salida de los primeros 141 detenidos confirmados por organizaciones de derechos humanos.",
-          "Familiares y representantes de la sociedad civil se concentraron a las puertas de varios penales para recibir a los liberados tras confirmarse la validez jurídica de las amnistías concedidas.",
-          "El alcance definitivo del proceso continuará supervisándose a lo largo de las próximas semanas por observadores judiciales e instituciones defensoras de las libertades públicas."
+          "El cofundador de la empresa de inteligencia artificial Anthropic, Jack Clark, ha manifestado que el umbral en el que la velocidad del desarrollo del software supera la capacidad de asimilación y control de los seres humanos ya ha comenzado. Sus declaraciones vuelven a situar en primera línea el concepto de singularidad técnica, planteado durante décadas en la literatura científica.",
+          "Clark expuso que los modelos fundacionales recientes no solo resuelven problemas de programación a velocidades inalcanzables para los ingenieros humanos, sino que participan de forma activa en la optimización y depuración de su propio código, acortando los ciclos de mejora sin necesidad de intervención manual continuada.",
+          "Este diagnóstico coincide con la creciente presión de los reguladores en Europa y Estados Unidos, que reclaman auditorías independientes y cortafuegos de seguridad para evitar que sistemas automatizados operen en infraestructuras críticas sin supervisión directa.",
+          "Por contra, diversos analistas académicos piden prudencia ante estas afirmaciones, señalando que la industria tiende a hiperbolizar los avances para atraer capital inversor y blindar su liderazgo frente al debate público sobre costes energéticos y derechos de autor."
         ],
-        "whatHappened": "Las autoridades venezolanas inician la excarcelación de más de 1.000 personas vinculadas al conflicto político tras aprobar un decreto de amnistía.",
-        "whyItMatters": "Representa una señal relevante en el panorama interno venezolano orientada a rebajar la polarización social y abrir vías de interlocución.",
-        "perspectives": "Organizaciones civiles celebran la salida de los detenidos aunque reclaman la liberación total y sin condiciones de todos los procesados políticos."
+        "whatHappened": "El cofundador de Anthropic afirmó que el ser humano ya no es capaz de seguir el ritmo de desarrollo de los sistemas punteros de inteligencia artificial.",
+        "whyItMatters": "Afecta a la toma de decisiones sobre empleo cualificado, ciberseguridad y la velocidad a la que los gobiernos aprueban marcos de regulación para la IA.",
+        "perspectives": "Los tecnólogos defienden que la autonomía de los modelos es ya un hecho operativo, mientras sectores críticos advierten del componente publicitario y la necesidad de rebajar el alarmismo."
       },
       "en": {
-        "headline": "Venezuela Grants Pardons to More Than 1,000 Detained Protesters",
-        "summary": "Dozens of political detainees have begun leaving prison facilities following the release of an official amnesty decree.",
+        "headline": "Anthropic co-founder warns humans can no longer keep pace with AI progress",
+        "summary": "Jack Clark claims the technological singularity has effectively begun as automated systems accelerate their own improvement cycles.",
         "fullArticle": [
-          "Venezuelan authorities have officially launched the release process for more than 1,000 individuals prosecuted or imprisoned in connection with political demonstrations.",
-          "The measure, framed as part of an institutional easing strategy, saw its first cohort of 141 political prisoners set free within hours of the decree's publication.",
-          "Families and advocacy groups gathered outside several detention facilities across the nation to welcome home relatives after legal teams verified their discharge papers.",
-          "Human rights organizations stressed they will closely monitor the execution of the decree in the coming weeks to ensure complete compliance across all provinces."
+          "Anthropic co-founder Jack Clark has stated that the long-theorised milestone where machine intelligence outpaces humanity's capacity to oversee and understand its trajectory is already underway. Speaking on the rapid deployment of next-generation models, Clark argued that the technology industry is entering the opening stages of the singularity.",
+          "According to Clark, advanced models are increasingly tasked with writing, testing, and optimising subsequent iterations of code, compressing developmental timelines that previously required months of human software engineering into matter of hours.",
+          "The assertion lands amid renewed scrutiny from global regulators across the EU and the US, who are attempting to enforce governance frameworks before agentic systems operate autonomously within critical corporate and governmental infrastructures.",
+          "Sceptics and academic researchers nevertheless urge caution, noting that technology executives often employ dramatic rhetoric regarding artificial general intelligence to bolster company valuations and shape policy debate in their favour."
         ],
-        "whatHappened": "Venezuela is releasing over 1,000 political detainees following the signing of an official pardon decree.",
-        "whyItMatters": "The broad amnesty could lower domestic political confrontation and reshape international diplomatic dialogue with Caracas.",
-        "perspectives": "Advocacy groups welcome the release of prisoners while urging full judicial rehabilitation for all affected citizens."
+        "whatHappened": "Anthropic co-founder Jack Clark stated that humans have begun falling behind the pace of advanced AI developments.",
+        "whyItMatters": "Influences how legislative bodies and corporate boards approach oversight, employment shifts, and security guardrails for autonomous tools.",
+        "perspectives": "Industry insiders argue model autonomy is an empirical reality, while critics point out that self-serving hype often clouds balanced assessment."
       },
       "vocab": [
         {
-          "word": "pardon",
-          "meaning": "Indulto o medida gubernamental de amnistía procesal."
+          "term": "outpace",
+          "meaning": "quedarse por delante de / superar en velocidad de desarrollo"
         },
         {
-          "word": "cohort",
-          "meaning": "Grupo o conjunto determinado de personas procesadas en una misma fase."
+          "term": "underway",
+          "meaning": "en marcha / actualmente en proceso"
         },
         {
-          "word": "discharge",
-          "meaning": "Puesta en libertad formal o remisión oficial de cargos."
+          "term": "rhetoric",
+          "meaning": "retórica / discurso persuasivo a menudo exagerado"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Venezuela pardons more than 1,000 people detained over political protests"
+          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Point at which humans can no longer keep pace with AI has begun, Anthropic says"
         }
       ]
     },
@@ -307,111 +343,75 @@
       "id": "int-3",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/bb212c36759f77a79b80dbb24c13a071c44633af/0_0_6240_4994/master/6240.jpg?width=140&quality=85&auto=format&fit=max&s=cc32b5d3f07989d619eb9dca379790ba",
+      "imageUrl": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4",
       "biasDistribution": {
         "left": 1,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura unánime de reconocimiento histórico sobre la figura de Raoni Metuktire en la defensa medioambiental y territorial de los pueblos originarios.",
+      "biasAnalysis": "El nombramiento diplomático es un hecho verificado por los comunicados oficiales de Rabat y Tel Aviv. El contexto político regional cuenta con lecturas sobre los Acuerdos de Abraham frente a la presión de la opinión pública árabe.",
       "es": {
-        "headline": "Fallece Raoni Metuktire, figura histórica del ecologismo y referente de los pueblos indígenas del Amazonas",
-        "summary": "El reconocido líder del pueblo Kayapó fallece tras décadas al frente de la resistencia contra la deforestación de la selva brasileña.",
+        "headline": "Marruecos nombra a su primera embajadora en Israel tras el relevo en el gobierno de Tel Aviv",
+        "summary": "La designación de Zineb Bentahila profundiza los lazos bilaterales formalizados tras los Acuerdos de Abraham.",
         "fullArticle": [
-          "El referente histórico del movimiento indígena brasileño y defensor de la selva amazónica, Raoni Metuktire, ha fallecido a una edad estimada entre los 89 y 94 años.",
-          "Reconocido internacionalmente por su característico disco labial y su incansable labor pública, Raoni dedicó su vida a combatir la deforestación ilegal y asegurar el reconocimiento legal de los territorios originarios.",
-          "Su figura cobró dimensión mundial en la década de 1980 tras colaborar con diversas personalidades de la cultura en campañas globales de concienciación climática.",
-          "Organizaciones ecologistas de todo el mundo han expresado su pesar por la pérdida de un líder fundamental para la preservación de la biodiversidad de la cuenca amazónica."
+          "El rey Mohamed VI de Marruecos ha formalizado el nombramiento de Zineb Bentahila como la primera embajadora del reino alauí ante el Estado de Israel, elevando al máximo nivel la representación diplomática entre ambas naciones desde el restablecimiento de sus relaciones en el año 2020.",
+          "El anuncio emitido por el palacio real marroquí se produce pocos días después de que el nuevo ejecutivo israelí liderado por Gadi Eisenkot asumiera sus funciones, lo que analistas de la región interpretan como un gesto de respaldo a la estabilidad de los canales de cooperación estratégica, militar y comercial suscritos bajo el marco de los Acuerdos de Abraham.",
+          "Hasta el momento, Marruecos y otros países firmantes habían mantenido sus relaciones en rango de oficinas de enlace o con perfiles de representación técnica, debido a la tensión generada por el conflicto en la Franja de Gaza y las sucesivas protestas ciudadanas registradas en las principales ciudades marroquíes en apoyo a la causa palestina.",
+          "Con este paso, la cancillería marroquí consolida sus lazos con los socios occidentales y busca fortalecer alianzas tecnológicas y en materia de defensa, mientras Washington continúa presionando a otros estados de la región para avanzar en la normalización regional de Oriente Próximo."
         ],
-        "whatHappened": "Fallece en Brasil el célebre líder indígena Raoni Metuktire, símbolo internacional de la lucha ecologista y los derechos de los pueblos originarios.",
-        "whyItMatters": "Su legado ha sido determinante para la consolidación de reservas protegidas en el Amazonas y la visibilidad climática global.",
-        "perspectives": "Líderes internacionales y movimientos ambientales destacan su figura como referente ético incuestionable en la defensa del medio ambiente."
+        "whatHappened": "Marruecos designó a Zineb Bentahila como su primera embajadora formal ante Israel, consolidando la normalización de relaciones diplomáticas iniciada en 2020.",
+        "whyItMatters": "Marca un hito diplomático en el norte de África en un momento de reconfiguración política regional y debates sobre el alcance de los Acuerdos de Abraham.",
+        "perspectives": "Rabat prioriza la cooperación en seguridad y tecnología con socios occidentales, mientras sectores sociales críticos en el mundo árabe denuncian el paso como una desatención al conflicto palestino."
       },
       "en": {
-        "headline": "Raoni Metuktire, Iconic Indigenous Leader and Amazon Defender, Dies in Brazil",
-        "summary": "The revered Kayapó chief passes away after decades of campaigning against deforestation and protecting native territories.",
+        "headline": "Morocco designates first ambassador to Israel amid regional political shift",
+        "summary": "The appointment of Zineb Bentahila cements bilateral relations established under the 2020 Abraham Accords.",
         "fullArticle": [
-          "Raoni Metuktire, Brazil’s most celebrated Indigenous leader and an internationally recognized defender of the Amazon rainforest, has died at an estimated age of 94.",
-          "Known worldwide for his distinctive lip plate and tireless advocacy, Chief Raoni spent his life fighting environmental encroachment and securing land rights for native peoples.",
-          "He rose to global prominence in the late 1980s by partnering with international artists and institutions to raise awareness about tropical deforestation.",
-          "Environmental groups globally have paid tribute to his historic efforts in protecting biodiversity across the Amazon basin."
+          "King Mohammed VI of Morocco has formally appointed Zineb Bentahila as the country's first ambassador to Israel, elevating bilateral diplomatic missions to ambassadorial rank four years after ties were restored under the US-brokered Abraham Accords.",
+          "The decision from the royal palace in Rabat follows the swearing-in of a new Israeli government led by Prime Minister Gadi Eisenkot, signalling an intention to accelerate strategic, commercial, and intelligence cooperation between the two nations.",
+          "Morocco had previously maintained a lower-profile liaison office in Tel Aviv, partly balancing bilateral diplomacy against domestic public demonstrations in major cities opposing military operations in the Gaza strip.",
+          "The diplomatic milestone reinforces Morocco's foreign policy alignment with Washington and regional partners, even as negotiations over broader Middle Eastern stability and economic integration remain delicate."
         ],
-        "whatHappened": "Revered Brazilian Indigenous chief Raoni Metuktire has died after a life dedicated to protecting the Amazon.",
-        "whyItMatters": "His leadership helped preserve millions of hectares of rainforest and elevated Indigenous rights to the global stage.",
-        "perspectives": "Global leaders and climate institutions mourn his passing, describing his life's work as a cornerstone of Amazon conservation."
+        "whatHappened": "Morocco named Zineb Bentahila as its first accredited ambassador to Israel.",
+        "whyItMatters": "Signifies enduring momentum for Arab-Israeli diplomatic normalisation despite broader regional volatility.",
+        "perspectives": "Government officials emphasize economic, water, and defense partnerships, while Arab civil society groups express reservations over Palestinian sovereignty issues."
       },
       "vocab": [
         {
-          "word": "encroachment",
-          "meaning": "Invasión gradual o intrusión ilegítima en territorios protegidos."
+          "term": "liaison office",
+          "meaning": "oficina de enlace / sede diplomática provisional sin rango de embajada"
         },
         {
-          "word": "revered",
-          "meaning": "Venerado, profundamente respetado y admirado."
+          "term": "swearing-in",
+          "meaning": "toma de posesión / juramento de un cargo gubernamental"
         },
         {
-          "word": "prominence",
-          "meaning": "Relevancia internacional o posición de gran visibilidad pública."
+          "term": "brokered",
+          "meaning": "mediado / facilitado a través de una negociación diplomática"
         }
       ],
       "sources": [
         {
           "name": "The Guardian World",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
-          "originalTitle": "Revered Indigenous leader Raoni Metuktire dies in Brazil"
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+          "originalTitle": "Morocco appoints first ambassador to Israel to deepen ties"
         },
         {
           "name": "DW World",
           "bias": "center",
-          "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies"
+          "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Israel's new PM Eisenkot stirs hopes, reservations across the region"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 3,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Análisis especializado de la industria tecnológica. Refleja las tensiones económicas entre las plataformas de contenido colaborativo y los agregadores de respuesta impulsados por IA.",
-      "es": {
-        "headline": "El CEO de Reddit advierte del cambio de modelo en la web ante el auge de las respuestas por IA",
-        "summary": "Steve Huffman afirma que los nuevos motores de búsqueda integrados con modelos de lenguaje no devuelven tráfico a las fuentes originales.",
-        "fullArticle": [
-          "El consejero delegado de Reddit, Steve Huffman, ha puesto en cuestión el futuro del ecosistema web abierto al señalar cómo la integración de respuestas automáticas mediante inteligencia artificial en los buscadores tradicionales distorsiona el tráfico hacia los creadores de contenido.",
-          "Hasta la fecha, millones de usuarios recurrían a búsquedas específicas acopladas a la etiqueta del foro para consultar soluciones redactadas por comunidades humanas. Sin embargo, los nuevos agentes condensan esa información sin derivar al usuario al enlace de origen.",
-          "La directiva de la plataforma sostiene que esta dinámica destruye el incentivo económico de publicar y mantener comunidades abiertas si el tráfico orgánico cae de forma drástica.",
-          "La posición de Reddit refleja una tendencia creciente entre grandes repositories de información que sopesan restringir el acceso a sus datos frente a la indexación gratuita de grandes modelos de lenguaje."
-        ],
-        "whatHappened": "Steve Huffman (CEO de Reddit) alerta de que los buscadores con IA no derivan visitas a los sitios donde se genera el conocimiento.",
-        "whyItMatters": "Plantea un debate de fondo sobre la sostenibilidad económica de la web abierta y los derechos sobre el contenido compartido por comunidades en internet.",
-        "perspectives": "Las grandes plataformas reclaman compensación o reciprocidad de tráfico; las desarrolladoras de IA defienden el valor del resumen automático para el usuario."
-      },
-      "sources": [
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
-          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
-        }
-      ]
-    },
-    {
-      "id": "vir-2",
-      "category": "viral",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -421,19 +421,19 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Crónica técnica sobre el mantenimiento de infraestructuras críticas de software libre. Se analiza con rigor el impacto y la dependencia de desarrolladores individuales.",
+      "biasAnalysis": "La información expone una vulnerabilidad de software documentada y el estado de gobernanza del lenguaje PHP, respaldado por informes técnicos y métricas de cuota de mercado en internet.",
       "es": {
-        "headline": "La vulnerabilidad en PHP reaviva la alerta sobre la fragilidad del mantenimiento del software libre",
-        "summary": "El descubrimiento de fallos de seguridad críticos en el lenguaje que impulsa cerca del 70% de los sitios web pone en evidencia los escasos recursos de su fundación.",
+        "headline": "La vulnerabilidad crítica PHP2Shell reabre el debate sobre la fragilidad del mantenimiento del código abierto",
+        "summary": "El lenguaje que impulsa cerca del 70% de las páginas web del mundo afronta un parche de urgencia mientras su fundación cuenta con un solo empleado a tiempo completo.",
         "fullArticle": [
-          "La reciente localización de dos vulnerabilidades críticas en PHP ha obligado a miles de administradores de sistemas a realizar parches de emergencia para proteger servidores corporativos, portales institucionales y sistemas de comercio electrónico.",
-          "El incidente ha vuelto a sacar a la luz la paradoja estructural que sostiene buena parte de la infraestructura digital planetaria: pese a estar presente en cerca del 70% de las páginas web operativas, la fundación encargada de mantener el código básico apenas cuenta con personal a jornada completa.",
-          "Especialistas en ciberseguridad advierten que el modelo de desarrollo abierto requiere una mayor implicación financiera por parte de las corporaciones privadas que construyen sus negocios sobre estas tecnologías gratuitas.",
-          "Las actualizaciones de corrección ya se encuentran disponibles y se recomienda su despliegue inmediato para evitar ejecuciones remotas de código no autorizado."
+          "El hallazgo de dos brechas críticas de seguridad bautizadas como PHP2Shell ha puesto en alerta a miles de administradores de sistemas en todo el mundo. Las vulnerabilidades descubiertas en PHP permiten la ejecución remota de código en servidores sin parchear, un riesgo de primer orden teniendo en cuenta que este veterano entorno de desarrollo sustenta aproximadamente al 70% de las páginas web operativas en el planeta, incluidas instalaciones masivas de WordPress, tiendas virtuales y portales de administraciones públicas.",
+          "La urgencia por desplegar las actualizaciones ha destapado una realidad que la comunidad tecnológica suele olvidar: la enorme desproporción entre la omnipresencia del software y los recursos dedicados a su custodia básica. La Fundación PHP, entidad sin ánimo de lucro responsable de supervisar la estabilidad del lenguaje, cuenta actualmente con una única persona contratada a jornada completa para gestionar el repositorio central.",
+          "El debate ha saltado con fuerza a plataformas de desarrolladores y redes especializadas, donde se cuestiona el modelo de las grandes corporaciones tecnológicas que construyen plataformas multimillonarias sobre bibliotecas de código abierto sin contribuir económicamente a su sostenimiento continuado ni a auditorías externas de seguridad periódicas.",
+          "Los expertos en ciberseguridad han recomendado a todas las organizaciones actualizar sus versiones de PHP de inmediato para mitigar el vector de ataque y exigen que la industria establezca fondos estructurales obligatorios para apuntalar las piezas de infraestructura de las que depende el tráfico web global."
         ],
-        "whatHappened": "Se detectan dos brechas críticas de seguridad en PHP, el lenguaje en el que se basan la mayoría de webs mundiales, reabriendo el debate sobre el apoyo al código abierto.",
-        "whyItMatters": "Evidencia cómo infraestructuras esenciales para la economía digital global dependen de equipos de desarrollo desproporcionadamente reducidos.",
-        "perspectives": "Expertos en seguridad piden a las empresas multinacionales destinar fondos a la auditoría continuada de los proyectos de software libre esenciales."
+        "whatHappened": "Dos fallos críticos en PHP han obligado a parches urgentes en un software que mueve el 70% de la web, destapando que su fundación solo tiene un empleado a jornada completa.",
+        "whyItMatters": "Afecta a la ciberseguridad directa de millones de sitios en internet que almacenan datos de usuarios y compras cotidianas.",
+        "perspectives": "La comunidad de desarrolladores denuncia la falta de mecenazgo de las grandes tecnológicas en proyectos abiertos de los que se benefician de forma masiva."
       },
       "sources": [
         {
@@ -451,74 +451,116 @@
       ]
     },
     {
+      "id": "vir-2",
+      "category": "viral",
+      "importance": 3,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Refleja declaraciones del consejero delegado de Reddit y la tendencia de los buscadores con inteligencia artificial a canibalizar el tráfico sin remitir usuarios a los sitios de origen.",
+      "es": {
+        "headline": "El CEO de Reddit advierte del declive de la web abierta tras el avance de los resúmenes por IA",
+        "summary": "Steve Huffman afirma que las respuestas generativas de los buscadores no devuelven tráfico a las comunidades y defiende el blindaje del contenido propio.",
+        "fullArticle": [
+          "Durante más de una década, una de las costumbres más extendidas entre los internautas para resolver problemas prácticos consistía en añadir la palabra 'reddit' al final de cualquier consulta en Google para acceder a debates reales de otros usuarios. Ese mecanismo habitual está cambiando con rapidez debido a la integración masiva de resúmenes generados por inteligencia artificial en la página de resultados de búsqueda.",
+          "El consejero delegado de Reddit, Steve Huffman, ha puesto el foco en la fractura del contrato tradicional de internet al asegurar que el modo de respuestas con IA no genera tráfico ni para su plataforma ni para el resto de creadores de contenido. Según Huffman, los motores de búsqueda extraen los datos de los foros para responder directamente sin proporcionar clics salientes a las fuentes originales.",
+          "Como consecuencia de esta dinámica, Reddit y otras grandes plataformas comunitarias han comenzado a restringir el acceso libre de los rastreadores web a sus archivos históricos, exigiendo acuerdos económicos de licencia para que las tecnológicas puedan entrenar sus modelos o mostrar fragmentos de conversaciones en tiempo real.",
+          "Esta estrategia consolida la fragmentación de la red hacia entornos cerrados bajo registro previo o suscripción, marcando lo que muchos analistas consideran el fin definitivo del modelo de hipertexto abierto sobre el que nació la World Wide Web."
+        ],
+        "whatHappened": "El CEO de Reddit alertó sobre cómo los resúmenes de inteligencia artificial están rompiendo la web abierta al absorber información sin devolver visitas a los foros.",
+        "whyItMatters": "Modifica la forma en la que los ciudadanos buscan soluciones cotidianas en internet y acelera el cierre de contenidos detrás de muros de registro.",
+        "perspectives": "Las plataformas defienden el cobro por sus datos ante la canibalización de visitas, mientras las empresas de IA sostienen que sus resúmenes mejoran la eficiencia de búsqueda del internauta."
+      },
+      "sources": [
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
+          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
+        }
+      ]
+    },
+    {
       "id": "gta-1",
       "category": "gtavi",
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/15/20261215146534_1.jpg",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/15/avenged-sevenfold-responds-gta-6-metal-station-1797363551696.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura especializada del sector del videojuego centrada en la evolución de métricas de usuarios simultáneos en Steam y el impacto comercial de Rockstar Games.",
+      "biasAnalysis": "Declaraciones públicas cruzadas entre músicos sobre la selección de emisoras de radio de Grand Theft Auto VI recogidas por prensa especializada en entretenimiento.",
       "es": {
-        "headline": "El fenómeno de GTA VI revitaliza el consumo y las cifras de jugadores de entregas anteriores en PC",
-        "summary": "Títulos históricos del catálogo de Rockstar Games registran nuevos picos absolutos de usuarios activos en la plataforma Steam.",
+        "headline": "La selección musical de la emisora de metal de GTA 6 desata la polémica entre bandas históricas",
+        "summary": "Kerry King, guitarrista de Slayer, desvela que vetó a grupos de la emisora que copresenta en el juego de Rockstar Games, provocando la reacción de Avenged Sevenfold.",
         "fullArticle": [
-          "El impacto generado por la llegada de Grand Theft Auto VI a las consolas de nueva generación está teniendo una repercusión directa e inusual en el mercado de juegos para ordenador.",
-          "Según los registros de la plataforma Steam, entregas anteriores de la saga como Grand Theft Auto IV o Red Dead Redemption 2 han pulverizado sus propios récords históricos de jugadores simultáneos durante las últimas semanas.",
-          "Analistas del sector atribuyen esta tendencia al deseo de la comunidad de usuarios de PC de amenizar la espera hasta la futura confirmación comercial del lanzamiento oficial del título en ordenadores.",
-          "El fenómeno demuestra la capacidad de arrastre comercial que posee la franquicia, impulsando la actividad general dentro del sector del entretenimiento interactivo."
+          "La música y las emisoras de radio ficticias de la franquicia Grand Theft Auto han sido históricamente una de las señas de identidad más mimadas por Rockstar Games. Con vistas al universo musical de Grand Theft Auto VI, los entresijos de su banda sonora han saltado al debate público tras las declaraciones del célebre guitarrista de la banda Slayer, Kerry King.",
+          "El músico estadounidense reveló que durante el proceso de comisariado y locución de la estación de rock y metal pesado que conduce en el juego ejerció su derecho de veto sobre diversas bandas y temas que no encajaban con su criterio artístico ni con el sonido que pretendía plasmar en el dial ficticio del estado de Leonida.",
+          "Las declaraciones tuvieron respuesta casi inmediata por parte de M. Shadows, líder y vocalista de Avenged Sevenfold, quien sugirió en redes sociales que su formación había sido una de las excluidas por las decisiones del guitarrista de Slayer, reabriendo una vieja discusión estética dentro de la comunidad de música alternativa.",
+          "El debate refleja la enorme trascendencia cultural que los videojuegos de gran presupuesto ostentan en la actualidad, donde aparecer en la lista de reproducción de un título de Rockstar Games garantiza una difusión global comparable a los mayores canales de distribución musical."
         ],
-        "whatHappened": "Los juegos anteriores de la saga registran récords históricos de jugadores en Steam impulsados por la expectativa global en torno a GTA VI.",
-        "whyItMatters": "Ilustra el impacto cultural y económico transversal que genera la franquicia en toda la industria del videojuego.",
-        "perspectives": "Analistas de la industria señalan la solidez del catálogo clásico de Rockstar como amortiguador comercial en el mercado del juego en PC."
+        "whatHappened": "El guitarrista Kerry King confirmó que vetó temas en la emisora de metal de GTA 6 que copresenta, provocando la respuesta del vocalista de Avenged Sevenfold.",
+        "whyItMatters": "Muestra el impacto del juego como plataforma musical global con capacidad de influir en listas de éxitos y audiencias millonarias.",
+        "perspectives": "King reivindica su derecho creativo como responsable de la emisora en el juego, mientras bandas excluidas señalan la rigidez de ciertos criterios dentro del género."
       },
       "sources": [
         {
-          "name": "Vandal",
+          "name": "IGN Games",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026349013/gta-6-impulso-el-numero-de-jugadores-de-gta-4-y-red-dead-redemption-2-en-steam-batieron-sus-records-historicos/",
-          "originalTitle": "GTA 6 impulsó el número de jugadores de GTA 4 y Red Dead Redemption 2 en Steam: batieron sus récords históricos"
+          "url": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
+          "originalTitle": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station"
         }
       ]
     },
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/15/202612151216355_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/15/202612151951574_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información corporativa de desarrollo de software interactivo basada en declaraciones oficiales emitidas durante los Game Awards.",
+      "biasAnalysis": "Detalles técnicos y de diseño confirmados oficialmente por el estudio polaco CD Projekt RED en comunicaciones oficiales para el público.",
       "es": {
-        "headline": "Saber Interactive reafirma la ambición técnica del remake de Star Wars: Knights of the Old Republic",
-        "summary": "El equipo de desarrollo defiende la magnitud del proyecto tras la publicación de un nuevo avance técnico durante las galas del sector.",
+        "headline": "CD Projekt RED confirma que The Witcher 4 contará con dos grandes regiones de mundo abierto",
+        "summary": "El título protagonizado por Ciri permitirá explorar tanto el reino de Kovir como su tierra natal de Cintra con enfoques visuales y narrativos diferenciados.",
         "fullArticle": [
-          "Tras meses de incerteza sobre el estado de producción, el estudio Saber Interactive ha reiterado su compromiso con la revisión integral del clásico del rol ambientado en el universo de Star Wars.",
-          "Portavoces del estudio de desarrollo han asegurado que el proyecto busca convertirse en una de las reediciones más ambiciosas jamás abordadas en el ámbito del videojuego de gran presupuesto.",
-          "La actualización técnica incluirá una reconstrucción completa de los entornos gráficos, los sistemas de combate y el apartado sonoro, respetando la narrativa original alabada por los aficionados.",
-          "Con esta presentación, la editora disipa los rumores sobre una hipotética cancelación y fija las bases para su lanzamiento multiplataforma."
+          "El estudio polaco CD Projekt RED ha desvelado nuevos detalles sobre la estructura de exploración de The Witcher 4, la esperada continuación de su célebre franquicia de rol de fantasía oscura. La compañía ha confirmado que el juego no se desarrollará sobre un único mapa monolítico, sino que dividirá su experiencia principal entre dos amplias regiones de mundo abierto claramente diferenciadas: Cintra y Kovir.",
+          "La trama, que estará protagonizada por Ciri, llevará a los jugadores a recorrer Cintra, su tierra de origen marcada por la guerra y las intrigas políticas del continente, así como el reino norteño de Kovir, una región rica, costera y caracterizada por un entorno alpino y urbano inédito en las entregas anteriores.",
+          "Esta arquitectura de mundo abierto recuerda a la aproximación técnica que el estudio utilizó en The Witcher 3 con Velen y las islas Skellige, permitiendo optimizar el rendimiento gráfico del motor Unreal Engine 5 y concentrar los recursos de ambientación sin sacrificar la escala geográfica.",
+          "El anuncio llega tras la expectación generada en la reciente gala de The Game Awards, donde se confirmó además la participación de la artista Lady Gaga en el elenco interpretativo como Aurelia, gobernadora de Cintra, reforzando la ambición narrativa de la producción."
         ],
-        "whatHappened": "Saber Interactive reafirma que el remake de Star Wars KOTOR sigue en marcha con elevadas ambiciones técnicas.",
-        "whyItMatters": "Tranquiliza a la comunidad de jugadores tras las dudas planteadas por el cambio de estudio de desarrollo durante la producción del título.",
-        "perspectives": "Los desarrolladores apuestan por la máxima fidelidad al clásico elevando los estándares de producción de la generación actual."
+        "whatHappened": "CD Projekt RED confirmó que The Witcher 4 tendrá dos mundos abiertos separados: Cintra y Kovir, con Ciri al frente del protagonismo.",
+        "whyItMatters": "Sienta las bases técnicas de uno de los desarrollos de rol más esperados de la generación de consolas.",
+        "perspectives": "La comunidad de jugadores aplaude la diversificación de escenarios frente a la saturación de mundos abiertos vacíos sin entidad visual propia."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026349010/star-wars-kotor-remake-recupera-a-un-clasico-y-en-saber-prometen-que-sera-el-mayor-remake-de-la-historia/",
-          "originalTitle": "Star Wars KOTOR Remake recupera a un clásico y en Saber prometen que será 'el mayor remake de la historia'"
+          "url": "https://vandal.elespanol.com/noticia/2026349020/the-witcher-4-tendra-dos-regiones-de-mundo-abierto-anuncia-cd-projekt-red/",
+          "originalTitle": "The Witcher 4 tendr dos regiones de mundo abierto, anuncia CD Projekt RED"
+        },
+        {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026349016/lady-gaga-jugo-a-the-witcher-antes-de-su-papel-en-the-witcher-4-y-evita-aclarar-si-cantara-en-el-rpg/",
+          "originalTitle": "Lady Gaga jug a The Witcher antes de su papel en The Witcher 4 y evita aclarar si cantar en el RPG"
         }
       ]
     },
@@ -529,74 +571,68 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/8d1b7b/captura-de-pantalla-2026-12-15-a-las-12.55.09/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/c78dd3/jarmoluk-money-256319/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de producto tecnológico. Se expone de forma objetiva la competencia comercial entre gigantes tecnológicos por dominar la ejecución proactiva de tareas informáticas.",
+      "biasAnalysis": "Noticia contrastada a partir de los avisos remitidos por las entidades bancarias españolas a sus clientes tras la brecha en la pasarela de pagos Redsys.",
       "es": {
-        "headline": "Google y OpenAI presentan asistentes capaces de operar ordenadores mediante instrucciones de voz",
-        "summary": "El lanzamiento de Gemini Agent y Skydive marca la transición desde los chats tradicionales hacia agentes proactivos que ejecutan tareas complejas.",
+        "headline": "La banca española notifica a los usuarios afectados por el ciberataque a la pasarela Redsys",
+        "summary": "Las entidades financieras activan protocolos de bloqueo preventivo y renovación de plásticos tras detectarse la exposición de unas 500.000 tarjetas bancarias.",
         "fullArticle": [
-          "La industria de la inteligencia artificial ha dado un paso decisivo hacia los denominados 'agentes autónomos' con las recientes presentaciones de Google y OpenAI.",
-          "Por un lado, Google ha anunciado el despliegue de Gemini Agent, una herramienta integrada orientada a gestionar de forma proactiva el correo electrónico, la agenda personal y las compras del usuario a través de un único hilo de interacción.",
-          "Por otro lado, la tecnología Skydive de OpenAI propone la navegación y el control directo del sistema operativo del ordenador mediante órdenes de voz en lenguaje natural, prescindiendo del ratón tradicional.",
-          "Ambas propuestas abren un nuevo frente competitivo centrado en reducir la fricción entre la intención del usuario y la ejecución técnica en entornos de escritorio."
+          "Las principales entidades financieras que operan en el mercado español han comenzado a enviar comunicaciones personalizadas a aquellos clientes cuyos datos bancarios se vieron potencialmente comprometidos tras el reciente incidente de ciberseguridad registrado en la infraestructura técnica de Redsys, la pasarela mayoritaria de procesamiento de pagos con tarjeta en España.",
+          "Las estimaciones técnicas sitúan en torno a 500.000 el número de tarjetas cuyos identificadores pudieron quedar al descubierto tras la intrusión cibernética. En respuesta, los bancos están procediendo al bloqueo cautelar inmediato de las tarjetas afectadas y a la emisión de nuevos plásticos sin coste para el titular, además de reforzar los sistemas de monitorización de fraude en compras en línea.",
+          "En sus notificaciones, los servicios de seguridad bancaria recuerdan a los usuarios que las entidades nunca solicitan números PIN, códigos de seguridad CVV ni claves de acceso recibidas por mensaje SMS a través de llamadas o correos no verificados, instando a desconfiar de intentos de suplantación oportunistas.",
+          "El Instituto Nacional de Ciberseguridad (INCIBE) y el Banco de España siguen de cerca las actuaciones técnicas para verificar la integridad del sistema nacional de cobros con TPV y pasarelas digitales, que procesa millones de operaciones diarias durante el periodo de compras navideñas."
         ],
-        "whatHappened": "Las grandes tecnológicas lanzan herramientas de inteligencia artificial diseñadas para tomar el control proactivo de agendas y sistemas operativos mediante la voz.",
-        "whyItMatters": "Modifica radicalmente la interacción hombre-máquina al convertir al software en un operador ejecutor y no solo en un asistente conversacional.",
-        "perspectives": "Las compañías destacan las ganancias de productividad mientras expertos en privacidad urgen a verificar los permisos de ejecución delegados a las IA."
+        "whatHappened": "Los bancos españoles han empezado a sustituir tarjetas y alertar a clientes afectados tras la exposición de 500.000 tarjetas en el ataque a Redsys.",
+        "whyItMatters": "Afecta a la seguridad del dinero y de las compras cotidianas de miles de familias en plena campaña de consumo navideño.",
+        "perspectives": "Las entidades aseguran que el dinero está protegido y los cargos fraudulentos serán devueltos, mientras se exige mayor blindaje a los intermediarios tecnológicos de pago."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
-          "originalTitle": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras"
-        },
-        {
-          "name": "Xataka",
-          "bias": "center",
-          "url": "https://www.xataka.com/robotica-e-ia/como-activar-chatgpt-skydive-espana-requisitos-pasos-para-controlar-mac-solo-voz",
-          "originalTitle": "Cómo activar ChatGPT Skydive en España: requisitos y pasos para controlar el Mac solo con la voz"
+          "url": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
+          "originalTitle": "Mi banco acaba de confirmar que mi tarjeta es una de las afectadas en el ciberataque a Redsys. Esto es lo que me han contado"
         }
       ]
     },
     {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/b1e9d6/android-auto/1024_2000.png",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Actualización de software de consumo tratada con transparencia descriptiva sobre las novedades estéticas y funcionales introducidas en el vehículo.",
+      "biasAnalysis": "Hecho corporativo contrastado mediante los anuncios públicos de The New York Times y Google sobre la resolución de derechos de explotación para IA.",
       "es": {
-        "headline": "Android Auto inicia el despliegue de su mayor rediseño visual enfocado en la usabilidad al volante",
-        "summary": "La nueva versión introduce la opción de modo claro, navegación en pantalla completa y una integración de la IA menos intrusiva para el conductor.",
+        "headline": "The New York Times y Google firman un acuerdo plurianual para el entrenamiento y uso de noticias en IA",
+        "summary": "El rotativo neoyorquino autoriza al gigante tecnológico a utilizar sus contenidos y publicar resúmenes en sus herramientas generativas.",
         "fullArticle": [
-          "Google ha comenzado la distribución de la actualización de la interfaz de Android Auto que renovará la experiencia visual en las pantallas de los vehículos compatibles.",
-          "Entre las novedades más destacadas se incluye por primera vez la opción de seleccionar un tema claro para la navegación diurna, así como la posibilidad de expandir los mapas a pantalla completa minimizando las barras secundarias.",
-          "Asimismo, la compañía ha ajustado las interacciones de su asistente inteligente para evitar distracciones innecesarias durante la conducción, dando prioridad a las notificaciones de tráfico y seguridad.",
-          "La versión se encuentra disponible inicialmente para usuarios del programa beta de pruebas antes de iniciar su despliegue general para el gran público."
+          "The New York Times ha anunciado la firma de un acuerdo estratégico plurianual de licencia con Google para regular el uso de sus contenidos periodísticos dentro de los ecosistemas de inteligencia artificial de la tecnológica estadounidense. El pacto marca un viraje de calado en la política de protección de propiedad intelectual del diario, que mantiene en paralelo litigios abiertos con otros agentes del sector.",
+          "En virtud de este convenio de explotación de contenidos, Google podrá entrenar sus modelos lingüísticos fundacionales utilizando el archivo y los artículos diarios del periódico, además de integrar resúmenes y extractos directos en productos comerciales como Gemini y las respuestas de búsqueda sintetizadas.",
+          "Aunque los términos económicos específicos no han sido hechos públicos, el entendimiento supone el segundo gran acuerdo comercial de estas características suscrito por The New York Times, demostrando que los grandes conglomerados editoriales exploran acuerdos comerciales directos como vía de monetización ante la pérdida de tráfico directo.",
+          "La alianza marca una pauta relevante para el conjunto del periodismo global, que debate si la vía judicial o la negociación de cánones privados de licencia representa la mejor defensa para preservar la sostenibilidad económica de las salas de redacción frente a la IA generativa."
         ],
-        "whatHappened": "Android Auto renueva su diseño incorporando modo claro, mapas expandidos e interacciones de IA simplificadas.",
-        "whyItMatters": "Mejora la legibilidad y la seguridad vial de millones de conductores que utilizan el sistema de infotenimiento a diario.",
-        "perspectives": "Los usuarios valoran positivamente la opción de personalizar el contraste del mapa en función de la visibilidad diurna."
+        "whatHappened": "The New York Times cerró un acuerdo multianual para permitir que Google entrene su IA y muestre extractos de sus noticias.",
+        "whyItMatters": "Sienta un precedente en la remuneración que las grandes plataformas de IA deben pagar a los creadores de información de calidad.",
+        "perspectives": "Los defensores del acuerdo señalan la necesidad de asegurar ingresos directos estables, mientras críticos cuestionan que entregar el corpus informativo refuerce el monopolio tecnológico de la distribución."
       },
       "sources": [
         {
-          "name": "Xataka",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.xataka.com/automovil/android-auto-despliega-su-mayor-rediseno-anos-modo-claro-mapas-a-pantalla-completa-gemini-invasivo",
-          "originalTitle": "Android Auto despliega su mayor rediseño en años: modo claro, mapas a pantalla completa y un Gemini menos invasivo"
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "originalTitle": "The New York Times reaches AI licensing deal with Google"
         }
       ]
     },
@@ -607,32 +643,43 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/PDGWH54IFFBGFOTJAN2ZMFKCEU.jpg?auth=533047557a8a3c3f87f4bdc9b0de91298e4b0f06d8d90c4c5f2744e1a832160d",
+      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250063_233031_video_1200.mp4",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Crónica de la actualidad deportiva mundial con foco en las iniciativas de gobernanza institucional de la sindicación de futbolistas profesionales.",
+      "biasAnalysis": "Crónica de resultados deportivos oficiales de la eliminatoria de Copa del Rey sin sesgo ideológico.",
       "es": {
-        "headline": "FIFPRO propone trasladar a la FIFA la redistribución del 1% de los ingresos mundiales del fútbol",
-        "summary": "El sindicato de futbolistas plantea la creación de un fondo de solidaridad global destinado a mejorar la estabilidad de los profesionales modestos.",
+        "headline": "Sorpresas en la Copa del Rey con la eliminación del Villarreal y el pase del Sevilla en penaltis",
+        "summary": "El modesto Antequera dejó fuera de combate al conjunto castellonense en El Maulí mientras Fran González salvó al cuadro hispalense ante el Cartagena.",
         "fullArticle": [
-          "La organización mundial de futbolistas (FIFPRO) trasladará esta semana al Consejo de la FIFA una propuesta calificada de estructural por los representantes de los deportistas.",
-          "La iniciativa plantea detraer el 1% de los ingresos totales generados por la industria del fútbol mundial para crear un fondo común de solidaridad.",
-          "Según los cálculos del propio colectivo, la medida beneficiaría directamente al 97% de los futbolistas profesionales del planeta, especialmente en ligas con menores recursos financieros o inestabilidad salarial.",
-          "La propuesta busca paliar las acusadas brechas económicas existentes entre la elite del fútbol internacional y la realidad cotidiana de miles de profesionales de categorías inferiores."
+          "La jornada de Copa del Rey ha dejado una de las grandes campanadas de la temporada futbolística con la eliminación del Villarreal a manos del Antequera en el estadio de El Maulí. El conjunto andaluz aguantó el empuje del equipo de Primera División y logró el pase a la siguiente ronda gracias a una soberbia actuación de su guardameta Fer Pérez, que detuvo una pena máxima durante el tiempo reglamentario y volvió a resultar determinante en la posterior tanda de penaltis.",
+          "Por su parte, el Sevilla FC evitó el naufragio en su visita a Cartagena firmando una angustiosa clasificación también desde los once metros. El guardameta sevillista Fran González se erigió en el héroe del cruce al desviar dos lanzamientos y forzar el error en otros dos, solventando una eliminatoria trabada que puso a prueba la resistencia del bloque nervionense.",
+          "Asimismo, el choque marcado por una densa niebla en el que Cancelo y Gabriel Jesús encarrilaron el triunfo para los catalanes acabó con el defensa luso expulsado en un tramo final caliente, sellando otra intensa noche del torneo copero."
         ],
-        "whatHappened": "FIFPRO presenta a la FIFA un proyecto para redistribuir el 1% de los recursos del fútbol entre la gran mayoría de futbolistas modestos.",
-        "whyItMatters": "Plantea un modelo de reparto más equitativo para respaldar la estabilidad financiera de los profesionales en ligas menores.",
-        "perspectives": "Los representantes de los jugadores defienden el carácter redistributivo del fondo frente a la concentración de recursos en la elite."
+        "whatHappened": "El Antequera eliminó al Villarreal en la tanda de penaltis de la Copa del Rey y el Sevilla superó su cruce ante el Cartagena gracias a su portero.",
+        "whyItMatters": "Mantiene viva la mística del torneo eliminatorio con equipos de categorías inferiores desbancando a clubes de Primera División.",
+        "perspectives": "La satisfacción deportiva en Antequera contrasta con la preocupación en los clubes de máxima categoría por la fatiga y el peligro de las rotaciones."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/internacional/medida-revolucionaria-de-los-futbolistas-con-fifa-f202612-n/",
-          "originalTitle": "Medida revolucionaria de los futbolistas con FIFA"
+          "url": "https://as.com/futbol/antequerazo-en-el-mauli-f202612-n/",
+          "originalTitle": "¡Antequerazo en El Maulí!"
+        },
+        {
+          "name": "AS Deportes",
+          "bias": "center",
+          "url": "https://as.com/futbol/copa_del_rey/gigante-fran-gonzalez-f202612-n/",
+          "originalTitle": "Gigante Fran González"
+        },
+        {
+          "name": "AS Deportes",
+          "bias": "center",
+          "url": "https://as.com/futbol/copa_del_rey/la-sociedad-de-la-niebla-f202612-n/",
+          "originalTitle": "La sociedad de la niebla"
         }
       ]
     }
