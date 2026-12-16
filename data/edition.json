@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T08:25:24.716Z",
-  "dailyDigest": "La actualidad nacional queda marcada por la sentencia de la Audiencia Nacional sobre la operación Kitchen y por los primeros avances en el traspaso de poderes gubernamentales. En el ámbito internacional y tecnológico, destacan las divisiones diplomáticas en el G20 y los debates en torno al entrenamiento masivo de modelos de inteligencia artificial.",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T23:42:47.126Z",
+  "dailyDigest": "La actualidad nacional queda marcada por el impacto de la sentencia del 'caso Kitchen' y las peticiones judiciales sobre representantes políticos, mientras el ámbito internacional registra avances diplomáticos y la jornada tecnológica aborda la seguridad digital en España.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,33 +10,27 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/DOEXAEG4EVHLZIMYNPHYLDAB54.jpg?auth=c6223d718ed9cdd06f7126299b46ec7618ade0af1c8ccb21e2306fd5132bf1cc",
+      "imageUrl": "https://static.eldiario.es/clip/b4fb00a0-0492-4f60-9ab0-2086112e9729_16-9-discover-aspect-ratio_default_0_x574y239.jpg",
       "biasDistribution": {
         "left": 2,
         "center": 1,
-        "right": 1
+        "right": 2
       },
-      "biasAnalysis": "La condena al exministro Jorge Fernández Díaz es recogida ampliamente por toda la prensa nacional. Mientras las cabeceras de izquierda destacan la responsabilidad institucional y los abusos policiales bajo el mandato del PP, los diarios conservadores enfatizan el respeto a la decisión judicial pero subrayan que la resolución es recurrible y aún no es firme.",
+      "biasAnalysis": "Los medios de izquierda destacan la responsabilidad institucional y la guerra sucia gubernamental en la etapa de Rajoy, mientras que la prensa de derecha enfatiza que Génova asume el respeto judicial y marca distancias respecto a responsabilidades del pasado.",
       "es": {
-        "headline": "La Audiencia Nacional condena a 12 años de prisión al exministro Fernández Díaz por el 'caso Kitchen'",
-        "summary": "El tribunal concluye que el Ministerio del Interior utilizó fondos reservados y un dispositivo policial ilegal para sustraer documentos incriminatorios al extesorero Luis Bárcenas.",
+        "headline": "La sentencia del 'caso Kitchen' condena a la cúpula de Interior mientras el PP desmarca su dirección actual",
+        "summary": "La Audiencia Nacional ha dictado sentencia imponiendo penas de prisión al exministro Jorge Fernández Díaz y a su cúpula policial por el operativo para sustraer pruebas al extesorero Luis Bárcenas.",
         "fullArticle": [
-          "La Audiencia Nacional ha dictado una resolución de notable trascendencia jurídica y política al condenar a 12 años de prisión al exministro del Interior Jorge Fernández Díaz y a su número dos, Francisco Martínez, por su implicación directa en la denominada 'operación Kitchen'. El fallo judicial considera probado que la cúpula del departamento de Interior articuló una trama ilegal concebida para obstaculizar el avance de las investigaciones judiciales sobre la financiación irregular del Partido Popular.",
-          "Según detalla la sentencia, el operativo clandestino desplegó recursos policiales y empleó partidas procedentes de los fondos reservados del Estado con el objetivo prioritario de sustraer al extesorero del PP, Luis Bárcenas, documentación y grabaciones que pudieran comprometer a la dirección del partido de la época. Entre los delitos atribuidos a las principales figuras condenadas figuran el descubrimiento y revelación de secretos, la malversación de caudales públicos y el encubrimiento.",
-          "El dictamen judicial concede un pleno respaldo probatorio al testimonio del inspector jefe Manuel Morocho, principal investigador de la trama Gürtel, quien durante años denunció maniobras de presión destinadas a entorpecer sus pesquisas. El tribunal absuelve, no obstante, a cuatro de los diez procesados en la causa, al tiempo que ratifica la gravedad institucional de unos hechos que supusieron una instrumentalización ilícita de los aparatos de seguridad del Estado.",
-          "En el terreno político, la resolución ha provocado reacciones contrapuestas. Desde la dirección del Partido Popular se ha manifestado el máximo respeto a las actuaciones judiciales, recordando que la sentencia no es firme y que puede ser objeto de recurso ante la Sala de Apelaciones y el Tribunal Supremo. Por su parte, formaciones de la izquierda constitucionalista han calificado el fallo como un hito imprescindible para depurar las responsabilidades derivadas del mal uso de las instituciones públicas."
+          "La Audiencia Nacional ha cerrado una de las instrucciones judiciales más complejas del panorama político español con la condena a doce años de prisión para el exministro del Interior Jorge Fernández Díaz, junto a otros altos cargos policiales de su etapa al frente del departamento. El fallo considera probado el despliegue de una estructura parapolicial financiada con fondos reservados destinada a sustraer información sensible en posesión del extesorero del Partido Popular, Luis Bárcenas.",
+          "La resolución judicial incide en que los hechos supusieron un uso ilícito de los recursos del Estado para obstaculizar investigaciones judiciales en curso relacionadas con la financiación de la formación política. A lo largo del dictamen, los magistrados detallan la cadena de mando y las actuaciones irregulares llevadas a cabo entre 2013 y 2015 por la cúpula del Ministerio.",
+          "Tras conocerse el fallo, el expresidente del Gobierno Mariano Rajoy expresó su respeto hacia la decisión de los tribunales, matizando que las responsabilidades políticas de aquel periodo fueron sustanciadas en su momento. Por su parte, la actual dirección del Partido Popular reafirmó su acatamiento de las resoluciones judiciales, remarcando la profunda renovación interna efectuada desde entonces y desvinculando la gestión actual de las conductas juzgadas.",
+          "En el plano parlamentario, la oposición y el PSOE han exigido responsabilidades adicionales y han anunciado que solicitarán medidas cautelares para el ingreso inmediato en prisión de los condenados. El caso se encamina ahora hacia la fase de recursos ante la Sala de Apelaciones y el Tribunal Supremo."
         ],
-        "whatHappened": "La Audiencia Nacional ha condenado a 12 años de cárcel a Jorge Fernández Díaz y a Francisco Martínez por organizar el espionaje ilegal al extesorero Luis Bárcenas.",
-        "whyItMatters": "Establece la responsabilidad penal de una cúpula ministerial por el uso ilícito de recursos y fondos del Estado para beneficiar a una formación política.",
-        "perspectives": "La izquierda enfatiza la gravedad institucional del mal uso policial; la derecha recalca el acatamiento de la sentencia pero recuerda que no es firme y cabe recurso."
+        "whatHappened": "La Audiencia Nacional ha condenado a 12 años de prisión al exministro Jorge Fernández Díaz por el uso de fondos reservados y medios policiales para espiar a Luis Bárcenas.",
+        "whyItMatters": "Establece un antecedente clave sobre el uso de las instituciones del Estado y la responsabilidad penal de los altos cargos gubernamentales.",
+        "perspectives": "La izquierda pide el ingreso inmediato en prisión y enfatiza la responsabilidad del gabinete de Rajoy; el centro y la derecha acatan el fallo pero sostienen que las responsabilidades políticas ya fueron asumidas en el pasado."
       },
       "sources": [
-        {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
-          "originalTitle": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos"
-        },
         {
           "name": "elDiario.es",
           "bias": "left",
@@ -44,16 +38,28 @@
           "originalTitle": "La Justicia sentencia la guerra sucia del PP para sabotear la investigación de su mayor caso de corrupción"
         },
         {
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
+          "originalTitle": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”"
+        },
+        {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-su-ex-numero-dos-por-caso-kitchen_7073768_0.html",
-          "originalTitle": "La Audiencia Nacional condena a 12 años de cárcel al exministro Fernández Díaz y su ex número dos por el caso Kitchen"
+          "url": "https://www.20minutos.es/nacional/genova-desvincula-rajoy-kitchen-defiende-que-no-corresponde-los-partidos-cuestionar-decisiones-judiciales_7074211_0.html",
+          "originalTitle": "Génova desvincula a Rajoy de la Kitchen y defiende que no corresponde a los partidos cuestionar decisiones judiciales"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/15/6b21b1c3e4d4d81f608b45a5.html",
-          "originalTitle": "La Justicia encarcela a la cloaca de Estado del Gobierno de Rajoy"
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b22efa2e4d4d8af348b4591.html",
+          "originalTitle": "Rajoy, testigo en el juicio y telón de fondo en la sentencia de 'Kitchen'"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/gamarra-afirma-feijoo-indultara-fernandez-diaz-confirma-20261216215110-nt.html",
+          "originalTitle": "Gamarra afirma que Feijóo no indultará a Fernández Díaz si se confirma su condena por la Kitchen"
         }
       ]
     },
@@ -63,81 +69,99 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/15/6b2119f7876b66-28912578.jpeg",
+      "verdict": "opinativo",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/5WICANKS25PCZOCFEYXOYMSTIE.jpg?auth=5d6358dfc3724e9346c40870bbe6407fa68875733593976ef33a8834d23aa75e",
       "biasDistribution": {
-        "left": 0,
+        "left": 2,
         "center": 1,
         "right": 1
       },
-      "biasAnalysis": "Cubierto de forma equilibrada por la prensa de centro y centro-derecha, el proceso de traspaso se presenta con un tono técnico. Las fuentes difieren levemente en cómo valorar la inclusión de negociadores de otras fuerzas políticas en las comisiones de trabajo.",
+      "biasAnalysis": "La cobertura de izquierda subraya la gravedad de las acusaciones de malversación procedentes del órgano europeo, mientras que Vox y medios de derecha denuncian motivación política tras la petición parlamentaria.",
       "es": {
-        "headline": "Gobierno y oposición conforman los equipos negociadores para articular el traspaso de poderes",
-        "summary": "Representantes del Ejecutivo saliente y de la alternativa parlamentaria inician las reuniones preliminares para coordinar la transición institucional y la prórroga de medidas económicas.",
+        "headline": "La Fiscalía Europea solicita a la Eurocámara levantar la inmunidad del eurodiputado Jorge Buxadé",
+        "summary": "El órgano comunitario requiere el suplicatorio para investigar posibles irregularidades vinculadas a la contratación pública y la gestión de fondos del grupo parlamentario.",
         "fullArticle": [
-          "Tras la conclusión del reciente proceso electoral, las comisiones de trabajo designadas por el Gobierno en funciones y la principal fuerza de la oposición han iniciado los contactos formales para estructurar el traspaso de poderes. Los equipos técnicos designados priorizarán la revisión del calendario legislativo pendiente y la continuidad de las decisiones administrativas fundamentales para evitar parálisis institucionales.",
-          "Entre las materias de tramitación urgente que figuran sobre la mesa de negociación destaca la prórroga del decreto marco de medidas económicas y sociales, cuya vigencia concluye a finales del presente mes. Desde la representación gubernamental se aboga por renovar el conjunto de instrumentos de apoyo, mientras que los portavoces económicos del equipo entrante solicitan un ajuste detallado para contener el gasto público no esencial.",
-          "La configuración de los grupos de trabajo incluye a expertos en materia constitucional, presupuestaria y de administración pública. El objetivo explicitado por ambas delegaciones consiste en garantizar un intercambio transparente de expedientes de Estado, coordinando la representación internacional de España durante el periodo interino.",
-          "Las sesiones continuarán desarrollándose a lo largo de los próximos días de forma discreta. Se prevé que antes del término de la semana se emita un comunicado conjunto en el que se detalle la hoja de ruta operativa para los ministerios clave y el estado de la tramitación de las directivas europeas con plazo límite de aplicación."
+          "La Fiscalía Europea ha formalizado ante la Presidencia del Parlamento Europeo la solicitud para retirar la inmunidad parlamentaria al eurodiputado de Vox, Jorge Buxadé. La medida busca permitir el avance de una investigación centrada en presuntas irregularidades en materia de contratación pública y uso de asignaciones económicas en el marco de la delegación europea.",
+          "La Presidenta de la Eurocámara, Roberta Metsola, ha comunicado oficialmente la recepción de la solicitud al pleno, iniciando el procedimiento administrativo habitual en estos casos. El expediente pasa ahora a estudio de la Comisión de Asuntos Jurídicos, encargada de emitir un informe previo antes de someter la decisión al voto final de la Cámara.",
+          "Desde la formación política afectada han rechazado de forma tajante cualquier irregularidad, defendiendo que todas las contrataciones de su delegación en Bruselas se han ajustado estrictamente a la legalidad y a la normativa comunitaria. Asimismo, atribuyeron el movimiento de la Fiscalía a un uso político institucional en el contexto del debate partidista español.",
+          "El trámite parlamentario para la resolución de peticiones de inmunidad suele extenderse durante varios meses. Durante este periodo, el diputado mantiene sus derechos de representación hasta que el pleno decida si concede o deniega la petición del órgano judicial europeo."
         ],
-        "whatHappened": "Se han designado los equipos negociadores entre el Ejecutivo saliente y el PP para organizar la transición de poder y definir la vigencia del decreto anticrisis.",
-        "whyItMatters": "Asegura el funcionamiento ininterrumpido de las instituciones y la estabilidad financiera pública durante el cambio de administración.",
-        "perspectives": "El Ejecutivo busca una transición ordenada manteniendo medidas sociales; la oposición reclama prudencia fiscal y un control exhaustivo del gasto presupuestario."
+        "whatHappened": "La Fiscalía Europea pide retirar la inmunidad a Jorge Buxadé para investigarlo por supuestas irregularidades en contratos públicos.",
+        "whyItMatters": "Afecta a la representación de partidos españoles en la Eurocámara y somete a examen el uso de fondos públicos europeos.",
+        "perspectives": "Las acusaciones se centran en el control de fondos comunitarios; Vox defiende la plena legalidad de las contrataciones y denuncia persecución política."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/bolanos-rubio-ezcurra-varela-asi-son-los-cuatro-negociadores-que-se-encargaran-traspaso-poderes-entre-sanchez-feijoo_7073607_0.html",
-          "originalTitle": "Así son los cuatro negociadores que se encargarán del traspaso de poderes de Sánchez a Feijóo"
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+          "originalTitle": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación"
         },
         {
-          "name": "ABC",
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html",
+          "originalTitle": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado"
+        },
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/internacional/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-para-ser-investigado_7074079_0.html",
+          "originalTitle": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé para investigar sus presuntos contratos irregulares"
+        },
+        {
+          "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.abc.es/espana/reunion-pedro-sanchez-feijoo-moncloa-directo-ultima-20261214084229-di.html",
-          "originalTitle": "Última hora sobre la actualidad política, en directo: traspaso de poderes entre Pedro Sánchez y Feijóo"
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+          "originalTitle": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\""
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/15/6b212acf1b71f8-08261197.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/14/6b1ff2b730fca2-06348772.r_d.1013-293-12425.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
-        "right": 0
+        "center": 1,
+        "right": 2
       },
-      "biasAnalysis": "Noticia de marcado carácter técnico y de servicios. Las informaciones proceden del administrador de infraestructuras ferroviarias (Adif) y no presentan sesgo partidista evidente.",
+      "biasAnalysis": "Enfoque eminentemente técnico e institucional en la cobertura del inicio formal de las reuniones administrativas entre equipos del Ejecutivo y los grupos representados.",
       "es": {
-        "headline": "Adif confirma la reapertura gradual de la línea de Alta Velocidad Madrid-Andalucía",
-        "summary": "El tráfico ferroviario entre Madrid y Córdoba se restablece con limitaciones de velocidad tras completarse las revisiones de seguridad en el tramo afectado por la avería de Urda.",
+        "headline": "Moncloa acoge la primera reunión para el traspaso de poderes e informes presupuestarios",
+        "summary": "Representantes del Gobierno en funciones y de las formaciones de la oposición inician los contactos institucionales para el intercambio de documentación técnica.",
         "fullArticle": [
-          "El Administrador de Infraestructuras Ferroviarias (Adif) ha anunciado el restablecimiento del servicio en la línea de Alta Velocidad que conecta Madrid con el sur de la península, interrumpido temporalmente tras el incidente técnico registrado a la altura de Urda. Las circulaciones se reanudarán de forma escalonada a partir de este jueves 17 de diciembre.",
-          "Durante las últimas jornadas, los equipos de ingenieros y mantenimiento han ejecutado un protocolo reforzado de auscultación en la vía, realizando análisis exhaustivos sobre la calidad del carril, la consolidación del balastro y el estado de las soldaduras. Estas actuaciones han permitido retirar quince de las veintidós restricciones temporales de velocidad que condicionaban el trayecto.",
-          "Las empresas operadoras que prestan servicio en el corredor comercial —Renfe, Iryo y Ouigo— han comenzado a reprogramar sus cuadros de horarios y la venta de billetes. La oferta regular de plazas irá incrementándose progresivamente hasta alcanzar la capacidad total del corredor, prevista para dentro de dos meses.",
-          "Tanto la gestora de la infraestructura como el Ministerio de Transportes han insistido en que la reapertura se realiza bajo las máximas garantías de seguridad operativa, manteniendo un plan de monitoreo continuado sobre los tramos que aún conservan limitaciones preventivas."
+          "El Palacio de la Moncloa alberga este jueves la reunión inicial de trabajo destinada a coordinar el traspaso de carteras y revisar el grado de ejecución del gasto público entre el Ejecutivo en funciones y los equipos designados por las principales fuerzas políticas del nuevo arco parlamentario.",
+          "Por parte del Gobierno saliente acuden los responsables de las áreas de Presidencia y Coordinación Institucional, Félix Bolaños y Diego Rubio. La delegación del Partido Popular acude encabezada por Marta Varela y Alma Ezcurra, con la prioridad de solicitar informes detallados sobre la liquidación presupuestaria del ejercicio corriente.",
+          "La representación de Vox participa a través de su interlocutora designada, Montserrat Lluis, completando la composición de la mesa de coordinación para el seguimiento de la transición administrativa y el intercambio de expedientes prioritarios.",
+          "Estas sesiones operativas forman parte del protocolo institucional previsto para garantizar la continuidad en el funcionamiento de los ministerios y preparar la presentación de las futuras cuentas públicas del próximo ejercicio."
         ],
-        "whatHappened": "Adif reabre el tráfico ferroviario de alta velocidad entre Madrid y Andalucía de forma paulatina tras concluir los trabajos de revisión técnica.",
-        "whyItMatters": "Recupera una de las principales arterias de transporte de viajeros de España en vísperas de las fechas navideñas de mayor movilidad.",
-        "perspectives": "Las administraciones destacan el rigor de las pruebas de seguridad; los viajeros exigen la pronta normalización del 100% de las frecuencias habitualmente prestadas."
+        "whatHappened": "Reunión institucional en la Moncloa entre el Gobierno saliente y representantes del PP y Vox para preparar el traspaso de poderes y revisar informes económicos.",
+        "whyItMatters": "Garantiza la estabilidad en el funcionamiento del Estado y sienta las bases de la negociación sobre la prórroga o elaboración de Presupuestos.",
+        "perspectives": "El Gobierno enfatiza la normalidad democrática del proceso; la oposición requiere máxima transparencia sobre la situación real de las cuentas del Estado."
       },
       "sources": [
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/adif-confirma-que-este-jueves-se-restablece-circulacion-linea-alta-velocidad-madrid-sevilla-tras-accidente-urda_7073547_0.html",
-          "originalTitle": "La Alta Velocidad entre Madrid y Andalucía reabre el 17 de diciembre de manera gradual"
+          "url": "https://www.20minutos.es/nacional/pp-pedira-informes-ejecucion-gasto-presupuestario-primera-reunion-con-moncloa-que-tendra-lugar-este-jueves_7074271_0.html",
+          "originalTitle": "La primera reunión en Moncloa para el traspaso será mañana: el PP pedirá informes para preparar los Presupuestos y asistirá Vox"
         },
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/calidad-carril-balastro-control-soldaduras-mas-auscultaciones-adif-extrema-celo-madrid-sevilla-tras-urda_7073713_0.html",
-          "originalTitle": "Calidad del carril y del balastro, control de soldaduras y más auscultaciones: Adif extrema el celo en la Madrid-Sevilla tras Urda"
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b22d703fc6c8363048b4597.html",
+          "originalTitle": "Castilla y León, primera CCAA de PP y Vox en aprobar sus Presupuestos tras tumbar 1.500 enmiendas de la oposición"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/castilla-leon/castilla-leon-primera-comunidad-gobierno-ppvox-tener-20261216213958-nt.html",
+          "originalTitle": "Castilla y León, primera comunidad con gobierno PP-Vox en tener presupuesto para 2027"
         }
       ]
     },
@@ -145,35 +169,35 @@
       "id": "esp-4",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b2165cd5d8ddportada-campo-concentracion-andalucia-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b22a77722176mejorar-fondo-de-foto-16-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación objetiva realizada por la plataforma de verificación Maldita.es. Se desmiente categóricamente un contenido viral que falsificaba el origen histórico y geográfico de una fotografía de la Segunda Guerra Mundial.",
+      "biasAnalysis": "Verificación objetiva del equipo de Maldita.es desmintiendo afirmaciones falsas difundidas en redes sociales sobre resoluciones judiciales inexistentes.",
       "es": {
-        "headline": "Desmentido: La imagen sobre cautivos en un recinto de concentración proviene de Mauthausen, no de Andalucía",
-        "summary": "Una verificación documental demuestra que la fotografía difundida en redes sociales fue captada por las fuerzas aliadas en Austria en mayo de 1945.",
+        "headline": "Desmentido el bulo sobre una supuesta condena a Vox a indemnizar a la periodista Silvia Intxaurrondo",
+        "summary": "Plataformas de verificación confirman que no existe ninguna sentencia ni demanda resuelta que obligue al partido a pagar 54.000 euros por daños y perjuicios.",
         "fullArticle": [
-          "En las últimas horas se ha extendido a través de diversos canales de comunicación digital un contenido engañoso que exhibe la imagen en blanco y negro de un grupo de prisioneros desnutridos. El texto adjunto a la publicación afirmaba falsamente que la instantánea correspondía a un centro de internamiento ubicado en territorio andaluz durante el siglo pasado.",
-          "El equipo de verificación de Maldita.es ha realizado una búsqueda inversa de imagen y ha consultado el catálogo oficial del Museo Memorial del Holocausto de Estados Unidos (USHMM). Los registros archivísticos confirman que la fotografía original fue tomada el 7 de mayo de 1945 en Ebensee, un subcampo dependiente del complejo de concentración nazi de Mauthausen, en Austria.",
-          "La toma documental registra el preciso instante de la liberación del recinto por parte de las tropas de la 80.ª División de Infantería del Ejército de los Estados Unidos. Aunque entre las víctimas de aquel recinto se encontraban ciudadanos de diversas nacionalidades europeas —incluidos republicanos españoles deportados—, la ubicación atribuida en las redes distorsiona la realidad histórica.",
-          "Los especialistas en análisis de desinformación recuerdan la importancia de verificar la procedencia de materiales de archivo antes de compartirlos, evitando así la instrumentación de imágenes históricas dramáticas con fines de manipulación del debate público."
+          "Durante las últimas horas ha circulado de forma masiva en redes sociales un contenido que afirmaba que la formación política Vox había sido condenada por la justicia a pagar una indemnización de 54.000 euros a la periodista Silvia Intxaurrondo por supuestos daños y perjuicios.",
+          "El equipo de verificación de Maldita.es ha analizado las afirmaciones publicadas por cuentas difusoras de este tipo de contenidos y ha constatado que no existe ningún registro judicial ni constancia oficial de tal proceso o condena en los tribunales españoles.",
+          "La desinformación se originó a partir de publicaciones en perfiles no verificados que combinaban imágenes de los implicados con textos falsos presentados como resoluciones judiciales reales, una práctica habitual en campañas de desinformación digital.",
+          "Los verificadores recuerdan la importancia de acudir a fuentes de información oficiales y contrastadas ante titulares llamativos que buscan generar virulencia o engaño en redes sociales."
         ],
-        "whatHappened": "Se ha desmentido un bulo viral que afirmaba que una foto de prisioneros desnutridos pertenecía a un campo de concentración en Andalucía; era del campo nazi de Ebensee (Austria).",
-        "whyItMatters": "Combate la desinformación histórica y previene la manipulación de contenidos visuales del Holocausto en las plataformas digitales.",
-        "perspectives": "Los verificadores independientes alertan del riesgo de descontextualizar imágenes de archivos históricos para generar desinformación en las redes."
+        "whatHappened": "Verificadores confirman la falsedad del mensaje viral que atribuía a Vox una indemnización judicial a la periodista Silvia Intxaurrondo.",
+        "whyItMatters": "Evidencia los peligros de la manipulación en redes sociales y la proliferación de sentencias judiciales ficticias creadas para generar engagement.",
+        "perspectives": "No hay disputa partidista al tratarse de un hecho objetivamente desmentido por verificadores independientes."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/malditobulo/20261215/una-fotografia-muestra-a-espanoles-en-uno-de-los-52-campos-de-concentracion-de-andalucia/",
-          "originalTitle": "No, esta imagen no muestra a prisioneros en Andalucía: es de un campo de concentración nazi de Mauthausen (Austria)"
+          "url": "https://maldita.es/desinfo/20261216/abascal-es-condenado-indemnizar-a-la-periodista-intxaurrondo-54-mil-euros/",
+          "originalTitle": "No hay rastro de que Vox haya sido condenado a indemnizar con 54.000 euros a Silvia Intxaurrondo “por daños y perjuicios”"
         }
       ]
     },
@@ -184,65 +208,59 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "La cobertura de la cumbre refleja las notables discrepancias tácticas entre la delegación estadounidense y sus aliados europeos respecto a la hoja de ruta para la paz en Ucrania.",
+      "biasAnalysis": "Cobertura basada en comunicados oficiales de Naciones Unidas e informes militares sobre el incidente en la zona fronteriza de los Altos del Golán.",
       "es": {
-        "headline": "La cumbre del G20 concluye marcada por las desavenencias diplomáticas sobre la guerra en Ucrania",
-        "summary": "Los mandatarios reunidos en Miami cierran el encuentro multilateral sin consensos de alcance en materia de regulación tecnológica y con posturas divergentes sobre el conflicto europeo.",
+        "headline": "Cuatro cascos azules de la ONU fallecen en el sur de Siria por fuego de artillería israelí",
+        "summary": "La misión de Naciones Unidas ha confirmado el fallecimiento de cuatro integrantes nepaleses tras el impacto de proyectiles en su posición en los Altos del Golán.",
         "fullArticle": [
-          "La cumbre de jefes de Estado y de Gobierno del G20 celebrada en Miami ha finalizado con evidentes fricciones diplomáticas entre la administración estadounidense y sus principales socios occidentales. Las discrepancias relativas a la estrategia negociadora para poner fin a la guerra de Ucrania dominaron las sesiones a puerta cerrada, eclipsando otros puntos del temario multilateral.",
-          "Durante su comparecencia final, la presidencia del encuentro sostuvo que existen condiciones para explorar un entendimiento negociado con Moscú, señalando discrepancias en la disposición negociadora de las autoridades de Kiev. Estas afirmaciones han sido recibidas con reserva por las delegaciones de la Unión Europea, que reiteran el principio de que cualquier acuerdo debe contar con el respaldo incondicional del Ejecutivo ucraniano.",
-          "En paralelo a los debates geopolíticos, los grupos de trabajo no lograron consensuar una declaración conjunta de calado sobre estándares globales para la gobernanza de la inteligencia artificial. Las reticencias de varias potencias a aceptar marcos regulatorios vinculantes impidieron cerrar un texto común al término de la cumbre.",
-          "A pesar del clima de discrepancia generalizada, se valoró de forma positiva el inicio del mayor intercambio de prisioneros registrado hasta la fecha entre ambos bandos en conflicto, pactado previamente en conversaciones multilaterales. Este movimiento es percibido por la comunidad internacional como un pequeño avance humanitario en medio del bloqueo político."
+          "Cuatro cascos azules pertenecientes al contingente nepalés de la Organización de las Naciones Unidas han perdido la vida en el sur de Siria como consecuencia del alcance de proyectiles de artillería lanzados por las fuerzas armadas israelíes en la zona de los Altos del Golán.",
+          "Según la versión facilitada por los mandos militares israelíes, los disparos impactaron de forma involuntaria contra la posición fortificada de las Naciones Unidas durante el desarrollo de operaciones operativas en el sector fronterizo.",
+          "Naciones Unidas ha expresado su más firme condena ante lo sucedido y ha exigido la apertura de una investigación exhaustiva e independiente para esclarecer las circunstancias del ataque y deslindar las responsabilidades correspondientes.",
+          "La comunidad internacional sigue con extrema preocupación el incremento de la tensión en la franja divisoria, donde la presencia de las fuerzas de paz resulta esencial para prevenir la escalada del conflicto regional."
         ],
-        "whatHappened": "Finaliza la cumbre del G20 en EE. UU. evidenciando marcadas diferencias entre los aliados de la OTAN sobre la estrategia de paz en Ucrania.",
-        "whyItMatters": "Muestra la falta de alineación entre las grandes potencias occidentales en un momento crucial para la seguridad europea.",
-        "perspectives": "EE. UU. aboga por acelerar una salida negociada; la UE exige mantener el respaldo irrestricto a Ucrania antes de fijar cualquier mesa de diálogo."
+        "whatHappened": "Cuatro cascos azules nepaleses murieron al recibir el impacto de artillería israelí en su posición de los Altos del Golán.",
+        "whyItMatters": "Aumenta la tensión diplomática internacional y pone en riesgo el despliegue de las fuerzas de mantenimiento de la paz de la ONU.",
+        "perspectives": "Israel afirma que el ataque fue inintencionado durante maniobras operativas; la ONU exige una investigación exhaustiva."
       },
       "en": {
-        "headline": "G20 Summit Concludes Amid Diplomatic Rifts Over Ukraine Strategy",
-        "summary": "World leaders in Miami wrapped up the multilateral gathering without major consensus on tech regulation while displaying clear divisions over the European conflict.",
+        "headline": "Four UN Peacekeepers Killed by Israeli Artillery in Southern Syria",
+        "summary": "The United Nations confirmed the death of four Nepalese peacekeepers after artillery fire hit their post in the Golan Heights.",
         "fullArticle": [
-          "The G20 summit in Miami has drawn to a close, highlighting significant diplomatic friction between the United States administration and its core Western partners. Disagreements surrounding the negotiation strategy to resolve the war in Ukraine dominated behind-closed-doors sessions, overshadowing other items on the global agenda.",
-          "In a closing address, the summit host suggested that conditions exist to pursue a negotiated settlement with Moscow, questioning the willingness of Ukrainian leadership to compromise. These comments met with caution from European Union delegates, who reiterated that no agreement can be forged without the full endorsement of Kyiv.",
-          "Parallel to geopolitical deliberations, working groups failed to adopt a comprehensive joint statement regarding global standards for artificial intelligence governance. Reluctance from several major economies to accept binding regulatory frameworks prevented a unified final declaration.",
-          "Despite the prevailing climate of discord, international observers welcomed the commencement of the largest prisoner exchange to date between the warring parties. This move, arranged during earlier talks in Abu Dhabi, represents a rare humanitarian breakthrough amidst ongoing political deadlock."
+          "Four Nepalese peacekeepers serving under the United Nations mission have been killed in southern Syria following an artillery strike launched by the Israeli military in the Golan Heights area.",
+          "According to statements released by Israeli military officials, the artillery fire inadvertently struck the designated UN position during active operations carried out near the border zone.",
+          "The United Nations strongly condemned the incident and called for an immediate and comprehensive investigation to determine the exact circumstances leading to the tragedy.",
+          "International observers remain deeply concerned about escalating risks faced by peacekeeping personnel stationed in sensitive geopolitical border sectors across the region."
         ],
-        "whatHappened": "The G20 summit wrapped up in Florida with clear disagreements between Washington and European powers regarding peace talks in Ukraine.",
-        "whyItMatters": "Exposes growing policy gaps among Western nations on key defense and global governance priorities.",
-        "perspectives": "Washington pushes for swift diplomatic talks, whereas European allies insist on upholding firm support for Ukraine's strategic positions."
+        "whatHappened": "Four UN peacekeepers from Nepal were killed when Israeli artillery inadvertently struck their post in southern Syria.",
+        "whyItMatters": "It raises critical international concerns regarding the safety of UN personnel deployed in volatile conflict zones.",
+        "perspectives": "The Israeli military reported the strike was inadvertent, whereas UN authorities demand a full investigation."
       },
       "vocab": [
         {
-          "word": "rift",
-          "meaning": "Grieta, hendidura o desacuerdo profundo entre partes."
+          "word": "peacekeeper",
+          "meaning": "casco azul / soldado de las fuerzas de paz"
         },
         {
-          "word": "endorsement",
-          "meaning": "Respaldar o apoyar formalmente una propuesta o postura."
+          "word": "inadvertently",
+          "meaning": "inadvertidamente / de forma involuntaria"
         },
         {
-          "word": "deadlock",
-          "meaning": "Punto muerto o situación de parálisis sin acuerdo."
+          "word": "artillery fire",
+          "meaning": "fuego de artillería"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not"
-        },
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "G20 exposes rifts between Trump and allies on Russia"
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says"
         }
       ]
     },
@@ -250,62 +268,62 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": true,
-      "verdict": "opinativo",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+      "verdict": "contrastado",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El informe recoge declaraciones del sector tecnológico. La califiación de 'opinativo' responde a la naturaleza especulativa del concepto de 'singularidad', sobre el cual no existe consenso científico unánime.",
+      "biasAnalysis": "Información constatada a partir del mayor canje de prisioneros registrado entre las partes desde el inicio de las hostilidades.",
       "es": {
-        "headline": "Directivos del sector de la IA advierten sobre la aceleración del ritmo de desarrollo tecnológico",
-        "summary": "Representantes de laboratorios avanzados señalan que la velocidad de procesamiento y generación de modelos comienza a superar la capacidad de adaptación humana.",
+        "headline": "Ucrania y Rusia completan el mayor intercambio de prisioneros con mediación estadounidense",
+        "summary": "Más de 2.000 prisioneros de guerra han sido liberados en Bielorrusia bajo la supervisión de los enviados diplomáticos de Estados Unidos.",
         "fullArticle": [
-          "El debate sobre el ritmo de desarrollo de la inteligencia artificial ha cobrado una nueva dimensión tras las recientes manifestaciones de directivos del laboratorio Anthropic. Según sus análisis, la industria se adentra en una fase en la que los sistemas automatizados progresan a una velocidad superior a la capacidad del ser humano para supervisar detalladamente cada iteración.",
-          "Este fenómeno, habitualmente asociado al concepto teórico de la 'singularidad', alude al punto de inflexión en el que las herramientas de aprendizaje profundo optimizan sus propios algoritmos de forma autónoma. Aunque diversos científicos de la computación matizan que la tecnología actual dista de poseer conciencia propia, sí coinciden en que los ciclos de mejora se han acortado sustancialmente.",
-          "Las declaraciones han reavivado la necesidad de establecer mecanismos rigurosos de auditoría técnica. Diversos organismos multilaterales alertan de que la falta de herramientas de verificación independientes dificulta evaluar si los nuevos modelos cumplen con los estándares éticos y de seguridad exigidos en sectores críticos.",
-          "La comunidad investigadora permanece dividida entre quienes consideran estas advertencias como un llamamiento responsable a la cautela regulatoria y quienes interpretan que forma parte de una estrategia de mercadotecnia encaminada a resaltar la supremacía técnica de determinadas plataformas."
+          "Ucrania y la Federación Rusa han materializado entre el martes y el miércoles el mayor canje de prisioneros de guerra registrado desde el estallido del conflicto militar, permitiendo la liberación de más de 2.000 combatientes y civiles detenidos.",
+          "La operación se desarrolló en territorio de Bielorrusia tras semanas de intensas negociaciones en las que participaron de forma directa los enviados estadounidenses Jared Kushner y Steve Witkoff como mediadores clave del acuerdo.",
+          "Las imágenes divulgadas por las autoridades muestran el emotivo retorno de los prisioneros a sus respectivos países, en lo que representa uno de los pocos puntos de encuentro diplomático alcanzados en los últimos meses.",
+          "A pesar del escepticismo inicial, la culminación con éxito del intercambio abre vías discretas para negociar nuevos acuerdos de carácter estrictamente humanitario entre las partes beligerantes."
         ],
-        "whatHappened": "Líderes de la industria de la inteligencia artificial afirman que el ritmo de evolución técnica está comenzando a rebasar la capacidad de seguimiento humano.",
-        "whyItMatters": "Plantea desafíos inéditos en materia de supervisión, seguridad de la información y regulación de algoritmos avanzados.",
-        "perspectives": "Analistas del sector reclaman pausar despliegues sin auditoría; otros expertos consideran infladas las proyecciones sobre la singularidad."
+        "whatHappened": "Rusia y Ucrania realizaron un canje histórico de más de 2.000 prisioneros en Bielorrusia con mediación de la diplomacia norteamericana.",
+        "whyItMatters": "Demuestra la viabilidad de canales diplomáticos para acuerdos humanitarios de gran escala en mitad de la guerra.",
+        "perspectives": "Ambas naciones celebran el retorno de sus ciudadanos mientras los mediadores destacan la vía de diálogo humanitario."
       },
       "en": {
-        "headline": "AI Leaders Warn Technological Progress Is Outpacing Human Oversight",
-        "summary": "Prominent figures in artificial intelligence suggest that modern model iterations are accelerating beyond the speed of human evaluation.",
+        "headline": "Ukraine and Russia Complete Largest Prisoner Swap Negotiated by US Envoys",
+        "summary": "Over 2,000 prisoners of war were exchanged in Belarus following diplomatic mediation led by US representatives.",
         "fullArticle": [
-          "The ongoing debate regarding the speed of artificial intelligence development has intensified following statements from executives at Anthropic. According to their assessments, the tech sector is entering a stage where automated systems progress faster than human supervisors can carefully evaluate.",
-          "This trend, frequently linked to the theoretical concept of the 'singularity', refers to the threshold where deep learning tools iterate and optimize their own architectures independently. While computer scientists emphasize that current systems lack self-awareness, they acknowledge that technical release cycles have shortened dramatically.",
-          "These warnings have renewed calls for stringent technical auditing mechanisms. International regulatory bodies caution that without independent verification tools, assessing whether advanced models comply with safety protocols in critical sectors remains exceedingly difficult.",
-          "The academic community remains divided: some view these warnings as a responsible call for regulatory prudence, while others suggest they serve as strategic publicity to highlight the advanced capabilities of specific AI labs."
+          "Ukraine and the Russian Federation successfully completed the largest exchange of prisoners of war since the beginning of the armed conflict, resulting in the freedom of over 2,000 individuals.",
+          "The multi-day operation took place in Belarus following intense diplomatic talks mediated directly by US envoys Jared Kushner and Steve Witkoff.",
+          "Official images showed emotional reunions as released personnel crossed border checkpoints back to their respective countries over Tuesday and Wednesday.",
+          "Despite ongoing military hostilities, the agreement proves that discrete channels for humanitarian negotiations remain functional between the warring nations."
         ],
-        "whatHappened": "Executives in the AI field state that machine learning evolution is moving faster than society's ability to monitor it.",
-        "whyItMatters": "Raises complex questions about algorithmic control, technical safety, and international governance.",
-        "perspectives": "Safety advocates demand mandatory external audits; skeptical researchers argue the claims overstate current AI autonomy."
+        "whatHappened": "Over 2,000 prisoners of war were swapped between Ukraine and Russia in Belarus, marking the largest deal of its kind.",
+        "whyItMatters": "It marks a significant humanitarian breakthrough amidst an ongoing large-scale international military conflict.",
+        "perspectives": "Both governments praised the release of their servicemen while US mediators underlined the effectiveness of high-level diplomacy."
       },
       "vocab": [
         {
-          "word": "outpace",
-          "meaning": "Superar a alguien o algo en velocidad o desarrollo."
+          "word": "prisoner swap",
+          "meaning": "intercambio / canje de prisioneros"
         },
         {
-          "word": "threshold",
-          "meaning": "Umbral, límite o punto de entrada a una nueva fase."
+          "word": "envoy",
+          "meaning": "enviado diplomático"
         },
         {
-          "word": "stringent",
-          "meaning": "Estricto, riguroso o de obligado cumplimiento."
+          "word": "warring",
+          "meaning": "beligerante / en guerra"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Point at which humans can no longer keep pace with AI has begun, Anthropic says"
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap"
         }
       ]
     },
@@ -316,64 +334,100 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/3ab5b8427a23fa04527f90ab3c458bbfe990262e/0_0_1333_1066/master/1333.jpg?width=140&quality=85&auto=format&fit=max&s=95171ce1730e98c348ff08aa6cc8ac5d",
+      "imageUrl": "https://i.guim.co.uk/img/media/8c1378114a6fcda31427c319936026d6d1ee2539/816_65_2381_1904/master/2381.jpg?width=140&quality=85&auto=format&fit=max&s=c947ddb78985e95e936772a0c94ed54f",
       "biasDistribution": {
         "left": 1,
         "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Noticia científica y ambiental. Informa sobre la declaración oficial de extinción de un especie de ave migratoria en Norteamérica.",
+      "biasAnalysis": "Noticia de marcado carácter institucional y de reconstrucción económica tras décadas de interrupción de vuelos comerciales del operador estatal.",
       "es": {
-        "headline": "Canadá confirma la extinción oficial del zarapito esquimal tras más de un siglo sin avistamientos",
-        "summary": "Las autoridades ambientales canadienses declaran formalmente extinta a esta ave migratoria que habitaba las praderas septentrionales de América del Norte.",
+        "headline": "La aerolínea nacional de Somalia reanuda sus operaciones comerciales tras 35 años de parón",
+        "summary": "Un vuelo inaugural entre Mogadiscio y Nairobi simboliza la vuelta al servicio de Somali Airlines tras décadas de inactividad por la guerra civil.",
         "fullArticle": [
-          "Las autoridades de protección ambiental de Canadá han declarado oficialmente extinto al zarapito esquimal (Numenius borealis), convirtiéndose en la primera especie de ave del país en recibir esta certificación de desaparición definitiva en más de un siglo.",
-          "Esta ave migratoria, que antaño contaba con poblaciones compuestas por cientos de miles de ejemplares, realizaba extensos desplazamientos anuales desde sus zonas de cría en la tundra ártica canadiense hasta las pampas de América del Sur. La alteración de su hábitat natural por el avance de la agricultura y la caza no regulada durante el siglo XIX mermaron drásticamente su censo.",
-          "Pese a que no se habían registrado avistamientos científicos fiables desde mediados del siglo pasado, los protocolos internacionales exigen un prolongado periodo de monitorización antes de emitir la declaración formal de extinción a nivel global.",
-          "Organizaciones ecologistas han señalado que este triste desenlace debe servir de alerta para reforzar los planes de conservación de otras especies aviares migratorias que sufren en la actualidad presiones derivadas de la pérdida de biodiversidad y la transformación del suelo."
+          "Somali Airlines ha vuelto oficialmente a los cielos este miércoles al realizar su primer vuelo comercial de pasajeros en 35 años, despegando desde el Aeropuerto Internacional Aden Abdulle en Mogadiscio con destino a Nairobi.",
+          "La reactivación de la compañía estatal marca un hito simbólico relevante en los esfuerzos de reconstrucción institucional de Somalia tras el colapso total de la infraestructura nacional durante la guerra civil iniciada en 1991.",
+          "Durante el acto conmemorativo celebrado en la capital somalí, autoridades gubernamentales y responsables del sector de la aviación civil destacaron el valor estratégico de restablecer conexiones aéreas propias.",
+          "La flota iniciará rutas regionales a países vecinos antes de planificar una futura expansión hacia destinos internacionales de mayor alcance."
         ],
-        "whatHappened": "Canadá ha declarado oficialmente la extinción del zarapito esquimal, un ave migratoria norteamericana.",
-        "whyItMatters": "Representa una pérdida irreparable para la biodiversidad del continente y evidencia el impacto a largo plazo de las actividades humanas.",
-        "perspectives": "Científicos e instituciones ambientales reclaman reforzar la legislación de protección de especies vulnerables para evitar nuevos colapsos."
+        "whatHappened": "Somali Airlines realizó su primer vuelo comercial inaugural tras permanecer inactiva durante 35 años por el conflicto civil.",
+        "whyItMatters": "Representa un importante paso en la recuperación de la soberanía infraestructural y económica del país africano.",
+        "perspectives": "El gobierno somalí enmarca la reapertura como un hito de estabilidad institucional y progreso económico."
       },
       "en": {
-        "headline": "Canada Officially Declares the Eskimo Curlew Extinct",
-        "summary": "Environmental authorities in Canada have officially confirmed the extinction of the migratory shorebird after decades without confirmed sightings.",
+        "headline": "Somalia's National Airline Relaunches Flights 35 Years After Civil War",
+        "summary": "Somali Airlines operated its first commercial flight from Mogadishu to Nairobi, returning to the skies after decades of inactivity.",
         "fullArticle": [
-          "Canadian environmental protection authorities have officially declared the Eskimo curlew (Numenius borealis) globally extinct, marking the first confirmed extinction of a native bird species in Canada in over a century.",
-          "Once numbering in the hundreds of thousands, this migratory shorebird traversed vast distances annually from its breeding grounds in the Arctic tundra to wintering habitats in South America. Habitat loss driven by agricultural expansion and unregulated hunting in the 19th century decimated its population.",
-          "Although no reliable scientific sightings had been documented for decades, international conservation protocols mandate extensive observation periods before formal declarations of global extinction can be issued.",
-          "Environmental organizations emphasize that this tragic milestone highlights the urgent necessity to bolster conservation initiatives for remaining migratory species threatened by biodiversity decline and habitat fragmentation."
+          "Somali Airlines has officially resumed commercial passenger services after 35 years of grounding, launching its inaugural flight from Mogadishu to Nairobi.",
+          "The relaunch of the state flag carrier serves as a major symbolic milestone in rebuilding national infrastructure following the 1991 outbreak of civil war.",
+          "Government officials and aviation leaders gathered at Aden Abdulle International Airport to celebrate the return of sovereign commercial flight operations.",
+          "The carrier plans to establish key regional connections across East Africa before gradually expanding towards longer-haul international routes."
         ],
-        "whatHappened": "Canadian authorities officially classified the Eskimo curlew as an extinct species.",
-        "whyItMatters": "Underscores the irreversible impact of historical overexploitation and land destruction on global wildlife.",
-        "perspectives": "Conservationists call for stricter legal safeguards to protect endangered migratory bird populations."
+        "whatHappened": "Somali Airlines returned to service with a passenger flight to Nairobi, ending a 35-year hiatus caused by war.",
+        "whyItMatters": "It signifies progress in economic recovery and national infrastructure development for Somalia.",
+        "perspectives": "Authorities emphasize the restoration of state services as a sign of growing domestic stability."
       },
       "vocab": [
         {
-          "word": "shorebird",
-          "meaning": "Ave playera o acuática que habita en zonas costeras o humedales."
+          "word": "flag carrier",
+          "meaning": "aerolínea de bandera nacional"
         },
         {
-          "word": "decimate",
-          "meaning": "Destruir o reducir drásticamente una población o conjunto."
+          "word": "inaugural",
+          "meaning": "inaugural / de apertura"
         },
         {
-          "word": "mandate",
-          "meaning": "Ordenar, exijir o establecer por norma oficial."
+          "word": "hiatus",
+          "meaning": "pausa / interrupción temporal"
         }
       ],
       "sources": [
         {
           "name": "The Guardian World",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-          "originalTitle": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years"
+          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+          "originalTitle": "Somalia’s national airline takes off again 35 years after outbreak of civil war"
         }
       ]
     },
     {
       "id": "vir-1",
+      "category": "viral",
+      "importance": 3,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Análisis tecnológico enfocado en la transformación del modelo de navegación web tradicional provocado por las búsquedas generativas de IA.",
+      "es": {
+        "headline": "El CEO de Reddit cuestiona el impacto de la IA en la web abierta ante la pérdida de tráfico",
+        "summary": "Steve Huffman afirma que las respuestas resumidas por inteligencia artificial en motores de búsqueda no redirigen visitas a las plataformas creadoras de contenido.",
+        "fullArticle": [
+          "El máximo ejecutivo de Reddit, Steve Huffman, ha puesto voz al creciente malestar de los grandes portales de contenido web respecto al impacto directo que los motores de búsqueda basados en inteligencia artificial están provocando en el modelo tradicional de tráfico en internet.",
+          "Durante años, los usuarios acostumbraban a realizar consultas en buscadores añadiendo términos específicos para encontrar soluciones redactadas por personas en foros de discusión. Sin embargo, los nuevos asistentes integran resúmenes automáticos que resuelven la duda sin necesidad de visitar la web de origen.",
+          "Según ha declarado Huffman, este formato de respuesta directa 'no genera tráfico ni para las plataformas ni para los creadores', lo que plantea interrogantes serios sobre la sostenibilidad del contenido abierto si las empresas tecnológicas consumen la información sin derivar usuarios.",
+          "El debate reabre la tensión entre las tecnológicas dedicadas al desarrollo de modelos lingüísticos y los editores digitales respecto a los derechos de indexación y monetización de contenidos."
+        ],
+        "whatHappened": "El CEO de Reddit criticó públicamente que las funciones de búsqueda con IA no envían tráfico a las webs originales.",
+        "whyItMatters": "Pone en duda el futuro de la web abierta y el modelo de negocio de portales informativos y comunidades online.",
+        "perspectives": "Las plataformas de contenido exigen una retribución o derivación real de tráfico; las grandes tecnológicas defienden la eficiencia de los resúmenes automáticos."
+      },
+      "sources": [
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
+          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
+        }
+      ]
+    },
+    {
+      "id": "vir-2",
       "category": "viral",
       "importance": 3,
       "readMinutes": 3,
@@ -385,146 +439,110 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Artículo divulgativo sobre la cultura de Internet y la historia de la criptografía digital. No presenta sesgo ideológico.",
+      "biasAnalysis": "Artículo divulgativo sobre uno de los enigmas criptográficos de la cultura digital más conocidos de la historia de internet.",
       "es": {
-        "headline": "Años después de su aparición, el enigma digital de 'Cicada 3301' mantiene viva su fascinación",
-        "summary": "La misteriosa serie de rompecabezas criptográficos publicados en foros en línea sigue sin ser resuelta por completo por la comunidad de internautas.",
+        "headline": "Cicada 3301: el enigma criptográfico más famoso de la red sigue sin resolverse catorce años después",
+        "summary": "Un repaso a las series de acertijos complejos publicadas en foros digitales que fascinaron a analistas y expertos en seguridad de todo el mundo.",
         "fullArticle": [
-          "Hace más de una década, una misteriosa imagen compartida en foros de discusión en línea daba inicio a uno de los acertijos más complejos y enigmáticos de la historia de la red. Bajo el nombre de 'Cicada 3301', una entidad desconocida solicitaba 'individuos altamente inteligentes' a través de una secuencia de retos criptográficos.",
-          "Los desafíos requerían profundos conocimientos de esteganografía, poesía clásica, informática teórica y sistemas de codificación antiguos. A medida que los participantes avanzaban, las pistas conducían a ubicaciones físicas situadas en diversos países, aumentando el aura de misterio sobre quiénes se encontraban detrás de la iniciativa.",
-          "Pese a que con el paso de los años las publicaciones oficiales cesaron, dejando únicamente una clave PGP de verificación, la comunidad de apasionados por la seguridad informática continúa analizando el material difundido en busca de una conclusión definitiva.",
-          "El fenómeno ha quedado registrado como un hito de la cultura digital contemporánea, inspirando debates sobre la privacidad, el anonimato y las fronteras del conocimiento colaborativo en la era de la información."
+          "Catorce años después de la aparición de la primera imagen firmada bajo la denominación 'Cicada 3301' en foros de internet, la verdadera identidad y los propósitos de la organización detrás de estos complejos acertijos criptográficos siguen siendo un misterio.",
+          "La iniciativa comenzó reclutando a personas de alta capacidad intelectual a través de desafíos que combinaban esteganografía, poesía clásica, sistemas de cifrado antiguos y localización física de pistas en diversos países del mundo.",
+          "A pesar de múltiples especulaciones que vinculaban el reto a agencias de inteligencia, grupos de ciberseguridad o sociedades secretas, la última firma digital legítima del grupo dejó el proyecto en el aire sin resolver su fin último.",
+          "El fenómeno permanece como una de las leyendas urbanas digitales más influyentes de la cultura de internet y un referente en el ámbito de la divulgación sobre ciberseguridad."
         ],
-        "whatHappened": "Se repasa la historia de Cicada 3301, el complejo rompecabezas criptográfico de la red que sigue fascinando a los internautas.",
-        "whyItMatters": "Muestra cómo la colaboración global y el interés por la criptografía formaron uno de los mitos fundacionales de la cultura de Internet.",
-        "perspectives": "Expertos en ciberseguridad lo ven como una brillante prueba de reclutamiento o experimento social; aficionados lo consideran un misterio abierto."
+        "whatHappened": "Se recuerdan los 14 años del misterio digital Cicada 3301, una serie de pruebas criptográficas de autoría desconocida.",
+        "whyItMatters": "Refleja la fascinación por la seguridad informática, la criptografía y los enigmas colaborativos en red.",
+        "perspectives": "Comunidad experta oscila entre considerarlo un proceso de reclutamiento real o un elaborado juego de rol alternativo."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
           "url": "https://www.xataka.com/magnet/enigma-elaborado-misterioso-historia-internet-sigue-resolverse-oscura-historia-cicada-3301",
-          "originalTitle": "Una oscura organización publicó en internet tres series de retos complejos con acertijos y rompecabezas. El motivo aún se desconoce"
-        }
-      ]
-    },
-    {
-      "id": "vir-2",
-      "category": "viral",
-      "importance": 2,
-      "readMinutes": 2,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/15/6b21624b6a3ce9-34229175.png",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Noticia de interés humano y curiosidad social, difundida a partir de una nota de agradecimiento emitida por una institución bibliotecaria.",
-      "es": {
-        "headline": "Devuelven un libro prestado a una biblioteca con una carta de disculpas tras 40 años de retraso",
-        "summary": "El usuario remitió el volumen por correo postal acompañado de una nota donde lamentaba la tardanza en la devolución del ejemplar.",
-        "fullArticle": [
-          "Una biblioteca pública ha sido escenario de una singular anécdota al recibir por correo postal un libro que había sido retirado del servicio de préstamo hace más de cuatro décadas.",
-          "Junto al ejemplar, en adecuado estado de conservación, el lector adjuntó una carta manuscrita en la que expresaba su sincera disculpa por el retraso acumulado, manifestando su deseo de restituir la obra al catálogo público tras haberla localizado durante una mudanza familiar.",
-          "La institución ha informado de que, tras verificar el registro histórico del libro, la ficha del usuario había sido dada de baja hace años conforme a los procedimientos habituales de expurgo y saneamiento de fondos.",
-          "Los responsables del centro han agradecido públicamente el gesto y han anunciado que el ejemplar se mantendrá expuesto de forma temporal como recordatorio del valor cívico del respeto a los bienes culturales compartidos."
-        ],
-        "whatHappened": "Un lector devuelve por correo un libro a la biblioteca 40 años después junto a una carta de disculpa.",
-        "whyItMatters": "Constituye un curioso ejemplo de civismo e interés anecdótico que ha tenido amplia repercusión positiva en las redes.",
-        "perspectives": "La biblioteca agradece el sentido de la responsabilidad del ciudadano a pesar del dilatado tiempo transcurrido."
-      },
-      "sources": [
-        {
-          "name": "20Minutos Tendencias",
-          "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/devuelven-un-libro-biblioteca-despues-mas-40-anos-con-una-llamativa-carta-pido-disculpas-por-angustia-que-he-causado_7073843_0.html",
-          "originalTitle": "Devuelven un libro a la biblioteca después de más de 40 años con una llamativa carta: \"Pido disculpas por la angustia que he causado\""
+          "originalTitle": "Una oscura organización publicó en internet tres series de retos complejos con acertijos y rompecabezas. El motivo aún se desconocece"
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información técnica de la industria del videojuego. Recoge los detalles del último parche de actualización y la postura del estudio de desarrollo.",
+      "biasAnalysis": "Seguimiento exhaustivo del rendimiento comercial, parches de actualización e hitos alcanzados por la comunidad tras el estreno del título.",
       "es": {
-        "headline": "Rockstar Games publica una actualización importante para GTA VI y detalla sus planes en PC",
-        "summary": "El nuevo parche introduce más de 100 correcciones técnicas para consolas de última generación al tiempo que la compañía reafirma su desarrollo comercial.",
+        "headline": "GTA VI registra récords de velocidad de juego y lanza su primera gran actualización de correcciones",
+        "summary": "La comunidad completa el título en tiempo récord mientras Rockstar Games distribuye un parche con más de cien ajustes de rendimiento.",
         "fullArticle": [
-          "Rockstar Games ha desplegado una nueva actualización oficial para Grand Theft Auto VI dirigida a las plataformas PlayStation 5 y Xbox Series X/S. El parche incluye 117 ajustes destinados a optimizar la estabilidad técnica, la tasa de fotogramas y la resolución de pequeños imprevistos gráficos informados por los usuarios.",
-          "Junto al despliegue técnico, portavoces del estudio de desarrollo han confirmado de manera pública los planes previstos para el futuro lanzamiento comercial de la versión de PC a través de la plataforma Steam, despejando dudas sobre la planificación de distribución de la obra.",
-          "La llegada de las sucesivas actualizaciones responde al compromiso de mantener el rendimiento óptimo del título tras batir récords históricos de descargas e interacción dentro de los servicios digitales de las principales compañías de entretenimiento.",
-          "Los análisis de la prensa especializada destacan el esfuerzo continuo de pulido informático, subrayando que las mejoras benefician notablemente la fluidez en las zonas urbanas más complejas del mapa de juego."
+          "Tras su esperado estreno mundial, Grand Theft Auto VI continúa copando los titulares de la industria de los videojuegos. En apenas 24 horas tras su lanzamiento, creadores de contenido de la comunidad lograron completar la historia principal en una marca fijada en 21 horas y 38 minutos.",
+          "Paralelamente, los analistas del mercado señalan que la llegada del juego ha servido para revitalizar el consumo en el segmento 'premium' de consolas de última generación y de títulos anteriores de la propia saga en plataformas de distribución digital.",
+          "Rockstar Games ha respondido al volumen masivo de jugadores lanzando una actualización urgente que aborda 117 correcciones técnicas destinadas a optimizar la estabilidad de tasa de fotogramas y solucionar pequeños fallos gráficos en PlayStation 5 y Xbox Series X/S.",
+          "El impacto del lanzamiento ha llevado incluso a las principales compañías de telecomunicaciones a gestionar picos históricos en el tráfico global de red debido a las descargas masivas de contenido."
         ],
-        "whatHappened": "Rockstar lanza la actualización 01.003.000 de GTA VI con 117 correcciones y detalla la futura llegada del juego a PC a través de Steam.",
-        "whyItMatters": "Asegura la estabilidad técnica del mayor lanzamiento de la industria del videojuego y tranquiliza a los usuarios de ordenador.",
-        "perspectives": "Los jugadores celebran la rápida resolución de fallos; la prensa destaca el compromiso técnico continuo de Rockstar."
+        "whatHappened": "GTA VI marca un récord de velocidad de juego completado en menos de 24 horas y recibe su primer gran parche de 117 mejoras.",
+        "whyItMatters": "Muestra la magnitud sin precedentes del fenómeno del videojuego y su impacto técnico en las redes globales.",
+        "perspectives": "Los analistas prevén un impulso duradero para el sector del videojuego tras las cifras récord de ventas y descargas."
       },
       "sources": [
         {
-          "name": "Google News — GTA VI",
+          "name": "IGN Games",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTUZicGl3NmtROGh5enBvYlFnbVFYMDFkMGo1NkhnZzNNMHFUVXNwOFcyUmxvTTl5U0Z3TEZuZVlCNS1jR2VLU3NWQXk5TmJYZmZxX0Jpd3JESlUxUTk4SkpoS3pzOHJzN0tjdUJKV3RLVnBxbFpVWHgtVEJoUTFVZktYMi1PajZ0aEJfTkVSWThJTlNONlVGY1JNOElOcDVXX25B0gHDAUFVX3lxTE8yRlFxN3ZXZllaVlluSkF5bHZzakEtb1ZwVjRvYWpGc0lTNzlJU0ZmQlp2VDFwNjlEZ3p4OXFXaUtMQllRdVZHN0E3cHVsQ1gtMktxeFNDSUpwZzRURG1ZaFFxYXUyNEdTZVVVTFlsaEFfaHNidUp6MEdMMVBNYlg0azFBSWtpc2s5emRvbkFzUXVFUXE2S29nLVZRMGdTTmE4ZTdUMDd1Rk5CREN6b01KdkJkTUxfT3VPZk16blFoNU5yaw?oc=5",
-          "originalTitle": "Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series"
+          "url": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
+          "originalTitle": "GTA 6 Has Already Been Beaten in Under 24 Hours"
         },
         {
-          "name": "The Verge",
+          "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-          "originalTitle": "Grand Theft Auto VI on PS5 is discounted for the first time"
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/prediccion-analista-despues-gta-vi-creo-que-gasto-videojuegos-premium-aumentara-ano-que-viene",
+          "originalTitle": "La predicción de un analista después de GTA VI: \"Creo que el gasto en videojuegos 'premium' aumentará el año que viene\""
         }
       ]
     },
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/16/20261216722413_1.jpg",
+      "imageUrl": "https://i.blogs.es/17dcfd/ss_bbafae8a54313c9348167f4bf38e072222019c36.1920x1080/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre tendencias de consumo en plataformas de juego digital (Steam) e informes de fin de año del sector de los videojuegos.",
+      "biasAnalysis": "Noticia sobre la industria del videojuego confirmando la fecha de estreno definitiva de uno de los proyectos más prolongados de la última década.",
       "es": {
-        "headline": "El lanzamiento de GTA VI impulsa el interés por las entregas históricas de la franquicia",
-        "summary": "Títulos previos como GTA IV y Red Dead Redemption 2 experimentan un repunte significativo de jugadores simultáneos en tiendas digitales.",
+        "headline": "Cloud Imperium Games confirma la fecha de lanzamiento de 'Squadron 42' tras una década de desarrollo",
+        "summary": "La campaña individual de ambientación espacial derivada del proyecto Star Citizen concreta su ventana de salida oficial.",
         "fullArticle": [
-          "El impacto cultural generado por el estreno de la nueva entrega de Rockstar Games se ha dejado sentir con intensidad en el resto del catálogo del estudio estadounidense. Según los datos del balance anual de plataformas como Steam, títulos lanzados hace años registran picos de actividad inéditos.",
-          "Juegos emblemáticos como Grand Theft Auto IV o Red Dead Redemption 2 han batido récords de usuarios simultáneos conectados en línea, impulsados por una corriente de interés renovado hacia las producciones de la marca.",
-          "Analistas del sector apuntan a que este fenómeno responde tanto al entusiasmo por rejugar clásicos como al deseo de comparar la evolución técnica de los mundos abiertos con la recién llegada sexta entrega numerada.",
-          "Paralelamente, las plataformas de distribución han hecho públicos sus resúmenes anuales de juego, reflejando que la franquicia consolida su posición como uno de los pilares del entretenimiento interactivo mundial."
+          "Uno de los proyectos más ambiciosos y dilatados en el tiempo de la industria del videojuego, 'Squadron 42', cuenta finalmente con una fecha de lanzamiento definitiva anunciada por la desarrolladora Cloud Imperium Games.",
+          "El título, conceived originalmente hace más de diez años como el modo historia para un jugador dentro del universo de 'Star Citizen', ha atravesado un tortuoso proceso de producción con múltiples rediseños de motor y ampliaciones de alcance.",
+          "Durante la última presentación oficial, los responsables del estudio mostraron secuencias definitivas del juego en tiempo real y aseguraron que el desarrollo ha alcanzado la fase final de pulido técnico y optimización.",
+          "La confirmación ha sido acogida con expectación por la comunidad de mecenas y usuarios que respaldaron el proyecto desde sus primeras fases de financiación colectiva."
         ],
-        "whatHappened": "La llegada de GTA VI provoca un aumento masivo de jugadores en entregas anteriores como GTA IV y Red Dead Redemption 2 en Steam.",
-        "whyItMatters": "Demuestra la longevidad comercial del catálogo de Rockstar y la capacidad de las franquicias icónicas para retroalimentar su éxito.",
-        "perspectives": "Analistas destacan la fuerza de la marca para atraer tanto a nuevos jugadores como a veteranos de la saga."
+        "whatHappened": "Cloud Imperium Games anuncia oficialmente la fecha de salida de Squadron 42 tras más de diez años de desarrollo.",
+        "whyItMatters": "Pone fin a una larga incertidumbre sobre uno de los juegos financiados mediante crowdfunding más costosos de la historia.",
+        "perspectives": "Parte de los seguidores celebra la concreción del estreno mientras los sectores más críticos mantendrán la cautela hasta comprobar el resultado."
       },
       "sources": [
         {
-          "name": "Google News — GTA VI",
+          "name": "3DJuegos",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObXp6SjZFNFFJT3Nuc2NyblJJT1JYTnZFdXpRVkE3VnRtMEhXWURNektGbllIUHFIX2cydy12N1ZIYkUxTVZJclZNdlFneU8ycm5Td2JzSTVPbWtNNHktQWxyckdsVVZSbHBraDlQamdaWGUyLTNHcngyZXFjbVNQV3l1alM3V0htS3phSUlTMFlCMUc5RzVWRVVhWGNTMlkxR1NOYXh1NWR5WkVnMzd5UTdNTFpMMG9EZi1xaDJZOC0tY1FNTXpmLVNYUnRTNTFDbGNwVkpEQnN3WFVLdjN4NzJ6Vm95X1paRE5UMFcwMTTSAfYBQVVfeXFMTUGtMbXoyODZFZW9iR3Jjc0tUSllJU2w3OFVKR09ZU2hyUjlCMGNoQ29zcC1lXzdaOERjME5kY1BFTGZvcFZzQ2pIWkVSaUxkZHN6M3FLVFdVMV96RFZkQ0ZITXBYVVBkcWVoaEVtSjNxdE9XSWktbUlMTHBUbnVuRjhaMmxhUmpQV2dqMnJUN25IdHhjT25aYWx6YzZGWmFSUFU4SThiWFB0YVplQ0dnaW1mV1djQVJsSk9uZ080N0xhMmhscV9NZG5acXFwT3RmbWxKZi04dHhLM0U3TnR3TDhJOVdCN3A5bU8xemJ3ZnNsLUpXV2RR?oc=5",
-          "originalTitle": "GTA 6 impulsó el número de jugadores simultáneos de GTA 4 y Red Dead Redemption 2 en Steam: batieron sus récords históricos"
+          "url": "https://www.3djuegos.com/juegos/star-citizen/noticias/14-anos-despues-su-anuncio-al-fin-tenemos-fecha-lanzamiento-para-uno-juegos-esperados-historia-squadron-42-cumple-prometido",
+          "originalTitle": "14 años después de su anuncio, al fin tenemos fecha de lanzamiento para uno de los juegos más esperados de la historia. Squadron 42 cumple lo prometido"
         },
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026350001/ya-disponible-el-resumen-de-steam-2026-asi-puedes-consultar-tus-estadisticas-juegos-mas-disfrutados-y-logros/",
-          "originalTitle": "Ya disponible el Resumen de Steam 2026: así puedes consultar tus estadísticas, juegos más disfrutados y logros"
+          "url": "https://vandal.elespanol.com/noticia/2026350019/squadron-42-la-campana-de-star-citizen-tiene-fecha-de-lanzamiento-diez-anos-despues-de-su-anuncio/",
+          "originalTitle": "Squadron 42, la campaa de Star Citizen, tiene fecha de lanzamiento diez aos despus de su anuncio"
         }
       ]
     },
@@ -534,75 +552,75 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/2f550c/libros/1024_2000.png",
+      "verdict": "opinativo",
+      "imageUrl": "https://i.blogs.es/043036/jack-clark2.jpeg/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información basada en documentos judiciales filtrados en Estados Unidos en el marco de demandas sobre derechos de autor e inteligencia artificial.",
+      "biasAnalysis": "Debate técnico entre las declaraciones de directivos del sector de la inteligencia artificial y el escepticismo expresado por la comunidad académica.",
       "es": {
-        "headline": "Documentos internos revelan un plan de Meta para la digitalización masiva de libros con fin de entrenar su IA",
-        "summary": "Documentos judiciales muestran que la compañía sopesó la compra e inspección de millones de volúmenes impresos para nutrir sus modelos lingüísticos.",
+        "headline": "El concepto de singularidad tecnológica enfrenta las visiones de la industria y el ámbito académico",
+        "summary": "Investigadores de la firma Anthropic sostienen que el ritmo de aprendizaje de los nuevos modelos señala un cambio de era, mientras la academia pide cautela.",
         "fullArticle": [
-          "Documentos internos procedentes de los procesos judiciales por propiedad intelectual a los que se enfrenta Meta en Estados Unidos han sacado a la luz un ambicioso proyecto interno denominado 'Project Vellum'.",
-          "Según las actuaciones, los responsables de la división de inteligencia artificial examinaron la posibilidad de invertir sumas millonarias en la adquisición directa de hasta un millón de libros físicos. La estrategia preveía el corte del lomo y escaneado de las páginas para incorporar los textos al corpus de datos de entrenamiento.",
-          "El hallazgo de estas comunicaciones cobra especial relevancia en el contexto de las demandas interpuestas por asociaciones de autores y editoriales, que acusan a las principales empresas tecnológicas de emplear obras protegidas sin la debida remuneración o licencia previa.",
-          "Desde el entorno de las compañías tecnológicas se insiste en que el entrenamiento con textos públicos o legítimamente adquiridos queda amparado por el principio de uso justo ('fair use'), extremo que actualmente es debatido por los tribunales federales norteamericanos."
+          "El debate sobre el alcance real y la velocidad de progresión de la inteligencia artificial ha alcanzado un nuevo punto de inflexión a raíz de las recientes declaraciones procedentes de la cúpula de Anthropic, una de las firmas líderes en el desarrollo de modelos avanzados.",
+          "Desde la compañía aseguran que las capacidades de razonamiento autonómico y resolución de problemas observadas en sus últimos desarrollos marcan el inicio práctico de la denominada 'singularidad tecnológica', un umbral donde las máquinas superan la capacidad de optimización humana.",
+          "Por contraposición, buena parte del ámbito académico y científico califica estas aseveraciones de especulativas o motivadas por intereses de marketing corporativo, recordando que los modelos actuales siguen condicionados por patrones estadísticos y falta de comprensión causal.",
+          "La controversia coincide con la tramitación de nuevas demandas y normativas internacionales encaminadas a imponer evaluaciones de seguridad independientes antes del despliegue público de modelos de alta potencia."
         ],
-        "whatHappened": "Salen a la luz documentos que muestran que Meta barajó comprar y desguazar masivamente libros impresos para alimentar su IA.",
-        "whyItMatters": "Pone de relieve la desmesurada demanda de datos de alta calidad para entrenar IA y el choque legal con los derechos de autor.",
-        "perspectives": "Creadores y editores denuncian expolio de derechos de autor; las tecnológicas defienden la legalidad del aprendizaje automático."
+        "whatHappened": "Cofundadores de empresas de IA afirman que la singularidad ya ha comenzado, mientras sectores académicos lo reducen a narrativa de ciencia ficción.",
+        "whyItMatters": "Influye en la regulación de la IA y en el volumen de inversión hacia la investigación en computación avanzada.",
+        "perspectives": "Los desarrolladores defienden los saltos cualitativos en la capacidad de los modelos; los científicos exigen rigor y evidencias empíricas."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/robotica-e-ia/project-vellum-asi-planeaba-meta-comprar-destruir-millones-libros-para-entrenar-su-ia",
-          "originalTitle": "Project Vellum: así planeaba Meta comprar y destruir millones de libros para entrenar su IA"
+          "url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
+          "originalTitle": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”"
         }
       ]
     },
     {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://i.blogs.es/03c26c/seur-portada-2/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia corporativa sobre la actualización de servicios informáticos y acuerdos comerciales de licencias periodísticas en el ámbito de la IA.",
+      "biasAnalysis": "Información confirmada mediante comunicados corporativos oficiales tras los incidentes de ciberseguridad notificados en las últimas jornadas.",
       "es": {
-        "headline": "Google libera la función de control de escritorio para Gemini en sistemas macOS y firma un acuerdo con The New York Times",
-        "summary": "La herramienta de asistencia de IA podrá ejecutar tareas automatizadas en segundo plano en los ordenadores de Apple mientras la firma amplía sus alianzas de contenido.",
+        "headline": "Aena y SEUR notifican incidentes de ciberseguridad en plena campaña logística navideña",
+        "summary": "El gestor aeroportuario y la firma de mensajería investigan accesos no autorizados a sus sistemas tras los recientes ataques registrados en pasarelas de pago.",
         "fullArticle": [
-          "Google ha anunciado la disponibilidad gratuita de las funciones avanzadas de control informático de su modelo Gemini para los usuarios de macOS, permitiendo a la herramienta ejecutar instrucciones complejas de forma autónoma en el entorno del escritorio.",
-          "La función permite delegar tareas repetitivas, como la extracción de datos desde archivos PDF para completar formularios web o la gestión de documentos, mediante un sistema de vista previa que trabaja en segundo plano.",
-          "De manera simultánea, la multinacional tecnológica ha cerrado un acuerdo plurianual de licencia de contenidos con The New York Times. El compromiso autoriza a Google a utilizar los artículos y archivos del medio de comunicación para perfeccionar el entrenamiento de sus algoritmos y mostrar resúmenes en sus productos.",
-          "Ambos movimientos confirman la aceleración de la competencia por ofrecer asistentes digitales plenamente operativos en el hardware de consumo, respaldados por alianzas con grandes grupos editoriales para garantizar la calidad del contenido."
+          "La oleada de incidentes de ciberseguridad que afecta a grandes infraestructuras e instituciones en España ha sumado dos nuevos nombres tras las confirmaciones emitidas por la gestora aeroportuaria Aena y la empresa de mensajería SEUR.",
+          "Ambas entidades han activado sus protocolos de respuesta técnica para evaluar el alcance de los accesos no autorizados detectados en sus plataformas de gestión de datos, coincidiendo con uno de los periodos de mayor actividad logística del año.",
+          "Estos sucesos se producen pocos días después de que la pasarela de pagos Redsys notificara una brecha de seguridad que afectó a información bancaria de miles de usuarios, obligando a las entidades financieras a reforzar el bloqueo de tarjetas comprometidas.",
+          "Los expertos en ciberseguridad recomiendan a la ciudadanía monitorizar los movimientos bancarios y mantener actualizada la autenticación en dos pasos en servicios digitales."
         ],
-        "whatHappened": "Google hace gratuita la función de control de escritorio de Gemini en Mac y firma un acuerdo de licencia de contenidos con The New York Times.",
-        "whyItMatters": "Avanza en la integración práctica de los agentes de IA en el trabajo informático cotidiano y en la regulación del contenido periodístico.",
-        "perspectives": "Usuarios valoran el aumento de productividad; editores observan con atención la vía de acuerdos comerciales de contenidos."
+        "whatHappened": "Aena y SEUR confirman fallos de seguridad e investigaciones internas tras sufrir accesos no autorizados en sus sistemas informáticos.",
+        "whyItMatters": "Evidencia la vulnerabilidad de infraestructuras críticas y de mensajería en periodos de alto consumo como la campaña de Navidad.",
+        "perspectives": "Las empresas aseguran que los servicios operativos se mantienen mientras los técnicos auditan el posible filtrado de datos."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-          "originalTitle": "Gemini’s computer use is now free on Mac"
+          "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
+          "originalTitle": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas"
         },
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-          "originalTitle": "The New York Times reaches AI licensing deal with Google"
+          "url": "https://www.xataka.com/seguridad/unos-bloquean-otros-vigilan-otros-renuevan-que-esta-haciendo-cada-banco-espana-tu-tarjeta-ciberataque-a-redsys",
+          "originalTitle": "Unos bloquean, otros vigilan y otros renuevan: qué está haciendo cada banco en España con tu tarjeta tras el ciberataque a Redsys"
         }
       ]
     },
@@ -613,32 +631,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261215/1250034_215357_video_1200.mp4",
+      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250473_231103_video_1200.mp4",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Crónica deportiva objetiva sobre el encuentro de la Copa del Rey disputado en La Romareda.",
+      "biasAnalysis": "Resumen deportivo centrado en los resultados definitivos de la ronda eliminatoria de la Copa del Rey.",
       "es": {
-        "headline": "El FC Barcelona accede a la siguiente ronda de la Copa del Rey tras certificar un 0-3 ante el Real Zaragoza",
-        "summary": "El conjunto azulgrana supera el compromiso eliminatorio apoyado en el acierto atacante y en la eficacia de su juego colectivo.",
+        "headline": "La Copa del Rey deja sorpresas y la irrupción del canterano Arnau en la goleada del Atlético",
+        "summary": "El Rayo Majadahonda elimina a Osasuna mientras la cantera rojiblanca firma una actuación destacada en la eliminatoria.",
         "fullArticle": [
-          "El FC Barcelona resolvió su compromiso de Copa del Rey con un solvente triunfo por 0-3 frente al Real Zaragoza en el estadio de La Romareda, sellando su clasificación para la siguiente fase del torneo del KO.",
-          "El equipo catalán encarriló la eliminatoria mediante el protagonismo ofensivo de sus atacantes y una inspirada actuación colectiva, superando el repliegue defensivo planteado por la escuadra aragonesa desde los minutos iniciales.",
-          "Pese a la expulsión de Cancelo en el tramo final del duelo, la solidez del cuadro azulgrana impidió cualquier reacción local, rematando el marcador con goles decisivos que confirmaron su superioridad en el terreno de juego.",
-          "Con esta victoria, el club azulgrana consolida sus buenas sensaciones en las competiciones nacionales antes de afrontar el cierre del año natural en el campeonato de liga."
+          "La jornada de la Copa del Rey ha dejado emociones fuertes con la eliminación de Osasuna a manos del Rayo Majadahonda, convirtiendo al cuadro navarro en el décimo equipo de Primera División en caer eliminado frente a un rival de menor categoría en lo que va de competición.",
+          "Por su parte, el Atlético de Madrid selló su billete a la siguiente ronda con un abultado triunfo ante el Arosa, en un encuentro marcado por la sobresaliente actuación del canterano Arnau, autor de cuatro goles en la segunda mitad.",
+          "En otros compromisos destacados, el Valencia logró sufrir para superar su eliminatoria frente al Sant Andreu gracias a la efectividad de Hugo Duro en el tramo final del partido.",
+          "Los equipos clasificados aguardan ya al sorteo de los octavos de final, que definirá los cruces del primer título de la temporada."
         ],
-        "whatHappened": "El Barcelona venció 0-3 al Zaragoza en la Copa del Rey con solvencia y selló el pase a la siguiente eliminatoria.",
-        "whyItMatters": "Mantiene al club azulgrana firmemente en la lucha por el título copero sin margen para las sorpresas.",
-        "perspectives": "La plantilla azulgrana resalta el rigor profesional en un campo exigente; la afición aragonesa reconoce el esfuerzo de su equipo."
+        "whatHappened": "El Rayo Majadahonda dio la sorpresa al eliminar a Osasuna y el canterano Arnau anotó cuatro goles en la victoria del Atlético de Madrid.",
+        "whyItMatters": "Reafirma el carácter impredecible del formato de eliminatoria a partido único en la Copa del Rey.",
+        "perspectives": "Los equipos modestos celebran el formato actual mientras los clubes de Primera sufren las exigencias del calendario."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/copa_del_rey/zaragoza-barcelona-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
-          "originalTitle": "Zaragoza 0-3 Barcelona: resumen, goles y resultado"
+          "url": "https://as.com/futbol/el-rayo-majadahonda-elimina-a-osasuna-y-hace-historia-f202612-n/",
+          "originalTitle": "Osasuna, décimo Primera que cae"
+        },
+        {
+          "name": "AS Deportes",
+          "bias": "center",
+          "url": "https://as.com/futbol/arnau-el-goleador-que-se-necesitaba-f202612-n/",
+          "originalTitle": "Arnau se sube al tren en Arousa"
         }
       ]
     }
