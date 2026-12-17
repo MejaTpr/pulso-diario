@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-16T23:42:47.126Z",
-  "dailyDigest": "La actualidad nacional queda marcada por el impacto de la sentencia del 'caso Kitchen' y las peticiones judiciales sobre representantes políticos, mientras el ámbito internacional registra avances diplomáticos y la jornada tecnológica aborda la seguridad digital en España.",
+  "generatedAt": "2026-12-17T21:41:34.139Z",
+  "dailyDigest": "La Fiscalía Europea irrumpe en la sede de Vox por presunto fraude mientras arranca el complejo traspaso de poderes en Moncloa. En el ámbito global, Filipinas destituye a su vicepresidenta y se reactivan los frentes judiciales de la crisis venezolana.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,56 +10,50 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/b4fb00a0-0492-4f60-9ab0-2086112e9729_16-9-discover-aspect-ratio_default_0_x574y239.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/c6dd53ef-8a0a-491c-99dc-affdddc877e2_16-9-discover-aspect-ratio_default_0_x1548y348.jpg",
       "biasDistribution": {
         "left": 2,
         "center": 1,
-        "right": 2
+        "right": 1
       },
-      "biasAnalysis": "Los medios de izquierda destacan la responsabilidad institucional y la guerra sucia gubernamental en la etapa de Rajoy, mientras que la prensa de derecha enfatiza que Génova asume el respeto judicial y marca distancias respecto a responsabilidades del pasado.",
+      "biasAnalysis": "El registro policial a instancias de la Fiscalía Europea está plenamente contrastado a nivel judicial. Los medios de izquierdas hacen hincapié en la gravedad de los delitos de malversación y la petición de retirar la inmunidad parlamentaria, mientras que los medios conservadores y la propia formación política enfatizan que se trata de una persecución promovida por el Ejecutivo socialista.",
       "es": {
-        "headline": "La sentencia del 'caso Kitchen' condena a la cúpula de Interior mientras el PP desmarca su dirección actual",
-        "summary": "La Audiencia Nacional ha dictado sentencia imponiendo penas de prisión al exministro Jorge Fernández Díaz y a su cúpula policial por el operativo para sustraer pruebas al extesorero Luis Bárcenas.",
+        "headline": "La Fiscalía Europea ordena registrar la sede de Vox por presuntas irregularidades en contratos del Parlamento Europeo",
+        "summary": "Agentes de la UDEF acuden a la sede del partido en el marco de una investigación contra Jorge Buxadé por presunto fraude presupuestario y malversación de fondos comunitarios.",
         "fullArticle": [
-          "La Audiencia Nacional ha cerrado una de las instrucciones judiciales más complejas del panorama político español con la condena a doce años de prisión para el exministro del Interior Jorge Fernández Díaz, junto a otros altos cargos policiales de su etapa al frente del departamento. El fallo considera probado el despliegue de una estructura parapolicial financiada con fondos reservados destinada a sustraer información sensible en posesión del extesorero del Partido Popular, Luis Bárcenas.",
-          "La resolución judicial incide en que los hechos supusieron un uso ilícito de los recursos del Estado para obstaculizar investigaciones judiciales en curso relacionadas con la financiación de la formación política. A lo largo del dictamen, los magistrados detallan la cadena de mando y las actuaciones irregulares llevadas a cabo entre 2013 y 2015 por la cúpula del Ministerio.",
-          "Tras conocerse el fallo, el expresidente del Gobierno Mariano Rajoy expresó su respeto hacia la decisión de los tribunales, matizando que las responsabilidades políticas de aquel periodo fueron sustanciadas en su momento. Por su parte, la actual dirección del Partido Popular reafirmó su acatamiento de las resoluciones judiciales, remarcando la profunda renovación interna efectuada desde entonces y desvinculando la gestión actual de las conductas juzgadas.",
-          "En el plano parlamentario, la oposición y el PSOE han exigido responsabilidades adicionales y han anunciado que solicitarán medidas cautelares para el ingreso inmediato en prisión de los condenados. El caso se encamina ahora hacia la fase de recursos ante la Sala de Apelaciones y el Tribunal Supremo."
+          "Agentes de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional se personaron este jueves en la sede nacional de Vox en Madrid por orden directa de la Fiscalía Europea. La diligencia judicial tiene como objetivo recabar información documental y digital sobre los contratos laborales de varios asistentes parlamentarios vinculados a la delegación comunitaria de la formación que lidera Jorge Buxadé.",
+          "El ministerio público europeo investiga la posible comisión de delitos contra los intereses financieros de la Unión Europea, falsedad documental y malversación de caudales públicos. De acuerdo con las pesquisas en curso, se intenta esclarecer si fondos asignados por la Eurocámara para remunerar asesores técnicos habrían sido desviados para sufragar actividades orgánicas de la estructura del partido en España.",
+          "Desde la dirección de Vox se ha restado gravedad a la intervención policial, asegurando haber mostrado una colaboración absoluta con los funcionarios y limitando el requerimiento a la entrega de dos contratos laborales y registros de la Seguridad Social. No obstante, portavoces del partido acusaron formalmente al presidente del Gobierno, Pedro Sánchez, de instrumentalizar las instituciones para orquestar una persecución política en su contra.",
+          "El registro coincide cronológicamente con las conversaciones para la conformación de mayorías y los actos de traspaso de competencias ministeriales tras las elecciones. Mientras las fuerzas del bloque gubernamental exigen depurar responsabilidades y acusan al Partido Popular de mantener silencios cómplices, la Fiscalía Europea ya ha cursado a Bruselas la solicitud formal de suspensión de la inmunidad parlamentaria de Buxadé."
         ],
-        "whatHappened": "La Audiencia Nacional ha condenado a 12 años de prisión al exministro Jorge Fernández Díaz por el uso de fondos reservados y medios policiales para espiar a Luis Bárcenas.",
-        "whyItMatters": "Establece un antecedente clave sobre el uso de las instituciones del Estado y la responsabilidad penal de los altos cargos gubernamentales.",
-        "perspectives": "La izquierda pide el ingreso inmediato en prisión y enfatiza la responsabilidad del gabinete de Rajoy; el centro y la derecha acatan el fallo pero sostienen que las responsabilidades políticas ya fueron asumidas en el pasado."
+        "whatHappened": "La Policía Nacional acudió a la sede central de Vox para recabar contratos de asistentes de la Eurocámara dentro de una causa de la Fiscalía Europea por presunto fraude y malversación.",
+        "whyItMatters": "Afecta a la gestión de fondos públicos comunitarios y tensa el tablero político en un momento crítico de alianzas gubernamentales.",
+        "perspectives": "La izquierda subraya la gravedad penal y el cerco judicial sobre la cúpula de Vox; la derecha parlamentaria pide prudencia mientras Vox denuncia una maniobra orquestada por el Gobierno de Sánchez."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/justicia-sentencia-guerra-sucia-pp-sabotear-investigacion-mayor-caso-corrupcion_1_13739034.html",
-          "originalTitle": "La Justicia sentencia la guerra sucia del PP para sabotear la investigación de su mayor caso de corrupción"
-        },
-        {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
-          "originalTitle": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”"
+          "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
+          "originalTitle": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html",
+          "originalTitle": "La Fiscalía Europea busca documentación en la sede de Vox por el caso de los asistentes de Buxadé"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/genova-desvincula-rajoy-kitchen-defiende-que-no-corresponde-los-partidos-cuestionar-decisiones-judiciales_7074211_0.html",
-          "originalTitle": "Génova desvincula a Rajoy de la Kitchen y defiende que no corresponde a los partidos cuestionar decisiones judiciales"
+          "url": "https://www.20minutos.es/nacional/fiscalia-europea-entra-sede-vox-tras-pedir-investigar-buxade_7074605_0.html",
+          "originalTitle": "La Fiscalía Europea manda a la UDEF a la sede de Vox y pide retirar la inmunidad de Buxadé para investigarle por malversación y fraude"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/16/6b22efa2e4d4d8af348b4591.html",
-          "originalTitle": "Rajoy, testigo en el juicio y telón de fondo en la sentencia de 'Kitchen'"
-        },
-        {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/gamarra-afirma-feijoo-indultara-fernandez-diaz-confirma-20261216215110-nt.html",
-          "originalTitle": "Gamarra afirma que Feijóo no indultará a Fernández Díaz si se confirma su condena por la Kitchen"
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b23a459e85ecefd528b45c5.html",
+          "originalTitle": "Vox insiste en atribuir la investigación a Buxadé a un \"intento de persecución de Sánchez\": \"Absoluta tranquilidad\""
         }
       ]
     },
@@ -69,99 +63,87 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/5WICANKS25PCZOCFEYXOYMSTIE.jpg?auth=5d6358dfc3724e9346c40870bbe6407fa68875733593976ef33a8834d23aa75e",
+      "verdict": "contrastado",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b241639037863-81532621.webp",
       "biasDistribution": {
-        "left": 2,
+        "left": 1,
         "center": 1,
-        "right": 1
+        "right": 0
       },
-      "biasAnalysis": "La cobertura de izquierda subraya la gravedad de las acusaciones de malversación procedentes del órgano europeo, mientras que Vox y medios de derecha denuncian motivación política tras la petición parlamentaria.",
+      "biasAnalysis": "Hechos objetivos documentados sobre la reunión formal en el Palacio de la Moncloa. Los medios analizan el simbolismo de la presencia de Vox y las quejas compartidas con el PP sobre el flujo de información facilitado por el Ejecutivo en funciones.",
       "es": {
-        "headline": "La Fiscalía Europea solicita a la Eurocámara levantar la inmunidad del eurodiputado Jorge Buxadé",
-        "summary": "El órgano comunitario requiere el suplicatorio para investigar posibles irregularidades vinculadas a la contratación pública y la gestión de fondos del grupo parlamentario.",
+        "headline": "Moncloa acoge la primera reunión del traspaso de poderes entre quejas de la oposición por la falta de información",
+        "summary": "Representantes del Gobierno saliente, el Partido Popular y una delegada de Vox inauguran las rondas de trabajo técnico con fricciones sobre política exterior y el Ministerio Fiscal.",
         "fullArticle": [
-          "La Fiscalía Europea ha formalizado ante la Presidencia del Parlamento Europeo la solicitud para retirar la inmunidad parlamentaria al eurodiputado de Vox, Jorge Buxadé. La medida busca permitir el avance de una investigación centrada en presuntas irregularidades en materia de contratación pública y uso de asignaciones económicas en el marco de la delegación europea.",
-          "La Presidenta de la Eurocámara, Roberta Metsola, ha comunicado oficialmente la recepción de la solicitud al pleno, iniciando el procedimiento administrativo habitual en estos casos. El expediente pasa ahora a estudio de la Comisión de Asuntos Jurídicos, encargada de emitir un informe previo antes de someter la decisión al voto final de la Cámara.",
-          "Desde la formación política afectada han rechazado de forma tajante cualquier irregularidad, defendiendo que todas las contrataciones de su delegación en Bruselas se han ajustado estrictamente a la legalidad y a la normativa comunitaria. Asimismo, atribuyeron el movimiento de la Fiscalía a un uso político institucional en el contexto del debate partidista español.",
-          "El trámite parlamentario para la resolución de peticiones de inmunidad suele extenderse durante varios meses. Durante este periodo, el diputado mantiene sus derechos de representación hasta que el pleno decida si concede o deniega la petición del órgano judicial europeo."
+          "El complejo presidencial de la Moncloa albergó este jueves la sesión constitutiva para la transición de poderes entre la administración saliente del PSOE y los equipos delegados del Partido Popular, en una cita que contó además con la inédita presencia de una enviada designada por la cúpula de Vox, Montserrat Lluis.",
+          "La sesión, destinada a sentar el calendario protocolario y el trasvase de carpetas estratégicas de Estado, concluyó con reproches cruzados. Tanto el PP como los representantes de la formación conservadora manifestaron su descontento ante lo que consideran una escasez de datos detallados por parte del gabinete saliente en materias económicas clave y expedientes diplomáticos sensibles.",
+          "Uno de los puntos de fricción más notorios durante el encuentro fue la insistencia de los representantes populares en torno al eventual indulto al ex fiscal general del Estado, Álvaro García Ortiz, asunto sobre el que el equipo de Sánchez eludió hacer comentarios vinculantes alegando el carácter estrictamente técnico de la mesa de trabajo.",
+          "Pese a las tensiones y al hermetismo mostrado en torno a diversas áreas, los interlocutores acordaron formalizar un calendario de reuniones específicas a partir de la próxima semana, centradas prioritariamente en compromisos financieros de la Unión Europea y el despliegue de las misiones de seguridad exterior."
         ],
-        "whatHappened": "La Fiscalía Europea pide retirar la inmunidad a Jorge Buxadé para investigarlo por supuestas irregularidades en contratos públicos.",
-        "whyItMatters": "Afecta a la representación de partidos españoles en la Eurocámara y somete a examen el uso de fondos públicos europeos.",
-        "perspectives": "Las acusaciones se centran en el control de fondos comunitarios; Vox defiende la plena legalidad de las contrataciones y denuncia persecución política."
+        "whatHappened": "Tuvo lugar la primera reunión técnica del traspaso de poderes en Moncloa con asistencia de PSOE, PP y una delegada de Vox, concluyendo con desacuerdos sobre el acceso a información reservada.",
+        "whyItMatters": "Determina la estabilidad del relevo institucional y anticipa la dinámica parlamentaria y de gestión que asumirá el nuevo ciclo político.",
+        "perspectives": "El Gobierno saliente defiende la normalidad democrática del proceso; el PP y Vox critican la falta de transparencia y la negativa a aclarar decisiones sobre la Fiscalía."
       },
       "sources": [
         {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
-          "originalTitle": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación"
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/las-primeras-imagenes-reunion-para-traspaso-poderes-que-se-celebra-moncloa_7074937_0.html",
+          "originalTitle": "La primera reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz"
         },
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/fiscalia-europea-pide-eurocamara-levantar-inmunidad-lider-vox-jorge-buxade-investigado_1_13739940.html",
-          "originalTitle": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad al líder de Vox Jorge Buxadé para ser investigado"
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/internacional/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-para-ser-investigado_7074079_0.html",
-          "originalTitle": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé para investigar sus presuntos contratos irregulares"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
-          "originalTitle": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\""
+          "url": "https://www.eldiario.es/politica/cinco-sillas-cuatro-voces-moncloa-enviada-vox-evita-intervenir-reunion-traspaso-poderes_1_13745230.html",
+          "originalTitle": "Cinco sillas y cuatro voces en Moncloa: la enviada de Vox evita intervenir en la reunión del traspaso de poderes"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/14/6b1ff2b730fca2-06348772.r_d.1013-293-12425.jpeg",
+      "imageUrl": "https://images.ecestaticos.com/x9n0ENLKthI2dnCfI6b2LKQHQK0=/0x0:1704x1135/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4ab%2Fcf3%2F20c%2F4abcf320cb4e9988c1c4b44bcbde9761.jpg",
       "biasDistribution": {
-        "left": 0,
+        "left": 1,
         "center": 1,
-        "right": 2
+        "right": 1
       },
-      "biasAnalysis": "Enfoque eminentemente técnico e institucional en la cobertura del inicio formal de las reuniones administrativas entre equipos del Ejecutivo y los grupos representados.",
+      "biasAnalysis": "Resolución jurídica unánimemente reportada. Los medios de izquierdas y de derechas coinciden en el dictamen técnico del organismo arbitral electoral, si bien la izquierda recalca la infracción del principio de neutralidad electoral.",
       "es": {
-        "headline": "Moncloa acoge la primera reunión para el traspaso de poderes e informes presupuestarios",
-        "summary": "Representantes del Gobierno en funciones y de las formaciones de la oposición inician los contactos institucionales para el intercambio de documentación técnica.",
+        "headline": "La Junta Electoral Central descarta delito penal de Ester Muñoz por exhibir su voto pero abre la vía a sanciones",
+        "summary": "El órgano arbitral revoca la decisión de la junta provincial de León y concluye que mostrar la papeleta el día de las elecciones no justifica una remisión a la Fiscalía.",
         "fullArticle": [
-          "El Palacio de la Moncloa alberga este jueves la reunión inicial de trabajo destinada a coordinar el traspaso de carteras y revisar el grado de ejecución del gasto público entre el Ejecutivo en funciones y los equipos designados por las principales fuerzas políticas del nuevo arco parlamentario.",
-          "Por parte del Gobierno saliente acuden los responsables de las áreas de Presidencia y Coordinación Institucional, Félix Bolaños y Diego Rubio. La delegación del Partido Popular acude encabezada por Marta Varela y Alma Ezcurra, con la prioridad de solicitar informes detallados sobre la liquidación presupuestaria del ejercicio corriente.",
-          "La representación de Vox participa a través de su interlocutora designada, Montserrat Lluis, completando la composición de la mesa de coordinación para el seguimiento de la transición administrativa y el intercambio de expedientes prioritarios.",
-          "Estas sesiones operativas forman parte del protocolo institucional previsto para garantizar la continuidad en el funcionamiento de los ministerios y preparar la presentación de las futuras cuentas públicas del próximo ejercicio."
+          "La Junta Electoral Central (JEC) ha emitido una resolución formal mediante la cual descarta que la portavoz del Partido Popular, Ester Muñoz, incurriera en un delito electoral de relevancia penal cuando exhibió en redes sociales su papeleta de voto durante la jornada electoral del pasado 29 de noviembre.",
+          "La controversia se originó a raíz de una impugnación tramitada inicialmente por la Junta Electoral de Zona de León a instancias de Frente Amplio, que consideraba que la publicación de la dirigente popular vulneraba flagrantemente la estricta prohibición legal de realizar actos de campaña y proselitismo político durante el día de votación.",
+          "El dictamen del máximo tribunal administrativo en materia electoral rectifica el criterio provincial al entender que la exhibición pública de la papeleta no alcanza la entidad suficiente para tipificarse como infracción penal, reservando tales medidas para coacciones directas o sabotajes sistemáticos de las mesas.",
+          "No obstante, la resolución no exime por completo a Muñoz, ya que traslada el expediente de vuelta al ámbito administrativo para determinar si procede la imposición de una multa económica por quebrantar las normas que regulan la neutralidad y el decoro institucional de las jornadas de sufragio."
         ],
-        "whatHappened": "Reunión institucional en la Moncloa entre el Gobierno saliente y representantes del PP y Vox para preparar el traspaso de poderes y revisar informes económicos.",
-        "whyItMatters": "Garantiza la estabilidad en el funcionamiento del Estado y sienta las bases de la negociación sobre la prórroga o elaboración de Presupuestos.",
-        "perspectives": "El Gobierno enfatiza la normalidad democrática del proceso; la oposición requiere máxima transparencia sobre la situación real de las cuentas del Estado."
+        "whatHappened": "La JEC dictaminó que la publicación de Ester Muñoz mostrando su voto el 29N no constituye un delito penal perseguible judicialmente, aunque sí podría acarrear una sanción económica administrativa.",
+        "whyItMatters": "Sienta precedente sobre los límites del comportamiento en redes sociales por parte de los cargos públicos durante las jornadas de reflexión y votación.",
+        "perspectives": "Desde las formaciones demandantes se censura la vulneración impune de la veda electoral; el Partido Popular defiende la proporcionalidad de la resolución frente a lo que consideran intentos desmedidos de judicializar gestos simbólicos."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
+          "name": "El Confidencial",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/pp-pedira-informes-ejecucion-gasto-presupuestario-primera-reunion-con-moncloa-que-tendra-lugar-este-jueves_7074271_0.html",
-          "originalTitle": "La primera reunión en Moncloa para el traspaso será mañana: el PP pedirá informes para preparar los Presupuestos y asistirá Vox"
+          "url": "https://www.elconfidencial.com/espana/2026-12-17/ester-munoz-jec-no-delito-1tps_4486895/",
+          "originalTitle": "La JEC no ve delito en el mensaje de Ester Muñoz con su papeleta del PP el 29N y lo deja en expediente sancionador"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/16/6b22d703fc6c8363048b4597.html",
-          "originalTitle": "Castilla y León, primera CCAA de PP y Vox en aprobar sus Presupuestos tras tumbar 1.500 enmiendas de la oposición"
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b2400fee4d4d8b34b8b45a5.html",
+          "originalTitle": "La Junta Electoral Central no aprecia delito en el mensaje de Ester Muñoz con su papeleta del PP el 29-N y deja en manos de la Junta de León valorar si merece una sanción"
         },
         {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/castilla-leon/castilla-leon-primera-comunidad-gobierno-ppvox-tener-20261216213958-nt.html",
-          "originalTitle": "Castilla y León, primera comunidad con gobierno PP-Vox en tener presupuesto para 2027"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/junta-electoral-central-corrige-leon-descarta-denunciar-ester-munoz-pedir-voto-29n_1_13744600.html",
+          "originalTitle": "La Junta Electoral Central corrige a la de León y descarta denunciar a Ester Muñoz por pedir el voto el 29N"
         }
       ]
     },
@@ -172,32 +154,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b22a77722176mejorar-fondo-de-foto-16-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b23d76596393corpus-christi-portada-1-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación objetiva del equipo de Maldita.es desmintiendo afirmaciones falsas difundidas en redes sociales sobre resoluciones judiciales inexistentes.",
+      "biasAnalysis": "Verificación técnica de hechos. Se trata de un bulo cíclico y descontextualizado que recurre periódicamente a canales de mensajería instantánea para manipular el malestar religioso mediante falsedades sobre la cartelera cinematográfica y el Gobierno.",
       "es": {
-        "headline": "Desmentido el bulo sobre una supuesta condena a Vox a indemnizar a la periodista Silvia Intxaurrondo",
-        "summary": "Plataformas de verificación confirman que no existe ninguna sentencia ni demanda resuelta que obligue al partido a pagar 54.000 euros por daños y perjuicios.",
+        "headline": "Desmentido el bulo sobre el supuesto estreno en España de una película que presenta a Jesús como homosexual",
+        "summary": "Maldita.es aclara que la cadena viral sobre el filme 'Corpus Christi' es un engaño recurrente que lleva más de una década circulando por mensajería móvil sin sustento real alguno.",
         "fullArticle": [
-          "Durante las últimas horas ha circulado de forma masiva en redes sociales un contenido que afirmaba que la formación política Vox había sido condenada por la justicia a pagar una indemnización de 54.000 euros a la periodista Silvia Intxaurrondo por supuestos daños y perjuicios.",
-          "El equipo de verificación de Maldita.es ha analizado las afirmaciones publicadas por cuentas difusoras de este tipo de contenidos y ha constatado que no existe ningún registro judicial ni constancia oficial de tal proceso o condena en los tribunales españoles.",
-          "La desinformación se originó a partir de publicaciones en perfiles no verificados que combinaban imágenes de los implicados con textos falsos presentados como resoluciones judiciales reales, una práctica habitual en campañas de desinformación digital.",
-          "Los verificadores recuerdan la importancia de acudir a fuentes de información oficiales y contrastadas ante titulares llamativos que buscan generar virulencia o engaño en redes sociales."
+          "En los últimos días ha vuelto a viralizarse a través de plataformas de mensajería como WhatsApp y diversas redes sociales un mensaje alarmista que alertaba sobre el supuesto e inminente estreno comercial en España de una producción cinematográfica titulada 'Corpus Christi', acusada de presentar una caricatura blasfema de Jesucristo.",
+          "El texto distribuido exhortaba a los creyentes a movilizarse contra los exhibidores y acusaba directamente a las autoridades culturales del Gobierno de amparar y financiar la distribución del largometraje en las principales salas del país.",
+          "La investigación de la plataforma de verificación Maldita.es confirma que esta alerta carece de cualquier fundamento verídico. Se trata en realidad de una falsedad documental recurrente que circula por diferentes países de habla hispana e inglesa desde hace más de una década, mutando de formato según la época del año.",
+          "Ni existe dicho largometraje programado para exhibición comercial ni las imágenes empleadas en los carteles virales se corresponden con producción actual alguna, tratándose de montajes orientados a fomentar la polarización social y el reenvío masivo en fechas señaladas del calendario religioso."
         ],
-        "whatHappened": "Verificadores confirman la falsedad del mensaje viral que atribuía a Vox una indemnización judicial a la periodista Silvia Intxaurrondo.",
-        "whyItMatters": "Evidencia los peligros de la manipulación en redes sociales y la proliferación de sentencias judiciales ficticias creadas para generar engagement.",
-        "perspectives": "No hay disputa partidista al tratarse de un hecho objetivamente desmentido por verificadores independientes."
+        "whatHappened": "Una cadena viral afirmaba falsamente que se iba a estrenar una película blasfema en España con permiso gubernamental; los verificadores confirmaron que es un bulo antiguo e inventado.",
+        "whyItMatters": "Alerta sobre el peligro de reenviar contenidos emocionales no contrastados que saturan las redes sociales y fomentan la crispación social innecesaria.",
+        "perspectives": "Los organismos de fact-checking recuerdan la importancia de comprobar fuentes oficiales antes de compartir alertas sobre supuestas prohibiciones o agresiones culturales."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261216/abascal-es-condenado-indemnizar-a-la-periodista-intxaurrondo-54-mil-euros/",
-          "originalTitle": "No hay rastro de que Vox haya sido condenado a indemnizar con 54.000 euros a Silvia Intxaurrondo “por daños y perjuicios”"
+          "url": "https://maldita.es/malditobulo/20261217/corpus-christi-estreno-pelicula-jesus-homosexual-espa%C3%B1a-gobierno/",
+          "originalTitle": "El bulo del estreno en España de la película 'Corpus Christi' que \"muestra a Jesús y a sus discípulos como homosexuales\""
         }
       ]
     },
@@ -208,59 +190,59 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura basada en comunicados oficiales de Naciones Unidas e informes militares sobre el incidente en la zona fronteriza de los Altos del Golán.",
+      "biasAnalysis": "Información contrastada mediante dictamen judicial parlamentario en Filipinas. Los despachos de prensa internacionales coinciden en los cargos de enriquecimiento no justificado y la consiguiente inhabilitación de la mandataria.",
       "es": {
-        "headline": "Cuatro cascos azules de la ONU fallecen en el sur de Siria por fuego de artillería israelí",
-        "summary": "La misión de Naciones Unidas ha confirmado el fallecimiento de cuatro integrantes nepaleses tras el impacto de proyectiles en su posición en los Altos del Golán.",
+        "headline": "El Senado de Filipinas destituye a la vicepresidenta Sara Duterte e impone su inhabilitación política perpetua",
+        "summary": "El tribunal del juicio político condena a la mandataria de 48 años por delitos de enriquecimiento ilícito y mal uso de fondos reservados.",
         "fullArticle": [
-          "Cuatro cascos azules pertenecientes al contingente nepalés de la Organización de las Naciones Unidas han perdido la vida en el sur de Siria como consecuencia del alcance de proyectiles de artillería lanzados por las fuerzas armadas israelíes en la zona de los Altos del Golán.",
-          "Según la versión facilitada por los mandos militares israelíes, los disparos impactaron de forma involuntaria contra la posición fortificada de las Naciones Unidas durante el desarrollo de operaciones operativas en el sector fronterizo.",
-          "Naciones Unidas ha expresado su más firme condena ante lo sucedido y ha exigido la apertura de una investigación exhaustiva e independiente para esclarecer las circunstancias del ataque y deslindar las responsabilidades correspondientes.",
-          "La comunidad internacional sigue con extrema preocupación el incremento de la tensión en la franja divisoria, donde la presencia de las fuerzas de paz resulta esencial para prevenir la escalada del conflicto regional."
+          "El Senado de Filipinas, constituido en tribunal de juicio político ('impeachment'), votó por una abrumadora mayoría destituir de manera fulminante a la vicepresidenta del país, Sara Duterte. La sentencia, dictada este jueves tras semanas de audiencias de alta tensión política, incluye además la prohibición perpetua de ocupar cargos públicos.",
+          "La mandataria de 48 años, hija del expresidente Rodrigo Duterte, fue declarada culpable del delito de incremento patrimonial no justificado derivado de la gestión de partidas confidenciales reservadas durante su etapa previa al frente de los ministerios ejecutivos y su despacho institucional.",
+          "Durante el proceso, los fiscales parlamentarios presentaron auditorías financieras que evidenciaban discrepancias multimillonarias entre los ingresos fiscales devengados por Duterte y las transferencias canalizadas a través de fondos opacos sin justificación contable.",
+          "El fallo supone una fractura definitiva entre las dos dinastías políticas más influyentes de la nación asiática y allana el escenario sucesorio de cara a las próximas citas electorales presidenciales, dejando al clan Duterte despojado de su principal bastión institucional en el poder central."
         ],
-        "whatHappened": "Cuatro cascos azules nepaleses murieron al recibir el impacto de artillería israelí en su posición de los Altos del Golán.",
-        "whyItMatters": "Aumenta la tensión diplomática internacional y pone en riesgo el despliegue de las fuerzas de mantenimiento de la paz de la ONU.",
-        "perspectives": "Israel afirma que el ataque fue inintencionado durante maniobras operativas; la ONU exige una investigación exhaustiva."
+        "whatHappened": "El tribunal del Senado filipino condenó y apartó del cargo a la vicepresidenta Sara Duterte por corrupción financiera e incompatibilidad patrimonial.",
+        "whyItMatters": "Redibuja el mapa de poder en el sudeste asiático y desarticula las aspiraciones del bloque Duterte de reconquistar la presidencia en el corto plazo.",
+        "perspectives": "Los partidarios de la vicepresidenta acusan al Ejecutivo de orquestar un golpe parlamentario, mientras los sectores anticorrupción celebran el veredicto como una victoria histórica del Estado de derecho."
       },
       "en": {
-        "headline": "Four UN Peacekeepers Killed by Israeli Artillery in Southern Syria",
-        "summary": "The United Nations confirmed the death of four Nepalese peacekeepers after artillery fire hit their post in the Golan Heights.",
+        "headline": "Philippine Senate Ousts Vice President Sara Duterte and Enacts Lifetime Political Ban",
+        "summary": "The impeachment court convicts the 48-year-old leader over unexplained wealth and gross financial irregularities.",
         "fullArticle": [
-          "Four Nepalese peacekeepers serving under the United Nations mission have been killed in southern Syria following an artillery strike launched by the Israeli military in the Golan Heights area.",
-          "According to statements released by Israeli military officials, the artillery fire inadvertently struck the designated UN position during active operations carried out near the border zone.",
-          "The United Nations strongly condemned the incident and called for an immediate and comprehensive investigation to determine the exact circumstances leading to the tragedy.",
-          "International observers remain deeply concerned about escalating risks faced by peacekeeping personnel stationed in sensitive geopolitical border sectors across the region."
+          "In a decisive and historic vote, the Philippine Senate, convened as an impeachment court, stripped Vice President Sara Duterte of her office on Thursday. The tribunal also imposed an absolute, lifelong disqualification preventing her from holding any public office in the country.",
+          "The 48-year-old politician, daughter of former strongman president Rodrigo Duterte, was convicted of accumulating unexplained wealth and mismanaging confidential state funds during her tenure across government departments and her vice-presidential office.",
+          "Throughout the proceedings, congressional prosecutors presented damning financial reports highlighting severe accounting discrepancies, demonstrating that millions in discretionary public allocations were routed through obscure conduits without statutory accountability.",
+          "The verdict represents a climactic rupture between the country's most entrenched political dynasties and reshapes the geopolitical landscape of Southeast Asia, neutralizing the Duterte family's primary mechanism for reclaiming executive power in the foreseeable future."
         ],
-        "whatHappened": "Four UN peacekeepers from Nepal were killed when Israeli artillery inadvertently struck their post in southern Syria.",
-        "whyItMatters": "It raises critical international concerns regarding the safety of UN personnel deployed in volatile conflict zones.",
-        "perspectives": "The Israeli military reported the strike was inadvertent, whereas UN authorities demand a full investigation."
+        "whatHappened": "The Philippine Senate voted to convict and remove Vice President Sara Duterte over unexplained wealth and misuse of classified funds.",
+        "whyItMatters": "It marks a turning point in Philippine governance, dismantling the influence of one of the country's most powerful political families.",
+        "perspectives": "Duterte's loyalists denounce the trial as politically motivated retribution, whereas reformists hail the ruling as a crucial step toward institutional transparency."
       },
       "vocab": [
         {
-          "word": "peacekeeper",
-          "meaning": "casco azul / soldado de las fuerzas de paz"
+          "term": "impeachment",
+          "translation": "juicio político / proceso de destitución"
         },
         {
-          "word": "inadvertently",
-          "meaning": "inadvertidamente / de forma involuntaria"
+          "term": "unexplained wealth",
+          "translation": "patrimonio no justificado / enriquecimiento ilícito"
         },
         {
-          "word": "artillery fire",
-          "meaning": "fuego de artillería"
+          "term": "discrepancies",
+          "translation": "desajustes contables o contradicciones"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says"
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Sara Duterte ousted as Philippines vice-president and banned from politics"
         }
       ]
     },
@@ -271,158 +253,170 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Información constatada a partir del mayor canje de prisioneros registrado entre las partes desde el inicio de las hostilidades.",
-      "es": {
-        "headline": "Ucrania y Rusia completan el mayor intercambio de prisioneros con mediación estadounidense",
-        "summary": "Más de 2.000 prisioneros de guerra han sido liberados en Bielorrusia bajo la supervisión de los enviados diplomáticos de Estados Unidos.",
-        "fullArticle": [
-          "Ucrania y la Federación Rusa han materializado entre el martes y el miércoles el mayor canje de prisioneros de guerra registrado desde el estallido del conflicto militar, permitiendo la liberación de más de 2.000 combatientes y civiles detenidos.",
-          "La operación se desarrolló en territorio de Bielorrusia tras semanas de intensas negociaciones en las que participaron de forma directa los enviados estadounidenses Jared Kushner y Steve Witkoff como mediadores clave del acuerdo.",
-          "Las imágenes divulgadas por las autoridades muestran el emotivo retorno de los prisioneros a sus respectivos países, en lo que representa uno de los pocos puntos de encuentro diplomático alcanzados en los últimos meses.",
-          "A pesar del escepticismo inicial, la culminación con éxito del intercambio abre vías discretas para negociar nuevos acuerdos de carácter estrictamente humanitario entre las partes beligerantes."
-        ],
-        "whatHappened": "Rusia y Ucrania realizaron un canje histórico de más de 2.000 prisioneros en Bielorrusia con mediación de la diplomacia norteamericana.",
-        "whyItMatters": "Demuestra la viabilidad de canales diplomáticos para acuerdos humanitarios de gran escala en mitad de la guerra.",
-        "perspectives": "Ambas naciones celebran el retorno de sus ciudadanos mientras los mediadores destacan la vía de diálogo humanitario."
-      },
-      "en": {
-        "headline": "Ukraine and Russia Complete Largest Prisoner Swap Negotiated by US Envoys",
-        "summary": "Over 2,000 prisoners of war were exchanged in Belarus following diplomatic mediation led by US representatives.",
-        "fullArticle": [
-          "Ukraine and the Russian Federation successfully completed the largest exchange of prisoners of war since the beginning of the armed conflict, resulting in the freedom of over 2,000 individuals.",
-          "The multi-day operation took place in Belarus following intense diplomatic talks mediated directly by US envoys Jared Kushner and Steve Witkoff.",
-          "Official images showed emotional reunions as released personnel crossed border checkpoints back to their respective countries over Tuesday and Wednesday.",
-          "Despite ongoing military hostilities, the agreement proves that discrete channels for humanitarian negotiations remain functional between the warring nations."
-        ],
-        "whatHappened": "Over 2,000 prisoners of war were swapped between Ukraine and Russia in Belarus, marking the largest deal of its kind.",
-        "whyItMatters": "It marks a significant humanitarian breakthrough amidst an ongoing large-scale international military conflict.",
-        "perspectives": "Both governments praised the release of their servicemen while US mediators underlined the effectiveness of high-level diplomacy."
-      },
-      "vocab": [
-        {
-          "word": "prisoner swap",
-          "meaning": "intercambio / canje de prisioneros"
-        },
-        {
-          "word": "envoy",
-          "meaning": "enviado diplomático"
-        },
-        {
-          "word": "warring",
-          "meaning": "beligerante / en guerra"
-        }
-      ],
-      "sources": [
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap"
-        }
-      ]
-    },
-    {
-      "id": "int-3",
-      "category": "internacional",
-      "importance": 3,
-      "readMinutes": 3,
-      "bilingual": true,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/8c1378114a6fcda31427c319936026d6d1ee2539/816_65_2381_1904/master/2381.jpg?width=140&quality=85&auto=format&fit=max&s=c947ddb78985e95e936772a0c94ed54f",
-      "biasDistribution": {
-        "left": 1,
+        "left": 2,
         "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Noticia de marcado carácter institucional y de reconstrucción económica tras décadas de interrupción de vuelos comerciales del operador estatal.",
+      "biasAnalysis": "Cobertura jurídica rigurosa sobre los procedimientos internacionales en Manhattan y La Haya. Los expedientes corresponden a decisiones oficiales de tribunales y alegatos procesales en curso.",
       "es": {
-        "headline": "La aerolínea nacional de Somalia reanuda sus operaciones comerciales tras 35 años de parón",
-        "summary": "Un vuelo inaugural entre Mogadiscio y Nairobi simboliza la vuelta al servicio de Somali Airlines tras décadas de inactividad por la guerra civil.",
+        "headline": "Nicolás Maduro solicita inmunidad ante un tribunal de Nueva York mientras la CPI desclasifica órdenes de arresto contra mandos venezolanos",
+        "summary": "La defensa del depuesto mandatario pide anular los cargos federales de narcotráfico al tiempo que el tribunal de La Haya intensifica el cerco por crímenes de lesa humanidad.",
         "fullArticle": [
-          "Somali Airlines ha vuelto oficialmente a los cielos este miércoles al realizar su primer vuelo comercial de pasajeros en 35 años, despegando desde el Aeropuerto Internacional Aden Abdulle en Mogadiscio con destino a Nairobi.",
-          "La reactivación de la compañía estatal marca un hito simbólico relevante en los esfuerzos de reconstrucción institucional de Somalia tras el colapso total de la infraestructura nacional durante la guerra civil iniciada en 1991.",
-          "Durante el acto conmemorativo celebrado en la capital somalí, autoridades gubernamentales y responsables del sector de la aviación civil destacaron el valor estratégico de restablecer conexiones aéreas propias.",
-          "La flota iniciará rutas regionales a países vecinos antes de planificar una futura expansión hacia destinos internacionales de mayor alcance."
+          "La batalla jurídica en torno a las responsabilidades penales de la cúpula chavista experimentó este jueves una doble jornada decisiva en tribunales internacionales. En Nueva York, la defensa letrada del depuesto mandatario Nicolás Maduro solicitó formalmente a un juez federal desestimar la causa abierta por narcotráfico y torturas alegando inmunidad de jefe de Estado.",
+          "Durante la vista celebrada en Manhattan, los abogados defensores argumentaron que las leyes internacionales y los tratados bilaterales impiden el procesamiento penal de un mandatario extranjero en jurisdicción civil estadounidense, reclamando la inmediata nulidad de las actuaciones.",
+          "De forma paralela y casi sincronizada, la Corte Penal Internacional (CPI) con sede en La Haya procedió a levantar el secreto de sumario sobre dos órdenes internacionales de detención dirigidas contra dos altos mandos de la seguridad y contrainteligencia venezolana, acusados formalmente de coordinar planes sistemáticos de represión violenta.",
+          "Los magistrados del tribunal penal internacional fundamentan su resolución en testimonios forenses que acreditan crímenes de lesa humanidad perpetrados para neutralizar a la oposición civil, lo que debilita significativamente cualquier tentativa de amparo procesal solicitada por los mandos señalados."
         ],
-        "whatHappened": "Somali Airlines realizó su primer vuelo comercial inaugural tras permanecer inactiva durante 35 años por el conflicto civil.",
-        "whyItMatters": "Representa un importante paso en la recuperación de la soberanía infraestructural y económica del país africano.",
-        "perspectives": "El gobierno somalí enmarca la reapertura como un hito de estabilidad institucional y progreso económico."
+        "whatHappened": "Los abogados de Nicolás Maduro pidieron inmunidad procesal en Estados Unidos mientras la CPI hizo públicas órdenes de captura internacional contra jerarcas policiales venezolanos.",
+        "whyItMatters": "Define la viabilidad de juzgar penalmente a antiguos mandatarios extranjeros en jurisdicciones foráneas y consolida el principio de justicia universal en derechos humanos.",
+        "perspectives": "La defensa de Maduro insiste en que su captura y procesamiento vulneran el principio de soberanía; la fiscalía estadounidense y los defensores de derechos humanos recuerdan que los crímenes internacionales no prescriben ni admiten privilegios."
       },
       "en": {
-        "headline": "Somalia's National Airline Relaunches Flights 35 Years After Civil War",
-        "summary": "Somali Airlines operated its first commercial flight from Mogadishu to Nairobi, returning to the skies after decades of inactivity.",
+        "headline": "Maduro Claims Sovereign Immunity in US Court as ICC Unseals Warrants Against Venezuelan Officials",
+        "summary": "Lawyers for the deposed president move to dismiss drug-trafficking charges while The Hague escalates prosecutions for crimes against humanity.",
         "fullArticle": [
-          "Somali Airlines has officially resumed commercial passenger services after 35 years of grounding, launching its inaugural flight from Mogadishu to Nairobi.",
-          "The relaunch of the state flag carrier serves as a major symbolic milestone in rebuilding national infrastructure following the 1991 outbreak of civil war.",
-          "Government officials and aviation leaders gathered at Aden Abdulle International Airport to celebrate the return of sovereign commercial flight operations.",
-          "The carrier plans to establish key regional connections across East Africa before gradually expanding towards longer-haul international routes."
+          "The legal reckoning surrounding the former Venezuelan leadership reached a pivotal junction in international courts on Thursday. In Manhattan, defense attorneys representing ousted president Nicolás Maduro formally petitioned a federal judge to dismiss indictments alleging drug trafficking and torture on grounds of head-of-state immunity.",
+          "Maduro's legal counsel argued during the preliminary hearing that customary international law and territorial jurisprudence preclude foreign domestic courts from trying former sovereign leaders for executive actions taken while in office.",
+          "Simultaneously, the International Criminal Court (ICC) in The Hague unsealed high-profile arrest warrants targeting two senior Venezuelan security officials. The international magistrates detailed compelling evidence connecting the suspects to widespread patterns of persecution and unlawful detentions.",
+          "These combined legal developments underscore a tightening global net around former administration officials, demonstrating that international courts remain committed to holding state actors accountable despite diplomatic hurdles."
         ],
-        "whatHappened": "Somali Airlines returned to service with a passenger flight to Nairobi, ending a 35-year hiatus caused by war.",
-        "whyItMatters": "It signifies progress in economic recovery and national infrastructure development for Somalia.",
-        "perspectives": "Authorities emphasize the restoration of state services as a sign of growing domestic stability."
+        "whatHappened": "Maduro's defense sought immunity from US federal charges as the International Criminal Court unsealed arrest warrants for two high-ranking Venezuelan commanders.",
+        "whyItMatters": "It establishes critical legal boundaries regarding sovereign immunity and international criminal jurisdiction over human rights violations.",
+        "perspectives": "Maduro's legal representatives claim the federal trial violates international sovereignty norms; international human rights groups emphasize that impunity cannot shield crimes against humanity."
       },
       "vocab": [
         {
-          "word": "flag carrier",
-          "meaning": "aerolínea de bandera nacional"
+          "term": "unseal",
+          "translation": "levantar el secreto de sumario / hacer público"
         },
         {
-          "word": "inaugural",
-          "meaning": "inaugural / de apertura"
+          "term": "sovereign immunity",
+          "translation": "inmunidad soberana de jefe de Estado"
         },
         {
-          "word": "hiatus",
-          "meaning": "pausa / interrupción temporal"
+          "term": "reckoning",
+          "translation": "rendición de cuentas / ajuste de cuentas"
         }
       ],
       "sources": [
         {
           "name": "The Guardian World",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-          "originalTitle": "Somalia’s national airline takes off again 35 years after outbreak of civil war"
+          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+          "originalTitle": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity"
+        },
+        {
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+          "originalTitle": "ICC seeks arrest of two Venezuelan officials for crimes against humanity"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "category": "internacional",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": true,
+      "verdict": "contrastado",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "El artículo refleja con precisión las declaraciones diplomáticas y la controversia generada en foros multilaterales entre la diplomacia ucraniana y el discurso de la futura administración estadounidense.",
+      "es": {
+        "headline": "Zelenski replica a las declaraciones de Donald Trump sobre la disposición de Ucrania a negociar la paz",
+        "summary": "El mandatario ucraniano tilda de falsedad la acusación de que Kiev rechaza un acuerdo y advierte del peligro de validar los términos fijados por Moscú.",
+        "fullArticle": [
+          "El presidente ucraniano, Volodímir Zelenski, rechazó categóricamente este jueves las recientes afirmaciones del presidente electo estadounidense, Donald Trump, quien durante unas intervenciones públicas en el marco de foros multilaterales acusó a Kiev de entorpecer la finalización del conflicto armado.",
+          "Zelenski calificó de insostenibles las sugerencias de que su país no desea alcanzar una paz justa, argumentando que cualquier salida diplomática precipitada que no contemple la restitución territorial y garantías defensivas vinculantes equivaldría a consagrar la agresión territorial rusa.",
+          "Las declaraciones cruzadas se producen en un contexto de incertidumbre sobre el futuro de la asistencia militar y financiera occidental, con las capitales europeas redoblando esfuerzos para garantizar la autonomía estratégica de sus fondos de apoyo ante posibles recortes de Washington.",
+          "Desde la presidencia ucraniana se ha instado a los socios internacionales a no confundir la prudencia defensiva con desinterés negociador, subrayando que la estabilidad de Europa oriental dependerá de que los acuerdos futuros no dejen abierta la puerta a nuevas incursiones militares."
+        ],
+        "whatHappened": "Volodímir Zelenski desmintió las afirmaciones de Donald Trump que culpaban a Ucrania de negarse a alcanzar un acuerdo para poner fin a la guerra con Rusia.",
+        "whyItMatters": "Condiciona las negociaciones de paz venideras y anticipa la tensión diplomática entre Kiev y la Casa Blanca.",
+        "perspectives": "Trump promueve un cese expedito de hostilidades mediante concesiones mutuas; el Gobierno ucraniano y sus aliados europeos insisten en que una paz sin garantías sólidas consolidará la dominación de Moscú."
+      },
+      "en": {
+        "headline": "Zelensky Rebuffs Trump's Claims Over Ukraine's Reluctance to Reach a Peace Deal",
+        "summary": "The Ukrainian leader dismisses assertions that Kyiv opposes negotiations, warning against adopting concessions favored by Moscow.",
+        "fullArticle": [
+          "Ukrainian President Volodymyr Zelensky forcefully dismissed comments on Thursday by US President-elect Donald Trump, who claimed in international forums that Kyiv was demonstrating reluctance to bring the war to a close.",
+          "Zelensky described the remarks as groundless, insisting that his government remains fully committed to genuine diplomacy, provided that any negotiated settlement respects Ukraine's sovereignty and offers concrete multilateral security guarantees.",
+          "The verbal exchange highlights growing anxieties across European capitals regarding the future of transatlantic aid, as allied defense ministries brace for substantial strategic shifts under incoming American foreign policy directives.",
+          "The Ukrainian leadership reiterated that equating defensive caution with an unwillingness to negotiate only emboldens hostile powers, urging international partners to anchor diplomatic strategies in international law rather than expediency."
+        ],
+        "whatHappened": "Zelensky disputed claims by Donald Trump alleging that Ukraine refuses to negotiate an end to the armed conflict.",
+        "whyItMatters": "The spat reveals deep diplomatic friction ahead of forthcoming high-stakes multilateral talks regarding wartime support.",
+        "perspectives": "Trump’s camp argues that ending the war requires urgent compromise; Ukrainian authorities contend that an unvetted deal amounts to dangerous appeasement of Russia."
+      },
+      "vocab": [
+        {
+          "term": "rebuff",
+          "translation": "rechazar tajantemente / desestimar"
+        },
+        {
+          "term": "appeasement",
+          "translation": "apaciguamiento / cesión diplomática ante la amenaza"
+        },
+        {
+          "term": "expediency",
+          "translation": "conveniencia inmediata / pragmatismo oportunista"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
+      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis tecnológico enfocado en la transformación del modelo de navegación web tradicional provocado por las búsquedas generativas de IA.",
+      "biasAnalysis": "Análisis tecnológico y sociológico verificado sobre la caída de la mayor biblioteca en la sombra de internet y el debate en torno a los derechos de autor frente a las grandes tecnológicas.",
       "es": {
-        "headline": "El CEO de Reddit cuestiona el impacto de la IA en la web abierta ante la pérdida de tráfico",
-        "summary": "Steve Huffman afirma que las respuestas resumidas por inteligencia artificial en motores de búsqueda no redirigen visitas a las plataformas creadoras de contenido.",
+        "headline": "La caída de Anna's Archive reabre el encendido debate sobre la piratería académica y el entrenamiento de la IA",
+        "summary": "El cierre repentino del mayor repositorio libre de libros y artículos científicos desata una ola de debate sobre la desigualdad en el acceso al conocimiento frente a los gigantes tecnológicos.",
         "fullArticle": [
-          "El máximo ejecutivo de Reddit, Steve Huffman, ha puesto voz al creciente malestar de los grandes portales de contenido web respecto al impacto directo que los motores de búsqueda basados en inteligencia artificial están provocando en el modelo tradicional de tráfico en internet.",
-          "Durante años, los usuarios acostumbraban a realizar consultas en buscadores añadiendo términos específicos para encontrar soluciones redactadas por personas en foros de discusión. Sin embargo, los nuevos asistentes integran resúmenes automáticos que resuelven la duda sin necesidad de visitar la web de origen.",
-          "Según ha declarado Huffman, este formato de respuesta directa 'no genera tráfico ni para las plataformas ni para los creadores', lo que plantea interrogantes serios sobre la sostenibilidad del contenido abierto si las empresas tecnológicas consumen la información sin derivar usuarios.",
-          "El debate reabre la tensión entre las tecnológicas dedicadas al desarrollo de modelos lingüísticos y los editores digitales respecto a los derechos de indexación y monetización de contenidos."
+          "El repentino apagón técnico de Anna's Archive, el mayor repositorio abierto y no autorizado de libros, manuales universitarios y artículos científicos del planeta, se convirtió este jueves en uno de los temas más comentados en la comunidad técnica y académica global.",
+          "Los administradores del proyecto confirmaron haber perdido el control de sus servidores principales tras una ofensiva jurídica coordinada por los grandes conglomerados editoriales, interrumpiendo el acceso instantáneo a decenas de millones de volúmenes de consulta pública.",
+          "El cierre ha provocado una profunda indignación entre estudiantes e investigadores, pero sobre todo ha desatado una oleada de críticas contra la asimetría del sector tecnológico: mientras las plataformas ciudadanas de acceso libre son clausuradas, las empresas de inteligencia artificial han utilizado esos mismos repositorios para entrenar modelos lucrativos.",
+          "El debate resultante refleja la crisis existencial que afronta la distribución del saber en la red: si las editoriales blindan el conocimiento académico mediante suscripciones inasumibles para el usuario de a pie mientras las corporaciones operan con absoluta inmunidad legal."
         ],
-        "whatHappened": "El CEO de Reddit criticó públicamente que las funciones de búsqueda con IA no envían tráfico a las webs originales.",
-        "whyItMatters": "Pone en duda el futuro de la web abierta y el modelo de negocio de portales informativos y comunidades online.",
-        "perspectives": "Las plataformas de contenido exigen una retribución o derivación real de tráfico; las grandes tecnológicas defienden la eficiencia de los resúmenes automáticos."
+        "whatHappened": "Anna's Archive quedó desconectado de la red tras perder sus servidores, encendiendo la discusión sobre las barreras del conocimiento y la apropiación de datos por parte de la IA.",
+        "whyItMatters": "Afecta el acceso a millones de libros y artículos científicos para estudiantes e investigadores sin recursos de todo el mundo.",
+        "perspectives": "Las editoriales celebran la defensa de la propiedad intelectual; la comunidad académica y de software libre denuncia la hipocresía de una red que penaliza al lector pero tolera el raspado corporativo."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
-          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
+          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
+        },
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
+          "originalTitle": "La industria tecnológica tiene un mensaje: la IA puede robar libros sin límite, nosotros no podemos utilizar Anna’s Archive"
         }
       ]
     },
@@ -433,32 +427,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/93ae75/descarga-4-/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/74f4e5/captura-de-pantalla-2026-12-17-a-las-11.58.04/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Artículo divulgativo sobre uno de los enigmas criptográficos de la cultura digital más conocidos de la historia de internet.",
+      "biasAnalysis": "El fenómeno cultural en redes está plenamente documentado; analiza la respuesta colectiva de los internautas ante la creciente automatización y frialdad de las interacciones online.",
       "es": {
-        "headline": "Cicada 3301: el enigma criptográfico más famoso de la red sigue sin resolverse catorce años después",
-        "summary": "Un repaso a las series de acertijos complejos publicadas en foros digitales que fascinaron a analistas y expertos en seguridad de todo el mundo.",
+        "headline": "La tira cómica de xkcd sobre la añoranza de la 'vieja internet' que se ha vuelto viral en las redes",
+        "summary": "Una viñeta de Randall Munroe que retrata la pérdida de espontaneidad humana frente a las respuestas artificiales despierta una oleada de nostalgia entre los usuarios.",
         "fullArticle": [
-          "Catorce años después de la aparición de la primera imagen firmada bajo la denominación 'Cicada 3301' en foros de internet, la verdadera identidad y los propósitos de la organización detrás de estos complejos acertijos criptográficos siguen siendo un misterio.",
-          "La iniciativa comenzó reclutando a personas de alta capacidad intelectual a través de desafíos que combinaban esteganografía, poesía clásica, sistemas de cifrado antiguos y localización física de pistas en diversos países del mundo.",
-          "A pesar de múltiples especulaciones que vinculaban el reto a agencias de inteligencia, grupos de ciberseguridad o sociedades secretas, la última firma digital legítima del grupo dejó el proyecto en el aire sin resolver su fin último.",
-          "El fenómeno permanece como una de las leyendas urbanas digitales más influyentes de la cultura de internet y un referente en el ámbito de la divulgación sobre ciberseguridad."
+          "Una viñeta del célebre cómic web xkcd, titulada 'Echo de menos a los desconocidos de internet', se ha propagado de forma masiva en foros y redes sociales a lo largo de las últimas horas, conectando con una extendida sensación de desarraigo digital.",
+          "La historia gráfica ilustra la evolución de una amistad forjada en foros tradicionales a principios de siglo, donde dos extraños fantaseaban con cocinar juntos recetas exóticas si alguna vez llegaban a verse, frente al presente inmediato, donde esa misma propuesta es sugerida de manera impersonal y mecánica por una IA.",
+          "El cómic ha servido de catalizador para una conversación más profunda sobre cómo los algoritmos optimizados para el consumo y la proliferación de bots y sintetizadores han eclipsado las comunidades orgánicas donde se establecían vínculos reales.",
+          "Lejos de reducirse a un simple meme, la reacción multitudinaria evidencia el anhelo de una masa creciente de internautas que reclaman plataformas menos automatizadas y orientadas a preservar el contacto entre seres humanos reales."
         ],
-        "whatHappened": "Se recuerdan los 14 años del misterio digital Cicada 3301, una serie de pruebas criptográficas de autoría desconocida.",
-        "whyItMatters": "Refleja la fascinación por la seguridad informática, la criptografía y los enigmas colaborativos en red.",
-        "perspectives": "Comunidad experta oscila entre considerarlo un proceso de reclutamiento real o un elaborado juego de rol alternativo."
+        "whatHappened": "Una tira de xkcd sobre cómo la IA ha sustituido a las amistades genuinas de la era clásica de internet conmovió a miles de internautas en todo el mundo.",
+        "whyItMatters": "Pone de relieve la crisis de soledad digital y el hartazgo generalizado ante la sobreabundancia de contenidos sintéticos en las redes sociales.",
+        "perspectives": "Los tecnólogos defienden la utilidad de los asistentes conversacionales modernos; los usuarios nostálgicos reivindican la imperfección y la calidez insustituible de los antiguos foros."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/magnet/enigma-elaborado-misterioso-historia-internet-sigue-resolverse-oscura-historia-cicada-3301",
-          "originalTitle": "Una oscura organización publicó en internet tres series de retos complejos con acertijos y rompecabezas. El motivo aún se desconocece"
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/echo-a-desconocidos-internet-tira-xkcd-que-ha-tocado-fibra-a-lectores-nostalgicos",
+          "originalTitle": "\"Echo de menos a los desconocidos de internet\", la tira de xkcd que ha tocado la fibra a los lectores nostálgicos"
         }
       ]
     },
@@ -469,38 +463,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg",
+      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Seguimiento exhaustivo del rendimiento comercial, parches de actualización e hitos alcanzados por la comunidad tras el estreno del título.",
+      "biasAnalysis": "Información contrastada con notas de parche oficiales y métricas de rendimiento en consolas. Presenta objetivamente los ajustes técnicos y la solución a incidencias tras el estreno del juego.",
       "es": {
-        "headline": "GTA VI registra récords de velocidad de juego y lanza su primera gran actualización de correcciones",
-        "summary": "La comunidad completa el título en tiempo récord mientras Rockstar Games distribuye un parche con más de cien ajustes de rendimiento.",
+        "headline": "Rockstar Games lanza una gran actualización para GTA VI con más de 100 correcciones en PS5 y Xbox Series",
+        "summary": "El primer gran parche del esperado título aborda problemas de estabilidad, fallos en misiones secundarias y optimizaciones en la inteligencia artificial de los peatones.",
         "fullArticle": [
-          "Tras su esperado estreno mundial, Grand Theft Auto VI continúa copando los titulares de la industria de los videojuegos. En apenas 24 horas tras su lanzamiento, creadores de contenido de la comunidad lograron completar la historia principal en una marca fijada en 21 horas y 38 minutos.",
-          "Paralelamente, los analistas del mercado señalan que la llegada del juego ha servido para revitalizar el consumo en el segmento 'premium' de consolas de última generación y de títulos anteriores de la propia saga en plataformas de distribución digital.",
-          "Rockstar Games ha respondido al volumen masivo de jugadores lanzando una actualización urgente que aborda 117 correcciones técnicas destinadas a optimizar la estabilidad de tasa de fotogramas y solucionar pequeños fallos gráficos en PlayStation 5 y Xbox Series X/S.",
-          "El impacto del lanzamiento ha llevado incluso a las principales compañías de telecomunicaciones a gestionar picos históricos en el tráfico global de red debido a las descargas masivas de contenido."
+          "Tras romper todos los récords de la industria del entretenimiento y registrar cifras de negocio históricas en sus primeras semanas en el mercado, Rockstar Games ha desplegado este jueves un parche masivo para las versiones de PlayStation 5 y Xbox Series X/S de Grand Theft Auto VI.",
+          "La actualización incluye exactamente 117 ajustes que abarcan desde correcciones críticas de estabilidad y rendimiento en el renderizado de la ciudad de Vice City hasta modificaciones en las rutinas de tráfico y en las respuestas de la inteligencia artificial del departamento de policía.",
+          "El despliegue solventa asimismo un polémico error técnico que estaba provocando bloqueos involuntarios de cuentas en los ecosistemas en línea de Microsoft al activarse automáticamente los filtros de moderación en determinados logros del modo historia.",
+          "Con esta revisión de peso, los desarrolladores buscan pulir el rendimiento general antes del inicio formal de las campañas navideñas, mientras los aficionados de PC continúan aguardando la confirmación oficial del calendario de lanzamiento en plataformas como Steam."
         ],
-        "whatHappened": "GTA VI marca un récord de velocidad de juego completado en menos de 24 horas y recibe su primer gran parche de 117 mejoras.",
-        "whyItMatters": "Muestra la magnitud sin precedentes del fenómeno del videojuego y su impacto técnico en las redes globales.",
-        "perspectives": "Los analistas prevén un impulso duradero para el sector del videojuego tras las cifras récord de ventas y descargas."
+        "whatHappened": "Rockstar Games publicó una actualización técnica exhaustiva para corregir más de un centenar de fallos gráficos y jugables en GTA VI.",
+        "whyItMatters": "Garantiza la estabilidad del mayor fenómeno comercial del sector y soluciona conflictos con los sistemas automáticos de las plataformas de consola.",
+        "perspectives": "La comunidad de jugadores elogia la celeridad del equipo técnico para subsanar errores; los usuarios de ordenador siguen reclamando fechas concretas para el estreno de su edición."
       },
       "sources": [
         {
-          "name": "IGN Games",
+          "name": "Google News — GTA VI",
           "bias": "center",
-          "url": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
-          "originalTitle": "GTA 6 Has Already Been Beaten in Under 24 Hours"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTUZicGl3NmtROGh5enBvYlFnbVFYMDFkMGo1NkhnZzNNMHFUVXNwOFcyUmxvTTl5U0Z3TEZuZVlCNS1jR2VLU3NWQXk5TmJYZmZxX0Jpd3JESlUxUTk4SkpoS3pzOHJzN0tjdUJKV3RLVnBxbFpVWHgtVEJoUTFVZktYMi1PajZ0aEJfTkVSWThJTlNONlVGY1JNOElOcDVXX25B0gHDAUFVX3lxTE8yRlFxN3ZXZllaVlluSkF5bHZzakEtb1ZwVjRvYWpGc0lTNzlJU0ZmQlp2VDFwNjlEZ3p4OXFXaUtMQllRdVZHN0E3cHVsQ1gtMktxeFNDSUpwZzRURG1ZaFFxYXUyNEdTZVVVTFlsaEFfaHNidUp6MEdMMVBNYlg0azFBSWtpc2s5emRvbkFzUXVFUXE2S29nLVZRMGdTTmE4ZTdUMDd1Rk5CREN6b01KdkJkTUxfT3VPZk16blFoNU5yaw?oc=5",
+          "originalTitle": "Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka"
         },
         {
-          "name": "3DJuegos",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/prediccion-analista-despues-gta-vi-creo-que-gasto-videojuegos-premium-aumentara-ano-que-viene",
-          "originalTitle": "La predicción de un analista después de GTA VI: \"Creo que el gasto en videojuegos 'premium' aumentará el año que viene\""
+          "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
+          "originalTitle": "Si hay un videojuego que pueda romper internet, ese es GTA VI: su precarga está dejando picos de récord en tráfico"
         }
       ]
     },
@@ -511,74 +505,80 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/17dcfd/ss_bbafae8a54313c9348167f4bf38e072222019c36.1920x1080/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/0f8dc3/totoki/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre la industria del videojuego confirmando la fecha de estreno definitiva de uno de los proyectos más prolongados de la última década.",
+      "biasAnalysis": "Declaraciones de la alta dirección de Sony contrastadas en foros de inversores. Informa con precisión y sin especulaciones sobre la hoja de ruta de la compañía nipona.",
       "es": {
-        "headline": "Cloud Imperium Games confirma la fecha de lanzamiento de 'Squadron 42' tras una década de desarrollo",
-        "summary": "La campaña individual de ambientación espacial derivada del proyecto Star Citizen concreta su ventana de salida oficial.",
+        "headline": "Sony enfría la llegada de PlayStation 6 para 2027 y ratifica la vigencia comercial del ciclo de PS5",
+        "summary": "El director ejecutivo de la multinacional descarta apresurar el relevo generacional y destaca la rentabilidad y madurez del ecosistema actual de hardware.",
         "fullArticle": [
-          "Uno de los proyectos más ambiciosos y dilatados en el tiempo de la industria del videojuego, 'Squadron 42', cuenta finalmente con una fecha de lanzamiento definitiva anunciada por la desarrolladora Cloud Imperium Games.",
-          "El título, conceived originalmente hace más de diez años como el modo historia para un jugador dentro del universo de 'Star Citizen', ha atravesado un tortuoso proceso de producción con múltiples rediseños de motor y ampliaciones de alcance.",
-          "Durante la última presentación oficial, los responsables del estudio mostraron secuencias definitivas del juego en tiempo real y aseguraron que el desarrollo ha alcanzado la fase final de pulido técnico y optimización.",
-          "La confirmación ha sido acogida con expectación por la comunidad de mecenas y usuarios que respaldaron el proyecto desde sus primeras fases de financiación colectiva."
+          "Hiroki Totoki, director ejecutivo del gigante tecnológico japonés Sony, ha descartado de plano la urgencia de lanzar al mercado una sucesora de PlayStation 5 en el corto plazo, despejando los insistentes rumores que ubicaban la llegada de PlayStation 6 en el año 2027.",
+          "Durante su comparecencia, el máximo responsable de la división de entretenimiento destacó que el ciclo comercial de PS5 se encuentra en un momento óptimo de madurez y rentabilidad, respaldado por un catálogo que está maximizando las capacidades de la plataforma sin requerir un salto de hardware prematuro.",
+          "La dirección de Sony subrayó que las complejidades del mercado de semiconductores y el aumento de los costes de desarrollo aconsejan alargar las generaciones actuales, permitiendo a los estudios amortizar proyectos de envergadura sin obligar a la base de usuarios a desembolsos precipitados.",
+          "Esta postura estratégica coincide con un panorama donde las consolas actuales continúan recibiendo títulos de altísima demanda que demuestran tener todavía margen de evolución gráfica y arquitectónica antes de dar paso a una nueva era técnica."
         ],
-        "whatHappened": "Cloud Imperium Games anuncia oficialmente la fecha de salida de Squadron 42 tras más de diez años de desarrollo.",
-        "whyItMatters": "Pone fin a una larga incertidumbre sobre uno de los juegos financiados mediante crowdfunding más costosos de la historia.",
-        "perspectives": "Parte de los seguidores celebra la concreción del estreno mientras los sectores más críticos mantendrán la cautela hasta comprobar el resultado."
+        "whatHappened": "El CEO de Sony enfrió las expectativas sobre un lanzamiento temprano de PS6 en 2027, apostando por prolongar la rentabilidad del ciclo vital de PS5.",
+        "whyItMatters": "Brinda tranquilidad a los millones de usuarios que han adquirido consolas recientemente y confirma que no habrá obsolescencia forzada a corto plazo.",
+        "perspectives": "Los analistas financieros elogian la prudencia económica de la firma frente a la inflación de costes; algunos sectores entusiastas lamentan la ralentización en la innovación de hardware."
       },
       "sources": [
         {
-          "name": "3DJuegos",
-          "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/star-citizen/noticias/14-anos-despues-su-anuncio-al-fin-tenemos-fecha-lanzamiento-para-uno-juegos-esperados-historia-squadron-42-cumple-prometido",
-          "originalTitle": "14 años después de su anuncio, al fin tenemos fecha de lanzamiento para uno de los juegos más esperados de la historia. Squadron 42 cumple lo prometido"
-        },
-        {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026350019/squadron-42-la-campana-de-star-citizen-tiene-fecha-de-lanzamiento-diez-anos-despues-de-su-anuncio/",
-          "originalTitle": "Squadron 42, la campaa de Star Citizen, tiene fecha de lanzamiento diez aos despus de su anuncio"
+          "url": "https://vandal.elespanol.com/noticia/2026351043/ps6-no-saldra-en-2027-sony-enfria-la-llegada-de-la-nueva-generacion-ps5-lo-esta-haciendo-muy-bien/",
+          "originalTitle": "PS6 no saldra en 2027: Sony enfra la llegada de la nueva generacin, 'PS5 lo est haciendo muy bien'"
+        },
+        {
+          "name": "3DJuegos",
+          "bias": "center",
+          "url": "https://www.3djuegos.com/ps5/noticias/no-necesitamos-forzar-salto-generacion-sony-saca-musculo-asegura-que-no-hay-ninguna-prisa-para-estrenar-playstation-6",
+          "originalTitle": "\"No necesitamos forzar un salto de generación\". Sony saca músculo y asegura que no hay ninguna prisa para estrenar PlayStation 6"
         }
       ]
     },
     {
       "id": "tec-1",
       "category": "tecnologia",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://i.blogs.es/043036/jack-clark2.jpeg/1024_2000.jpeg",
+      "verdict": "contrastado",
+      "imageUrl": "https://static.eldiario.es/clip/79441e3b-886a-488a-bbee-4b5895615a09_16-9-discover-aspect-ratio_default_0.jpg",
       "biasDistribution": {
-        "left": 0,
+        "left": 1,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Debate técnico entre las declaraciones de directivos del sector de la inteligencia artificial y el escepticismo expresado por la comunidad académica.",
+      "biasAnalysis": "Confirmado oficialmente por el organismo tributario. Los medios detallan el vector de vulnerabilidad en el formulario de la sede electrónica con rigor y sobriedad técnica.",
       "es": {
-        "headline": "El concepto de singularidad tecnológica enfrenta las visiones de la industria y el ámbito académico",
-        "summary": "Investigadores de la firma Anthropic sostienen que el ritmo de aprendizaje de los nuevos modelos señala un cambio de era, mientras la academia pide cautela.",
+        "headline": "La Agencia Tributaria admite un acceso no autorizado masivo a nombres y apellidos de contribuyentes en su web",
+        "summary": "Una brecha en el formulario de ayuda del modelo 289 permitió a actores no identificados cotejar números de NIF y extraer identidades durante cinco días.",
         "fullArticle": [
-          "El debate sobre el alcance real y la velocidad de progresión de la inteligencia artificial ha alcanzado un nuevo punto de inflexión a raíz de las recientes declaraciones procedentes de la cúpula de Anthropic, una de las firmas líderes en el desarrollo de modelos avanzados.",
-          "Desde la compañía aseguran que las capacidades de razonamiento autonómico y resolución de problemas observadas en sus últimos desarrollos marcan el inicio práctico de la denominada 'singularidad tecnológica', un umbral donde las máquinas superan la capacidad de optimización humana.",
-          "Por contraposición, buena parte del ámbito académico y científico califica estas aseveraciones de especulativas o motivadas por intereses de marketing corporativo, recordando que los modelos actuales siguen condicionados por patrones estadísticos y falta de comprensión causal.",
-          "La controversia coincide con la tramitación de nuevas demandas y normativas internacionales encaminadas a imponer evaluaciones de seguridad independientes antes del despliegue público de modelos de alta potencia."
+          "La Agencia Estatal de Administración Tributaria (AEAT) ha confirmado de manera oficial que su sede electrónica sufrió un grave incidente de seguridad cibernética entre el 4 y el 9 de diciembre, durante el cual se llevaron a cabo consultas masivas automatizadas y no autorizadas de datos personales de ciudadanos.",
+          "Según ha detallado el organismo público, los atacantes explotaron una vulnerabilidad en el servicio de ayuda para la cumplimentación telemática de la declaración del modelo 289, un resquicio informático que permitía obtener de manera sistemática los nombres y apellidos asociados a listados correlativos de NIF.",
+          "Hacienda ha asegurado que el mecanismo de filtración fue clausurado de inmediato tras detectarse picos anómalos de tráfico en sus servidores, subrayando que no se vio comprometida información bancaria, fiscal, contraseñas ni expedientes de patrimonio.",
+          "El suceso ha sido puesto en conocimiento de la Agencia Española de Protección de Datos (AEPD) y de los centros nacionales de ciberseguridad para determinar el origen del ataque y evaluar el riesgo de posibles campañas posteriores de fraude de identidad basadas en los datos obtenidos."
         ],
-        "whatHappened": "Cofundadores de empresas de IA afirman que la singularidad ya ha comenzado, mientras sectores académicos lo reducen a narrativa de ciencia ficción.",
-        "whyItMatters": "Influye en la regulación de la IA y en el volumen de inversión hacia la investigación en computación avanzada.",
-        "perspectives": "Los desarrolladores defienden los saltos cualitativos en la capacidad de los modelos; los científicos exigen rigor y evidencias empíricas."
+        "whatHappened": "Hacienda confirmó que un fallo en un formulario web permitió descargar de forma ilícita nombres de contribuyentes a partir de números de NIF.",
+        "whyItMatters": "Compromete la privacidad básica de ciudadanos y facilita potenciales oleadas de ingeniería social y suplantaciones de identidad.",
+        "perspectives": "La Agencia Tributaria recalca que los datos sensibles están a salvo; expertos en seguridad informática critican que el fallo tardara cinco días en ser neutralizado."
       },
       "sources": [
         {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/economia/agencia-tributaria-reconoce-acceso-masivo-no-autorizado-datos-personales-web_1_13744963.html",
+          "originalTitle": "La Agencia Tributaria reconoce un acceso masivo no autorizado a datos personales en su web"
+        },
+        {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/robotica-e-ia/comenzo-este-verano-cofundador-anthropic-dice-que-singularidad-esta-aqui-academia-llama-ciencia-ficcion",
-          "originalTitle": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”"
+          "url": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
+          "originalTitle": "La Agencia Tributaria reconoce consultas no autorizadas de nombres y apellidos a partir del NIF en la Sede electrónica"
         }
       ]
     },
@@ -588,39 +588,33 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/03c26c/seur-portada-2/1024_2000.jpeg",
+      "verdict": "opinativo",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información confirmada mediante comunicados corporativos oficiales tras los incidentes de ciberseguridad notificados en las últimas jornadas.",
+      "biasAnalysis": "El artículo analiza la ola de preocupación e incertidumbre sobre las capacidades de los modelos de visión de última generación. Los medios especializados alertan sobre la necesidad de regular salvaguardas antes de que se popularicen usos intrusivos.",
       "es": {
-        "headline": "Aena y SEUR notifican incidentes de ciberseguridad en plena campaña logística navideña",
-        "summary": "El gestor aeroportuario y la firma de mensajería investigan accesos no autorizados a sus sistemas tras los recientes ataques registrados en pasarelas de pago.",
+        "headline": "La proliferación de usos de GPT-6.3 Astra como herramienta de vigilancia enciende las alarmas de privacidad",
+        "summary": "Demostraciones virales que emplean el nuevo modelo para descifrar contraseñas por vídeo o reconstruir documentos destruidos abren el debate sobre sus límites legales.",
         "fullArticle": [
-          "La oleada de incidentes de ciberseguridad que afecta a grandes infraestructuras e instituciones en España ha sumado dos nuevos nombres tras las confirmaciones emitidas por la gestora aeroportuaria Aena y la empresa de mensajería SEUR.",
-          "Ambas entidades han activado sus protocolos de respuesta técnica para evaluar el alcance de los accesos no autorizados detectados en sus plataformas de gestión de datos, coincidiendo con uno de los periodos de mayor actividad logística del año.",
-          "Estos sucesos se producen pocos días después de que la pasarela de pagos Redsys notificara una brecha de seguridad que afectó a información bancaria de miles de usuarios, obligando a las entidades financieras a reforzar el bloqueo de tarjetas comprometidas.",
-          "Los expertos en ciberseguridad recomiendan a la ciudadanía monitorizar los movimientos bancarios y mantener actualizada la autenticación en dos pasos en servicios digitales."
+          "El lanzamiento de GPT-6.3 Astra por parte de OpenAI ha provocado una inesperada cascada de inquietud tras multiplicarse en redes sociales experimentos que evidencian la facilidad con la que este modelo multimodal de visión puede emplearse para labores de espionaje ciudadano.",
+          "Diversos vídeos publicados por especialistas en seguridad muestran al sistema deduciendo con asombrosa precisión códigos PIN analizando el movimiento de dedos en pantallas reflectantes, leyendo labios en grabaciones distantes o recomponiendo tiras de papel de documentos triturados.",
+          "Aunque muchas de las pruebas se desarrollaron en entornos controlados de demostración académica, los expertos en libertades digitales advierten de que estas funciones ponen en jaque las garantías más básicas de anonimato en el espacio público.",
+          "Las organizaciones de protección del consumidor han reclamado a las autoridades comunitarias y estadounidenses que exijan a los desarrolladores la inclusión de salvaguardas que bloqueen activamente el análisis de imágenes captadas sin consentimiento explícito."
         ],
-        "whatHappened": "Aena y SEUR confirman fallos de seguridad e investigaciones internas tras sufrir accesos no autorizados en sus sistemas informáticos.",
-        "whyItMatters": "Evidencia la vulnerabilidad de infraestructuras críticas y de mensajería en periodos de alto consumo como la campaña de Navidad.",
-        "perspectives": "Las empresas aseguran que los servicios operativos se mantienen mientras los técnicos auditan el posible filtrado de datos."
+        "whatHappened": "Vídeos virales demostraron cómo el modelo de IA más avanzado puede usarse para descifrar datos privados y vigilar a individuos mediante el análisis visual.",
+        "whyItMatters": "Evidencia cómo los avances multimodales de la IA pueden pulverizar la privacidad física y cotidiana si no se imponen filtros regulatorios estrictos.",
+        "perspectives": "Los investigadores aplauden el salto computacional de la visión artificial; los reguladores y activistas exigen controles perentorios contra la vigilancia masiva."
       },
       "sources": [
         {
-          "name": "Xataka",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
-          "originalTitle": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas"
-        },
-        {
-          "name": "Xataka",
-          "bias": "center",
-          "url": "https://www.xataka.com/seguridad/unos-bloquean-otros-vigilan-otros-renuevan-que-esta-haciendo-cada-banco-espana-tu-tarjeta-ciberataque-a-redsys",
-          "originalTitle": "Unos bloquean, otros vigilan y otros renuevan: qué está haciendo cada banco en España con tu tarjeta tras el ciberataque a Redsys"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "originalTitle": "People are going viral turning GPT-6.3 Astra into a surveillance machine"
         }
       ]
     },
@@ -631,38 +625,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261216/1250473_231103_video_1200.mp4",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/DXV7MIKLPZPQNLRN72VGRRT7QE.jpg?auth=81d516f408781eb32db3455f36b36b7b8ecaf5945fb2826c657f8d089327eb32",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo centrado en los resultados definitivos de la ronda eliminatoria de la Copa del Rey.",
+      "biasAnalysis": "Crónica factual estándar de la actualidad deportiva vespertina, sin sesgos ideológicos apreciables.",
       "es": {
-        "headline": "La Copa del Rey deja sorpresas y la irrupción del canterano Arnau en la goleada del Atlético",
-        "summary": "El Rayo Majadahonda elimina a Osasuna mientras la cantera rojiblanca firma una actuación destacada en la eliminatoria.",
+        "headline": "El Real Madrid cumple en Ávila en la Copa del Rey mientras el Getafe y la Euroliga completan la jornada deportiva",
+        "summary": "El conjunto blanco supera su eliminatoria copera ante el modesto Real Ávila en una noche marcada por la Conference League y el duelo continental de baloncesto.",
         "fullArticle": [
-          "La jornada de la Copa del Rey ha dejado emociones fuertes con la eliminación de Osasuna a manos del Rayo Majadahonda, convirtiendo al cuadro navarro en el décimo equipo de Primera División en caer eliminado frente a un rival de menor categoría en lo que va de competición.",
-          "Por su parte, el Atlético de Madrid selló su billete a la siguiente ronda con un abultado triunfo ante el Arosa, en un encuentro marcado por la sobresaliente actuación del canterano Arnau, autor de cuatro goles en la segunda mitad.",
-          "En otros compromisos destacados, el Valencia logró sufrir para superar su eliminatoria frente al Sant Andreu gracias a la efectividad de Hugo Duro en el tramo final del partido.",
-          "Los equipos clasificados aguardan ya al sorteo de los octavos de final, que definirá los cruces del primer título de la temporada."
+          "El fútbol español vivió una nueva jornada de eliminatorias coperas con el Real Madrid desplazándose a tierras castellanas para medirse al Real Ávila. El conjunto de Chamartín resolvió con seriedad su compromiso frente a un rival entusiasta que convirtió la eliminatoria en una auténtica fiesta local.",
+          "El resto de la jornada dejó frentes decisivos en el plano internacional para los clubes de LaLiga, con el Getafe disputando una exigente salida en Ámsterdam frente al Ajax en la sexta jornada de la Conference League, en busca de consolidar su pase directo a los cruces.",
+          "Por su parte, el baloncesto de clubes concentró la atención con el choque de máxima rivalidad nacional en la Euroliga entre el Real Madrid y el Valencia Basket, correspondiente a la decimoctava fecha del torneo europeo.",
+          "Con estos marcadores, los equipos de la máxima categoría encaran la recta final de sus calendarios competitivos previos al breve parón de las festividades navideñas."
         ],
-        "whatHappened": "El Rayo Majadahonda dio la sorpresa al eliminar a Osasuna y el canterano Arnau anotó cuatro goles en la victoria del Atlético de Madrid.",
-        "whyItMatters": "Reafirma el carácter impredecible del formato de eliminatoria a partido único en la Copa del Rey.",
-        "perspectives": "Los equipos modestos celebran el formato actual mientras los clubes de Primera sufren las exigencias del calendario."
+        "whatHappened": "El Real Madrid solventó su trámite en la Copa del Rey en Ávila mientras el Getafe afrontó su reto en Europa y la Euroliga vivió el duelo entre Madrid y Valencia.",
+        "whyItMatters": "Marca la progresión de los clubes españoles en las diferentes competiciones a las puertas del cierre de año.",
+        "perspectives": "Los clubes modestos ensalzan el formato copero por su impacto económico y social; los grandes compaginan la exigencia física con la rotación de plantilla."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/el-rayo-majadahonda-elimina-a-osasuna-y-hace-historia-f202612-n/",
-          "originalTitle": "Osasuna, décimo Primera que cae"
+          "url": "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d/",
+          "originalTitle": "Real Ávila-Real Madrid hoy, en directo: partido de la Copa del Rey, en vivo"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/arnau-el-goleador-que-se-necesitaba-f202612-n/",
-          "originalTitle": "Arnau se sube al tren en Arousa"
+          "url": "https://as.com/futbol/ajax-getafe-en-directo-conference-league-hoy-en-vivo-f202612-d/",
+          "originalTitle": "Ajax - Getafe, en directo: Conference League hoy en vivo"
         }
       ]
     }
