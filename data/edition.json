@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T21:41:34.139Z",
-  "dailyDigest": "La Fiscalía Europea irrumpe en la sede de Vox por presunto fraude mientras arranca el complejo traspaso de poderes en Moncloa. En el ámbito global, Filipinas destituye a su vicepresidenta y se reactivan los frentes judiciales de la crisis venezolana.",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T13:15:14.573Z",
+  "dailyDigest": "La investigación judicial sobre las finanzas de Vox y la imputación de la cúpula de Interior marcan la agenda política nacional en pleno proceso de investidura. En el plano exterior, el Congreso estadounidense asesta un golpe histórico a la presidencia al revocar el veto sobre los archivos del caso Epstein.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,50 +10,62 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/c6dd53ef-8a0a-491c-99dc-affdddc877e2_16-9-discover-aspect-ratio_default_0_x1548y348.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/b58005a1-2e20-4408-b19a-c24425ebda21_16-9-discover-aspect-ratio_default_0_x968y466.jpg",
       "biasDistribution": {
         "left": 2,
-        "center": 1,
-        "right": 1
+        "center": 2,
+        "right": 2
       },
-      "biasAnalysis": "El registro policial a instancias de la Fiscalía Europea está plenamente contrastado a nivel judicial. Los medios de izquierdas hacen hincapié en la gravedad de los delitos de malversación y la petición de retirar la inmunidad parlamentaria, mientras que los medios conservadores y la propia formación política enfatizan que se trata de una persecución promovida por el Ejecutivo socialista.",
+      "biasAnalysis": "La cobertura refleja una clara polarización editorial: la prensa progresista destaca las más de diez horas de diligencias policiales y traza paralelismos directos con la condena a Marine Le Pen, mientras que los medios conservadores y la propia formación política subrayan que se trató de una entrega documental acordada sin apertura de cajones ni incautaciones físicas desordenadas.",
       "es": {
-        "headline": "La Fiscalía Europea ordena registrar la sede de Vox por presuntas irregularidades en contratos del Parlamento Europeo",
-        "summary": "Agentes de la UDEF acuden a la sede del partido en el marco de una investigación contra Jorge Buxadé por presunto fraude presupuestario y malversación de fondos comunitarios.",
+        "headline": "La Fiscalía Europea investiga las finanzas de Vox por presunto fraude en contratos de Bruselas",
+        "summary": "Agentes de la UDEF permanecieron diez horas en la sede nacional del partido para volcar correos y contratos de asesores parlamentarios vinculados a Jorge Buxadé.",
         "fullArticle": [
-          "Agentes de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional se personaron este jueves en la sede nacional de Vox en Madrid por orden directa de la Fiscalía Europea. La diligencia judicial tiene como objetivo recabar información documental y digital sobre los contratos laborales de varios asistentes parlamentarios vinculados a la delegación comunitaria de la formación que lidera Jorge Buxadé.",
-          "El ministerio público europeo investiga la posible comisión de delitos contra los intereses financieros de la Unión Europea, falsedad documental y malversación de caudales públicos. De acuerdo con las pesquisas en curso, se intenta esclarecer si fondos asignados por la Eurocámara para remunerar asesores técnicos habrían sido desviados para sufragar actividades orgánicas de la estructura del partido en España.",
-          "Desde la dirección de Vox se ha restado gravedad a la intervención policial, asegurando haber mostrado una colaboración absoluta con los funcionarios y limitando el requerimiento a la entrega de dos contratos laborales y registros de la Seguridad Social. No obstante, portavoces del partido acusaron formalmente al presidente del Gobierno, Pedro Sánchez, de instrumentalizar las instituciones para orquestar una persecución política en su contra.",
-          "El registro coincide cronológicamente con las conversaciones para la conformación de mayorías y los actos de traspaso de competencias ministeriales tras las elecciones. Mientras las fuerzas del bloque gubernamental exigen depurar responsabilidades y acusan al Partido Popular de mantener silencios cómplices, la Fiscalía Europea ya ha cursado a Bruselas la solicitud formal de suspensión de la inmunidad parlamentaria de Buxadé."
+          "Agentes de la Unidad de Delincuencia Económica y Fiscal (UDEF) abandonaron en la noche del jueves la sede central de Vox tras permanecer más de diez horas ejecutando diligencias ordenadas por la Fiscalía Europea. La investigación, que se inició discretamente hace un año, indaga sobre la supuesta contratación irregular de asesores asignados a la delegación del partido en el Parlamento Europeo y analiza indicios de malversación, fraude a los presupuestos comunitarios y falsedad documental.",
+          "El epicentro de las pesquisas se concentra en el entorno del eurodiputado y vicepresidente de la formación, Jorge Buxadé, para quien el órgano comunitario ha solicitado el levantamiento de la inmunidad parlamentaria. Paralelamente, las informaciones conocidas este viernes señalan que el diputado en el Congreso José María Sánchez percibía retribuciones como asistente personal en la Eurocámara sin haber declarado dicha relación al registro parlamentario en España, extremo que el propio partido califica de colaboración mercantil plenamente legal.",
+          "Desde las filas de Vox se ha rechazado de plano la calificación de 'registro policial'. El propio Jorge Buxadé compareció para defender que la actuación se limitó a un requerimiento voluntario de información administrativa pactada, asegurando textualmente que los funcionarios no abrieron ningún cajón ni se incautaron de cajas con documentación física, reduciendo la intervención a una copia forense de buzones digitales corporativos.",
+          "El impacto político del caso ha resonado de inmediato en las negociaciones para el traspaso de poderes del Gobierno en funciones. Desde Ferraz han criticado duramente a Alberto Núñez Feijóo por sentarse en la misma mesa de negociación con representantes de Vox mientras la Policía actuaba en su sede, comparando el escenario procesal de la formación ultraconservadora española con el proceso que inhabilitó en Francia al partido de Marine Le Pen."
         ],
-        "whatHappened": "La Policía Nacional acudió a la sede central de Vox para recabar contratos de asistentes de la Eurocámara dentro de una causa de la Fiscalía Europea por presunto fraude y malversación.",
-        "whyItMatters": "Afecta a la gestión de fondos públicos comunitarios y tensa el tablero político en un momento crítico de alianzas gubernamentales.",
-        "perspectives": "La izquierda subraya la gravedad penal y el cerco judicial sobre la cúpula de Vox; la derecha parlamentaria pide prudencia mientras Vox denuncia una maniobra orquestada por el Gobierno de Sánchez."
+        "whatHappened": "La UDEF volcó correos en la sede de Vox por orden de la Fiscalía Europea para esclarecer el supuesto desvío de fondos comunitarios destinados a asesores en Bruselas.",
+        "whyItMatters": "Afecta a la cúpula de un partido clave en la gobernabilidad nacional y examina el uso de fondos públicos europeos.",
+        "perspectives": "La izquierda califica la operación de registro formal ante graves sospechas penales; Vox y la derecha sostienen que fue una mera entrega voluntaria de documentación."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
-          "originalTitle": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo"
+          "url": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html",
+          "originalTitle": "Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido"
         },
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html",
-          "originalTitle": "La Fiscalía Europea busca documentación en la sede de Vox por el caso de los asistentes de Buxadé"
+          "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html",
+          "originalTitle": "Volcado de correos y contratos incautados: las horas de la UDEF dentro de la sede de Vox"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/fiscalia-europea-entra-sede-vox-tras-pedir-investigar-buxade_7074605_0.html",
-          "originalTitle": "La Fiscalía Europea manda a la UDEF a la sede de Vox y pide retirar la inmunidad de Buxadé para investigarle por malversación y fraude"
+          "url": "https://www.20minutos.es/nacional/udef-abandona-sede-vox-tras-diez-horas-diligencias-por-investigacion-sobre-jorge-buxade_7075040_0.html",
+          "originalTitle": "La UDEF abandona la sede de Vox tras diez horas de diligencias por la investigación sobre Jorge Buxadé"
+        },
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
+          "originalTitle": "Jorge Buxadé niega que haya habido un registro en la sede de Vox: 'La Policía no ha abierto ningún cajón ni se ha llevado cajas'"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/17/6b23a459e85ecefd528b45c5.html",
-          "originalTitle": "Vox insiste en atribuir la investigación a Buxadé a un \"intento de persecución de Sánchez\": \"Absoluta tranquilidad\""
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b244c6b21efa0fd518b45df.html",
+          "originalTitle": "El 'caso Buxadé', sin precedentes en España y con el espejo del enredo de Puigdemont"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html",
+          "originalTitle": "Vox defiende la legalidad del trabajo del diputado José María Sánchez para su delegación en Bruselas"
         }
       ]
     },
@@ -64,86 +76,86 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b241639037863-81532621.webp",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/BUNNIO4SMFJSRHPNKKGIEA4RN4.jpg?auth=d93014d3753478561535db0b2ff678f57bb98716c100d1eabef116f649f41677",
       "biasDistribution": {
         "left": 1,
         "center": 1,
-        "right": 0
+        "right": 1
       },
-      "biasAnalysis": "Hechos objetivos documentados sobre la reunión formal en el Palacio de la Moncloa. Los medios analizan el simbolismo de la presencia de Vox y las quejas compartidas con el PP sobre el flujo de información facilitado por el Ejecutivo en funciones.",
+      "biasAnalysis": "El ángulo informativo diverge en las prioridades atribuidas al ministro: los medios de línea conservadora resaltan que Grande-Marlaska delegó o desatendió el asalto para centrarse en los incendios forestales, mientras que los medios de centro e izquierda ponen el foco en el dilema operativo y humanitario de evitar víctimas mortales en el perímetro fronterizo.",
       "es": {
-        "headline": "Moncloa acoge la primera reunión del traspaso de poderes entre quejas de la oposición por la falta de información",
-        "summary": "Representantes del Gobierno saliente, el Partido Popular y una delegada de Vox inauguran las rondas de trabajo técnico con fricciones sobre política exterior y el Ministerio Fiscal.",
+        "headline": "La secretaria de Estado de Seguridad justifica ante la jueza la gestión de la entrada en Ceuta para evitar una tragedia",
+        "summary": "Aina Calvo declara como investigada y defiende que frenar por la fuerza la llegada masiva habría provocado un desenlace fatal.",
         "fullArticle": [
-          "El complejo presidencial de la Moncloa albergó este jueves la sesión constitutiva para la transición de poderes entre la administración saliente del PSOE y los equipos delegados del Partido Popular, en una cita que contó además con la inédita presencia de una enviada designada por la cúpula de Vox, Montserrat Lluis.",
-          "La sesión, destinada a sentar el calendario protocolario y el trasvase de carpetas estratégicas de Estado, concluyó con reproches cruzados. Tanto el PP como los representantes de la formación conservadora manifestaron su descontento ante lo que consideran una escasez de datos detallados por parte del gabinete saliente en materias económicas clave y expedientes diplomáticos sensibles.",
-          "Uno de los puntos de fricción más notorios durante el encuentro fue la insistencia de los representantes populares en torno al eventual indulto al ex fiscal general del Estado, Álvaro García Ortiz, asunto sobre el que el equipo de Sánchez eludió hacer comentarios vinculantes alegando el carácter estrictamente técnico de la mesa de trabajo.",
-          "Pese a las tensiones y al hermetismo mostrado en torno a diversas áreas, los interlocutores acordaron formalizar un calendario de reuniones específicas a partir de la próxima semana, centradas prioritariamente en compromisos financieros de la Unión Europea y el despliegue de las misiones de seguridad exterior."
+          "La secretaria de Estado de Seguridad y número dos del Ministerio del Interior, Aina Calvo, compareció este viernes en calidad de investigada ante el juzgado para esclarecer la cadena de mando e información durante los episodios de salto masivo al vallado de Ceuta acontecidos el pasado verano. Durante su interrogatorio, Calvo justificó las directrices operativas señalando que un despliegue de fuerza mayor en el espigón fronterizo habría desembocado inevitablemente en una pérdida masiva de vidas humanas.",
+          "La comparecencia se centró en detallar qué comunicación existió entre los mandos policiales sobre el terreno, la Secretaría de Estado y el propio ministro Fernando Grande-Marlaska. Según fuentes jurídicas presentes en el trámite judicial, Calvo mantuvo que la situación era técnicamente gestionable y que el titular de la cartera permaneció al corriente de los acontecimientos, aunque simultáneamente el departamento atendía la crisis derivada de la ola de incendios forestales en territorio peninsular.",
+          "De forma paralela a la testificación de la alto cargo, la Fiscalía ha solicitado la práctica de trece nuevas diligencias de investigación. Entre ellas destaca la petición expresa de reconstruir minuciosamente el dispositivo de la Guardia Civil los días 30 y 31 de julio, así como analizar la presencia e itinerarios de supuestos agentes y observadores marroquíes en el perímetro durante los momentos de mayor tensión.",
+          "La causa judicial dirime si existió omisión del deber o prevaricación en la contención fronteriza. La defensa de Interior insiste en que las decisiones respondieron a criterios de proporcionalidad policial estricta amparados por el derecho internacional, mientras la acusación cuestiona la suficiencia de los medios y la pasividad inicial ante la alerta migratoria."
         ],
-        "whatHappened": "Tuvo lugar la primera reunión técnica del traspaso de poderes en Moncloa con asistencia de PSOE, PP y una delegada de Vox, concluyendo con desacuerdos sobre el acceso a información reservada.",
-        "whyItMatters": "Determina la estabilidad del relevo institucional y anticipa la dinámica parlamentaria y de gestión que asumirá el nuevo ciclo político.",
-        "perspectives": "El Gobierno saliente defiende la normalidad democrática del proceso; el PP y Vox critican la falta de transparencia y la negativa a aclarar decisiones sobre la Fiscalía."
+        "whatHappened": "Aina Calvo defendió en sede judicial las decisiones tomadas durante el asalto a Ceuta, alegando que una actuación más dura habría causado víctimas mortales.",
+        "whyItMatters": "Evalúa judicialmente la responsabilidad del Ministerio del Interior en la protección de las fronteras exteriores y la garantía de los derechos humanos.",
+        "perspectives": "Interior sostiene que priorizó la vida humana con criterios técnicos; la oposición critica la falta de contención y la descoordinación del ministro."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/las-primeras-imagenes-reunion-para-traspaso-poderes-que-se-celebra-moncloa_7074937_0.html",
-          "originalTitle": "La primera reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz"
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/2026-12-18/la-numero-dos-de-interior-declara-que-la-situacion-de-ceuta-era-gestionable-y-que-informo-en-todo-momento-a-marlaska.html",
+          "originalTitle": "La ‘número dos’ de Interior declara que intentar parar la entrada masiva a Ceuta habría provocado “una masacre”"
         },
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/cinco-sillas-cuatro-voces-moncloa-enviada-vox-evita-intervenir-reunion-traspaso-poderes_1_13745230.html",
-          "originalTitle": "Cinco sillas y cuatro voces en Moncloa: la enviada de Vox evita intervenir en la reunión del traspaso de poderes"
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/fiscalia-pide-investigar-los-movimientos-espias-agentes-marruecos-presentes-ceuta-durante-entrada-masiva_7074905_0.html",
+          "originalTitle": "La Fiscalía pide investigar los movimientos de espías y agentes de Marruecos presentes en Ceuta durante la entrada masiva"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/numero-dos-marlaska-dice-informo-sobre-invasion-20261218132857-nt.html",
+          "originalTitle": "La número dos de Marlaska dice que le informó sobre la invasión de Ceuta pero que él se centró en los incendios"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/x9n0ENLKthI2dnCfI6b2LKQHQK0=/0x0:1704x1135/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4ab%2Fcf3%2F20c%2F4abcf320cb4e9988c1c4b44bcbde9761.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/995e435b-26f5-421f-9f1e-a7a2128783fb_16-9-discover-aspect-ratio_default_0_x957y762.jpg",
       "biasDistribution": {
         "left": 1,
         "center": 1,
-        "right": 1
+        "right": 0
       },
-      "biasAnalysis": "Resolución jurídica unánimemente reportada. Los medios de izquierdas y de derechas coinciden en el dictamen técnico del organismo arbitral electoral, si bien la izquierda recalca la infracción del principio de neutralidad electoral.",
+      "biasAnalysis": "La información procede de fuentes policiales y judiciales directas. El tratamiento es riguroso respecto a las cifras de donaciones bajo sospecha y los delitos financieros atribuidos a los detenidos vinculados al partido Se Acabó La Fiesta.",
       "es": {
-        "headline": "La Junta Electoral Central descarta delito penal de Ester Muñoz por exhibir su voto pero abre la vía a sanciones",
-        "summary": "El órgano arbitral revoca la decisión de la junta provincial de León y concluye que mostrar la papeleta el día de las elecciones no justifica una remisión a la Fiscalía.",
+        "headline": "La Policía detiene a tres empresarios por presunta financiación irregular del partido de Alvise Pérez",
+        "summary": "La Comisaría General de Información cifra en 180.000 euros los fondos opacos transferidos para sufragar la campaña de las elecciones europeas.",
         "fullArticle": [
-          "La Junta Electoral Central (JEC) ha emitido una resolución formal mediante la cual descarta que la portavoz del Partido Popular, Ester Muñoz, incurriera en un delito electoral de relevancia penal cuando exhibió en redes sociales su papeleta de voto durante la jornada electoral del pasado 29 de noviembre.",
-          "La controversia se originó a raíz de una impugnación tramitada inicialmente por la Junta Electoral de Zona de León a instancias de Frente Amplio, que consideraba que la publicación de la dirigente popular vulneraba flagrantemente la estricta prohibición legal de realizar actos de campaña y proselitismo político durante el día de votación.",
-          "El dictamen del máximo tribunal administrativo en materia electoral rectifica el criterio provincial al entender que la exhibición pública de la papeleta no alcanza la entidad suficiente para tipificarse como infracción penal, reservando tales medidas para coacciones directas o sabotajes sistemáticos de las mesas.",
-          "No obstante, la resolución no exime por completo a Muñoz, ya que traslada el expediente de vuelta al ámbito administrativo para determinar si procede la imposición de una multa económica por quebrantar las normas que regulan la neutralidad y el decoro institucional de las jornadas de sufragio."
+          "La Policía Nacional ha desplegado una operación contra la estructura económica que financió la campaña electoral de Se Acabó La Fiesta (SALF), la formación encabezada por el eurodiputado Alvise Pérez. Efectivos de la Comisaría General de Información procedieron al arresto de tres empresarios acusados de haber articulado transferencias bancarias directas, donaciones opacas y cobertura de gastos operativos al margen de los canales oficiales de fiscalización electoral.",
+          "Las investigaciones patrimoniales elevan provisionalmente a unos 180.000 euros la cuantía captada de manera irregular. El núcleo del expediente judicial examina en particular una entrega previa de 100.000 euros en metálico que habría sido facilitada por el empresario Álvaro Romillo, quien actualmente se encuentra en prisión provisional investigado por macrocausas de estafa financiera a través de plataformas de inversión.",
+          "El marco legal español de financiación de partidos políticos prohíbe de forma tajante las donaciones anónimas superiores a los límites fijados por la ley, así como las aportaciones finalistas de personas jurídicas o empresarios individuales sin la debida constancia y transparencia registral ante el Tribunal de Cuentas.",
+          "Las actuaciones continúan abiertas bajo secreto de sumario a la espera de que los tres detenidos pasen a disposición del juez instructor de la Audiencia Nacional. Los peritos de la Policía Nacional analizan facturas mercantiles de servicios de propaganda y logística para determinar si existió falsedad documental continuada."
         ],
-        "whatHappened": "La JEC dictaminó que la publicación de Ester Muñoz mostrando su voto el 29N no constituye un delito penal perseguible judicialmente, aunque sí podría acarrear una sanción económica administrativa.",
-        "whyItMatters": "Sienta precedente sobre los límites del comportamiento en redes sociales por parte de los cargos públicos durante las jornadas de reflexión y votación.",
-        "perspectives": "Desde las formaciones demandantes se censura la vulneración impune de la veda electoral; el Partido Popular defiende la proporcionalidad de la resolución frente a lo que consideran intentos desmedidos de judicializar gestos simbólicos."
+        "whatHappened": "Tres empresarios fueron arrestados por la Policía bajo la acusación de inyectar dinero irregular en la campaña europea de Alvise Pérez.",
+        "whyItMatters": "Subraya los controles sobre la legalidad y transparencia en los fondos utilizados para acceder a escaños de representación pública.",
+        "perspectives": "Las fuerzas de seguridad investigan un delito continuado de financiación ilegal; el entorno de la formación alega persecución a sus iniciativas independientes."
       },
       "sources": [
         {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-17/ester-munoz-jec-no-delito-1tps_4486895/",
-          "originalTitle": "La JEC no ve delito en el mensaje de Ester Muñoz con su papeleta del PP el 29N y lo deja en expediente sancionador"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/17/6b2400fee4d4d8b34b8b45a5.html",
-          "originalTitle": "La Junta Electoral Central no aprecia delito en el mensaje de Ester Muñoz con su papeleta del PP el 29-N y deja en manos de la Junta de León valorar si merece una sanción"
-        },
-        {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/junta-electoral-central-corrige-leon-descarta-denunciar-ester-munoz-pedir-voto-29n_1_13744600.html",
-          "originalTitle": "La Junta Electoral Central corrige a la de León y descarta denunciar a Ester Muñoz por pedir el voto el 29N"
+          "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html",
+          "originalTitle": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos"
+        },
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-18/policia-detiene-financiacion-salf-1tps_4487586/",
+          "originalTitle": "La Policía detiene a tres personas en una operación sobre la presunta financiación ilegal de Alvise"
         }
       ]
     },
@@ -151,35 +163,35 @@
       "id": "esp-4",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b23d76596393corpus-christi-portada-1-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b2520bf444d1tarjeta-sanitaria-portada-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación técnica de hechos. Se trata de un bulo cíclico y descontextualizado que recurre periódicamente a canales de mensajería instantánea para manipular el malestar religioso mediante falsedades sobre la cartelera cinematográfica y el Gobierno.",
+      "biasAnalysis": "Verificación técnica de ciberseguridad sobre una campaña masiva de suplantación bancaria dirigida a clientes españoles mediante técnicas de ingeniería social y vishing.",
       "es": {
-        "headline": "Desmentido el bulo sobre el supuesto estreno en España de una película que presenta a Jesús como homosexual",
-        "summary": "Maldita.es aclara que la cadena viral sobre el filme 'Corpus Christi' es un engaño recurrente que lleva más de una década circulando por mensajería móvil sin sustento real alguno.",
+        "headline": "Alerta por llamadas fraudulentas que suplantan a entidades bancarias para autorizar cobros indebidos",
+        "summary": "Verificadores desmienten que las comunicaciones telefónicas para cancelar cargos pertenezcan al servicio legítimo de Openbank.",
         "fullArticle": [
-          "En los últimos días ha vuelto a viralizarse a través de plataformas de mensajería como WhatsApp y diversas redes sociales un mensaje alarmista que alertaba sobre el supuesto e inminente estreno comercial en España de una producción cinematográfica titulada 'Corpus Christi', acusada de presentar una caricatura blasfema de Jesucristo.",
-          "El texto distribuido exhortaba a los creyentes a movilizarse contra los exhibidores y acusaba directamente a las autoridades culturales del Gobierno de amparar y financiar la distribución del largometraje en las principales salas del país.",
-          "La investigación de la plataforma de verificación Maldita.es confirma que esta alerta carece de cualquier fundamento verídico. Se trata en realidad de una falsedad documental recurrente que circula por diferentes países de habla hispana e inglesa desde hace más de una década, mutando de formato según la época del año.",
-          "Ni existe dicho largometraje programado para exhibición comercial ni las imágenes empleadas en los carteles virales se corresponden con producción actual alguna, tratándose de montajes orientados a fomentar la polarización social y el reenvío masivo en fechas señaladas del calendario religioso."
+          "Los equipos de verificación y ciberseguridad han alertado sobre una oleada de llamadas telefónicas fraudulentas dirigidas a usuarios en España en las que ciberdelincuentes se hacen pasar por personal del departamento de seguridad de Openbank. El objetivo de estas llamadas es engañar a las víctimas para que faciliten códigos de seguridad o validen transacciones monetarias que supuestamente frenarían un fraude previo.",
+          "El mecanismo de este timo, conocido en el ámbito informático como 'vishing' combinado con 'spoofing' telefónico, consiste en alertar a la víctima de que se está produciendo un cargo sospechoso en su cuenta corriente. Con el pretexto de anularlo de urgencia, los atacantes solicitan que el cliente dicte en tiempo real las contraseñas temporales recibidas por SMS o que apruebe notificaciones en su aplicación móvil.",
+          "Tanto la entidad bancaria afectada como los portales de verificación han reiterado de manera tajante que ningún gestor bancario real solicita nunca contraseñas completas, claves de acceso a la banca electrónica ni autorizaciones para transferir fondos bajo el argumento de bloquear movimientos no autorizados.",
+          "Los expertos en seguridad informática recomiendan colgar de inmediato ante cualquier comunicación no solicitada que genere un sentido artificial de urgencia, verificar el estado de las cuentas únicamente a través de la aplicación oficial y avisar al banco a través de sus canales de atención telefónica contrastados."
         ],
-        "whatHappened": "Una cadena viral afirmaba falsamente que se iba a estrenar una película blasfema en España con permiso gubernamental; los verificadores confirmaron que es un bulo antiguo e inventado.",
-        "whyItMatters": "Alerta sobre el peligro de reenviar contenidos emocionales no contrastados que saturan las redes sociales y fomentan la crispación social innecesaria.",
-        "perspectives": "Los organismos de fact-checking recuerdan la importancia de comprobar fuentes oficiales antes de compartir alertas sobre supuestas prohibiciones o agresiones culturales."
+        "whatHappened": "Circula una campaña telefónica fraudulenta que imita a los servicios de Openbank para robar credenciales bancarias mediante engaño.",
+        "whyItMatters": "Protege el patrimonio económico de los ciudadanos frente a técnicas complejas de estafa digital durante el periodo navideño.",
+        "perspectives": "Los organismos de ciberseguridad y la banca recuerdan que nunca se piden códigos confidenciales por teléfono."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/malditobulo/20261217/corpus-christi-estreno-pelicula-jesus-homosexual-espa%C3%B1a-gobierno/",
-          "originalTitle": "El bulo del estreno en España de la película 'Corpus Christi' que \"muestra a Jesús y a sus discípulos como homosexuales\""
+          "url": "https://maldita.es/desinfo/20261218/llaman-desde-un-numero-de-movil-haciendose-pasar-por-openbank-para-autorizar-transacciones-bancarias/",
+          "originalTitle": "No, OpenBank no está realizando llamadas para pedirte autorizar una supuesta transacción bancaria: es un timo"
         }
       ]
     },
@@ -190,59 +202,65 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información contrastada mediante dictamen judicial parlamentario en Filipinas. Los despachos de prensa internacionales coinciden en los cargos de enriquecimiento no justificado y la consiguiente inhabilitación de la mandataria.",
+      "biasAnalysis": "La cobertura en medios de referencia como la BBC y Deutsche Welle coincide en la relevancia histórica del voto bipartidista en el Congreso de EE.UU., interpretándolo como un síntoma de creciente autonomía legislativa frente al poder ejecutivo de Donald Trump.",
       "es": {
-        "headline": "El Senado de Filipinas destituye a la vicepresidenta Sara Duterte e impone su inhabilitación política perpetua",
-        "summary": "El tribunal del juicio político condena a la mandataria de 48 años por delitos de enriquecimiento ilícito y mal uso de fondos reservados.",
+        "headline": "El Congreso de EE.UU. tumba el veto de Trump y fuerza la desclasificación de los archivos de Epstein",
+        "summary": "Una abrumadora mayoría bipartidista en la Cámara y el Senado aprueba la divulgación pública de los documentos confidenciales del magnate.",
         "fullArticle": [
-          "El Senado de Filipinas, constituido en tribunal de juicio político ('impeachment'), votó por una abrumadora mayoría destituir de manera fulminante a la vicepresidenta del país, Sara Duterte. La sentencia, dictada este jueves tras semanas de audiencias de alta tensión política, incluye además la prohibición perpetua de ocupar cargos públicos.",
-          "La mandataria de 48 años, hija del expresidente Rodrigo Duterte, fue declarada culpable del delito de incremento patrimonial no justificado derivado de la gestión de partidas confidenciales reservadas durante su etapa previa al frente de los ministerios ejecutivos y su despacho institucional.",
-          "Durante el proceso, los fiscales parlamentarios presentaron auditorías financieras que evidenciaban discrepancias multimillonarias entre los ingresos fiscales devengados por Duterte y las transferencias canalizadas a través de fondos opacos sin justificación contable.",
-          "El fallo supone una fractura definitiva entre las dos dinastías políticas más influyentes de la nación asiática y allana el escenario sucesorio de cara a las próximas citas electorales presidenciales, dejando al clan Duterte despojado de su principal bastión institucional en el poder central."
+          "El Congreso de los Estados Unidos ha protagonizado un inusual y contundente desafío a la Casa Blanca al invalidar formalmente el veto presidencial impuesto por Donald Trump sobre el proyecto de ley que ordena desclasificar los archivos relativos al caso de Jeffrey Epstein. La votación en el Senado consolidó un amplio acuerdo bipartidista horas después de que la Cámara de Representantes alcanzara holgadamente los dos tercios exigidos por la Constitución federal.",
+          "Trump había justificado su negativa a firmar la legislación argumentando que la publicación indiscriminada de los legajos vulneraría la privacidad e intimidad de las víctimas y expondría a funcionarios gubernamentales a demandas judiciales infundadas. No obstante, tras consumarse la derogación parlamentaria, el mandatario estadounidense compareció públicamente para asegurar que acata la resolución y afirmar que no tiene 'nada que esconder'.",
+          "Analistas legislativos coinciden en que el resultado representa uno de los reveses políticos más significativos para la administración republicana en Washington, evidenciando una fractura notable en las filas de su propio partido en torno a las exigencias de transparencia ciudadana y rendición de cuentas sobre la red de abusos de Epstein.",
+          "La promulgación forzosa de la norma abre un calendario tasado para que el Departamento de Justicia y las agencias de inteligencia revisen y publiquen miles de folios con nombres, registros de vuelos y testimonios protegidos durante años en tribunales federales."
         ],
-        "whatHappened": "El tribunal del Senado filipino condenó y apartó del cargo a la vicepresidenta Sara Duterte por corrupción financiera e incompatibilidad patrimonial.",
-        "whyItMatters": "Redibuja el mapa de poder en el sudeste asiático y desarticula las aspiraciones del bloque Duterte de reconquistar la presidencia en el corto plazo.",
-        "perspectives": "Los partidarios de la vicepresidenta acusan al Ejecutivo de orquestar un golpe parlamentario, mientras los sectores anticorrupción celebran el veredicto como una victoria histórica del Estado de derecho."
+        "whatHappened": "El Congreso estadounidense anuló por mayoría de dos tercios el veto presidencial a la divulgación de los documentos de Jeffrey Epstein.",
+        "whyItMatters": "Sienta un precedente de control legislativo sobre el poder presidencial y promete arrojar luz definitiva sobre una red de abusos que involucró a élites internacionales.",
+        "perspectives": "La Casa Blanca adujo motivos de privacidad y seguridad jurídica para justificar el veto; demócratas y republicanos díscolos priorizaron el derecho a la verdad de las víctimas."
       },
       "en": {
-        "headline": "Philippine Senate Ousts Vice President Sara Duterte and Enacts Lifetime Political Ban",
-        "summary": "The impeachment court convicts the 48-year-old leader over unexplained wealth and gross financial irregularities.",
+        "headline": "US Congress overrides Trump veto to mandate release of Epstein files",
+        "summary": "A decisive bipartisan vote across both chambers forces the federal government to declassify confidential records regarding the Jeffrey Epstein case.",
         "fullArticle": [
-          "In a decisive and historic vote, the Philippine Senate, convened as an impeachment court, stripped Vice President Sara Duterte of her office on Thursday. The tribunal also imposed an absolute, lifelong disqualification preventing her from holding any public office in the country.",
-          "The 48-year-old politician, daughter of former strongman president Rodrigo Duterte, was convicted of accumulating unexplained wealth and mismanaging confidential state funds during her tenure across government departments and her vice-presidential office.",
-          "Throughout the proceedings, congressional prosecutors presented damning financial reports highlighting severe accounting discrepancies, demonstrating that millions in discretionary public allocations were routed through obscure conduits without statutory accountability.",
-          "The verdict represents a climactic rupture between the country's most entrenched political dynasties and reshapes the geopolitical landscape of Southeast Asia, neutralizing the Duterte family's primary mechanism for reclaiming executive power in the foreseeable future."
+          "In a rare and striking rebuke of executive authority, the United States Congress has voted decisively to override President Donald Trump's veto of legislation mandating the declassification of files tied to convicted sex offender Jeffrey Epstein. Following a sweeping vote in the House of Representatives, the Senate secured the necessary two-thirds majority to enact the measure into federal law.",
+          "Trump had originally rejected the bill on the grounds that publishing the sensitive archives would compromise victim privacy and expose public officials to unwarranted legal vulnerability. However, in the wake of the historic legislative defeat, the president reversed his messaging to reporters, declaring that he has 'nothing to hide' and will comply with statutory requirements.",
+          "Congressional analysts view the override as a clear demonstration of diminished presidential sway over Capitol Hill, highlighting that transparency demands regarding Epstein's network of powerful associates superseded partisan loyalty among conservative lawmakers.",
+          "The statute now establishes a formal timeframe for the Department of Justice and investigative agencies to process and redact sensitive identifying markers before publishing thousands of long-sealed depositions, flight logs, and investigative summaries."
         ],
-        "whatHappened": "The Philippine Senate voted to convict and remove Vice President Sara Duterte over unexplained wealth and misuse of classified funds.",
-        "whyItMatters": "It marks a turning point in Philippine governance, dismantling the influence of one of the country's most powerful political families.",
-        "perspectives": "Duterte's loyalists denounce the trial as politically motivated retribution, whereas reformists hail the ruling as a crucial step toward institutional transparency."
+        "whatHappened": "Both chambers of the US Congress overruled President Trump's veto on the bill requiring the public release of the Epstein archives.",
+        "whyItMatters": "It establishes a major precedent for legislative oversight while offering the public unprecedented transparency into a sprawling institutional scandal.",
+        "perspectives": "The executive branch cited privacy concerns to explain the veto, whereas bipartisan majorities prioritized transparency and historical accountability."
       },
       "vocab": [
         {
-          "term": "impeachment",
-          "translation": "juicio político / proceso de destitución"
+          "term": "override",
+          "meaning": "Anular o revocar formalmente un veto o decisión ejecutiva mediante mayoría legislativa."
         },
         {
-          "term": "unexplained wealth",
-          "translation": "patrimonio no justificado / enriquecimiento ilícito"
+          "term": "rebuke",
+          "meaning": "Reproche severo o desautorización política explícita."
         },
         {
-          "term": "discrepancies",
-          "translation": "desajustes contables o contradicciones"
+          "term": "statutory",
+          "meaning": "Legal, establecido o regulado formalmente por una ley del parlamento."
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Sara Duterte ousted as Philippines vice-president and banned from politics"
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto"
+        },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "US Congress overrides Trump's veto of Epstein files bill"
         }
       ]
     },
@@ -250,68 +268,62 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/c52384bf5d8dfddb331c0fccdc9e88f1a667dfb1/390_0_3903_3123/master/3903.jpg?width=140&quality=85&auto=format&fit=max&s=3e3e8d5716c584696716b6e8aa5b606e",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
       "biasDistribution": {
-        "left": 2,
-        "center": 0,
+        "left": 0,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura jurídica rigurosa sobre los procedimientos internacionales en Manhattan y La Haya. Los expedientes corresponden a decisiones oficiales de tribunales y alegatos procesales en curso.",
+      "biasAnalysis": "Reporte institucional de Deutsche Welle y la BBC centrado en los mecanismos constitucionales que el sistema federal alemán contempla para proteger el orden democrático ante formaciones extremistas.",
       "es": {
-        "headline": "Nicolás Maduro solicita inmunidad ante un tribunal de Nueva York mientras la CPI desclasifica órdenes de arresto contra mandos venezolanos",
-        "summary": "La defensa del depuesto mandatario pide anular los cargos federales de narcotráfico al tiempo que el tribunal de La Haya intensifica el cerco por crímenes de lesa humanidad.",
+        "headline": "La mayoría de los estados federados de Alemania respalda estudiar la ilegalización de AfD",
+        "summary": "Doce de los dieciséis Länder apoyan la creación de un comité de expertos para analizar la viabilidad jurídica de prohibir el partido ultraderechista.",
         "fullArticle": [
-          "La batalla jurídica en torno a las responsabilidades penales de la cúpula chavista experimentó este jueves una doble jornada decisiva en tribunales internacionales. En Nueva York, la defensa letrada del depuesto mandatario Nicolás Maduro solicitó formalmente a un juez federal desestimar la causa abierta por narcotráfico y torturas alegando inmunidad de jefe de Estado.",
-          "Durante la vista celebrada en Manhattan, los abogados defensores argumentaron que las leyes internacionales y los tratados bilaterales impiden el procesamiento penal de un mandatario extranjero en jurisdicción civil estadounidense, reclamando la inmediata nulidad de las actuaciones.",
-          "De forma paralela y casi sincronizada, la Corte Penal Internacional (CPI) con sede en La Haya procedió a levantar el secreto de sumario sobre dos órdenes internacionales de detención dirigidas contra dos altos mandos de la seguridad y contrainteligencia venezolana, acusados formalmente de coordinar planes sistemáticos de represión violenta.",
-          "Los magistrados del tribunal penal internacional fundamentan su resolución en testimonios forenses que acreditan crímenes de lesa humanidad perpetrados para neutralizar a la oposición civil, lo que debilita significativamente cualquier tentativa de amparo procesal solicitada por los mandos señalados."
+          "Doce de los dieciséis estados federados que componen Alemania han expresado su respaldo formal a la creación de una comisión jurídica encargada de evaluar si concurren los requisitos constitucionales para instar la ilegalización del partido Alternativa para Alemania (AfD). La iniciativa busca construir una base probatoria sólida antes de presentar una petición formal ante el Tribunal Constitucional Federal de Karlsruhe.",
+          "La Carta Magna alemana contempla la prohibición de partidos que busquen socavar o eliminar el orden básico democrático y liberal, un instrumento de la llamada 'democracia militante' diseñado tras la Segunda Guerra Mundial. Sin embargo, el listón jurídico impuesto por la jurisprudencia alemana es extraordinariamente exigente, requiriendo pruebas irrefutables de intencionalidad hostil y capacidad material para desestabilizar el Estado.",
+          "El debate genera profundas discrepancias en el espectro político germano. Quienes defienden la medida argumentan que diversas ramas regionales de AfD ya han sido clasificadas como entidades extremistas de derechas por la inteligencia interior. Por el contrario, los sectores reticentes advierten de que un procedimiento fallido reforzaría el victimismo electoral del partido.",
+          "La comisión técnica recopilará dictámenes durante los próximos meses y remitirá sus conclusiones al Bundestag y al Bundesrat para que ambas cámaras valoren la conveniencia política y procesal de presentar el recurso definitivo."
         ],
-        "whatHappened": "Los abogados de Nicolás Maduro pidieron inmunidad procesal en Estados Unidos mientras la CPI hizo públicas órdenes de captura internacional contra jerarcas policiales venezolanos.",
-        "whyItMatters": "Define la viabilidad de juzgar penalmente a antiguos mandatarios extranjeros en jurisdicciones foráneas y consolida el principio de justicia universal en derechos humanos.",
-        "perspectives": "La defensa de Maduro insiste en que su captura y procesamiento vulneran el principio de soberanía; la fiscalía estadounidense y los defensores de derechos humanos recuerdan que los crímenes internacionales no prescriben ni admiten privilegios."
+        "whatHappened": "Doce estados federados alemanes acordaron examinar jurídicamente si es procedente iniciar la prohibición de la fuerza política ultraderechista AfD.",
+        "whyItMatters": "El proceso pone a prueba la solidez del sistema constitucional alemán para combatir corrientes extremistas dentro del marco del Estado de derecho.",
+        "perspectives": "Los promotores sostienen que el Estado debe actuar para preservar la democracia constitucional; los críticos temen que victimice electoralmente a sus simpatizantes."
       },
       "en": {
-        "headline": "Maduro Claims Sovereign Immunity in US Court as ICC Unseals Warrants Against Venezuelan Officials",
-        "summary": "Lawyers for the deposed president move to dismiss drug-trafficking charges while The Hague escalates prosecutions for crimes against humanity.",
+        "headline": "German states endorse legal inquiry into potential ban of far-right AfD",
+        "summary": "Twelve of Germany's sixteen regional governments back an expert commission to assess constitutional pathways for outlawing the party.",
         "fullArticle": [
-          "The legal reckoning surrounding the former Venezuelan leadership reached a pivotal junction in international courts on Thursday. In Manhattan, defense attorneys representing ousted president Nicolás Maduro formally petitioned a federal judge to dismiss indictments alleging drug trafficking and torture on grounds of head-of-state immunity.",
-          "Maduro's legal counsel argued during the preliminary hearing that customary international law and territorial jurisprudence preclude foreign domestic courts from trying former sovereign leaders for executive actions taken while in office.",
-          "Simultaneously, the International Criminal Court (ICC) in The Hague unsealed high-profile arrest warrants targeting two senior Venezuelan security officials. The international magistrates detailed compelling evidence connecting the suspects to widespread patterns of persecution and unlawful detentions.",
-          "These combined legal developments underscore a tightening global net around former administration officials, demonstrating that international courts remain committed to holding state actors accountable despite diplomatic hurdles."
+          "Twelve out of Germany's sixteen federal states have rallied behind the establishment of a specialized commission tasked with reviewing whether an official ban on the far-right Alternative for Germany (AfD) party is legally viable under the country's Basic Law. The move represents an initial, deliberate step toward gathering rigorous evidence before deciding whether to approach the Federal Constitutional Court.",
+          "Germany's post-war constitutional framework incorporates the principle of 'fortified democracy,' granting institutions the authority to ban political outfits that actively seek to subvert or dismantle the free democratic basic order. Nevertheless, previous legal precedents set an exceptionally high bar, requiring definitive proof of actively aggressive behavior and plausible capacity to disrupt institutional governance.",
+          "The prospective ban has spurred heated national debate. Proponents emphasize that multiple regional chapters of AfD have already been officially classified as confirmed right-wing extremist organizations by domestic intelligence services. Conversely, skeptical leaders caution that an unsuccessful ban petition could dramatically backfire by empowering the party's populist narrative.",
+          "The legal panel will scrutinize documentary evidence in the coming months, presenting findings to the Bundestag and Bundesrat to determine if a formal request will be officially filed."
         ],
-        "whatHappened": "Maduro's defense sought immunity from US federal charges as the International Criminal Court unsealed arrest warrants for two high-ranking Venezuelan commanders.",
-        "whyItMatters": "It establishes critical legal boundaries regarding sovereign immunity and international criminal jurisdiction over human rights violations.",
-        "perspectives": "Maduro's legal representatives claim the federal trial violates international sovereignty norms; international human rights groups emphasize that impunity cannot shield crimes against humanity."
+        "whatHappened": "Twelve German regional governments agreed to form a legal panel to evaluate whether AfD can be constitutionally banned.",
+        "whyItMatters": "It tests how post-war democratic frameworks can legitimately counter systemic extremism while safeguarding political competition.",
+        "perspectives": "Advocates point to domestic intelligence findings to justify legal action; opponents warn that a failed ban would embolden far-right voters."
       },
       "vocab": [
         {
-          "term": "unseal",
-          "translation": "levantar el secreto de sumario / hacer público"
+          "term": "subvert",
+          "meaning": "Subvertir o desestabilizar un orden legal o político establecido desde dentro."
         },
         {
-          "term": "sovereign immunity",
-          "translation": "inmunidad soberana de jefe de Estado"
+          "term": "backfire",
+          "meaning": "Tener un efecto contraproducente, salir el tiro por la culata."
         },
         {
-          "term": "reckoning",
-          "translation": "rendición de cuentas / ajuste de cuentas"
+          "term": "scrutinize",
+          "meaning": "Examinar de forma minuciosa y crítica cada detalle de un asunto."
         }
       ],
       "sources": [
         {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-          "originalTitle": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity"
-        },
-        {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-          "originalTitle": "ICC seeks arrest of two Venezuelan officials for crimes against humanity"
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "German states back commission to assess possible AfD ban"
         }
       ]
     },
@@ -322,59 +334,59 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=140&quality=85&auto=format&fit=max&s=6cde8578909bbc22455fcbe0f6e7aa08",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
+        "left": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "El artículo refleja con precisión las declaraciones diplomáticas y la controversia generada en foros multilaterales entre la diplomacia ucraniana y el discurso de la futura administración estadounidense.",
+      "biasAnalysis": "La cobertura de The Guardian destaca el papel de los mediadores internacionales y los esfuerzos diplomáticos auspiciados por Estados Unidos y Egipto para planificar la seguridad en Gaza en una fase post-Hamas.",
       "es": {
-        "headline": "Zelenski replica a las declaraciones de Donald Trump sobre la disposición de Ucrania a negociar la paz",
-        "summary": "El mandatario ucraniano tilda de falsedad la acusación de que Kiev rechaza un acuerdo y advierte del peligro de validar los términos fijados por Moscú.",
+        "headline": "Egipto acuerda entrenar una nueva fuerza policial civil para Gaza con respaldo de EE.UU.",
+        "summary": "El plan acordado con la administración palestina impulsada por Washington busca relevar el control de Hamás en materia de seguridad civil.",
         "fullArticle": [
-          "El presidente ucraniano, Volodímir Zelenski, rechazó categóricamente este jueves las recientes afirmaciones del presidente electo estadounidense, Donald Trump, quien durante unas intervenciones públicas en el marco de foros multilaterales acusó a Kiev de entorpecer la finalización del conflicto armado.",
-          "Zelenski calificó de insostenibles las sugerencias de que su país no desea alcanzar una paz justa, argumentando que cualquier salida diplomática precipitada que no contemple la restitución territorial y garantías defensivas vinculantes equivaldría a consagrar la agresión territorial rusa.",
-          "Las declaraciones cruzadas se producen en un contexto de incertidumbre sobre el futuro de la asistencia militar y financiera occidental, con las capitales europeas redoblando esfuerzos para garantizar la autonomía estratégica de sus fondos de apoyo ante posibles recortes de Washington.",
-          "Desde la presidencia ucraniana se ha instado a los socios internacionales a no confundir la prudencia defensiva con desinterés negociador, subrayando que la estabilidad de Europa oriental dependerá de que los acuerdos futuros no dejen abierta la puerta a nuevas incursiones militares."
+          "El gobierno de Egipto ha alcanzado un acuerdo formal con la denominada Junta de Paz impulsada por Washington y representantes de la administración palestina para iniciar la formación de una nueva policía civil en la Franja de Gaza. El objetivo estratégico del programa es asentar las bases de una estructura de orden público profesional que pueda asumir las funciones de seguridad interna y desarticular la influencia territorial de Hamás.",
+          "El contingente seleccionado recibirá adiestramiento policial y técnico en academias de las fuerzas de seguridad egipcias antes de desplegarse paulatinamente en demarcaciones urbanas gazatíes. Según el plan preliminar, la misión estará restringida a funciones civiles, control de tráfico, protección comunitaria y gestión de la distribución de ayuda humanitaria.",
+          "La iniciativa representa uno de los pasos más concretos en la compleja planificación de la gobernanza postbélica en el enclave. Fuentes diplomáticas en El Cairo subrayan que la viabilidad del contingente dependerá estrechamente del cese efectivo de las hostilidades y del consenso entre las facciones territoriales palestinas.",
+          "Organizaciones humanitarias sobre el terreno han saludado cualquier avance que garantice corredores seguros de socorro, si bien diversos observadores regionales señalan que la legitimidad social de este nuevo cuerpo civil requerirá una desvinculación palpable de los mandos militares extranjeros."
         ],
-        "whatHappened": "Volodímir Zelenski desmintió las afirmaciones de Donald Trump que culpaban a Ucrania de negarse a alcanzar un acuerdo para poner fin a la guerra con Rusia.",
-        "whyItMatters": "Condiciona las negociaciones de paz venideras y anticipa la tensión diplomática entre Kiev y la Casa Blanca.",
-        "perspectives": "Trump promueve un cese expedito de hostilidades mediante concesiones mutuas; el Gobierno ucraniano y sus aliados europeos insisten en que una paz sin garantías sólidas consolidará la dominación de Moscú."
+        "whatHappened": "Egipto entrenará a una nueva policía civil para Gaza tras sellar un pacto promovido por negociadores internacionales.",
+        "whyItMatters": "Marca el primer paso operativo para restaurar el orden civil y la gestión cotidiana en Gaza sin la tutela militar de Hamás.",
+        "perspectives": "Los promotores diplomáticos consideran clave contar con fuerzas civiles locales; críticos temen complicaciones operativas de legitimidad sobre el terreno."
       },
       "en": {
-        "headline": "Zelensky Rebuffs Trump's Claims Over Ukraine's Reluctance to Reach a Peace Deal",
-        "summary": "The Ukrainian leader dismisses assertions that Kyiv opposes negotiations, warning against adopting concessions favored by Moscow.",
+        "headline": "Egypt to train new civilian police force for Gaza under US-backed accord",
+        "summary": "The initiative represents a pivotal operational step toward building post-conflict security arrangements in the Palestinian enclave.",
         "fullArticle": [
-          "Ukrainian President Volodymyr Zelensky forcefully dismissed comments on Thursday by US President-elect Donald Trump, who claimed in international forums that Kyiv was demonstrating reluctance to bring the war to a close.",
-          "Zelensky described the remarks as groundless, insisting that his government remains fully committed to genuine diplomacy, provided that any negotiated settlement respects Ukraine's sovereignty and offers concrete multilateral security guarantees.",
-          "The verbal exchange highlights growing anxieties across European capitals regarding the future of transatlantic aid, as allied defense ministries brace for substantial strategic shifts under incoming American foreign policy directives.",
-          "The Ukrainian leadership reiterated that equating defensive caution with an unwillingness to negotiate only emboldens hostile powers, urging international partners to anchor diplomatic strategies in international law rather than expediency."
+          "The Egyptian government has finalized an agreement with a US-backed Palestinian administration and international mediators to train an entirely new civilian police force designated for the Gaza Strip. The arrangement aims to build local operational capacity capable of restoring civil stability and displacing Hamas's remaining administrative grip on municipal security.",
+          "Recruits will undergo professional vetting and training inside Egyptian police facilities before returning to assume duties focused exclusively on community policing, traffic monitoring, and securing crucial aid distribution points. Planners emphasize that the force will maintain a strict civilian mandate distinct from combat military units.",
+          "Diplomats view the training protocol as one of the most tangible developments toward structured postwar governance in Gaza. Regional officials in Cairo note that the longevity of this civilian mechanism hinges upon establishing dependable ceasefires and broad local buy-in.",
+          "While international aid agencies have voiced hope that disciplined civil policing could streamline essential humanitarian access, analysts observe that securing widespread community trust in Gaza will prove demanding."
         ],
-        "whatHappened": "Zelensky disputed claims by Donald Trump alleging that Ukraine refuses to negotiate an end to the armed conflict.",
-        "whyItMatters": "The spat reveals deep diplomatic friction ahead of forthcoming high-stakes multilateral talks regarding wartime support.",
-        "perspectives": "Trump’s camp argues that ending the war requires urgent compromise; Ukrainian authorities contend that an unvetted deal amounts to dangerous appeasement of Russia."
+        "whatHappened": "Egypt and international mediators agreed to train a dedicated civilian police cadre to oversee postwar security across Gaza.",
+        "whyItMatters": "It establishes the administrative groundwork to restore everyday civilian order without relying on Hamas militants.",
+        "perspectives": "Backers hail the initiative as pragmatic state-building; local skeptics caution that foreign-designed forces face severe acceptance challenges."
       },
       "vocab": [
         {
-          "term": "rebuff",
-          "translation": "rechazar tajantemente / desestimar"
+          "term": "enclave",
+          "meaning": "Territorio o demarcación geográfica con características específicas dentro de fronteras cerradas."
         },
         {
-          "term": "appeasement",
-          "translation": "apaciguamiento / cesión diplomática ante la amenaza"
+          "term": "vetting",
+          "meaning": "Proceso riguroso de investigación y verificación de antecedentes personales de candidatos."
         },
         {
-          "term": "expediency",
-          "translation": "conveniencia inmediata / pragmatismo oportunista"
+          "term": "buy-in",
+          "meaning": "Aceptación, compromiso o respaldo voluntario de los participantes ante un proyecto."
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says"
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+          "originalTitle": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace"
         }
       ]
     },
@@ -391,19 +403,19 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis tecnológico y sociológico verificado sobre la caída de la mayor biblioteca en la sombra de internet y el debate en torno a los derechos de autor frente a las grandes tecnológicas.",
+      "biasAnalysis": "Análisis tecnológico riguroso de Xataka sobre la tensión jurídica y ética entre el acceso individual a la cultura y la explotación masiva de propiedad intelectual por corporaciones de inteligencia artificial.",
       "es": {
-        "headline": "La caída de Anna's Archive reabre el encendido debate sobre la piratería académica y el entrenamiento de la IA",
-        "summary": "El cierre repentino del mayor repositorio libre de libros y artículos científicos desata una ola de debate sobre la desigualdad en el acceso al conocimiento frente a los gigantes tecnológicos.",
+        "headline": "La caída de Anna's Archive reabre el debate sobre la desigualdad de acceso a datos en la era de la IA",
+        "summary": "El mayor repositorio abierto de libros y textos académicos deja de operar tras perder el control de sus servidores.",
         "fullArticle": [
-          "El repentino apagón técnico de Anna's Archive, el mayor repositorio abierto y no autorizado de libros, manuales universitarios y artículos científicos del planeta, se convirtió este jueves en uno de los temas más comentados en la comunidad técnica y académica global.",
-          "Los administradores del proyecto confirmaron haber perdido el control de sus servidores principales tras una ofensiva jurídica coordinada por los grandes conglomerados editoriales, interrumpiendo el acceso instantáneo a decenas de millones de volúmenes de consulta pública.",
-          "El cierre ha provocado una profunda indignación entre estudiantes e investigadores, pero sobre todo ha desatado una oleada de críticas contra la asimetría del sector tecnológico: mientras las plataformas ciudadanas de acceso libre son clausuradas, las empresas de inteligencia artificial han utilizado esos mismos repositorios para entrenar modelos lucrativos.",
-          "El debate resultante refleja la crisis existencial que afronta la distribución del saber en la red: si las editoriales blindan el conocimiento académico mediante suscripciones inasumibles para el usuario de a pie mientras las corporaciones operan con absoluta inmunidad legal."
+          "Anna's Archive, considerado el mayor repositorio independiente de literatura digitalizada y producción académica libre en la red, ha anunciado el cese total de sus servicios tras perder el acceso a su infraestructura de servidores. La plataforma, operada de manera colaborativa por voluntarios anónimos, permitía indexar y descargar millones de publicaciones científicas y títulos protegidos sin remuneración a los titulares de derechos.",
+          "La desaparición repentina de este portal ha desatado una intensa conversación en comunidades universitarias y tecnológicas de todo el mundo. Docentes e investigadores de decenas de países en desarrollo dependían cotidianamente de este archivo espejo para consultar 'papers' científicos inasumibles por los costes exorbitantes de las editoriales académicas tradicionales.",
+          "El cierre ha evidenciado asimismo lo que numerosos analistas denominan 'la internet de dos velocidades'. Mientras las plataformas comunitarias de usuarios son perseguidas con extrema dureza y clausuradas por vulnerar el copyright, los gigantes tecnológicos de la inteligencia artificial han recopilado y entrenado sus modelos fundacionales con estos mismos repositorios masivos sin afrontar sanciones comparables.",
+          "El vacío documental dejado por Anna's Archive plantea dilemas de fondo sobre el futuro de la web abierta y evidencia cómo el conocimiento universal digitalizado se privatiza o se valla tras muros de pago cada vez más infranqueables."
         ],
-        "whatHappened": "Anna's Archive quedó desconectado de la red tras perder sus servidores, encendiendo la discusión sobre las barreras del conocimiento y la apropiación de datos por parte de la IA.",
-        "whyItMatters": "Afecta el acceso a millones de libros y artículos científicos para estudiantes e investigadores sin recursos de todo el mundo.",
-        "perspectives": "Las editoriales celebran la defensa de la propiedad intelectual; la comunidad académica y de software libre denuncia la hipocresía de una red que penaliza al lector pero tolera el raspado corporativo."
+        "whatHappened": "Anna's Archive, una de las mayores bibliotecas piratas del mundo utilizada ampliamente en el entorno académico, ha dejado de funcionar.",
+        "whyItMatters": "Afecta a estudiantes e investigadores y evidencia la asimetría legal entre usuarios corrientes y empresas de IA que explotan esos mismos datos.",
+        "perspectives": "Los titulares de derechos defienden la protección de la propiedad intelectual; la comunidad académica denuncia el coste inaccesible del conocimiento científico."
       },
       "sources": [
         {
@@ -416,7 +428,7 @@
           "name": "Xataka Magnet",
           "bias": "center",
           "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
-          "originalTitle": "La industria tecnológica tiene un mensaje: la IA puede robar libros sin límite, nosotros no podemos utilizar Anna’s Archive"
+          "originalTitle": "El cierre de Anna's Archive refrenda el internet de dos velocidades: privilegios para la industria, perjuicios para el individuo"
         }
       ]
     },
@@ -427,32 +439,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/74f4e5/captura-de-pantalla-2026-12-17-a-las-11.58.04/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/1d1aee/steve-huffman/1024_2000.png",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El fenómeno cultural en redes está plenamente documentado; analiza la respuesta colectiva de los internautas ante la creciente automatización y frialdad de las interacciones online.",
+      "biasAnalysis": "Crónica técnica objetiva sobre las declaraciones del consejero delegado de Reddit y el cambio de paradigma en la indexación de los buscadores frente a los resúmenes generados por inteligencia artificial.",
       "es": {
-        "headline": "La tira cómica de xkcd sobre la añoranza de la 'vieja internet' que se ha vuelto viral en las redes",
-        "summary": "Una viñeta de Randall Munroe que retrata la pérdida de espontaneidad humana frente a las respuestas artificiales despierta una oleada de nostalgia entre los usuarios.",
+        "headline": "Reddit blinda sus contenidos frente a los rastreadores de IA y certifica el fin de la web abierta tradicional",
+        "summary": "Steve Huffman confirma que los agregadores y resúmenes automáticos no generan visitas reales a las comunidades de creadores.",
         "fullArticle": [
-          "Una viñeta del célebre cómic web xkcd, titulada 'Echo de menos a los desconocidos de internet', se ha propagado de forma masiva en foros y redes sociales a lo largo de las últimas horas, conectando con una extendida sensación de desarraigo digital.",
-          "La historia gráfica ilustra la evolución de una amistad forjada en foros tradicionales a principios de siglo, donde dos extraños fantaseaban con cocinar juntos recetas exóticas si alguna vez llegaban a verse, frente al presente inmediato, donde esa misma propuesta es sugerida de manera impersonal y mecánica por una IA.",
-          "El cómic ha servido de catalizador para una conversación más profunda sobre cómo los algoritmos optimizados para el consumo y la proliferación de bots y sintetizadores han eclipsado las comunidades orgánicas donde se establecían vínculos reales.",
-          "Lejos de reducirse a un simple meme, la reacción multitudinaria evidencia el anhelo de una masa creciente de internautas que reclaman plataformas menos automatizadas y orientadas a preservar el contacto entre seres humanos reales."
+          "Durante más de una década, una de las fórmulas más eficaces para encontrar respuestas genuinas a problemas cotidianos en internet consistía en teclear cualquier duda técnica en Google añadiendo la palabra 'reddit' al término de búsqueda. Sin embargo, ese clásico puente directo entre usuarios y foros ha comenzado a desmantelarse de manera acelerada.",
+          "El director ejecutivo de Reddit, Steve Huffman, ha comparecido para anunciar un endurecimiento sin precedentes en las políticas de acceso de sus servidores, sentenciando que la era de la web abierta e indexable sin contraprestación ha terminado. Según explicó el directivo, los nuevos modos de inteligencia artificial de los buscadores absorben las conversaciones comunitarias para redactar respuestas sintéticas, pero privan por completo a los foros del tráfico que garantiza su viabilidad económica.",
+          "La decisión de cerrar el paso a los rastreadores automáticos se suma a los acuerdos comerciales exclusivos que la plataforma ha firmado con determinadas tecnológicas para cobrar sumas millonarias por el uso de su corpus de texto humano como combustible de entrenamiento algorítmico.",
+          "Esta transformación marca una fractura irreversible en la arquitectura original de la World Wide Web, consolidando un ecosistema fragmentado donde las redes sociales y los foros de debate se convierten en jardines vallados accesibles únicamente mediante cuentas registradas y pagos de suscripción."
         ],
-        "whatHappened": "Una tira de xkcd sobre cómo la IA ha sustituido a las amistades genuinas de la era clásica de internet conmovió a miles de internautas en todo el mundo.",
-        "whyItMatters": "Pone de relieve la crisis de soledad digital y el hartazgo generalizado ante la sobreabundancia de contenidos sintéticos en las redes sociales.",
-        "perspectives": "Los tecnólogos defienden la utilidad de los asistentes conversacionales modernos; los usuarios nostálgicos reivindican la imperfección y la calidez insustituible de los antiguos foros."
+        "whatHappened": "Reddit ha cerrado el acceso a los rastreadores de IA tras argumentar que sus resúmenes canibalizan el tráfico de sus comunidades.",
+        "whyItMatters": "Modifica radicalmente cómo encontramos soluciones prácticas en Google y acelera el encierro de los contenidos de internet tras muros privados.",
+        "perspectives": "Las plataformas defienden el derecho a rentabilizar su contenido; los internautas lamentan la pérdida de la web abierta y descentralizada."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/echo-a-desconocidos-internet-tira-xkcd-que-ha-tocado-fibra-a-lectores-nostalgicos",
-          "originalTitle": "\"Echo de menos a los desconocidos de internet\", la tira de xkcd que ha tocado la fibra a los lectores nostálgicos"
+          "url": "https://www.xataka.com/servicios/modo-ia-no-genera-trafico-para-nosotros-para-nadie-ceo-reddit-dice-adios-a-web-abierta",
+          "originalTitle": "Steve Huffman, CEO de Reddit dice adiós a la web abierta:\"El modo de IA no genera tráfico. Ni para nosotros ni para nadie\""
         }
       ]
     },
@@ -463,38 +475,44 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/0e7142/jason_and_lucia_20/1024_2000.jpeg",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/17/rockstarsideshow-1797544833075.png",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Información contrastada con notas de parche oficiales y métricas de rendimiento en consolas. Presenta objetivamente los ajustes técnicos y la solución a incidencias tras el estreno del juego.",
+      "biasAnalysis": "Información contrastada del sector del entretenimiento digital que combina los acuerdos de mercadotecnia oficial de Rockstar Games con el seguimiento técnico de parches y estabilidad de su título estrella.",
       "es": {
-        "headline": "Rockstar Games lanza una gran actualización para GTA VI con más de 100 correcciones en PS5 y Xbox Series",
-        "summary": "El primer gran parche del esperado título aborda problemas de estabilidad, fallos en misiones secundarias y optimizaciones en la inteligencia artificial de los peatones.",
+        "headline": "Rockstar amplía el universo de GTA VI con una línea de figuras oficiales y despliega un parche masivo",
+        "summary": "El estudio se asocia con el prestigioso fabricante Sideshow y publica una actualización con más de un centenar de correcciones en consolas.",
         "fullArticle": [
-          "Tras romper todos los récords de la industria del entretenimiento y registrar cifras de negocio históricas en sus primeras semanas en el mercado, Rockstar Games ha desplegado este jueves un parche masivo para las versiones de PlayStation 5 y Xbox Series X/S de Grand Theft Auto VI.",
-          "La actualización incluye exactamente 117 ajustes que abarcan desde correcciones críticas de estabilidad y rendimiento en el renderizado de la ciudad de Vice City hasta modificaciones en las rutinas de tráfico y en las respuestas de la inteligencia artificial del departamento de policía.",
-          "El despliegue solventa asimismo un polémico error técnico que estaba provocando bloqueos involuntarios de cuentas en los ecosistemas en línea de Microsoft al activarse automáticamente los filtros de moderación en determinados logros del modo historia.",
-          "Con esta revisión de peso, los desarrolladores buscan pulir el rendimiento general antes del inicio formal de las campañas navideñas, mientras los aficionados de PC continúan aguardando la confirmación oficial del calendario de lanzamiento en plataformas como Steam."
+          "Rockstar Games continúa consolidando la expansión comercial de Grand Theft Auto VI a través de iniciativas simultáneas destinadas a perfeccionar la experiencia en consolas y rentabilizar su universo estético. La compañía ha anunciado una asociación estratégica con la prestigiosa firma Sideshow, habitual colaboradora de marcas como Disney o Marvel, para confeccionar una serie exclusiva de figuras y réplicas de colección de alta gama sobre los protagonistas de Vice City.",
+          "El anuncio del fabricante ya ha abierto una lista de reserva oficial para los seguidores más entusiastas de la saga criminal, marcando una de las escasas ocasiones en las que la desarrolladora autoriza líneas oficiales de merchandising de gran escala fuera de su propia tienda digital.",
+          "En el terreno técnico, el equipo de desarrollo ha liberado una importante actualización para las plataformas PlayStation 5 y Xbox Series X/S. El parche integra exactamente 117 modificaciones orientadas a estabilizar las tasas de refresco por segundo, solucionar 'exploits' que permitían guardar vehículos pesados no autorizados en garajes personales y erradicar incidencias en las misiones secundarias del estado de Leonida.",
+          "Los datos de conectividad constatan que la masa crítica de jugadores del nuevo GTA sigue tensionando los servidores mundiales, tras haber arrebatado millones de usuarios activos concurrentes a veteranos títulos multijugador durante sus primeras semanas de disponibilidad."
         ],
-        "whatHappened": "Rockstar Games publicó una actualización técnica exhaustiva para corregir más de un centenar de fallos gráficos y jugables en GTA VI.",
-        "whyItMatters": "Garantiza la estabilidad del mayor fenómeno comercial del sector y soluciona conflictos con los sistemas automáticos de las plataformas de consola.",
-        "perspectives": "La comunidad de jugadores elogia la celeridad del equipo técnico para subsanar errores; los usuarios de ordenador siguen reclamando fechas concretas para el estreno de su edición."
+        "whatHappened": "Rockstar Games presentó figuras oficiales de GTA VI junto a Sideshow y lanzó una actualización técnica con 117 mejoras en consolas.",
+        "whyItMatters": "Demuestra la magnitud de la inversión comercial de Rockstar y el mantenimiento técnico constante de la obra de ocio más jugada del momento.",
+        "perspectives": "La comunidad aplaude la corrección de errores en la jugabilidad; los coleccionistas celebran productos físicos oficiales de alta calidad."
       },
       "sources": [
+        {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026352020/gta-6-tendra-figuras-oficiales-de-una-marca-que-crea-productos-de-disney-marvel-y-pokemon/",
+          "originalTitle": "GTA 6 tendr figuras oficiales de una marca que crea productos de Disney, Marvel y Pokmon"
+        },
+        {
+          "name": "IGN Games",
+          "bias": "center",
+          "url": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+          "originalTitle": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open"
+        },
         {
           "name": "Google News — GTA VI",
           "bias": "center",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTUZicGl3NmtROGh5enBvYlFnbVFYMDFkMGo1NkhnZzNNMHFUVXNwOFcyUmxvTTl5U0Z3TEZuZVlCNS1jR2VLU3NWQXk5TmJYZmZxX0Jpd3JESlUxUTk4SkpoS3pzOHJzN0tjdUJKV3RLVnBxbFpVWHgtVEJoUTFVZktYMi1PajZ0aEJfTkVSWThJTlNONlVGY1JNOElOcDVXX25B0gHDAUFVX3lxTE8yRlFxN3ZXZllaVlluSkF5bHZzakEtb1ZwVjRvYWpGc0lTNzlJU0ZmQlp2VDFwNjlEZ3p4OXFXaUtMQllRdVZHN0E3cHVsQ1gtMktxeFNDSUpwZzRURG1ZaFFxYXUyNEdTZVVVTFlsaEFfaHNidUp6MEdMMVBNYlg0azFBSWtpc2s5emRvbkFzUXVFUXE2S29nLVZRMGdTTmE4ZTdUMDd1Rk5CREN6b01KdkJkTUxfT3VPZk16blFoNU5yaw?oc=5",
           "originalTitle": "Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka"
-        },
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
-          "originalTitle": "Si hay un videojuego que pueda romper internet, ese es GTA VI: su precarga está dejando picos de récord en tráfico"
         }
       ]
     },
@@ -505,38 +523,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/0f8dc3/totoki/1024_2000.jpeg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/18/2026121813232613_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Declaraciones de la alta dirección de Sony contrastadas en foros de inversores. Informa con precisión y sin especulaciones sobre la hoja de ruta de la compañía nipona.",
+      "biasAnalysis": "Registro y análisis de una patente técnica en el sector de los videojuegos que expone las limitaciones de almacenamiento en hardware portátil y la búsqueda de soluciones basadas en aprendizaje automático.",
       "es": {
-        "headline": "Sony enfría la llegada de PlayStation 6 para 2027 y ratifica la vigencia comercial del ciclo de PS5",
-        "summary": "El director ejecutivo de la multinacional descarta apresurar el relevo generacional y destaca la rentabilidad y madurez del ecosistema actual de hardware.",
+        "headline": "Nintendo patenta un sistema de compresión por inteligencia artificial para solucionar el espacio en Switch 2",
+        "summary": "La tecnología optimizará el empaquetado de datos en cartuchos sin comprometer la resolución gráfica ni requerir descargas adicionales.",
         "fullArticle": [
-          "Hiroki Totoki, director ejecutivo del gigante tecnológico japonés Sony, ha descartado de plano la urgencia de lanzar al mercado una sucesora de PlayStation 5 en el corto plazo, despejando los insistentes rumores que ubicaban la llegada de PlayStation 6 en el año 2027.",
-          "Durante su comparecencia, el máximo responsable de la división de entretenimiento destacó que el ciclo comercial de PS5 se encuentra en un momento óptimo de madurez y rentabilidad, respaldado por un catálogo que está maximizando las capacidades de la plataforma sin requerir un salto de hardware prematuro.",
-          "La dirección de Sony subrayó que las complejidades del mercado de semiconductores y el aumento de los costes de desarrollo aconsejan alargar las generaciones actuales, permitiendo a los estudios amortizar proyectos de envergadura sin obligar a la base de usuarios a desembolsos precipitados.",
-          "Esta postura estratégica coincide con un panorama donde las consolas actuales continúan recibiendo títulos de altísima demanda que demuestran tener todavía margen de evolución gráfica y arquitectónica antes de dar paso a una nueva era técnica."
+          "Nintendo ha registrado una patente tecnológica pionera destinada a resolver uno de los cuellos de botella que afronta su próxima generación de consolas portátiles: la limitación física de almacenamiento en cartuchos para videojuegos de escala masiva. El diseño describe un algoritmo de compresión y descompresión en tiempo real asistido por modelos de inteligencia artificial ligeros.",
+          "Durante los últimos meses, diversos desarrolladores habían expresado su preocupación por los costes de fabricación de tarjetas de memoria de alta capacidad para la sucesora de Switch. Esta circunstancia amenazaba con forzar el empleo habitual de las impopulares tarjetas de código digital, que obligan a los usuarios a descargar gigabytes complementarios a través de internet.",
+          "La patente de la compañía nipona aplica redes neuronales para inferir y reconstruir texturas y modelos tridimensionales con fidelidad visual intacta, reduciendo el tamaño bruto de las instalaciones a una fracción del archivo original sin penalizar la potencia de procesamiento del procesador.",
+          "El movimiento confirma que la optimización algorítmica y el reescalado inteligente serán pilares fundamentales en la arquitectura de las nuevas máquinas de videojuegos, permitiendo acomodar aventuras de enorme envergadura técnica en soportes físicos contenidos."
         ],
-        "whatHappened": "El CEO de Sony enfrió las expectativas sobre un lanzamiento temprano de PS6 en 2027, apostando por prolongar la rentabilidad del ciclo vital de PS5.",
-        "whyItMatters": "Brinda tranquilidad a los millones de usuarios que han adquirido consolas recientemente y confirma que no habrá obsolescencia forzada a corto plazo.",
-        "perspectives": "Los analistas financieros elogian la prudencia económica de la firma frente a la inflación de costes; algunos sectores entusiastas lamentan la ralentización en la innovación de hardware."
+        "whatHappened": "Nintendo patentó una técnica de IA que comprime archivos de juegos para que títulos muy pesados quepan en los cartuchos de su futura consola.",
+        "whyItMatters": "Permitirá conservar el formato físico tradicional sin obligar al usuario a gastar espacio de memoria interna con descargas pesadas.",
+        "perspectives": "La industria celebra alternativas técnicas para abaratar los costes de distribución física de títulos punteros."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026351043/ps6-no-saldra-en-2027-sony-enfria-la-llegada-de-la-nueva-generacion-ps5-lo-esta-haciendo-muy-bien/",
-          "originalTitle": "PS6 no saldra en 2027: Sony enfra la llegada de la nueva generacin, 'PS5 lo est haciendo muy bien'"
-        },
-        {
-          "name": "3DJuegos",
-          "bias": "center",
-          "url": "https://www.3djuegos.com/ps5/noticias/no-necesitamos-forzar-salto-generacion-sony-saca-musculo-asegura-que-no-hay-ninguna-prisa-para-estrenar-playstation-6",
-          "originalTitle": "\"No necesitamos forzar un salto de generación\". Sony saca músculo y asegura que no hay ninguna prisa para estrenar PlayStation 6"
+          "url": "https://vandal.elespanol.com/noticia/2026352022/una-patente-de-nintendo-aborda-el-problema-de-switch-2-con-el-almacenamiento-mediante-ia/",
+          "originalTitle": "Una patente de Nintendo aborda el problema de Switch 2 con el almacenamiento mediante IA"
         }
       ]
     },
@@ -547,38 +559,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/79441e3b-886a-488a-bbee-4b5895615a09_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
-        "left": 1,
+        "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Confirmado oficialmente por el organismo tributario. Los medios detallan el vector de vulnerabilidad en el formulario de la sede electrónica con rigor y sobriedad técnica.",
+      "biasAnalysis": "Noticia sobre un anuncio oficial de Anthropic recogida por The Verge, contrastando el potencial de la IA generativa en biociencias con la imperiosa necesidad de validación empírica en laboratorios físicos.",
       "es": {
-        "headline": "La Agencia Tributaria admite un acceso no autorizado masivo a nombres y apellidos de contribuyentes en su web",
-        "summary": "Una brecha en el formulario de ayuda del modelo 289 permitió a actores no identificados cotejar números de NIF y extraer identidades durante cinco días.",
+        "headline": "Anthropic ofrece 100 millones de dólares a científicos para verificar descubrimientos biológicos de Claude",
+        "summary": "La tecnológica pide ayuda a investigadores de todo el mundo para comprobar en laboratorio decenas de miles de hipótesis médicas generadas por IA.",
         "fullArticle": [
-          "La Agencia Estatal de Administración Tributaria (AEAT) ha confirmado de manera oficial que su sede electrónica sufrió un grave incidente de seguridad cibernética entre el 4 y el 9 de diciembre, durante el cual se llevaron a cabo consultas masivas automatizadas y no autorizadas de datos personales de ciudadanos.",
-          "Según ha detallado el organismo público, los atacantes explotaron una vulnerabilidad en el servicio de ayuda para la cumplimentación telemática de la declaración del modelo 289, un resquicio informático que permitía obtener de manera sistemática los nombres y apellidos asociados a listados correlativos de NIF.",
-          "Hacienda ha asegurado que el mecanismo de filtración fue clausurado de inmediato tras detectarse picos anómalos de tráfico en sus servidores, subrayando que no se vio comprometida información bancaria, fiscal, contraseñas ni expedientes de patrimonio.",
-          "El suceso ha sido puesto en conocimiento de la Agencia Española de Protección de Datos (AEPD) y de los centros nacionales de ciberseguridad para determinar el origen del ataque y evaluar el riesgo de posibles campañas posteriores de fraude de identidad basadas en los datos obtenidos."
+          "La empresa de investigación en inteligencia artificial Anthropic ha anunciado un ambicioso programa dotado con hasta 100 millones de dólares en subvenciones para incentivar a laboratorios universitarios y centros científicos de todo el mundo a experimentar empíricamente las hipótesis biomédicas generadas por sus modelos Claude.",
+          "Según detalló la compañía en una memoria técnica, sus agentes de inteligencia artificial han generado decenas de miles de conjeturas estructurales sobre interacción proteica, plegamiento molecular y vías metabólicas celulares. No obstante, al tratarse de propuestas sintetizadas digitalmente a partir de patrones computacionales, resulta imprescindible que investigadores humanos verifiquen si dichos postulados funcionan en condiciones de laboratorio reales.",
+          "La dotación económica busca sufragar el instrumental, los reactivos y las horas de dedicación de los equipos científicos que decidan replicar o refutar los hallazgos propuestos por los modelos, tendiendo un puente inédito entre la IA generativa y la biomedicina experimental.",
+          "La iniciativa representa un paso crucial para transitar de las meras predicciones teóricas a posibles aplicaciones terapéuticas reales, al tiempo que subraya que el rigor empírico y el juicio humano siguen siendo insustituibles en la vanguardia científica."
         ],
-        "whatHappened": "Hacienda confirmó que un fallo en un formulario web permitió descargar de forma ilícita nombres de contribuyentes a partir de números de NIF.",
-        "whyItMatters": "Compromete la privacidad básica de ciudadanos y facilita potenciales oleadas de ingeniería social y suplantaciones de identidad.",
-        "perspectives": "La Agencia Tributaria recalca que los datos sensibles están a salvo; expertos en seguridad informática critican que el fallo tardara cinco días en ser neutralizado."
+        "whatHappened": "Anthropic abrió un fondo de 100 millones de dólares para que científicos prueben en laboratorio hipótesis biológicas creadas por Claude.",
+        "whyItMatters": "Impulsa la investigación de nuevos fármacos y tratamientos mediante la colaboración directa entre algoritmos avanzados y científicos humanos.",
+        "perspectives": "La tecnológica defiende la aceleración del descubrimiento científico; la comunidad médica recalca que nada sustituye a la experimentación empírica."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/economia/agencia-tributaria-reconoce-acceso-masivo-no-autorizado-datos-personales-web_1_13744963.html",
-          "originalTitle": "La Agencia Tributaria reconoce un acceso masivo no autorizado a datos personales en su web"
-        },
-        {
-          "name": "Xataka",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
-          "originalTitle": "La Agencia Tributaria reconoce consultas no autorizadas de nombres y apellidos a partir del NIF en la Sede electrónica"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "originalTitle": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
         }
       ]
     },
@@ -588,75 +594,75 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/6b7ad5/prueba-la-cartuja-orange/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El artículo analiza la ola de preocupación e incertidumbre sobre las capacidades de los modelos de visión de última generación. Los medios especializados alertan sobre la necesidad de regular salvaguardas antes de que se popularicen usos intrusivos.",
+      "biasAnalysis": "Artículo técnico de Xataka que describe una prueba piloto real de telecomunicaciones en territorio español, aportando cifras contrastadas de transferencia de datos en banda de 6 GHz.",
       "es": {
-        "headline": "La proliferación de usos de GPT-6.3 Astra como herramienta de vigilancia enciende las alarmas de privacidad",
-        "summary": "Demostraciones virales que emplean el nuevo modelo para descifrar contraseñas por vídeo o reconstruir documentos destruidos abren el debate sobre sus límites legales.",
+        "headline": "Orange supera los 6 Gbps en Sevilla en el primer gran ensayo de redes móviles 6G en España",
+        "summary": "El operador prueba con éxito en el parque de La Cartuja el uso de frecuencias de 6 GHz destinadas al estándar de comunicaciones de la próxima década.",
         "fullArticle": [
-          "El lanzamiento de GPT-6.3 Astra por parte de OpenAI ha provocado una inesperada cascada de inquietud tras multiplicarse en redes sociales experimentos que evidencian la facilidad con la que este modelo multimodal de visión puede emplearse para labores de espionaje ciudadano.",
-          "Diversos vídeos publicados por especialistas en seguridad muestran al sistema deduciendo con asombrosa precisión códigos PIN analizando el movimiento de dedos en pantallas reflectantes, leyendo labios en grabaciones distantes o recomponiendo tiras de papel de documentos triturados.",
-          "Aunque muchas de las pruebas se desarrollaron en entornos controlados de demostración académica, los expertos en libertades digitales advierten de que estas funciones ponen en jaque las garantías más básicas de anonimato en el espacio público.",
-          "Las organizaciones de protección del consumidor han reclamado a las autoridades comunitarias y estadounidenses que exijan a los desarrolladores la inclusión de salvaguardas que bloqueen activamente el análisis de imágenes captadas sin consentimiento explícito."
+          "El operador de telecomunicaciones Orange ha culminado con éxito en la ciudad de Sevilla una prueba piloto pionera para la futura implantación de la telefonía móvil de sexta generación (6G). En el ensayo, llevado a cabo en el parque tecnológico de La Cartuja, la compañía logró sobrepasar una velocidad agregada de transferencia de datos de 6 gigabits por segundo (Gbps).",
+          "La clave técnica del hito radica en la utilización pionera del espectro radioeléctrico en la banda superior de 6 GHz. De manera análoga a como la banda de 3,5 GHz resultó determinante para la consolidación comercial del 5G, las frecuencias medias de 6 GHz se perfilan como el pilar sobre el que pivotará el estándar de ultra alta velocidad y latencia casi nula a partir del año 2030.",
+          "Las pruebas midieron tanto la velocidad de descarga como la capacidad de absorción de tráfico simultáneo en entornos de alta densidad urbana, un factor crítico para respaldar futuras aplicaciones de conducción autónoma coordinada, cirugía robótica a distancia y entornos inmersivos de telepresencia.",
+          "El despliegue sitúa a los centros tecnológicos españoles a la vanguardia de la experimentación de infraestructuras europeas de nueva generación, mientras la industria internacional define los estándares técnicos que regirán la conectividad en la próxima década."
         ],
-        "whatHappened": "Vídeos virales demostraron cómo el modelo de IA más avanzado puede usarse para descifrar datos privados y vigilar a individuos mediante el análisis visual.",
-        "whyItMatters": "Evidencia cómo los avances multimodales de la IA pueden pulverizar la privacidad física y cotidiana si no se imponen filtros regulatorios estrictos.",
-        "perspectives": "Los investigadores aplauden el salto computacional de la visión artificial; los reguladores y activistas exigen controles perentorios contra la vigilancia masiva."
+        "whatHappened": "Orange logró velocidades de 6 Gbps en una prueba de 6 GHz en Sevilla, sentando las bases del 6G en España.",
+        "whyItMatters": "Anticipa saltos de conectividad que permitirán procesar ingentes volúmenes de datos móviles para industrias críticas y servicios urbanos.",
+        "perspectives": "Las telecos señalan el 6G como imprescindible para la digitalización; los organismos reguladores debaten el reparto del espectro con las redes Wi-Fi."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-          "originalTitle": "People are going viral turning GPT-6.3 Astra into a surveillance machine"
+          "url": "https://www.xataka.com/telecomunicaciones/orange-se-ha-empenado-acelerar-llegada-6g-a-espana-primer-paso-ha-dado-sevilla",
+          "originalTitle": "Orange se ha empeñado en acelerar la llegada del 6G a España. El primer paso lo ha dado en Sevilla"
         }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/DXV7MIKLPZPQNLRN72VGRRT7QE.jpg?auth=81d516f408781eb32db3455f36b36b7b8ecaf5945fb2826c657f8d089327eb32",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/FF67DTVMORDCLAQB7N3L3TK2HQ.webp?auth=d3321324add55d580c1e897d5f21c40f1f1e5fab6bad44e8cabc9bbbffcde262",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Crónica factual estándar de la actualidad deportiva vespertina, sin sesgos ideológicos apreciables.",
+      "biasAnalysis": "Resumen factual de la jornada deportiva elaborado a partir de las coberturas de Marca y Diario AS, sintetizando el sorteo de octavos de final de la Copa del Rey y el arresto judicial de Óscar Freire.",
       "es": {
-        "headline": "El Real Madrid cumple en Ávila en la Copa del Rey mientras el Getafe y la Euroliga completan la jornada deportiva",
-        "summary": "El conjunto blanco supera su eliminatoria copera ante el modesto Real Ávila en una noche marcada por la Conference League y el duelo continental de baloncesto.",
+        "headline": "El CE Europa emparejado con el Real Madrid en Copa del Rey y detención del exciclista Óscar Freire",
+        "summary": "El sorteo de octavos del torneo del KO depara choques clave para los favoritos mientras la crónica de sucesos sacude al ciclismo nacional.",
         "fullArticle": [
-          "El fútbol español vivió una nueva jornada de eliminatorias coperas con el Real Madrid desplazándose a tierras castellanas para medirse al Real Ávila. El conjunto de Chamartín resolvió con seriedad su compromiso frente a un rival entusiasta que convirtió la eliminatoria en una auténtica fiesta local.",
-          "El resto de la jornada dejó frentes decisivos en el plano internacional para los clubes de LaLiga, con el Getafe disputando una exigente salida en Ámsterdam frente al Ajax en la sexta jornada de la Conference League, en busca de consolidar su pase directo a los cruces.",
-          "Por su parte, el baloncesto de clubes concentró la atención con el choque de máxima rivalidad nacional en la Euroliga entre el Real Madrid y el Valencia Basket, correspondiente a la decimoctava fecha del torneo europeo.",
-          "Con estos marcadores, los equipos de la máxima categoría encaran la recta final de sus calendarios competitivos previos al breve parón de las festividades navideñas."
+          "El sorteo de los octavos de final de la Copa del Rey, que se disputarán entre el 5 y el 7 de enero, ha deparado el premio gordo para el modesto Club Esportiu Europa de Barcelona, que recibirá en su estadio al Real Madrid. Por su parte, el FC Barcelona de Hansi Flick se medirá al Sporting de Gijón, mientras que el Atlético de Madrid disputará su eliminatoria frente al Rayo Majadahonda en una ronda que asegura contrastes entre categorías.",
+          "En el terreno Champions femenino, el Real Madrid evitó medirse al Barça en los cuartos de final del torneo continental y quedó emparejado con la AS Roma, rival al que las blancas ya superaron con solvencia durante la fase de grupos.",
+          "La jornada deportiva se ha visto no obstante ensombrecida por una grave noticia extradeportiva: el excampeón mundial de ciclismo Óscar Freire ha ingresado en prisión provisional tras ser arrestado por irrumpir en el domicilio de su expareja y agredir violentamente tanto a la mujer como al nuevo compañero de esta, quien precisó intervención quirúrgica hospitalaria.",
+          "El desenlace penal del laureado exdeportista cántabro ha generado una profunda consternación en el ámbito ciclista nacional, que aguarda las determinaciones judiciales definitivas del juzgado de violencia sobre la mujer."
         ],
-        "whatHappened": "El Real Madrid solventó su trámite en la Copa del Rey en Ávila mientras el Getafe afrontó su reto en Europa y la Euroliga vivió el duelo entre Madrid y Valencia.",
-        "whyItMatters": "Marca la progresión de los clubes españoles en las diferentes competiciones a las puertas del cierre de año.",
-        "perspectives": "Los clubes modestos ensalzan el formato copero por su impacto económico y social; los grandes compaginan la exigencia física con la rotación de plantilla."
+        "whatHappened": "El Europa jugará contra el Real Madrid en Copa del Rey en una jornada ensombrecida por el encarcelamiento provisional del exciclista Óscar Freire.",
+        "whyItMatters": "Define las eliminatorias más atractivas del fútbol navideño español y reporta un grave caso de violencia intrafamiliar en la élite deportiva.",
+        "perspectives": "La emoción deportiva del fútbol modesto contrasta de lleno con el rechazo social ante el suceso penal del excorredor."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d/",
-          "originalTitle": "Real Ávila-Real Madrid hoy, en directo: partido de la Copa del Rey, en vivo"
+          "url": "https://as.com/futbol/copa_del_rey/el-europa-se-lleva-el-gordo-f202612-n/",
+          "originalTitle": "El Europa se lleva el ‘Gordo’"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/ajax-getafe-en-directo-conference-league-hoy-en-vivo-f202612-d/",
-          "originalTitle": "Ajax - Getafe, en directo: Conference League hoy en vivo"
+          "url": "https://as.com/actualidad/sociedad/oscar-freire-a-prision-f202612-n/",
+          "originalTitle": "Óscar Freire, a prisión"
         }
       ]
     }
