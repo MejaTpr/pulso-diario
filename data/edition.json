@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T12:44:13.216Z",
-  "dailyDigest": "La política española se centra en la investigación judicial en torno a Vox y los equilibrios parlamentarios para posibles pactos de gobierno. En el ámbito internacional y tecnológico destacan la condena en EE. UU. por el asesinato del directivo sanitario Brian Thompson y los debates éticos y de seguridad en inteligencia artificial.",
+  "generatedAt": "2026-12-19T20:48:46.948Z",
+  "dailyDigest": "La política española se tensa con las negociaciones entre PP y Vox y las diligencias judiciales en la sede de este último. En el plano internacional, el Congreso de EE. UU. desafía a Trump con los archivos de Epstein mientras GTA VI rompe récords históricos.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,79 +10,25 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b2435e2ed72c8-50024475.jpeg",
-      "biasDistribution": {
-        "left": 1,
-        "center": 2,
-        "right": 1
-      },
-      "biasAnalysis": "La izquierda y medios afines ponen el foco en las sospechas de financiación opaca y el impacto reputacional del caso, mientras que los medios conservadores y la propia formación política subrayan que no se trató de un registro formal con incautación física sino de un requerimiento administrativo documental ordenado por la Fiscalía Europea.",
-      "es": {
-        "headline": "La Fiscalía Europea requiere documentación en la sede de Vox sobre contratos en la Eurocámara",
-        "summary": "Agentes de la UDEF permanecieron diez horas en la sede del partido para recabar contratos vinculados al eurodiputado Jorge Buxadé.",
-        "fullArticle": [
-          "Agentes de la Unidad de Delincuencia Económica y Fiscal (UDEF) se personaron durante más de diez horas en la sede nacional de Vox para cumplimentar una orden de la Fiscalía Europea. La investigación se centra en presuntas irregularidades en la contratación de tres asistentes parlamentarios asignados al grupo en la Eurocámara, investigando posibles delitos de fraude, malversación y falsedad documental.",
-          "La intervención policial provocó un cruce inmediato de acusaciones políticas. Desde el PSOE se exigieron explicaciones urgentes y se vinculó la actuación con los acuerdos políticos del bloque de derechas, afeando al Partido Popular su silencio ante las pesquisas judiciales abiertas contra su potencial socio de gobierno.",
-          "Por su parte, el eurodiputado Jorge Buxadé compareció públicamente para desmentir que se hubiera producido un registro domiciliario en los términos habituales de una causa penal ordinaria. Según defendió el dirigente, los agentes se limitaron a realizar un requerimiento documental sin forzar dependencias ni incautar cajas, asegurando la plena colaboración de la formación con las autoridades comunitarias.",
-          "El asunto añade una considerable fricción política en plena ronda de conversaciones institucionales tras los últimos comicios. La Fiscalía Europea deberá determinar en las próximas semanas si eleva su petición formal de suplicatorio ante el Parlamento Europeo para proceder contra los cargos aforados presuntamente implicados."
-        ],
-        "whatHappened": "La UDEF solicitó contratos y correos electrónicos en la sede de Vox por orden de la Fiscalía Europea respecto a la contratación de asistentes en Bruselas.",
-        "whyItMatters": "Afecta a la rendición de cuentas del uso de fondos comunitarios y tensa el escenario de negociación política a nivel nacional.",
-        "perspectives": "La oposición progresista califica el suceso de escándalo de corrupción estructural, mientras que Vox y fuentes conservadoras sostienen que es una diligencia administrativa ordinaria sobredimensionada políticamente."
-      },
-      "sources": [
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/fondos-iran-traspasos-disenso-cuentas-opacas-buxade-sospechosa-relacion-vox-dinero-publico_1_13745954.html",
-          "originalTitle": "Fondos de Irán, traspasos a Disenso, cuentas opacas y Buxadé: la sospechosa relación de Vox con el dinero público"
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/udef-abandona-sede-vox-tras-diez-horas-diligencias-por-investigacion-sobre-jorge-buxade_7075040_0.html",
-          "originalTitle": "La UDEF abandona la sede de Vox tras diez horas de diligencias por la investigación sobre Jorge Buxadé"
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html",
-          "originalTitle": "Jorge Buxadé niega que haya habido un registro en la sede de Vox: \"La Policía no ha abierto ningún cajón ni se ha llevado cajas\""
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/17/6b24586bfdddff26688b45b3.html",
-          "originalTitle": "Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial"
-        }
-      ]
-    },
-    {
-      "id": "esp-2",
-      "category": "espana",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "opinativo",
       "imageUrl": "https://imagenes.elpais.com/resizer/v2/BIHPRXG76VFQZITBN2EO7TNBR4.jpg?auth=e148499bb435716db5400bee11cbd032d444722df9a5e380e0db4764f0ef8ae4",
       "biasDistribution": {
         "left": 1,
-        "center": 0,
+        "center": 1,
         "right": 1
       },
-      "biasAnalysis": "El enfoque de El País pone de relieve las contradicciones conceptuales y el uso de eufemismos para contentar a bases electorales dispares, mientras que El Mundo contextualiza los contactos como un avance programático firme en materia migratoria e ideológica previo al reparto de ministerios.",
+      "biasAnalysis": "Mientras los medios de derecha subrayan el avance programático, los de izquierda enfatizan las discrepancias léxicas y el concepto de 'remigración'. Los verificadores se centran en los documentos oficiales del pacto.",
       "es": {
-        "headline": "PP y Vox negocian los márgenes de su programa común con diferencias de interpretación",
-        "summary": "Ambas fuerzas buscan acuerdos programáticos en migración y memoria, manteniendo relatos contrapuestos sobre conceptos clave.",
+        "headline": "PP y Vox avanzan en sus acuerdos de gobierno con el foco en la 'prioridad nacional'",
+        "summary": "Las negociaciones entre ambas formaciones progresan en Aragón y Castilla y León, incorporando términos como 'remigración' y endureciendo el control migratorio.",
         "fullArticle": [
-          "Las delegaciones negociadoras del Partido Popular y Vox continúan perfilando los ejes programáticos que guiarán su relación institucional en la nueva legislatura. Términos como la 'prioridad nacional' o la 'remigración' demandados por Santiago Abascal centran las conversaciones más complejas, requiriendo un encaje jurídico y dialéctico asumible por ambas formaciones.",
-          "El análisis histórico de los acuerdos previos entre ambos partidos en gobiernos autonómicos y municipales revela un patrón de redactados amplios que permiten a cada fuerza ofrecer una lectura particular a su electorado. Mientras que para los populares las cláusulas sobre arraigo garantizan la gestión ordenada dentro del marco legal, para Vox representan un giro inequívoco hacia políticas nativistas.",
-          "Desde las filas del PP se subraya que las competencias estatales y los tratados de la Unión Europea imponen límites estrictos que impiden la adopción literal de algunas de las proclamas más duras formuladas durante la campaña. Por el contrario, los portavoces de Vox insisten en que sus exigencias son compromisos de mínimos indispensables antes de entrar a negociar cualquier organigrama ministerial.",
-          "La formalización de los textos definitivos marcará el ritmo del debate político en el Congreso, donde se anticipa un endurecimiento de la disciplina reglamentaria y un debate enconado respecto a las políticas migratorias y de memoria histórica."
+          "El Partido Popular y Vox han intensificado sus contactos para consolidar pactos de gobierno en diversas comunidades autónomas, marcando una hoja de ruta que prioriza el control de la inmigración y la seguridad ciudadana. Según fuentes cercanas a la negociación, el acuerdo base ya está prácticamente definido, a falta de concretar el reparto de carteras ministeriales y consejerías clave.",
+          "Uno de los puntos más controvertidos es la inclusión del término 'remigración', una exigencia de Santiago Abascal que Alberto Núñez Feijóo ha tenido que gestionar con cautela. Mientras Vox lo define como el retorno de inmigrantes ilegales a sus países de origen, el PP intenta encuadrarlo dentro del marco legal vigente para evitar fricciones constitucionales.",
+          "En comunidades como Aragón y Castilla y León, los documentos ya firmados establecen la 'prioridad nacional' en el acceso a ayudas públicas y un refuerzo de las medidas contra la ocupación ilegal. Estos acuerdos buscan proyectar una imagen de unidad frente al bloque de izquierda, aunque persisten diferencias en la interpretación de las políticas de género y memoria histórica.",
+          "La oposición, encabezada por el PSOE, ha criticado duramente estos pactos, calificándolos de retroceso en derechos civiles. Por su parte, los líderes territoriales de los partidos firmantes defienden que estas medidas responden a las demandas reales de sus votantes y aseguran que la estabilidad institucional está garantizada para la legislatura."
         ],
-        "whatHappened": "Las direcciones de PP y Vox dialogan sobre su programa de investidura y gobernabilidad, buscando fórmulas para conciliar sus posturas sobre inmigración y modelo territorial.",
-        "whyItMatters": "Define las prioridades y la estabilidad legislativa de las instituciones públicas españolas para los próximos cuatro años.",
-        "perspectives": "La izquierda advierte de una asimilación del discurso ultraconservador por parte del PP; la derecha mediática defiende la necesidad de articular una alternativa sin complejos al sanchismo."
+        "whatHappened": "PP y Vox cierran acuerdos programáticos que incluyen conceptos de control migratorio estricto y prioridad nacional.",
+        "whyItMatters": "Define el rumbo ideológico de los gobiernos autonómicos y la futura coalición nacional.",
+        "perspectives": "La derecha lo ve como una respuesta necesaria a la inseguridad; la izquierda como una cesión peligrosa a postulados radicales."
       },
       "sources": [
         {
@@ -95,15 +41,111 @@
           "name": "El Mundo",
           "bias": "right",
           "url": "https://www.elmundo.es/espana/2026/12/17/6b244556fdddff0d728b45aa.html",
-          "originalTitle": "La negociación de PP y Vox avanza con \"remigración\" y \"prioridad nacional\" antes de la encrucijada de los ministerios"
+          "originalTitle": "La negociación de PP y Vox avanza con 'remigración' y 'prioridad nacional'"
+        },
+        {
+          "name": "Newtral",
+          "bias": "center",
+          "url": "https://www.newtral.es/acuerdo-pp-vox-aragon/20261219/",
+          "originalTitle": "Consulta aquí el acuerdo PP-Vox en Aragón: estas son las claves que incluye"
+        }
+      ]
+    },
+    {
+      "id": "esp-2",
+      "category": "espana",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b2435e2ed72c8-50024475.jpeg",
+      "biasDistribution": {
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "Existe una discrepancia terminológica: los medios de izquierda hablan de 'registro' y 'opacidad', mientras que el centro y el propio partido lo califican de 'requerimiento documental' voluntario.",
+      "es": {
+        "headline": "La UDEF recaba documentación en la sede de Vox por orden de la Fiscalía Europea",
+        "summary": "Agentes de la Policía Nacional permanecieron diez horas en la sede del partido para investigar presuntas irregularidades en la contratación de asesores en el Parlamento Europeo.",
+        "fullArticle": [
+          "La Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional llevó a cabo este viernes una diligencia de diez horas en la sede central de Vox en Madrid. La operación, coordinada por la Fiscalía Europea, se centra en la investigación de presuntos delitos de fraude, malversación y falsedad documental relacionados con la contratación de tres trabajadores en la Eurocámara bajo la supervisión de Jorge Buxadé.",
+          "Desde la formación política han negado tajantemente que se tratara de un 'registro' judicial. Buxadé compareció ante los medios para aclarar que los agentes no abrieron cajones ni se llevaron cajas, sino que se limitaron a realizar un 'requerimiento documental' que el partido atendió de forma voluntaria y colaborativa.",
+          "Sin embargo, el PSOE ha aprovechado la situación para cargar contra el líder del PP, Alberto Núñez Feijóo, criticando su silencio ante lo que consideran un caso grave de corrupción en el seno de sus socios de gobierno. Los socialistas recordaron que esta operación coincide con la reciente sentencia del caso Kitchen, aumentando la presión política sobre el bloque de la derecha.",
+          "La Fiscalía Europea busca determinar si los fondos destinados a asesores parlamentarios fueron desviados para otros fines o si las contrataciones fueron ficticias. Por el momento, no hay imputaciones formales, pero la documentación incautada será analizada en las próximas semanas para determinar el alcance de las posibles irregularidades."
+        ],
+        "whatHappened": "La UDEF acudió a la sede de Vox para obtener documentos sobre contratos en el Parlamento Europeo.",
+        "whyItMatters": "Afecta a la reputación de Vox en un momento clave de formación de gobiernos y pone a prueba su relación con el PP.",
+        "perspectives": "Vox defiende su transparencia; el PSOE lo utiliza como arma política contra la coalición de derecha."
+      },
+      "sources": [
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/udef-abandona-sede-vox-tras-diez-horas-diligencias-por-investigacion-sobre-jorge-buxade_7075040_0.html",
+          "originalTitle": "La UDEF abandona la sede de Vox tras diez horas de diligencias"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/fondos-iran-traspasos-disenso-cuentas-opacas-buxade-sospechosa-relacion-vox-dinero-publico_1_13745954.html",
+          "originalTitle": "Fondos de Irán, traspasos a Disenso y cuentas opacas: la relación de Vox con el dinero público"
+        },
+        {
+          "name": "Maldita.es (Verificación)",
+          "bias": "center",
+          "url": "https://maldita.es/desinfo/20261218/el%20fiscal%20europeo%20que%20%E2%80%9Cinvestiga%20a%20vox%E2%80%9D%20y%20el%20%E2%80%9Cregistro%E2%80%9D%20de%20la%20sede:%20preguntas%20y%20respuestas/",
+          "originalTitle": "El fiscal europeo que investiga a Vox y el registro de la sede: preguntas y respuestas"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://static.eldiario.es/clip/35bbd4be-8055-4358-8db4-b166353d1dcf_16-9-discover-aspect-ratio_default_0.jpg",
+      "biasDistribution": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Información técnica sólida. El enfoque de elDiario.es es más crítico con la gestión pública de la seguridad, mientras que Xataka se centra en la respuesta de la comunidad de desarrolladores.",
+      "es": {
+        "headline": "España sufre una oleada de ciberataques que afecta a entidades públicas y empresas de logística",
+        "summary": "Red.es y la empresa de mensajería GLS confirman brechas de seguridad en una semana marcada por el aumento de incidentes impulsados por IA.",
+        "fullArticle": [
+          "España se encuentra en medio de una preocupante escalada de ciberataques que ha puesto en jaque tanto a la administración pública como al sector privado. Red.es, la entidad encargada de la digitalización en el país, confirmó haber sufrido una intrusión en sus sistemas, aunque asegura que no se han filtrado datos personales de ciudadanos.",
+          "Peor suerte ha corrido el gigante de la paquetería GLS, que ha denunciado la extracción de nombres, direcciones y números de teléfono de miles de destinatarios. Este ataque se produce en plena campaña navideña, el periodo de mayor actividad logística del año, lo que agrava el impacto potencial para los consumidores y la reputación de la firma.",
+          "Expertos en ciberseguridad advierten que las notificaciones de brechas de datos se han triplicado en el último año. El uso de la Inteligencia Artificial por parte de grupos criminales está permitiendo ataques más sofisticados y rápidos, exponiendo vulnerabilidades que antes pasaban desapercibidas o se consideraban de bajo riesgo.",
+          "Ante la opacidad institucional en algunos de estos casos, la comunidad de desarrolladores ha reaccionado creando registros públicos independientes para monitorizar estos incidentes. El objetivo es forzar una mayor transparencia y concienciar a las empresas sobre la necesidad de invertir en infraestructuras básicas de defensa digital."
+        ],
+        "whatHappened": "Múltiples ciberataques han golpeado a Red.es y GLS, exponiendo datos de envío y vulnerabilidades estatales.",
+        "whyItMatters": "La seguridad de nuestros datos personales está en riesgo crítico durante el pico de compras de Navidad.",
+        "perspectives": "Los técnicos piden inversión en 'lo básico'; las instituciones intentan minimizar el impacto público de las filtraciones."
+      },
+      "sources": [
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
+          "originalTitle": "Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos"
+        },
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
+          "originalTitle": "España vive una oleada de ciberataques, así que un programador ha hecho un registro público"
+        }
+      ]
+    },
+    {
+      "id": "esp-4",
+      "category": "espana",
+      "importance": 2,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
       "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/TESH-SIDI-PLENO-CONGRESO-DIPUTADOS-WEB-20250225-1024x769.jpg",
@@ -112,19 +154,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El equipo de verificación comprueba los registros documentales públicos del Congreso de los Diputados, desmintiendo afirmaciones partidistas lanzadas en tribuna sobre supuesta opacidad patrimonial.",
+      "biasAnalysis": "Verificación directa de datos oficiales del Congreso de los Diputados frente a declaraciones políticas en redes sociales.",
       "es": {
-        "headline": "Verificación: los diputados de Vox sí presentaron sus declaraciones de bienes",
-        "summary": "Los registros oficiales del Congreso desmienten las afirmaciones sobre la ocultación de patrimonio por parte de los parlamentarios de la formación.",
+        "headline": "Desmentido: Los diputados de Vox sí hicieron públicas sus declaraciones de bienes",
+        "summary": "Newtral confirma que, al contrario de lo afirmado por Tesh Sidi, los representantes de Vox cumplieron con la normativa de transparencia del Congreso.",
         "fullArticle": [
-          "Durante las últimas semanas se difundieron declaraciones políticas en las que se aseguraba que los diputados del grupo parlamentario de Vox no habían hecho públicas sus declaraciones de bienes y rentas exigidas por el reglamento del Congreso de los Diputados. La afirmación fue sostenida en intervenciones públicas por representantes como Tesh Sidi.",
-          "Una revisión detallada del Boletín Oficial de las Cortes Generales y del portal de transparencia de la Cámara Baja demuestra que la afirmación es falsa. Tanto los parlamentarios que causaron baja a lo largo del periodo como aquellos que integran la Diputación Permanente cumplieron con el depósito reglamentario de sus bienes patrimoniales y actividades económicas.",
-          "Las declaraciones patrimoniales son documentos obligatorios de acceso público que permiten monitorizar el patrimonio inicial y final de cualquier cargo electo, garantizando el control institucional contra posibles enriquecimientos ilícitos o incompatibilidades durante el mandato.",
-          "Las agencias de verificación recuerdan la importancia de acudir a las fuentes primarias oficiales antes de viralizar acusaciones formales de opacidad o incumplimiento normativo contra cualquier formación política."
+          "En los últimos días, se ha viralizado una afirmación de la diputada Tesh Sidi en la que acusaba a los parlamentarios de Vox de no haber publicado sus declaraciones de bienes y rentas. Sin embargo, una revisión exhaustiva del Boletín Oficial de las Cortes Generales y del portal de transparencia del Congreso demuestra que esta información es falsa.",
+          "Todos los diputados de la formación liderada por Santiago Abascal, incluidos aquellos que causaron baja durante el año 2026 y los que permanecen en la Diputación Permanente, han cumplido con el trámite legal obligatorio. Los documentos son de acceso público y detallan el patrimonio, cuentas bancarias y participaciones societarias de cada representante.",
+          "Este tipo de acusaciones se enmarcan en un clima de alta polarización donde la desinformación sobre los procedimientos administrativos del Congreso se utiliza frecuentemente como arma arrojadiza. La transparencia en las rentas de los cargos públicos es uno de los pilares de la confianza ciudadana y su cumplimiento está estrictamente regulado.",
+          "Desde las plataformas de verificación se recuerda la importancia de contrastar los datos en las fuentes oficiales antes de compartir contenidos que cuestionen la integridad de los representantes públicos, independientemente de su color político."
         ],
-        "whatHappened": "Se desmiente que los diputados de Vox hayan eludido presentar sus declaraciones de bienes en el Congreso, al constar todas registradas legalmente.",
-        "whyItMatters": "Garantiza el rigor en el debate sobre la transparencia patrimonial de los representantes públicos en las instituciones democráticas.",
-        "perspectives": "La portavocía acusadora denunció una supuesta vulneración del régimen de transparencia, pero los datos documentales del portal parlamentario refutan la denuncia de manera concluyente."
+        "whatHappened": "Se confirma que los diputados de Vox cumplieron con la obligación de declarar sus bienes, desmintiendo acusaciones recientes.",
+        "whyItMatters": "Evita la propagación de desconfianza infundada sobre la transparencia institucional.",
+        "perspectives": "Es un caso de error factual por parte de la oposición que ha sido corregido por verificadores independientes."
       },
       "sources": [
         {
@@ -136,107 +178,71 @@
       ]
     },
     {
-      "id": "esp-4",
-      "category": "espana",
-      "importance": 3,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/a6aec992-b472-4a2b-a9a7-a5d74006c57d_16-9-discover-aspect-ratio_default_0.jpg",
-      "biasDistribution": {
-        "left": 2,
-        "center": 0,
-        "right": 0
-      },
-      "biasAnalysis": "Información técnica y contrastada basada en notificaciones de seguridad emitidas directamente por las compañías afectadas y confirmadas ante las autoridades de protección de datos.",
-      "es": {
-        "headline": "Incidentes de ciberseguridad comprometen datos de usuarios en Renfe y GLS en plena campaña navideña",
-        "summary": "Filtraciones detectadas en plataformas logísticas y de transporte exponen teléfonos, correos y direcciones de clientes.",
-        "fullArticle": [
-          "La empresa de transportes ferroviarios Renfe y la compañía de paquetería GLS han comunicado sendos incidentes de ciberseguridad que han derivado en la sustracción no autorizada de datos de carácter personal de sus usuarios. Las incidencias han coincidido con el periodo de máximo tráfico operativo derivado de las compras navideñas.",
-          "En el caso de Renfe, el ataque informático se produjo a mediados de mes y tardó varios días en ser completamente identificado y aislado. La operadora ha confirmado que entre el material comprometido se encuentran cuentas de correo electrónico, identidades y números telefónicos de clientes registrados.",
-          "Por su parte, GLS notificó una brecha de seguridad en una plataforma de gestión de envíos que permitió la extracción de direcciones postales, teléfonos de contacto e identidades completas de remitentes y destinatarios de paquetes en tránsito.",
-          "Las autoridades de protección de datos y el Instituto Nacional de Ciberseguridad han reiterado a los usuarios la recomendación de extremar la precaución ante posibles campañas de suplantación de identidad (phishing) mediante mensajes SMS fraudulentos que utilicen los datos sustraídos."
-        ],
-        "whatHappened": "Renfe y la firma de mensajería GLS sufrieron brechas informáticas que expusieron datos personales de clientes en plena campaña de compras de fin de año.",
-        "whyItMatters": "Eleva el riesgo de estafas digitales dirigidas y compromete la privacidad de millones de ciudadanos.",
-        "perspectives": "Las empresas aseguran haber activado sus protocolos de contención, mientras asociaciones de usuarios exigen auditorías más estrictas sobre infraestructuras críticas y servicios logísticos esenciales."
-      },
-      "sources": [
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/economia/renfe-sufre-ciberataque-roban-datos-personales-clientes_1_13747644.html",
-          "originalTitle": "Renfe sufre un ciberataque y confirma el robo de datos personales de sus clientes"
-        },
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
-          "originalTitle": "GLS denuncia un ciberataque que ha extraído direcciones, números de teléfono y nombres de destinatarios de envíos"
-        }
-      ]
-    },
-    {
       "id": "int-1",
       "category": "internacional",
       "importance": 5,
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/d3257703-4311-4834-8595-c90596225ce9_16-9-discover-aspect-ratio_default_0_x3350y1160.jpg",
       "biasDistribution": {
-        "left": 0,
+        "left": 1,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura basada en actas judiciales y declaraciones emitidas durante la vista de sentencia en un tribunal penal estadounidense.",
+      "biasAnalysis": "The coverage focuses on the rare bipartisan unity in the US Congress to override a presidential veto, signaling a significant loss of control for Trump over his own party regarding transparency issues.",
       "es": {
-        "headline": "Luigi Mangione es condenado a más de 35 años de cárcel por el asesinato del directivo de UnitedHealthcare",
-        "summary": "La justicia estadounidense condena al autor confeso de la muerte de Brian Thompson tras una vista marcada por testimonios desgarradores.",
+        "headline": "El Congreso de EE. UU. anula el veto de Trump y obliga a liberar los archivos de Epstein",
+        "summary": "En una votación histórica, republicanos y demócratas se unieron para exigir transparencia total sobre los documentos del caso Jeffrey Epstein.",
         "fullArticle": [
-          "Un tribunal estadounidense ha dictado una sentencia de más de 35 años de prisión contra Luigi Mangione por el asesinato planificado de Brian Thompson, consejero delegado de la aseguradora médica UnitedHealthcare, suceso ocurrido a finales de 2024 en Nueva York.",
-          "La sesión judicial previa a la lectura del fallo incluyó emotivas declaraciones por parte de los familiares de la víctima, quienes describieron el devastador impacto de la pérdida y rechazaron cualquier legitimación de la violencia como forma de protesta política o social.",
-          "Durante su turno de palabra, Mangione ofreció una disculpa pormenorizada a la familia, reconociendo el sufrimiento ocasionado pese a haber intentado articular en sus escritos previos una crítica radical contra las prácticas del sistema sanitario privado en Estados Unidos.",
-          "El proceso ha cerrado una de las causas penales de mayor repercusión mediática reciente en el país, reabriendo a la par el debate público sobre la accesibilidad a los tratamientos médicos y la desafección ciudadana hacia las grandes corporaciones sanitarias."
+          "El Congreso de los Estados Unidos ha asestado un golpe político sin precedentes a la administración de Donald Trump al anular su veto a la Ley de Transparencia de los Archivos Epstein II. Esta decisión marca una de las pocas ocasiones en las que ambas cámaras se movilizan de forma conjunta y rápida para revertir una decisión presidencial, evidenciando una grieta en el control de Trump sobre el Partido Republicano.",
+          "La ley exige la desclasificación inmediata de documentos relacionados con la red de tráfico sexual de Jeffrey Epstein, incluyendo nombres de asociados y detalles de las investigaciones que hasta ahora permanecían bajo secreto de sumario. Los legisladores argumentan que el interés público y la justicia para las víctimas deben prevalecer sobre cualquier consideración de seguridad nacional o privacidad de terceros.",
+          "La Casa Blanca había justificado el veto alegando que la liberación de estos archivos podría comprometer investigaciones en curso y dañar la reputación de personas no procesadas. Sin embargo, la presión social y la demanda de rendición de cuentas han llevado a figuras clave del republicanismo a votar junto a los demócratas, desafiando las órdenes directas del presidente.",
+          "Con la ley ahora en vigor, se espera que el Departamento de Justicia comience el proceso de revisión y publicación de miles de páginas en las próximas semanas. Este movimiento podría tener repercusiones sísmicas en la élite política y empresarial global, ya que los archivos prometen arrojar luz sobre uno de los escándalos de corrupción y abuso más oscuros de las últimas décadas."
         ],
-        "whatHappened": "La corte sentenció a Luigi Mangione a más de tres décadas y media de prisión tras declararse culpable del asesinato del ejecutivo de salud Brian Thompson.",
-        "whyItMatters": "Pone fin judicial a un crimen de enorme impacto público que reavivó la controversia sobre las aseguradoras sanitarias en Estados Unidos.",
-        "perspectives": "La fiscalía y la familia enfatizaron la naturaleza fría y premeditada del crimen, mientras sectores marginales en redes intentaron convertir al agresor en un símbolo de la frustración ciudadana ante el sistema de salud."
+        "whatHappened": "El Congreso estadounidense anuló el veto presidencial para forzar la publicación de los archivos secretos de Jeffrey Epstein.",
+        "whyItMatters": "Podría revelar nombres de figuras poderosas implicadas en la red de Epstein y muestra la debilidad política de Trump.",
+        "perspectives": "El Congreso prioriza la transparencia; la Casa Blanca advierte sobre riesgos legales y de seguridad."
       },
       "en": {
-        "headline": "Luigi Mangione sentenced to over 35 years in prison for killing healthcare CEO",
-        "summary": "A US court has sentenced Mangione following emotional victim impact statements and a detailed courtroom apology.",
+        "headline": "US Congress Overrides Trump Veto to Force Release of Epstein Files",
+        "summary": "In a historic bipartisan move, lawmakers voted to ensure full transparency regarding the Jeffrey Epstein case documents.",
         "fullArticle": [
-          "A United States court has handed down a sentence of over 35 years in federal prison to Luigi Mangione for the targeted killing of Brian Thompson, the chief executive officer of UnitedHealthcare, in an ambush that shocked the nation in late 2024.",
-          "Before the judge handed down the punishment, Thompson's family members delivered emotional, tearful testimony detailing the profound anguish caused by his death, explicitly condemning any attempt to romanticize cold-blooded homicide as social commentary.",
-          "Mangione offered an extensive courtroom apology directed at the victim's loved ones, acknowledging the irreversible damage he caused after months in which investigators recovered manifestos denouncing private health coverage denial practices.",
-          "The legal resolution brings an end to a high-profile prosecution that ignited fierce domestic debates regarding corporate accountability, executive protection, and public discontent with the American healthcare system."
+          "The United States Congress has delivered a significant political blow to the Trump administration by overriding his veto of the Epstein Files Transparency Act II. This move marks a rare instance where both the House and the Senate mobilized swiftly to reverse a presidential decision, signaling a growing rift in Donald Trump's control over the Republican Party.",
+          "The legislation mandates the immediate declassification of documents related to Jeffrey Epstein's sex trafficking network, including the names of associates and investigative details that were previously kept under seal. Lawmakers argued that public interest and justice for the victims must take precedence over national security concerns or the privacy of third parties.",
+          "The White House had justified the veto by claiming that releasing these files could jeopardize ongoing investigations and unfairly tarnish the reputations of uncharged individuals. However, intense public pressure and the demand for accountability led key Republican figures to vote alongside Democrats, defying direct orders from the President.",
+          "With the law now in effect, the Department of Justice is expected to begin the process of reviewing and releasing thousands of pages in the coming weeks. This development could have seismic repercussions across the global political and business elite, as the files promise to shed light on one of the darkest scandals of corruption and abuse in recent history."
         ],
-        "whatHappened": "Luigi Mangione was sentenced to over 35 years behind bars for the targeted assassination of UnitedHealthcare CEO Brian Thompson.",
-        "whyItMatters": "Concludes a landmark criminal trial that ignited widespread scrutiny over corporate healthcare practices and personal security.",
-        "perspectives": "Prosecutors framed the incident as premeditated urban terrorism requiring severe punishment, while public discourse remains troubled by underlying tensions surrounding medical coverage."
+        "whatHappened": "The US Congress overrode a presidential veto to mandate the release of classified Jeffrey Epstein investigation files.",
+        "whyItMatters": "It could expose high-profile individuals linked to Epstein and demonstrates a shift in Congressional power dynamics.",
+        "perspectives": "Lawmakers emphasize the right to know; the administration warns of potential legal and procedural fallout."
       },
       "vocab": [
         {
-          "term": "targeted killing",
-          "meaning": "asesinato selectivo o premeditado contra un objetivo concreto"
+          "en": "Override",
+          "es": "Anular / Invalidar una decisión oficial"
         },
         {
-          "term": "tearful testimony",
-          "meaning": "testimonio entre lágrimas y de gran carga emocional"
+          "en": "Rift",
+          "es": "Grieta / Ruptura en una relación"
         },
         {
-          "term": "handed down",
-          "meaning": "dictar o pronunciar formalmente una sentencia judicial"
+          "en": "Declassification",
+          "es": "Desclasificación (hacer público un secreto)"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
+          "name": "DW World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO"
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884",
+          "originalTitle": "What will happen to Epstein files after Congress overrides Trump veto?"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/internacional/rebelion-congreso-archivos-epstein-caso-nvidia-evidencian-perdida-control-trump-republicanos_1_13747328.html",
+          "originalTitle": "La rebelión en el Congreso por los archivos de Epstein evidencia la pérdida de control de Trump"
         }
       ]
     },
@@ -244,7 +250,7 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
       "imageUrl": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=140&quality=85&auto=format&fit=max&s=6cde8578909bbc22455fcbe0f6e7aa08",
@@ -253,45 +259,45 @@
         "center": 0,
         "right": 0
       },
-      "biasAnalysis": "El informe recoge el anuncio diplomático emitido por las entidades internacionales negociadoras sobre la reorganización de la seguridad en la Franja de Gaza.",
+      "biasAnalysis": "The Guardian provides a detailed look at the diplomatic shift under the new US 'Board of Peace', highlighting the transition from Hamas-led security to an Egyptian-trained civilian force.",
       "es": {
-        "headline": "Egipto entrenará un nuevo cuerpo policial civil para Gaza en el marco de los acuerdos diplomáticos",
-        "summary": "El plan busca reemplazar progresivamente el control de Hamás por agentes policiales respaldados por una administración interina.",
+        "headline": "Egipto entrenará a una nueva fuerza policial para Gaza tras un acuerdo con EE. UU.",
+        "summary": "El plan busca establecer una administración civil palestina respaldada por Washington para reemplazar el control de Hamás en la franja.",
         "fullArticle": [
-          "Egipto, en coordinación con la denominada Junta de la Paz impulsada por Washington y una administración civil palestina, ha suscrito un acuerdo formal para asumir la formación y el despliegue de un nuevo cuerpo de policía civil destinado a operar en la Franja de Gaza.",
-          "El proyecto representa uno de los primeros pasos tangibles en la arquitectura de seguridad diseñada para sustituir el aparato de control civil y policial ejercido históricamente por Hamás en el enclave palestino tras meses de devastador conflicto.",
-          "Según los términos acordados, las fuerzas de seguridad egipcias prepararán a miles de agentes no afiliados a facciones armadas, capacitándolos en labores de mantenimiento del orden público, gestión de pasos aduaneros y protección de infraestructuras críticas de distribución de ayuda humanitaria.",
-          "Pese a los avances anunciados sobre el papel, diplomáticos internacionales admiten la enorme complejidad técnica de asegurar que estas unidades puedan actuar con legitimidad y sin sufrir sabotajes sobre el terreno."
+          "Egipto ha firmado un acuerdo estratégico con la Junta de Paz de la administración Trump para entrenar a una nueva fuerza policial civil que operará en la Franja de Gaza. Este movimiento representa el primer paso concreto hacia una arquitectura de seguridad post-conflicto que busca desplazar definitivamente el control de Hamás sobre el territorio.",
+          "La nueva fuerza estará compuesta por palestinos no afiliados a facciones armadas y recibirá formación técnica y táctica en territorio egipcio. El objetivo es garantizar el orden público y la distribución segura de ayuda humanitaria, bajo la supervisión de una administración palestina interina que cuenta con el visto bueno de Washington y sus aliados regionales.",
+          "El acuerdo se produce tras semanas de intensas negociaciones en las que Egipto ha jugado un papel mediador fundamental. La Junta de Paz de EE. UU. ha subrayado que esta iniciativa es vital para crear un entorno estable que permita la reconstrucción de Gaza y evite el resurgimiento de grupos extremistas que puedan amenazar la seguridad de Israel.",
+          "Aunque el plan ha sido recibido con optimismo por algunos sectores diplomáticos, persisten dudas sobre su implementación sobre el terreno. La capacidad de esta nueva policía para imponer su autoridad frente a las milicias locales y la aceptación por parte de la población civil serán los mayores retos de una operación que redefine el equilibrio de poder en Oriente Medio."
         ],
-        "whatHappened": "Egipto acuerda entrenar un cuerpo de policía civil palestino para asumir tareas de seguridad en Gaza dentro de la hoja de ruta posbélica.",
-        "whyItMatters": "Es un requisito clave para permitir la retirada de fuerzas de ocupación y canalizar la reconstrucción civil en la región.",
-        "perspectives": "Los promotores diplomáticos lo consideran un hito hacia la gobernanza civil autónoma, mientras observadores locales señalan las dificultades para consolidar la autoridad sin un acuerdo político palestino integral."
+        "whatHappened": "Egipto y EE. UU. acordaron crear y entrenar una policía civil palestina para gestionar la seguridad en Gaza.",
+        "whyItMatters": "Es el primer plan viable para una Gaza sin Hamás, aunque su éxito depende de la estabilidad regional.",
+        "perspectives": "EE. UU. y Egipto ven una oportunidad de paz; los críticos temen que la fuerza sea vista como una imposición externa."
       },
       "en": {
-        "headline": "Egypt to train new civilian police force for Gaza under diplomatic accords",
-        "summary": "The initiative seeks to replace Hamas governance by establishing vetted civil security units backed by regional partners.",
+        "headline": "Egypt to Train New Gaza Police Force Following Deal With US",
+        "summary": "The plan aims to establish a US-backed Palestinian civilian administration to replace Hamas rule in the territory.",
         "fullArticle": [
-          "Egypt has entered into an agreement alongside the US-backed Board of Peace and an interim Palestinian administrative body to train and equip a new civilian police detachment designated for the Gaza Strip.",
-          "The training framework represents one of the initial operational benchmarks aimed at deploying alternate municipal security mechanisms capable of replacing Hamas administrative control throughout the territory.",
-          "Instructors from Egyptian security academies will train thousands of vetted recruits in urban policing, civil crowd control, and safeguarding critical humanitarian aid logistics centers across urban sectors.",
-          "Despite high-level endorsements from regional envoys, analysts caution that fielding effective local law enforcement remains deeply reliant on ongoing de-escalation and long-term funding stability."
+          "Egypt has signed a strategic agreement with the Trump administration’s Board of Peace to train a new civilian police force for the Gaza Strip. This move represents the first concrete step toward a post-conflict security architecture designed to permanently displace Hamas's control over the territory.",
+          "The new force will consist of Palestinians unaffiliated with armed factions and will receive technical and tactical training on Egyptian soil. The goal is to ensure public order and the safe distribution of humanitarian aid, under the supervision of an interim Palestinian administration endorsed by Washington and its regional allies.",
+          "The deal follows weeks of intense negotiations in which Egypt played a pivotal mediating role. The US Board of Peace has emphasized that this initiative is vital for creating a stable environment that allows for the reconstruction of Gaza and prevents the resurgence of extremist groups that could threaten Israel's security.",
+          "While the plan has been met with optimism by some diplomatic sectors, doubts remain regarding its implementation on the ground. The ability of this new police force to assert authority over local militias and its acceptance by the civilian population will be the greatest challenges for an operation that redefines the balance of power in the Middle East."
         ],
-        "whatHappened": "Egypt agreed to provide professional training for a Palestinian civilian security force destined for duty in Gaza.",
-        "whyItMatters": "Represents an essential building block toward transitional governance and law enforcement following prolonged military action.",
-        "perspectives": "Allied officials celebrate the transition away from militant control, whereas ground analysts warn of immense operational hazards and potential domestic backlash."
+        "whatHappened": "Egypt and the US agreed to form and train a Palestinian civilian police force to manage security in Gaza.",
+        "whyItMatters": "It is the first viable plan for a Gaza without Hamas, though its success depends on regional stability.",
+        "perspectives": "The US and Egypt see a chance for peace; critics fear the force might be viewed as an external imposition."
       },
       "vocab": [
         {
-          "term": "civilian police force",
-          "meaning": "cuerpo de policía civil desmilitarizado"
+          "en": "Endorsed",
+          "es": "Respaldado / Avalado"
         },
         {
-          "term": "benchmarks",
-          "meaning": "hitos o puntos de referencia para evaluar progresos"
+          "en": "Pivotal",
+          "es": "Crucial / Fundamental"
         },
         {
-          "term": "vetted recruits",
-          "meaning": "reclutas debidamente verificados e investigados para descartar vínculos previos"
+          "en": "Resurgence",
+          "es": "Resurgimiento / Reaparición"
         }
       ],
       "sources": [
@@ -306,111 +312,105 @@
     {
       "id": "int-3",
       "category": "internacional",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
       "biasDistribution": {
-        "left": 1,
+        "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Datos contrastados de informes oficiales de defensa civil y meteorología en varios países de la cuenca del Pacífico y Sudamérica.",
+      "biasAnalysis": "BBC reports on the escalating tensions in the Black Sea with a focus on maritime security and the potential for a direct confrontation between NATO members and Russia.",
       "es": {
-        "headline": "El fenómeno de El Niño intensifica el clima extremo y deja decenas de víctimas en América Latina y el Pacífico",
-        "summary": "Deslizamientos en Perú, inundaciones en Ecuador y sequías severas en Fiyi evidencian el alcance del ciclo climático global.",
+        "headline": "Rumanía acusa a Rusia de atacar tres buques de carga en aguas de la OTAN",
+        "summary": "El incidente en el Mar Negro eleva la tensión en Europa ante las maniobras rusas contra países que apoyan a Ucrania.",
         "fullArticle": [
-          "Un temporal de lluvias torrenciales impulsado por el patrón climático de El Niño provocó un grave deslizamiento de tierra en Perú que ha dejado al menos 21 personas fallecidas y extensos daños materiales en varias localidades andinas.",
-          "La ola de fenómenos meteorológicos severos se extiende a otros puntos de América Latina, con inundaciones que han causado 11 muertes en Ecuador y forzado el desplazamiento de más de 30.000 hogares en Paraguay debido al desbordamiento de cuencas fluviales.",
-          "En el extremo opuesto del Pacífico, la misma alteración climática causa efectos radicalmente distintos pero igualmente graves: el gobierno de Fiyi extendió su estado de desastre nacional debido a una pertinaz sequía que mantiene al 65% de sus fuentes de agua dulce en niveles críticos.",
-          "Los organismos internacionales de socorro han emitido alertas urgentes para reforzar la cooperación técnica y los fondos de contingencia, anticipando meses de alta vulnerabilidad en los suministros agrícolas y los sistemas sanitarios de las regiones afectadas."
+          "El gobierno de Rumanía ha denunciado formalmente que tres buques de carga fueron atacados por fuerzas rusas mientras navegaban por aguas territoriales rumanas, zona bajo protección de la OTAN. Este incidente representa una peligrosa escalada en el conflicto del Mar Negro, donde la libertad de navegación se ha visto gravemente comprometida desde el inicio de la invasión de Ucrania.",
+          "Según las autoridades de Bucarest, los ataques no causaron víctimas mortales pero sí daños estructurales significativos en las embarcaciones, que transportaban productos agrícolas y suministros industriales. Rumanía ha calificado la acción como una 'provocación deliberada' destinada a intimidar a los aliados europeos que mantienen su apoyo logístico y militar a Kyiv.",
+          "La OTAN ha iniciado una investigación urgente para verificar los detalles del ataque y determinar si se ha producido una violación directa del Artículo 5 del tratado, que estipula la defensa colectiva. Por su parte, Moscú no ha emitido una respuesta oficial, aunque en ocasiones anteriores ha justificado maniobras similares alegando la presencia de 'objetivos militares' camuflados en naves civiles.",
+          "Este suceso coincide con la petición de Alemania de crear 'rutas marítimas seguras' en el Mar Negro y el Estrecho de Ormuz. La comunidad internacional observa con preocupación cómo la guerra de Ucrania se desborda hacia las fronteras de la Alianza Atlántica, poniendo a prueba la capacidad de respuesta diplomática y militar de Occidente ante agresiones en aguas internacionales."
         ],
-        "whatHappened": "El impacto combinado de El Niño desata aludes e inundaciones mortales en los Andes y sequías de emergencia en el Pacífico insular.",
-        "whyItMatters": "Afecta a la seguridad alimentaria, la red hidráulica y la supervivencia inmediata de decenas de miles de comunidades vulnerables.",
-        "perspectives": "Técnicos climáticos instan a planificar adaptaciones estructurales ante la mayor frecuencia de eventos extremos en lugar de limitarse a subsidios de emergencia."
+        "whatHappened": "Rumanía denunció ataques rusos contra barcos comerciales en sus aguas territoriales.",
+        "whyItMatters": "Un ataque en aguas de un país de la OTAN podría activar protocolos de defensa colectiva y expandir la guerra.",
+        "perspectives": "Rumanía lo ve como una agresión directa; la OTAN investiga con cautela para evitar una escalada total."
       },
       "en": {
-        "headline": "El Niño fuels deadly extreme weather across Latin America and the Pacific",
-        "summary": "Fatal landslides in Peru and severe water shortages in Fiji underline the destructive breadth of this year's climate cycle.",
+        "headline": "Romania Accuses Russia of Attacking Three Cargo Ships in NATO Waters",
+        "summary": "The Black Sea incident heightens tensions in Europe as Russian maneuvers target countries supporting Ukraine.",
         "fullArticle": [
-          "Torrential rains associated with an intensified El Niño climate cycle triggered a catastrophic landslide in Peru, leaving at least 21 individuals dead and sweeping away dwellings in mountainous settlements.",
-          "Severe meteorological events have simultaneously battered adjacent nations across South America, claiming 11 lives during flash floods in Ecuador and displacing over 30,000 families across Paraguay as rivers breached protective embankments.",
-          "Conversely, across the Pacific basin, identical planetary ocean warming has exacerbated severe drought conditions, compelling authorities in Fiji to prolong a nationwide state of disaster with 65% of domestic freshwater reserves depleted to critical thresholds.",
-          "Humanitarian agencies are coordinating international aid packages while warning that crop failures and damaged transit links will complicate emergency logistical efforts over the coming weeks."
+          "The Romanian government has formally alleged that three cargo ships were attacked by Russian forces while navigating through Romanian territorial waters, an area under NATO protection. This incident represents a dangerous escalation in the Black Sea conflict, where freedom of navigation has been severely compromised since the start of the invasion of Ukraine.",
+          "According to authorities in Bucharest, the attacks caused no fatalities but resulted in significant structural damage to the vessels, which were carrying agricultural products and industrial supplies. Romania has labeled the action a 'deliberate provocation' aimed at intimidating European allies who maintain logistical and military support for Kyiv.",
+          "NATO has launched an urgent investigation to verify the details of the attack and determine if a direct violation of Article 5 of the treaty, which stipulates collective defense, has occurred. For its part, Moscow has not issued an official response, though in the past it has justified similar maneuvers by claiming the presence of 'military targets' disguised as civilian ships.",
+          "This event coincides with Germany's call for the creation of 'safe sea routes' in the Black Sea and the Strait of Hormuz. The international community is watching with concern as the war in Ukraine spills over toward the borders of the Atlantic Alliance, testing the diplomatic and military response capabilities of the West against aggressions in international waters."
         ],
-        "whatHappened": "Severe weather events linked to El Niño cause fatal landslides in Peru and prolonged emergency droughts in the South Pacific.",
-        "whyItMatters": "Disrupts basic infrastructure, water access, and food production for vulnerable populations across multiple continents.",
-        "perspectives": "Disaster management specialists urge nations to invest in resilient coastal infrastructure rather than solely relying on reactive relief funds."
+        "whatHappened": "Romania reported Russian attacks on commercial ships within its territorial waters.",
+        "whyItMatters": "An attack in the waters of a NATO member could trigger collective defense protocols and expand the war.",
+        "perspectives": "Romania views it as a direct aggression; NATO is investigating cautiously to avoid a full-scale escalation."
       },
       "vocab": [
         {
-          "term": "landslide",
-          "meaning": "corrimiento de tierra o alud de lodo"
+          "en": "Cargo ships",
+          "es": "Buques de carga"
         },
         {
-          "term": "breached protective embankments",
-          "meaning": "desbordar o romper los diques y malecones de contención"
+          "en": "Escalation",
+          "es": "Escalada (aumento de tensión)"
         },
         {
-          "term": "freshwater reserves",
-          "meaning": "reservas de agua dulce apta para consumo humano"
+          "en": "Provocation",
+          "es": "Provocación"
         }
       ],
       "sources": [
         {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "originalTitle": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America"
-        },
-        {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Fiji extends state of disaster as El Niño fuels severe drought"
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+          "originalTitle": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 4,
-      "readMinutes": 3,
+      "importance": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b23ba638bfba7-68711057.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "El tema ha generado un debate técnico y cultural masivo en foros tecnológicos respecto a la tensión entre el libre acceso a la investigación académica y los derechos de autor explotados por empresas de IA.",
+      "biasAnalysis": "Contenido ligero basado en tendencias de redes sociales y cultura popular navideña. Sin sesgo político, enfocado en el entretenimiento.",
       "es": {
-        "headline": "La caída de Anna's Archive reabre el debate sobre la propiedad intelectual y el entrenamiento de la IA",
-        "summary": "El mayor repositorio no autorizado de libros y textos académicos deja de funcionar tras perder el acceso a sus servidores.",
+        "headline": "El 'Grinch de Madrid' y otras tendencias que marcan la Navidad de 2026",
+        "summary": "Un vídeo viral de un hombre que rechaza las celebraciones navideñas en la capital se convierte en el símbolo de los 'detractores' de las fiestas.",
         "fullArticle": [
-          "Anna's Archive, una de las plataformas en la sombra más utilizadas por investigadores y estudiantes para consultar millones de publicaciones académicas y libros de acceso restringido, ha dejado de estar operativa en internet de forma abrupta.",
-          "Los administradores del proyecto confirmaron haber perdido el control técnico sobre los servidores en los que alojaban sus bases de datos, lo que ha provocado la desconexión total del motor de búsqueda y la imposibilidad de descargar contenidos.",
-          "El suceso ha desatado una intensa conversación en redes sociales sobre lo que muchos usuarios denominan 'el internet de dos velocidades': mientras los gigantes del sector tecnológico descargaron bibliotecas enteras para alimentar modelos comerciales de inteligencia artificial, los proyectos comunitarios abiertos sufren un implacable cerco judicial.",
-          "El debate enfrenta la defensa irrenunciable del copyright y la justa retribución a creadores y editoriales frente a la creciente preocupación por las barreras económicas que limitan el acceso al conocimiento científico global."
+          "La Navidad de 2026 ha encontrado a su protagonista inesperado en las calles de Madrid. Un vídeo viral, que ya acumula millones de reproducciones, muestra a un hombre de unos 60 años respondiendo con un rotundo 'no' a cada elemento típico de las fiestas: desde las luces LED hasta los villancicos de Mariah Carey. Bautizado por internet como el 'Grinch de Madrid', su actitud ha resonado entre miles de usuarios que confiesan sentirse abrumados por el consumismo festivo.",
+          "Esta tendencia se suma a otras curiosidades digitales de la semana, como la campaña de la Policía de Nueva York que utiliza precisamente al personaje del Grinch para alertar sobre los carteristas en las zonas comerciales. La estrategia busca captar la atención de los turistas mediante el humor para prevenir robos de móviles y carteras durante las aglomeraciones.",
+          "En el ámbito de las redes sociales, el 'rage bait' (contenido diseñado para provocar enfado y generar interacción) está alcanzando picos históricos. Expertos advierten que muchos de los debates virales sobre si la Navidad empieza 'demasiado pronto' son alimentados por algoritmos que premian la controversia sobre el contenido constructivo.",
+          "Mientras tanto, en plataformas como TikTok, los usuarios comparten cómo vive cada signo del zodiaco estas fechas, desde el 'familiar' Cáncer hasta el 'Grinch' Capricornio. A pesar de las críticas al ruido y las luces, las búsquedas en Google Trends muestran que el interés por los mercadillos y la lotería sigue batiendo récords de participación."
         ],
-        "whatHappened": "Anna's Archive cesó su actividad al perder sus servidores, provocando una ola de quejas y análisis sobre el acceso abierto a la literatura académica.",
-        "whyItMatters": "Pone de manifiesto las contradicciones entre la persecución a bibliotecas digitales independientes y el uso masivo de datos por grandes corporaciones de IA.",
-        "perspectives": "Los defensores de los derechos de autor celebran el cierre de un servicio ilegal, mientras comunidades académicas y usuarios de la red denuncian que se profundiza la privatización del saber."
+        "whatHappened": "Un hombre madrileño se hace viral por su rechazo frontal a la Navidad, reflejando un sentimiento común en redes.",
+        "whyItMatters": "Muestra cómo el humor y el escepticismo son formas de gestionar el estrés de las fiestas.",
+        "perspectives": "Para unos es una anécdota divertida; para otros, una crítica necesaria al exceso comercial."
       },
       "sources": [
         {
-          "name": "Xataka Magnet",
+          "name": "20Minutos Tendencias",
           "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
-          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
+          "url": "https://www.20minutos.es/gonzoo/grinch-madrid-video-viral-un-hombre-que-odia-navidad-hasta-que-acaba_7074682_0.html",
+          "originalTitle": "El Grinch de Madrid: el vídeo viral de un hombre que odia la Navidad"
         },
         {
-          "name": "Xataka Magnet",
+          "name": "Newtral (Verificación)",
           "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
-          "originalTitle": "El cierre de Anna's Archive refrenda el internet de dos velocidades: privilegios para la industria, perjuicios para el individuo"
+          "url": "https://www.newtral.es/que-es-rage-bait-desinformacion/20261219/",
+          "originalTitle": "Qué es el ‘rage bait’ y cómo se utiliza para viralizar contenidos"
         }
       ]
     },
@@ -421,32 +421,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Iniciativa cívica independiente que responde a la alarma ciudadana generada por los continuos incidentes informáticos en administraciones y empresas privadas.",
+      "biasAnalysis": "Análisis equilibrado sobre la propiedad intelectual y el acceso a la cultura. Xataka plantea el dilema ético entre la industria y el usuario final.",
       "es": {
-        "headline": "Un programador crea un registro público para monitorizar la oleada de ciberataques en España",
-        "summary": "El portal recopila y categoriza las filtraciones de datos que afectan a ciudadanos tras los hackeos a grandes entidades.",
+        "headline": "El cierre de Anna's Archive reabre el debate sobre la piratería y la IA",
+        "summary": "La desaparición del mayor buscador de libros gratuitos del mundo deja a millones de usuarios sin acceso a textos académicos y literarios.",
         "fullArticle": [
-          "Ante el goteo constante de incidentes de seguridad digital que en los últimos meses han golpeado a servicios como Redsys, la Agencia Tributaria, Booking o Renfe, un desarrollador web ha lanzado un registro abierto y colaborativo para documentar cada brecha.",
-          "La plataforma permite a cualquier internauta comprobar qué organizaciones han sufrido accesos no autorizados a sus bases de datos, qué tipología de información ha quedado expuesta y cuáles son las medidas recomendadas en cada supuesto.",
-          "El proyecto se convirtió en tendencia en redes sociales ante la frustración colectiva por la frecuencia con la que datos personales esenciales —como nombres, documentos de identidad o cuentas bancarias— circulan por foros cibernéticos de dudosa procedencia.",
-          "Especialistas en privacidad han elogiado la utilidad de la herramienta para empoderar al consumidor, al tiempo que insisten en que la responsabilidad principal debe recaer en las empresas para reforzar sus auditorías de ciberdefensa."
+          "Anna's Archive, el repositorio que permitía el acceso gratuito a millones de libros y artículos científicos, ha dejado de funcionar tras perder el acceso a sus servidores. El equipo detrás del proyecto ha anunciado su cierre forzoso, lo que ha provocado una oleada de lamentos en la comunidad académica y entre lectores de todo el mundo que dependían de esta herramienta para sus investigaciones.",
+          "El cierre no es una sorpresa para la industria editorial, que llevaba años persiguiendo legalmente al sitio por infracción de derechos de autor. Sin embargo, el caso ha tomado un cariz irónico: mientras se prohíbe a los individuos acceder a estos textos, grandes empresas de Inteligencia Artificial como Anthropic han sido acusadas de descargar bases de datos similares para entrenar a sus modelos de lenguaje.",
+          "Este fenómeno ha sido calificado por expertos como el 'internet de dos velocidades'. Por un lado, las corporaciones tecnológicas utilizan masivamente la propiedad intelectual para lucrarse con la IA; por otro, los usuarios finales ven cómo se cierran las puertas al conocimiento compartido bajo el pretexto de la legalidad, creando una brecha de acceso insalvable para muchos.",
+          "La desaparición de Anna's Archive se suma a la caída de otros pilares de la 'biblioteca pirata' de internet. La discusión ahora se centra en si las leyes actuales de copyright son capaces de adaptarse a un mundo donde la información es la materia prima de la tecnología, o si simplemente están sirviendo para consolidar el monopolio del saber en manos de unos pocos."
         ],
-        "whatHappened": "Un programador desarrolló un rastreador público de brechas de seguridad ante el aluvión de hackeos sufridos por empresas y organismos en España.",
-        "whyItMatters": "Permite a los usuarios mantenerse informados sobre si sus contraseñas o datos bancarios han sido comprometidos en incidentes recientes.",
-        "perspectives": "La comunidad técnica valora la transparencia comunitaria frente a la habitual opacidad corporativa cuando ocurren incidentes de ciberseguridad."
+        "whatHappened": "Anna's Archive ha cerrado tras perder sus servidores, eliminando el acceso a millones de libros gratuitos.",
+        "whyItMatters": "Afecta al acceso democrático a la cultura y expone la hipocresía de las empresas de IA que usan esos mismos datos.",
+        "perspectives": "Los autores defienden sus derechos; los usuarios reclaman el derecho al acceso a la información."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-          "originalTitle": "España vive una oleada de ciberataques, así que un dev ha hecho un registro público para seguirlos todos"
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
+          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido el acceso"
         }
       ]
     },
@@ -457,38 +457,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVRqYmRZcU1IOC1VVDQ0Z1FkVkpYZ3pTeHpxR0tHeEFOYmhvRXNMYkpqM1NGUmZySEFCTVNsM2k0cDliN2R0MnZscUlZWEFUcUNCN3FpVFRlaEczbEJTY1NQLXN3RFVLY0FXc3FoNnB1VHhXUzdTdFd4Szh1alhOZ3pJZFRMbVgyd0RWdUVsQnVGQ3dRZmpVZW9kRnBhWVcyZW12Ui03VHkzWjUwR1HSAbMBQVVfeXFMT1ZHZ1h3MVgzb3RMT3I2OUpXbndHZUN3WjU3d05HbzhobkszT0hwRnBadFZWd0ZCM20zTUt5ZnozTmNrZVU2bHRISHJ5Z0FaRm5LVU9adFhVMUl2NVpOLXZ1YWx6R21USkV3RjhNd240TmJsalF6UVhkYVNnQWZockhvZjQ1N2xORmFCRlZBOHBrbnpJR2drZjY4d0JwbnlDdC1iaXc3ckJhRTNuYU52NFlWTzA?oc=5",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información oficial y cobertura especializada de los principales medios de la industria de los videojuegos sobre la hoja de ruta técnica de Rockstar Games.",
+      "biasAnalysis": "Información industrial y cultural. Se destaca el impacto económico masivo y la calidad técnica del producto frente a la automatización por IA.",
       "es": {
-        "headline": "Rockstar confirma la futura llegada de Grand Theft Auto VI a PC y actualiza parches para consolas",
-        "summary": "El estudio confirma que el juego se comercializará en Steam y despliega un paquete de más de cien ajustes técnicos para consolas de actual generación.",
+        "headline": "GTA VI se convierte en el mayor estreno de la historia del entretenimiento",
+        "summary": "Rockstar Games confirma cifras de ventas récord que superan a cualquier película, libro o videojuego lanzado anteriormente.",
         "fullArticle": [
-          "Rockstar Games ha confirmado de manera oficial que su superproducción 'Grand Theft Auto VI' contará con un lanzamiento comercial formal en ordenadores a través de la tienda Steam, despejando una de las incógnitas más recurrentes entre la comunidad de jugadores de PC.",
-          "Aunque tradicionalmente la compañía ha priorizado las versiones de consola antes de adaptar sus mundos abiertos a ordenador con varios meses de diferencia, este anuncio sienta las bases del ecosistema de distribución digital que acompañará a la versión para ordenador.",
-          "Paralelamente, el estudio ha lanzado una importante actualización técnica que incorpora 117 cambios y correcciones en las versiones de PlayStation 5 y Xbox Series X/S, orientados a perfeccionar la estabilidad del motor gráfico y la inteligencia artificial de los peatones.",
-          "Con cifras históricas acumuladas en el sector del ocio digital, la editora mantiene una estricta política de soporte técnico continuo para optimizar el rendimiento de su mundo recreado en el estado ficticio de Leonida."
+          "Rockstar Games ha anunciado oficialmente que Grand Theft Auto VI (GTA VI) ha batido todos los récords de ventas en su primer mes de lanzamiento, consolidándose como el producto de entretenimiento más exitoso de la historia. Las cifras, que superan los miles de millones de dólares en ingresos, dejan atrás hitos previos de la industria del cine y de la propia franquicia.",
+          "El éxito de GTA VI no solo es comercial, sino también técnico. Críticos y jugadores han alabado la recreación del estado de Leonida, destacando la densidad de población, la inteligencia artificial de los PNJs y un nivel de detalle que muchos consideran inalcanzable para las herramientas de generación automática actuales. 'Es una obra hecha por personas para personas', señalan desde medios especializados.",
+          "Take-Two, la empresa matriz de Rockstar, ha aprovechado el anuncio para confirmar que el desarrollo de la versión para PC está en marcha y tendrá un 'lanzamiento comercial' propio, buscando optimizar al máximo el rendimiento en hardware de gama alta. Esto calma a una comunidad de usuarios que temía un retraso prolongado para esta plataforma.",
+          "El impacto de GTA VI va más allá de la pantalla, influyendo en la cultura popular y en las tendencias de consumo digital. Con millones de jugadores activos, el título se prepara para una larga vida útil mediante actualizaciones constantes, siguiendo el modelo que convirtió a su predecesor en un fenómeno durante más de una década."
         ],
-        "whatHappened": "Rockstar confirmó los planes de llegada de GTA VI a la plataforma Steam en PC y publicó un extenso parche de optimización para consolas.",
-        "whyItMatters": "Confirma la hoja de ruta de una de las obras más influyentes y rentables de la industria cultural mundial.",
-        "perspectives": "Los usuarios de PC celebran que no quede relegada de la tienda principal de Valve, mientras los poseedores de consola reciben mejoras de rendimiento y estabilidad."
+        "whatHappened": "GTA VI ha superado todos los récords de ventas históricos en la industria del entretenimiento.",
+        "whyItMatters": "Demuestra el poder económico de los videojuegos sobre el cine y la música.",
+        "perspectives": "La industria lo ve como un triunfo del desarrollo artesanal frente a la IA."
       },
       "sources": [
         {
-          "name": "Google News — GTA VI",
+          "name": "Vandal",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVRqYmRZcU1IOC1VVDQ0Z1FkVkpYZ3pTeHpxR0tHeEFOYmhvRXNMYkpqM1NGUmZySEFCTVNsM2k0cDliN2R0MnZscUlZWEFUcUNCN3FpVFRlaEczbEJTY1NQLXN3RFVLY0FXc3FoNnB1VHhXUzdTdFd4Szh1alhOZ3pJZFRMbVgyd0RWdUVsQnVGQ3dRZmpVZW9kRnBhWVcyZW12Ui03VHkzWjUwR1HSAbMBQVVfeXFMT1ZHZ1h3MVgzb3RMT3I2OUpXbndHZUN3WjU3d05HbzhobkszT0hwRnBadFZWd0ZCM20zTUt5ZnozTmNrZVU2bHRISHJ5Z0FaRm5LVU9adFhVMUl2NVpOLXZ1YWx6R21USkV3RjhNd240TmJsalF6UVhkYVNnQWZockhvZjQ1N2xORmFCRlZBOHBrbnpJR2drZjY4d0JwbnlDdC1iaXc3ckJhRTNuYU52NFlWTzA?oc=5",
-          "originalTitle": "GTA 6 en PC: Rockstar confirma por primera vez que habrá un 'lanzamiento comercial' en Steam - Vandal"
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM21HS3lqVmU5TmMwek01eWo0REtGQkk5dHlTMzZRMDJEWlVZeWtRYVNiN2VqaEZyT2dsYkRrNjl2UzZxSHVRWU52RHp2TnhTT0FkRkUzVDF6TVFrQmVNVVQ3cUNKaUdobHB0SjBLbWU4TUxUN2JVWmFGMENiQ0RaSUtEUWY5QkpZTHZnVWdDQnc0Y2d0LWg2eXI5V1p1RWxoaU93YWt2OTE3U0s0OGJVdk84UVREaVpGNXVUd3dlclBuZE5VSWNNaV8wZmhmWGM4X0NCVHlTSdIB3AFBVV95cUxOVkFZY2lpVVFjMnp4ZGx2YVBuS2NtNVVneG45TE1vd0VxOHROaFBwQl9uUDJHSmVBSmJyR2pCTG1yaGQtdGdpazJ0MzFVYVpLVUcyVDNUNDJOQ3FkOFhwQTRqUHRfRlcyMlBZdkpJcktCUU53NExfcVBib3VkM0ItSTlaR3NWVU0xTDVDUklrY05lX0J3cC0wTnJZWXI1OTBnN2FqZmc0UF91b1RxWXB4QkZZbGpBbFc5NFZlaTZjOHRWaFBRaTFoLWJRYUxkT3NxMUQ4LXE1VmRrLTJW?oc=5",
+          "originalTitle": "Rockstar anuncia las ventas de GTA 6: es el mayor estreno de la historia"
         },
         {
-          "name": "Google News — GTA VI",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTUZicGl3NmtROGh5enBvYlFnbVFYMDFkMGo1NkhnZzNNMHFUVXNwOFcyUmxvTTl5U0Z3TEZuZVlCNS1jR2VLU3NWQXk5TmJYZmZxX0Jpd3JESlUxUTk4SkpoS3pzOHJzN0tjdUJKV3RLVnBxbFpVWHgtVEJoUTFVZktYMi1PajZ0aEJfTkVSWThJTlNONlVGY1JNOElOcDVXX25B0gHDAUFVX3lxTE8yRlFxN3ZXZllaVlluSkF5bHZzakEtb1ZwVjRvYWpGc0lTNzlJU0ZmQlp2VDFwNjlEZ3p4OXFXaUtMQllRdVZHN0E3cHVsQ1gtMktxeFNDSUpwZzRURG1ZaFFxYXUyNEdTZVVVTFlsaEFfaHNidUp6MEdMMVBNYlg0azFBSWtpc2s5emRvbkFzUXVFUXE2S29nLVZRMGdTTmE4ZTdUMDd1Rk5CREN6b01KdkJkTUxfT3VPZk16blFoNU5yaw?oc=5",
-          "originalTitle": "Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series - Xataka"
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "originalTitle": "Of course AI can’t make GTA VI"
         }
       ]
     },
@@ -496,113 +496,113 @@
       "id": "gta-2",
       "category": "gtavi",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/19/xbox-skydance-1797646849733.png",
+      "imageUrl": "https://i.blogs.es/a04d1f/original/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Comunicado corporativo conjunto entre Microsoft Xbox y la productora Skydance Media confirmado en los principales portales de entretenimiento.",
+      "biasAnalysis": "Información técnica sobre parches y jugabilidad. Se basa en notas oficiales de Rockstar y descubrimientos de la comunidad.",
       "es": {
-        "headline": "Xbox y Skydance anuncian una película de Halo y una serie basada en el universo Warcraft",
-        "summary": "Microsoft sella una alianza audiovisual estratégica para adaptar dos de sus franquicias más emblemáticas a la gran pantalla y a la televisión.",
+        "headline": "Rockstar lanza un parche masivo para GTA VI con más de 100 mejoras",
+        "summary": "La actualización corrige errores visuales y añade detalles exclusivos, como una pantalla de muerte única para misiones específicas.",
         "fullArticle": [
-          "Microsoft ha dado un golpe de efecto en su estrategia de entretenimiento transmedia al formalizar un acuerdo con la productora cinematográfica Skydance para desarrollar dos grandes proyectos: un largometraje de acción real basado en la saga 'Halo' y una producción televisiva inspirada en el universo fantástico de 'Warcraft'.",
-          "La iniciativa forma parte del plan de la división Xbox para revalorizar y expandir sus propiedades intelectuales estrella en las principales salas y plataformas de streaming, siguiendo el éxito comercial cosechado recientemente por otras adaptaciones de videojuegos en la industria.",
-          "Desde la cúpula directiva aseguraron que se están conformando equipos creativos de primer nivel para abordar el lore y los personajes de ambas franquicias con un presupuesto ambicioso y absoluto respeto al canon original establecido durante décadas.",
-          "El anuncio ha generado altas expectativas entre los seguidores de ambas sagas, tras las controvertidas experiencias previas de la franquicia del Jefe Maestro en formato serie y el recorrido dispar de la cinta de Warcraft en taquilla hace años."
+          "Apenas un mes después de su salida, Rockstar Games ha publicado la primera gran actualización para GTA VI en PS5 y Xbox Series. El parche incluye 117 cambios que van desde la optimización de la tasa de fotogramas en zonas congestionadas de Vice City hasta la corrección de pequeños fallos en las físicas del agua y la iluminación nocturna.",
+          "Entre las novedades más curiosas, los jugadores han descubierto que Rockstar ha incluido una pantalla de muerte exclusiva que solo aparece si el jugador falla de una manera muy concreta en una misión secundaria. Este nivel de detalle subraya el compromiso del estudio con el humor negro y la personalidad que define a la saga.",
+          "La comunidad de 'dataminers' también ha encontrado pistas sobre futuros contenidos para el modo online, sugiriendo que la expansión del mapa hacia islas cercanas podría estar en los planes a medio plazo. Por ahora, la prioridad de los desarrolladores es pulir la experiencia base para garantizar la estabilidad en todas las consolas.",
+          "Además de los cambios técnicos, el parche ajusta la dificultad de ciertos encuentros con la policía y mejora la respuesta de los controles durante los tiroteos. Los usuarios han recibido positivamente estas mejoras, destacando que el juego se siente mucho más fluido y reactivo tras la instalación de la actualización."
         ],
-        "whatHappened": "Xbox cerró un acuerdo con Skydance para producir una nueva película de Halo y una serie de Warcraft.",
-        "whyItMatters": "Muestra la fuerte apuesta de los gigantes tecnológicos por transformar sus universos de juego en sagas audiovisuales globales.",
-        "perspectives": "La comunidad aficionada acoge la noticia con optimismo pero con cautela a la espera de conocer a los directores y guionistas encargados del desarrollo."
-      },
-      "sources": [
-        {
-          "name": "IGN Games",
-          "bias": "center",
-          "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
-          "originalTitle": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance"
-        },
-        {
-          "name": "3DJuegos",
-          "bias": "center",
-          "url": "https://www.3djuegos.com/tv-series/noticias/vamos-a-trabajar-duro-para-hacerles-justicia-xbox-suelta-bomba-anuncia-pelicula-halo-serie-warcraft-equipo-lujo-detras",
-          "originalTitle": "\"Vamos a trabajar duro para hacerles justicia\". XBOX suelta la bomba y anuncia una película de Halo y una serie de Warcraft con un equipo de lujo detrás"
-        }
-      ]
-    },
-    {
-      "id": "tec-1",
-      "category": "tecnologia",
-      "importance": 5,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/bddc66/retrato-editorial-de-hombre-con-sudadera-floral/1024_2000.jpeg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Declaración pública de dimisión e hilo argumental emitido por un científico de referencia en la interpretabilidad de redes neuronales.",
-      "es": {
-        "headline": "El jefe de interpretabilidad de Gemini dimite y advierte del riesgo de un 'Chernóbil de la inteligencia artificial'",
-        "summary": "Neel Nanda abandona Google DeepMind alertando de que la industria no resuelve a tiempo los enigmas de la caja negra de los modelos.",
-        "fullArticle": [
-          "Neel Nanda, quien durante los últimos tres años encabezó el equipo de investigación en interpretabilidad y comprensión interna de modelos en Google DeepMind, ha anunciado su dimisión inmediata a través de un mensaje público que ha encendido las alarmas en el sector científico.",
-          "El experto justificó su renuncia advirtiendo con rotundidad que la comunidad tecnológica global 'no va por buen camino para resolver a tiempo los problemas de seguridad o interpretabilidad', sugiriendo el peligro latente de que ocurra un 'Chernóbil de la IA' si se sigue delegando poder en algoritmos cuyos procesos internos no son auditables.",
-          "La llamada 'caja negra' de los grandes modelos de lenguaje plantea interrogantes éticos y operativos severos, ya que ni siquiera sus propios desarrolladores pueden determinar con exactitud matemática el razonamiento tras determinadas respuestas o conductas imprevistas.",
-          "La salida de Nanda coincide con una creciente presión regulatoria a ambos lados del Atlántico, donde las agencias gubernamentales reclaman mayores garantías técnicas antes del despliegue masivo de agentes de IA autónomos en sectores críticos."
-        ],
-        "whatHappened": "El principal responsable de examinar el funcionamiento interno de Gemini dejó Google DeepMind alertando sobre fallos estructurales de seguridad en el sector.",
-        "whyItMatters": "Subraya la vulnerabilidad teórica de tecnologías que ya se integran masivamente en economías e infraestructuras estratégicas sin entenderse por completo.",
-        "perspectives": "Voz crítica interna que cuestiona el ritmo de lanzamiento comercial de las grandes tecnológicas frente al discurso oficial de autorregulación y control."
+        "whatHappened": "Se ha publicado una actualización masiva para GTA VI que corrige errores y añade detalles de jugabilidad.",
+        "whyItMatters": "Asegura la calidad del juego a largo plazo y mantiene el interés de la comunidad con secretos nuevos.",
+        "perspectives": "Los jugadores celebran la rapidez de Rockstar para solucionar fallos iniciales."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
-          "originalTitle": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\""
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTUZicGl3NmtROGh5enBvYlFnbVFYMDFkMGo1NkhnZzNNMHFUVXNwOFcyUmxvTTl5U0Z3TEZuZVlCNS1jR2VLU3NWQXk5TmJYZmZxX0Jpd3JESlUxUTk4SkpoS3pzOHJzN0tjdUJKV3RLVnBxbFpVWHgtVEJoUTFVZktYMi1PajZ0aEJfTkVSWThJTlNONlVGY1JNOElOcDVXX25B0gHDAUFVX3lxTE8yRlFxN3ZXZllaVlluSkF5bHZzakEtb1ZwVjRvYWpGc0lTNzlJU0ZmQlp2VDFwNjlEZ3p4OXFXaUtMQllRdVZHN0E3cHVsQ1gtMktxeFNDSUpwZzRURG1ZaFFxYXUyNEdTZVVVTFlsaEFfaHNidUp6MEdMMVBNYlg0azFBSWtpc2s5emRvbkFzUXVFUXE2S29nLVZRMGdTTmE4ZTdUMDd1Rk5CREN6b01KdkJkTUxfT3VPZk16blFoNU5yaw?oc=5",
+          "originalTitle": "Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización"
+        },
+        {
+          "name": "3DJuegos",
+          "bias": "center",
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-rockstar-ha-incluido-pantalla-muerte-exclusiva-para-sola-mision-que-no-veras-ningun-otro-lugar",
+          "originalTitle": "GTA 6: Rockstar ha incluido una pantalla de muerte exclusiva"
         }
       ]
     },
     {
-      "id": "tec-2",
+      "id": "tech-1",
       "category": "tecnologia",
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Comunicado formal conjunto emitido por los reguladores federales de competencia de los Estados Unidos (FTC y Departamento de Justicia).",
+      "biasAnalysis": "Resumen anual con perspectiva crítica. The Verge analiza la evolución de la IA desde simples chats hacia agentes autónomos y la reacción social negativa.",
       "es": {
-        "headline": "La FTC y el Departamento de Justicia de EE. UU. someterán a escrutinio antimonopolio los 'reverse acquihires' en IA",
-        "summary": "Los reguladores vigilarán las contrataciones masivas de talento diseñadas por gigantes tecnológicos para eludir la supervisión de fusiones.",
+        "headline": "2026: El año en que la IA pasó de ser un chat a convertirse en un 'agente'",
+        "summary": "El balance tecnológico del año destaca la mayor capacidad de los modelos, pero también un aumento sin precedentes en el rechazo público.",
         "fullArticle": [
-          "La Comisión Federal de Comercio (FTC) y el Departamento de Justicia de Estados Unidos han emitido una declaración formal de política antimonopolio para frenar una práctica recurrente en el ecosistema de la inteligencia artificial: las contrataciones inversas o 'reverse acquihires'.",
-          "Esta fórmula corporativa consiste en que un gigante tecnológico no adquiere societariamente una startup rival, sino que absorbe a la totalidad de su equipo directivo e ingenieros clave mientras suscribe licencias exclusivas de su tecnología, esquivando así los umbrales legales de revisión obligatoria de fusiones.",
-          "Las autoridades de competencia advirtieron que tales acuerdos serán sometidos al mismo rigor fiscalizador que una compra convencional, argumentando que debilitan la competencia en el mercado emergente de la IA y desincentivan la innovación abierta.",
-          "El posicionamiento regulador podría frenar maniobras tácticas de las grandes multinacionales de Silicon Valley y obligará a reestructurar numerosos acuerdos de inversión estratégica pendientes en el sector."
+          "El año 2026 marca un punto de inflexión en la historia de la Inteligencia Artificial. Lo que comenzó como una curiosidad basada en chatbots conversacionales ha evolucionado hacia 'agentes' capaces de realizar tareas complejas de forma autónoma, desde gestionar agendas hasta programar software completo con mínima intervención humana.",
+          "Sin embargo, este avance tecnológico ha venido acompañado de una reacción social (backlash) cada vez más intensa. Artistas, escritores y profesionales de diversos sectores han redoblado sus protestas contra el uso no consentido de sus obras para el entrenamiento de estos modelos, llevando a empresas como OpenAI y Anthropic ante los tribunales.",
+          "El debate ético se ha centrado este año en la transparencia y la sostenibilidad. La inmensa cantidad de energía necesaria para mantener estos sistemas y la opacidad sobre las fuentes de datos han provocado que gobiernos de todo el mundo comiencen a aplicar regulaciones más estrictas, exigiendo auditorías externas y límites al consumo de recursos.",
+          "A pesar de las críticas, la integración de la IA en la vida cotidiana es ya una realidad. Desde la medicina personalizada hasta la optimización del tráfico en las ciudades, la tecnología está demostrando su valor práctico, planteando el reto de cómo equilibrar la innovación con la protección de los derechos individuales y el empleo."
         ],
-        "whatHappened": "Los reguladores estadounidenses actuarán contra la compra encubierta de empresas emergentes de IA a través del trasvase masivo de ingenieros y licencias.",
-        "whyItMatters": "Impide que las grandes plataformas neutralicen a potenciales competidores mediante ingenierías societarias fuera del radar antimonopolio.",
-        "perspectives": "Los reguladores defienden que protegen la competencia leal, mientras las grandes tecnológicas argumentan que son alianzas de talento necesarias para acelerar la computación de frontera."
+        "whatHappened": "La IA ha evolucionado hacia la autonomía funcional, generando tanto avances prácticos como un fuerte rechazo social.",
+        "whyItMatters": "Define la relación futura entre humanos y máquinas y el marco legal de la propiedad intelectual.",
+        "perspectives": "La industria tech defiende el progreso; los sectores creativos exigen respeto y compensación."
       },
       "sources": [
         {
           "name": "The Verge",
           "bias": "center",
-          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-          "originalTitle": "FTC and DOJ say that reverse acquihires need to go through antitrust review"
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "originalTitle": "The year AI got better, and the backlash got worse"
+        }
+      ]
+    },
+    {
+      "id": "tech-2",
+      "category": "tecnologia",
+      "importance": 3,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/c66caf/dune2/1024_2000.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Reportaje sobre preservación digital y licencias. Xataka explora cómo los problemas legales borran la historia del software.",
+      "es": {
+        "headline": "Dune II: El laberinto de licencias que impide jugar al padre de la estrategia",
+        "summary": "A pesar del éxito cinematográfico de la franquicia, el videojuego que definió el género es hoy inencontrable legalmente.",
+        "fullArticle": [
+          "Con el estreno de 'Dune: Parte tres' en los cines, el interés por el universo de Frank Herbert está en su punto más alto. Sin embargo, los fans que quieran experimentar Dune II, el videojuego de 1992 que sentó las bases de la estrategia en tiempo real (RTS), se enfrentan a un muro infranqueable: es imposible comprarlo de forma legal.",
+          "La razón es un complejo laberinto de licencias que involucra a empresas desaparecidas, derechos de autor de la familia Herbert y contratos de distribución que expiraron hace décadas. Al no haber un dueño claro de los derechos digitales, ninguna tienda como Steam o GOG puede ponerlo a la venta sin arriesgarse a demandas millonarias.",
+          "Este caso pone de relieve el grave problema de la preservación del software. Mientras que las películas y los libros suelen mantenerse accesibles, los videojuegos clásicos dependen de hardware obsoleto o de la piratería para sobrevivir. Dune II no es solo un juego; es la base sobre la que se construyeron éxitos como Command & Conquer o StarCraft.",
+          "Expertos en historia digital piden una reforma en las leyes de propiedad intelectual que permita a museos y archivos liberar juegos 'abandonware' cuando sus dueños originales ya no existen o no muestran interés en comercializarlos. Sin este cambio, una parte fundamental de la cultura del siglo XX corre el riesgo de desaparecer para siempre."
+        ],
+        "whatHappened": "El videojuego clásico Dune II no puede venderse legalmente debido a conflictos de derechos de autor antiguos.",
+        "whyItMatters": "Muestra la fragilidad de nuestra historia digital y la necesidad de leyes de preservación.",
+        "perspectives": "Los coleccionistas piden acceso; las empresas mantienen el bloqueo por miedo legal."
+      },
+      "sources": [
+        {
+          "name": "Xataka",
+          "bias": "center",
+          "url": "https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias",
+          "originalTitle": "Dune II: Es imposible de jugar hoy por culpa de un laberinto de licencias"
         }
       ]
     },
@@ -613,38 +613,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/N4CPWSQT2NDOZP27PDINGI57EU.jpg?auth=6412b7f4fca60e44561d4f1af27597d273951f4a59f49cc1e5337fa0f134b19d",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/WML3Z4H2FNKMVPJDJYP6WFDR5M.jpg?auth=f24bde842dc4e0b85b2d9fd6a94a77dc27e1ee7f04979dee89f0319d64a9b698",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen directo y factual de los encuentros de la jornada liguera y declaraciones de las ruedas de prensa previas al fin de semana.",
+      "biasAnalysis": "Resumen deportivo neutral basado en las crónicas de los principales diarios deportivos españoles.",
       "es": {
-        "headline": "Resumen polideportivo: jornada de LaLiga y declaraciones técnicas marcan el fin de semana",
-        "summary": "El duelo entre Sevilla y Racing protagoniza la tarde deportiva junto a las valoraciones tácticas de José Mourinho.",
+        "headline": "El Barcelona recibe a la Real Sociedad en un Camp Nou dividido",
+        "summary": "La jornada de LaLiga destaca por el duelo en Barcelona y el nombramiento de Coudet como nuevo técnico del Elche.",
         "fullArticle": [
-          "El fútbol profesional español encara un fin de semana decisivo con el choque entre el Sevilla y el Racing de Santander como uno de los centros de atención en el calendario competitivo de LaLiga EA Sports, donde ambos conjuntos buscan consolidar sus objetivos clasificatorios antes del parón navideño.",
-          "En el plano extradeportivo y de mercado, las declaraciones del técnico José Mourinho sobre el futuro inmediato del atacante Endrick suscitaron interés en rueda de prensa, señalando que los planes del cuerpo técnico se mantienen firmes al tiempo que restaba trascendencia a los rumores de una hipotética salida.",
-          "Asimismo, la jornada de competiciones europeas dejó momentos de alivio tras el percance del guardameta internacional Svedkauskas, quien fue atendido con éxito tras sufrir una conmoción momentánea durante su compromiso en la Conference League.",
-          "La actividad competitiva cerrará el año con un apretado calendario en los principales pabellones y estadios nacionales e internacionales."
+          "El Spotify Camp Nou vive hoy uno de los duelos más atractivos de LaLiga EA Sports con la visita de la Real Sociedad. El equipo de Hansi Flick busca consolidar su liderato en un ambiente enrarecido por la presencia de figuras políticas en el palco y un minuto de silencio en memoria de Pasqual Maragall. En lo deportivo, Cubarsí ofreció su trofeo Golden Boy a la afición antes del pitido inicial.",
+          "En otros campos, el Villarreal ha logrado meterse en puestos europeos gracias a una actuación estelar de Mikautadze, que fue decisivo en la victoria ante un Osasuna que sigue sin encontrar la regularidad. Por su parte, el Elche ha anunciado la contratación del argentino Eduardo Coudet como nuevo entrenador hasta 2028, con el objetivo de salvar la categoría.",
+          "La polémica de la jornada llegó desde Inglaterra, donde el portero italiano Gianluigi Donnarumma cometió un error garrafal que casi le cuesta la victoria a su equipo ante el Hull City. La jugada se ha vuelto viral en redes sociales, reabriendo el debate sobre la fiabilidad del guardameta en momentos de presión.",
+          "Finalmente, en el mundo del motor, el piloto Joey Mawson ha sido condenado por agresión sexual a una enfermera que cuidaba a Michael Schumacher, un caso que ha conmocionado al paddock de la Fórmula 1. En lo puramente físico, Thierry Henry ha sorprendido a sus 49 años mostrando un estado de forma envidiable, fruto de un entrenamiento espartano que él mismo ha detallado en sus redes."
         ],
-        "whatHappened": "Fin de semana liguero con el cruce Sevilla-Racing en el Sánchez-Pizjuán y declaraciones de Mourinho sobre la plantilla blanca.",
-        "whyItMatters": "Puntos clave en juego de cara a la clasificación de invierno en la máxima categoría del fútbol español.",
-        "perspectives": "Equipos y entrenadores afrontan la exigencia física del calendario de fin de año con rotaciones estratégicas y máxima concentración táctica."
+        "whatHappened": "Barcelona y Real Sociedad se enfrentan en LaLiga; Coudet ficha por el Elche y estalla un escándalo judicial en el motor.",
+        "whyItMatters": "Mantiene el pulso de la competición nacional y los movimientos clave en los banquillos.",
+        "perspectives": "La prensa deportiva se divide entre el análisis táctico y las anécdotas virales de los protagonistas."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/sevilla-racing-hoy-en-directo-ultima-hora-de-laliga-ea-sports-en-vivo-f202612-d/",
-          "originalTitle": "Sevilla - Racing, hoy en directo: última hora de LaLiga EA Sports en vivo"
+          "url": "https://as.com/futbol/primera/barcelona-real-sociedad-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+          "originalTitle": "Barcelona - Real Sociedad, en directo: LaLiga EA Sports"
         },
         {
-          "name": "AS Deportes",
+          "name": "Marca",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/mourinho-si-la-puerta-estaba-cerrada-para-endrick-ahora-mas-f202612-n/",
-          "originalTitle": "Mourinho: “Si la puerta estaba cerrada para Endrick, ahora más”"
+          "url": "https://www.marca.com/motor/formula1/2026/12/18/piloto-joey-mawson-condenado-agresion-sexual-enfermera-cuidaba-michael-schumacher.html",
+          "originalTitle": "El piloto Joey Mawson es condenado por agresión sexual"
         }
       ]
     }
