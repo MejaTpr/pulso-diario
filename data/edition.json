@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T12:49:44.162Z",
-  "dailyDigest": "España vive una jornada marcada por la transición política y las tensiones judiciales, mientras que en el ámbito tecnológico, OpenAI reclama un hito histórico en matemáticas y la industria del videojuego celebra el éxito sin precedentes de GTA VI.",
+  "generatedAt": "2026-12-20T20:57:48.644Z",
+  "dailyDigest": "La actualidad nacional e internacional está marcada por las tensiones políticas durante la fase de traspaso de poderes en España y el impacto meteorológico de la borrasca Diana. En la esfera internacional, destacan los ataques sobre la infraestructura de Crimea y las inclemencias climáticas en Sudamérica.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,74 +10,44 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "opinativo",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/JNVKR447GNBRBHEKA6KRMAASWE.jpg?auth=4b564d20a08b6de8bc00ae3f5eeeac728f5ac6888daa51ae098d546f1c23e058",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/NVESMAIGMVF4FN6T33EWTVROAA.jpg?auth=2348b9430d965221f3f5b76d156bdb583f06790db90fee934850fe71b55488ca",
       "biasDistribution": {
-        "left": 1,
+        "left": 2,
         "center": 1,
-        "right": 0
+        "right": 1
       },
-      "biasAnalysis": "La noticia presenta un fuerte componente interpretativo. Mientras los medios de tendencia progresista enfatizan la necesidad jurídica y social del indulto, los medios de centro subrayan la falta de información oficial y el silencio de la Moncloa sobre el caso.",
+      "biasAnalysis": "La cobertura varía notablemente entre bloques editoriales. Los medios conservadores acentúan la falta de transparencia gubernamental y critican con severidad el indulto a García Ortiz, mientras que los de izquierda remarcan que la documentación entregada responde a lo exigido formalmente.",
       "es": {
-        "headline": "El Gobierno ultima los argumentos jurídicos para el indulto al ex fiscal general García Ortiz",
-        "summary": "El Ejecutivo prepara la medida de gracia para Álvaro García Ortiz mientras la oposición critica la falta de transparencia en el proceso.",
+        "headline": "Tensión en el traspaso de poderes por la entrega de documentos y el posible indulto a García Ortiz",
+        "summary": "PP y Vox acusan al Ejecutivo saliente de entregar información pública banal, mientras el Gobierno afirma cumplir los protocolos formales ante la inminente prórroga de medidas sociales.",
         "fullArticle": [
-          "El Gobierno de España ha comenzado a preparar los fundamentos jurídicos necesarios para tramitar el indulto del ex fiscal general del Estado, Álvaro García Ortiz. Según fuentes cercanas al Ejecutivo, la decisión se encuentra a la espera de una validación definitiva por parte de la presidencia, con el objetivo de presentarla en los próximos consejos de ministros. La medida busca mitigar las consecuencias penales derivadas de su gestión, en un movimiento que ha generado un intenso debate en la esfera política nacional.",
-          "El contexto de esta decisión se remonta a las investigaciones judiciales que afectaron a la cúpula de la Fiscalía, centradas en la revelación de secretos y el uso de información confidencial. Para el sector gubernamental, el indulto se justifica como una herramienta para proteger la institucionalidad y evitar lo que consideran una persecución desproporcionada. Sin embargo, los efectos prácticos de la medida de gracia serían limitados, centrándose principalmente en la cancelación anticipada de los antecedentes penales del ex fiscal.",
-          "La reacción de la oposición no se ha hecho esperar. Desde el Partido Popular y Vox se ha denunciado una supuesta falta de información durante las reuniones de traspaso de poderes. Critican que, mientras se negocian carteras y programas, el Gobierno mantenga un 'silencio sepulcral' sobre temas judiciales de alto calado. Esta opacidad, según los conservadores, enturbia el clima de colaboración necesario para una transición de poderes ordenada y democrática.",
-          "A pesar de las críticas, el Ejecutivo mantiene su hoja de ruta. Se espera que el lunes se prorroguen también diversas medidas sociales, intentando desviar el foco de atención hacia la gestión económica. No obstante, la figura de García Ortiz sigue siendo un punto de fricción que pone a prueba la resistencia del bloque de investidura y la relación con las instituciones judiciales, que observan con cautela el uso de la medida de gracia en este perfil técnico-político."
+          "La primera toma de contacto formal para el traspaso de poderes entre el Gobierno en funciones y los representantes de PP y Vox ha comenzado con un agrio cruce de declaraciones en el Palacio de la Moncloa. Los equipos negociadores de la oposición han manifestado su descontento tras recibir los primeros dossiers institucionales, asegurando que gran parte de los datos aportados ya figuraban disponibles en portales públicos de la administración.",
+          "Desde el Ejecutivo se ha replicado que la información facilitada se ajusta de manera estricta a las peticiones planteadas por ambas formaciones. Portavoces gubernamentales han indicado que el procedimiento de transición administrativa sigue los cauces habituales y que no es responsabilidad de Moncloa el grado de detalle solicitado previamente por los partidos entrantes.",
+          "El clima de confrontación se ve agravado por los preparativos jurídicos ante el posible indulto al ex fiscal general del Estado, Álvaro García Ortiz. Mientras sectores de la oposición consideran la medida discrecional como un desafío a la neutralidad judicial, fuentes cercanas a la Presidencia señalan que el expediente técnico cuenta con los avales correspondientes antes de su evaluación definitiva.",
+          "En el horizonte de la negociación parlamentaria se cruzan además las discusiones sobre las próximas renovaciones institucionales y la continuidad de los paquetes de ayudas sociales. Las delegaciones de los partidos continuarán los contactos técnicos la próxima semana para abordar materias prioritarias de política económica y exterior."
         ],
-        "whatHappened": "El Gobierno prepara el indulto para el ex fiscal general García Ortiz basándose en argumentos jurídicos de protección institucional.",
-        "whyItMatters": "Afecta a la percepción de la independencia judicial y la transparencia en el uso de medidas de gracia por parte del Ejecutivo.",
-        "perspectives": "La izquierda lo ve como una medida necesaria para cerrar una etapa de conflicto; el centro y la derecha critican la opacidad y el uso político de la justicia."
+        "whatHappened": "Las reuniones para el traspaso de carteras ministeriales se han iniciado con enfrentamientos por el volumen y calidad de los datos facilitados a PP y Vox.",
+        "whyItMatters": "Un traspaso tenso puede ralentizar el funcionamiento de la administración central e influir en la estabilidad de las nuevas políticas públicas.",
+        "perspectives": "La oposición califica de desacato la entrega de informes superficiales y la medida de gracia al ex fiscal; el Gobierno sostiene que cumple la ley y acusa a la derecha de generar ruido mediático."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
-          "originalTitle": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”"
+          "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
+          "originalTitle": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/pp-vox-oponen-indulto-ex-fiscal-general-tachan-tomadura-pelo-informacion-oficial-ejecutivo_1_13749801.html",
+          "originalTitle": "PP y Vox se oponen al indulto al ex fiscal general y tachan de \"tomadura de pelo\" la información oficial del Ejecutivo"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
           "url": "https://www.20minutos.es/nacional/las-primeras-imagenes-reunion-para-traspaso-poderes-que-se-celebra-moncloa_7074937_0.html",
           "originalTitle": "La primera reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz"
-        }
-      ]
-    },
-    {
-      "id": "esp-2",
-      "category": "espana",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17977050712078.jpg",
-      "biasDistribution": {
-        "left": 1,
-        "center": 0,
-        "right": 1
-      },
-      "biasAnalysis": "Ambos espectros coinciden en la existencia de negociaciones, pero difieren en el tono. El Mundo resalta la resiliencia del pacto frente a 'sobresaltos', mientras que El País pone el foco en la entrada de perfiles sin experiencia de Vox en la administración.",
-      "es": {
-        "headline": "PP y Vox ultiman el reparto de poder en las Cortes para asegurar la estabilidad del futuro Gobierno",
-        "summary": "Las formaciones de derecha cierran acuerdos para el control del Congreso y el Senado mientras definen la estructura de los ministerios.",
-        "fullArticle": [
-          "El Partido Popular y Vox están a punto de cerrar su primer gran acuerdo de calado tras las elecciones: el reparto de los puestos clave en las Mesas del Congreso y el Senado. Según fuentes de la negociación, el pacto se formalizará antes del próximo miércoles, permitiendo a ambas formaciones controlar el órgano de gobierno de las cámaras legislativas. Este movimiento es visto como el paso previo indispensable para la formación de un Ejecutivo de coalición estable.",
-          "A pesar de los recientes reveses judiciales, como la sentencia del caso Kitchen o las diligencias de la UDEF en la sede de Vox, los líderes de ambos partidos han blindado el diálogo. Desde el PP aseguran que 'ningún obstáculo va a desestabilizar la negociación', subrayando que la prioridad es ofrecer una alternativa de gobierno sólida. Por su parte, Vox ha mantenido una postura firme en la exigencia de cuotas de poder proporcionales a sus resultados electorales.",
-          "La entrada de Vox en la administración central supondrá un cambio profundo en la tripulación del Estado. Se estima que unos tres mil nuevos efectivos se incorporarán a la Administración Pública central. Este relevo ha despertado críticas en sectores de la izquierda, que alertan sobre la posible falta de experiencia de muchos de los cuadros técnicos propuestos por la formación de Santiago Abascal para gestionar carteras complejas.",
-          "En paralelo, las negociaciones sobre el programa de gobierno continúan en secreto. Los puntos de fricción se centran en la política exterior y la gestión de la inmigración, donde Vox busca imponer medidas de 'remigración' y control fronterizo más estrictos. El PP, por su parte, intenta equilibrar estas demandas con los compromisos europeos y la estabilidad económica, buscando un punto de encuentro que no comprometa la imagen internacional de España."
-        ],
-        "whatHappened": "PP y Vox negocian el control de las Cortes y la composición del futuro Gobierno de coalición.",
-        "whyItMatters": "Define la gobernabilidad del país para los próximos cuatro años y la influencia de la derecha radical en las instituciones.",
-        "perspectives": "La derecha enfatiza la estabilidad y el mandato de cambio; la izquierda advierte sobre la inexperiencia y el retroceso en derechos."
-      },
-      "sources": [
-        {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
-          "originalTitle": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes"
         },
         {
           "name": "El Mundo",
@@ -88,7 +58,7 @@
       ]
     },
     {
-      "id": "esp-3",
+      "id": "esp-2",
       "category": "espana",
       "importance": 4,
       "readMinutes": 3,
@@ -100,19 +70,19 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "La información es técnica y se basa en hechos policiales. El uso de verificadores como Maldita.es ayuda a clarificar que no fue un 'registro' con apertura de cajones, sino un requerimiento documental, matizando el lenguaje sensacionalista.",
+      "biasAnalysis": "Hechos constatados judicialmente. La desavenencia radica en la calificación terminológica del procedimiento policial entre las explicaciones del partido y los informes de la fiscalía.",
       "es": {
-        "headline": "La UDEF recaba documentación en la sede de Vox por una investigación de la Fiscalía Europea",
-        "summary": "Agentes de la Policía Nacional permanecieron diez horas en la sede del partido para obtener datos sobre la contratación de asesores en la Eurocámara.",
+        "headline": "La UDEF requiere documentación en la sede de Vox por la investigación europea a Buxadé",
+        "summary": "Agentes de la Policía Nacional acudieron a la sede central del partido para recabar expedientes laborales requeridos por la Fiscalía Europea.",
         "fullArticle": [
-          "La Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional llevó a cabo este jueves una diligencia de diez horas en la sede central de Vox en Madrid. La operación, coordinada por la Fiscalía Europea, tiene como objetivo investigar presuntos delitos de fraude, malversación y falsedad documental relacionados con la contratación de tres trabajadores en el Parlamento Europeo bajo la supervisión del eurodiputado Jorge Buxadé.",
-          "Durante la jornada, los agentes se centraron en la recopilación de archivos digitales y contratos específicos. Jorge Buxadé, en declaraciones posteriores, negó tajantemente que se tratara de un 'registro' judicial al uso. Según el dirigente, la policía no abrió cajones ni se llevó cajas de material físico, limitándose a cumplir con un requerimiento documental que el partido facilitó de manera voluntaria para colaborar con la justicia.",
-          "La investigación surge tras una denuncia sobre el posible uso de fondos europeos para pagar a personal que, en realidad, realizaba labores exclusivas para el partido en España, una práctica prohibida por la normativa de la Eurocámara. La Fiscalía Europea, que lidera el caso, busca determinar si hubo un desvío sistemático de fondos públicos destinados a la labor legislativa internacional hacia la estructura orgánica de la formación.",
-          "Este incidente ha provocado un cruce de reproches en el Congreso. El PSOE ha cargado contra el líder del PP, Alberto Núñez Feijóo, por mantener sus negociaciones de gobierno con Vox el mismo día en que la policía intervenía en su sede. Por su parte, desde Vox denuncian una 'persecución política' y aseguran que la transparencia de sus cuentas es total, confiando en que la investigación se archive en las próximas semanas."
+          "Efectivos de la Unidad de Delincuencia Económica y Fiscal (UDEF) se personaron en la sede nacional de Vox en Madrid con el objetivo de recopilar documentación sobre contrataciones vinculadas al Parlamento Europeo. Las diligencias responden a una investigación de la Fiscalía Europea orientada a esclarecer posibles irregularidades administrativas en la gestión de fondos públicos.",
+          "Las actuaciones se centraron en expedientes específicos de asesores parlamentarios vinculados al eurodiputado Jorge Buxadé. Fuentes policiales indicaron que las pesquisas buscan verificar si las prestaciones laborales se correspondieron de forma estricta con la actividad institucional europea asignada.",
+          "Tras la salida de las fuerzas de seguridad, el propio Buxadé negó públicamente que la actuación constituyera un registro con registro de estancias o incautación de material ajeno al requerimiento formal. El dirigente remarcó que el personal de la sede prestó colaboración plena entregando los archivos solicitados.",
+          "Las comprobaciones continuarán en el ámbito de los tribunales comunitarios, donde se examinará el material recogido antes de determinar si existen indicios suficientes para la apertura de juicio formal."
         ],
-        "whatHappened": "La UDEF solicitó documentos en la sede de Vox por orden de la Fiscalía Europea para investigar fraude en fondos de la Eurocámara.",
-        "whyItMatters": "Pone bajo sospecha la financiación y gestión de recursos públicos de uno de los partidos clave para la formación del próximo Gobierno.",
-        "perspectives": "Vox defiende que es un trámite administrativo normal; el PSOE lo utiliza para cuestionar la ética de los pactos del PP."
+        "whatHappened": "La UDEF acudió a la sede de Vox para cumplimentar un requerimiento documental ordenado por la Fiscalía Europea sobre contrataciones en el Parlamento Europeo.",
+        "whyItMatters": "Involucra a cargos comunitarios y al cumplimiento de la normativa sobre el uso de asignaciones económicas parlamentarias.",
+        "perspectives": "Desde la dirección del partido señalan que se trató de un mero trámite documental entregado con absoluta transparencia; los denunciantes piden esclarecer si hubo malversación."
       },
       "sources": [
         {
@@ -130,38 +100,80 @@
       ]
     },
     {
-      "id": "esp-4",
+      "id": "esp-3",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/Diseno-sin-titulo-49-1024x576.jpg",
+      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/Diseno-sin-titulo-57-1024x576.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación técnica de contenido viral. Se confirma la manipulación de un vídeo para generar una narrativa falsa de conflicto diplomático.",
+      "biasAnalysis": "Verificación objetiva de datos mediante geolocalización e identificación de la fuente original del vídeo grabado en México.",
       "es": {
-        "headline": "Desmentido: El vídeo del primer ministro checo rechazando el saludo de Netanyahu está manipulado",
-        "summary": "Un vídeo viral que mostraba un supuesto desplante diplomático al primer ministro israelí ha sido editado para ocultar el saludo real.",
+        "headline": "Desmentido el vídeo viral que atribuía a migrantes la quema de un árbol de Navidad en Europa",
+        "summary": "Las imágenes difundidas en redes sociales corresponden a un incidente estudiantil ocurrido en un campus universitario mexicano.",
         "fullArticle": [
-          "En las últimas horas, ha circulado con fuerza en redes sociales un vídeo en el que aparentemente el primer ministro checo, Andrej Babiš, rechazaba estrechar la mano de su homólogo israelí, Benjamin Netanyahu, durante un encuentro oficial. Las imágenes, que acumulaban millones de visualizaciones, sugerían una tensión diplomática extrema y un aislamiento del líder israelí por parte de sus socios europeos.",
-          "Sin embargo, una verificación detallada de las imágenes originales demuestra que el vídeo está cortado de forma malintencionada. En la secuencia completa, se observa claramente cómo ambos mandatarios se saludan de manera cordial y mantienen una breve conversación antes de posar para la prensa. El clip viral eliminó precisamente el momento del contacto físico para crear la ilusión de un desprecio inexistente.",
-          "Este tipo de contenidos manipulados, conocidos como 'cheapfakes' (ediciones sencillas pero efectivas), buscan explotar la polarización actual respecto al conflicto en Oriente Medio. Al alterar la percepción de las relaciones internacionales, estos vídeos alimentan narrativas de confrontación que no se corresponden con la realidad de los encuentros diplomáticos, que suelen seguir protocolos estrictos de cortesía.",
-          "Los expertos en desinformación advierten que este vídeo es solo un ejemplo de una tendencia creciente. La facilidad para editar vídeo y la rapidez con la que se comparte contenido sin verificar facilitan que gestos sacados de contexto se conviertan en 'verdades' para miles de usuarios. Se recomienda siempre acudir a fuentes oficiales o agencias de noticias para confirmar la veracidad de incidentes diplomáticos de esta naturaleza."
+          "En las últimas horas se ha viralizado en distintas redes sociales un metraje grabado en la oscuridad en el que se observa el incendio accidental de una estructura navideña. Diversas publicaciones afirmaban que la escena mostraba a grupos de migrantes incendiando adorno festivos en una capital europea.",
+          "Sin embargo, las verificaciones de contenido digital han corroborado que las imágenes no fueron filmadas en el continente europeo ni tienen relación con colectivos migrantes. El suceso real tuvo lugar en las inmediaciones de la Universidad Autónoma de Nuevo León, en México.",
+          "El incidente se originó durante un evento festivo estudiantil tras el encendido decorativo del recinto académico, donde las llamas se propagaron de forma imprevista por la estructura del árbol a causa de un fallo en la instalación de las luminarias.",
+          "Las organizaciones de verificación recuerdan la importancia de constatar el origen contextual de las imágenes circulantes antes de compartirlas para evitar la propagación de narrativas xenófobas o desinformativas."
         ],
-        "whatHappened": "Se ha difundido un vídeo editado que finge un desplante diplomático de la República Checa a Israel.",
-        "whyItMatters": "La manipulación visual de líderes políticos puede alterar la opinión pública sobre las alianzas internacionales y la estabilidad diplomática.",
-        "perspectives": "Los verificadores confirman que el saludo sí existió y que el vídeo fue recortado para engañar al espectador."
+        "whatHappened": "Se ha desmentido un vídeo viral que acusaba falsamente a migrantes de quemar un adorno navideño en Europa; la grabación se realizó en México.",
+        "whyItMatters": "Demuestra la facilidad con la que se descontextualizan incidentes internacionales para difundir prejuicios sociales en redes.",
+        "perspectives": "Los verificadores independientes aportan pruebas de localización que desmontan los discursos alarmistas vertidos en redes sociales."
       },
       "sources": [
         {
           "name": "Newtral (Verificación)",
           "bias": "center",
-          "url": "https://www.newtral.es/netanyahu-mano-video-cortado/20261220/",
-          "originalTitle": "El vídeo que muestra al primer ministro checo rechazando estrechar la mano de Netanyahu está cortado"
+          "url": "https://www.newtral.es/no-son-musulmanes-quemando-arbol-navidad/20261220/",
+          "originalTitle": "Este vídeo no muestra a migrantes musulmanes incendiando un árbol de Navidad en Europa"
+        }
+      ]
+    },
+    {
+      "id": "esp-4",
+      "category": "espana",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://images.ecestaticos.com/jYBuV7B82YwuZvVhPAhlUdIt_wg=/0x0:2272x1392/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd22%2F57f%2F2a3%2Fd2257f2a3b964068885ba55808122952.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "biasAnalysis": "Información meteorológica de interés general respaldada por datos oficiales de los servicios de emergencia e informes autonómicos.",
+      "es": {
+        "headline": "La borrasca Diana deja temporal extremo de lluvia y fuerte viento en gran parte de España",
+        "summary": "Dieciséis comunidades autónomas se encuentran bajo aviso por precipitaciones continuadas, fuertes rachas e importante caída de las temperaturas.",
+        "fullArticle": [
+          "El paso de la borrasca Diana por la península ibérica ha provocado un notable empeoramiento de las condiciones meteorológicas, manteniendo en alerta a la práctica totalidad de las comunidades autónomas por vientos violentos y lluvias torrenciales.",
+          "En la provincia de Córdoba se han llegado a contabilizar acumulados de cerca de 450 litros por metro cuadrado en episodios continuados de tres días, provocando crecidas en diversos cauces fluviales e intervenciones de urgencia por balsas de agua en la red secundaria.",
+          "Asimismo, los servicios de emergencia de la Comunidad de Madrid han tenido que intervenir tras accidentes provocados por el impacto de rachas violentas de viento en zonas de montaña, que han superado los 120 kilómetros por hora en puntos elevados del sistema central.",
+          "Las predicciones oficiales de la AEMET apuntan a un paulatino descenso de las precipitaciones de cara a las próximas jornadas, aunque se espera una drástica bajada de los termómetros que traerá heladas intensas en el interior."
+        ],
+        "whatHappened": "Un fuerte temporal de viento y lluvia afecta a 16 comunidades autónomas provocando incidencias e importantes acumulados de agua.",
+        "whyItMatters": "Impacta en la movilidad de las carreteras en vísperas de los desplazamientos navideños y requiere precauciones en zonas costeras y de montaña.",
+        "perspectives": "Los organismos de protección civil instan a extremar la precaución y seguir las actualizaciones oficiales de alerta meteorológica."
+      },
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-20/borrasca-diane-temporal-costero-alc-1tna-1tps_4488594/",
+          "originalTitle": "Borrasca Diane en España: 16 comunidades en alerta por lluvia, viento y nevadas, cuatro en aviso rojo"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/andalucia/cordoba/borrasca-diana-deja-cerca-450-litros-metros-20261220200845-nts.html",
+          "originalTitle": "La borrasca Diana deja cerca de 450 litros por metros cuadrado en tres días en la provincia de Córdoba"
         }
       ]
     },
@@ -172,59 +184,65 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Reporte neutral de la BBC sobre la situación interna en Israel. Se centra en las declaraciones oficiales y la descripción de los disturbios sin tomar partido.",
+      "biasAnalysis": "Reportes procedentes de fuentes internacionales independientes corroboran la interrupción logística. Los comunicados militares de ambas partes presentan matices respecto a la extensión total de los daños.",
       "es": {
-        "headline": "El Gobierno de Israel asegura que 'no se rendirá' ante la escalada de protestas violentas",
-        "summary": "Miles de personas se manifiestan en Tel Aviv exigiendo cambios políticos mientras el Ejecutivo de coalición mantiene su firmeza.",
+        "headline": "Nuevos ataques con drones paralizan el tráfico ferroviario en el puente de Crimea",
+        "summary": "Las autoridades de transporte han suspendido la circulación de trenes mientras los equipos de ingenieros inspeccionan los daños en la infraestructura.",
         "fullArticle": [
-          "La tensión en Israel ha alcanzado un nuevo punto crítico este fin de semana. Miles de manifestantes han tomado las calles de Tel Aviv en una serie de protestas que han derivado en enfrentamientos violentos con las fuerzas de seguridad. Las movilizaciones, impulsadas por sectores de la oposición, exigen una convocatoria inmediata de elecciones y un cambio radical en la estrategia militar y diplomática del país.",
-          "El ministro del gabinete de guerra, Gadi Eisenkot, ha emitido un comunicado oficial asegurando que el Gobierno no cederá ante la presión de la calle. Según Eisenkot, la estabilidad del Ejecutivo es fundamental para garantizar la seguridad nacional en un momento de conflicto abierto. Sin embargo, las críticas internas crecen, especialmente tras los llamamientos del ex primer ministro Benjamin Netanyahu a mantener la movilización ciudadana.",
-          "La policía ha utilizado métodos de dispersión, incluyendo cañones de agua y cargas de caballería, para evitar que los manifestantes bloqueen las principales arterias de la ciudad. Los organizadores de las protestas denuncian un uso excesivo de la fuerza y aseguran que las manifestaciones continuarán hasta que se produzca una respuesta política real a sus demandas de transparencia y rendición de cuentas.",
-          "A nivel internacional, la situación es observada con preocupación por los aliados de Israel. La inestabilidad interna podría complicar las negociaciones para un posible alto el fuego y la liberación de rehenes. Mientras tanto, el Gobierno insiste en que las protestas están siendo instrumentalizadas políticamente para desestabilizar al país en uno de sus momentos más vulnerables de la historia reciente."
+          "Las operaciones ferroviarias y de transporte pesado a través del puente sobre el estrecho de Kerch han quedado suspendidas tras una nueva serie de ataques confirmados por fuentes militares de Ucrania. La estructura, crucial para las líneas de suministro de las fuerzas rusas en el sur ocupado, ha sufrido interrupciones directas.",
+          "Los informes iniciales indican que proyectiles no tripulados alcanzaron secciones clave de las vías férreas durante la madrugada. Inspectores técnicos y equipos de reparación han acudido al lugar para evaluar el estado de la plataforma y garantizar la seguridad estructural antes de autorizar cualquier reapertura.",
+          "Moscú no ha detallado oficialmente la magnitud de las averías, aunque la administración local reconoció el corte temporal del paso vehicular y ferroviario como medida de precaución. El tráfico de viajeros ha sido desviado temporalmente hacia rutas terrestres alternativas a través de los territorios ocupados.",
+          "El puente de Crimea se mantiene como un objetivo estratégico de primer orden en el conflicto, al condensar la principal arteria logística para el reabastecimiento bélico de la península conquistada en 2014."
         ],
-        "whatHappened": "Protestas masivas en Tel Aviv terminan en violencia mientras el Gobierno rechaza dimitir o cambiar su política.",
-        "whyItMatters": "La fractura social en Israel afecta directamente a su capacidad operativa y a la estabilidad de toda la región de Oriente Medio.",
-        "perspectives": "El Gobierno ve las protestas como una amenaza a la seguridad; la oposición las considera un ejercicio necesario de democracia ante una gestión fallida."
+        "whatHappened": "Impactos militares contra el puente de Kerch paralizan de nuevo el tráfico ferroviario estratégico entre Rusia y la península de Crimea.",
+        "whyItMatters": "Dificulta la logística militar de las tropas rusas en el frente sur e interrumpe una arteria clave de transporte regional.",
+        "perspectives": "Ucrania afirma que neutralizar la viabilidad del puente es indispensable para minar la capacidad defensiva enemiga; las autoridades rusas minimizan el impacto y prometen una rápida reparación."
       },
       "en": {
-        "headline": "Israeli Government vows 'not to surrender' as Tel Aviv protests turn violent",
-        "summary": "Thousands of demonstrators clash with police in Tel Aviv, demanding political change and new elections.",
+        "headline": "Fresh strikes on Crimea Bridge paralyze rail traffic and military logistics",
+        "summary": "Ukrainian strikes have targeted the strategic Kerch Strait structure, halting train crossings as technical crews inspect the damage.",
         "fullArticle": [
-          "Tensions in Israel reached a breaking point this weekend as thousands of protesters flooded the streets of Tel Aviv. What began as a peaceful demonstration quickly escalated into violent clashes with security forces. The protesters, backed by various opposition groups, are demanding immediate elections and a fundamental shift in the country's military and diplomatic strategy.",
-          "War cabinet minister Gadi Eisenkot issued a stern statement, asserting that the government 'will not surrender' to street pressure. Eisenkot emphasized that maintaining executive stability is crucial for national security during the ongoing conflict. Despite this, internal dissent is mounting, particularly following calls from former Prime Minister Benjamin Netanyahu for continued public mobilization.",
-          "Police deployed water cannons and mounted units to prevent demonstrators from blocking major highways and city centers. Protest organizers have condemned what they describe as an excessive use of force, vowing to remain in the streets until the government provides a meaningful political response to their demands for transparency and accountability.",
-          "International observers are closely monitoring the situation, fearing that domestic instability could undermine delicate negotiations for a ceasefire and hostage release. Meanwhile, the government maintains that the protests are being politically manipulated to weaken the nation during one of its most vulnerable periods in recent history."
+          "Rail and transit operations across the Kerch Strait Bridge were brought to a complete standstill following a targeted series of strikes launched by Ukrainian forces against the strategic link connecting mainland Russia to Crimea.",
+          "Local transit authorities confirmed that cross-bridge movement was suspended indefinitely while structural engineers conduct safety assessments on the damaged rail tracks and supporting platform segments.",
+          "The Kerch Bridge remains one of the most heavily guarded logistics assets in the region, providing vital resupply routes for Russian troops deployed throughout Southern Ukraine.",
+          "While Moscow officials downplayed the extent of the structural degradation, regional transport networks faced immediate bottlenecks, forcing civilian and freight logistics onto secondary mainland detours."
         ],
-        "whatHappened": "Massive protests in Tel Aviv turned violent as the government refused to step down or alter its current policies.",
-        "whyItMatters": "Social division within Israel directly impacts its operational capacity and the overall stability of the Middle East.",
-        "perspectives": "The government views the protests as a threat to national security, while the opposition sees them as a necessary democratic response to failed leadership."
+        "whatHappened": "Strikes targeted the Kerch Strait Bridge, disrupting essential rail transport between Russia and occupied Crimea.",
+        "whyItMatters": "Severing this supply line impairs troop movement and heavy military equipment delivery to the frontlines.",
+        "perspectives": "Kyiv views the bridge as a legitimate military target essential for weakening defensive lines, while Moscow vows quick repairs and tightens security."
       },
       "vocab": [
         {
-          "en": "To surrender",
-          "es": "Rendirse"
+          "word": "standstill",
+          "meaning": "Paralización o detención completa de una actividad."
         },
         {
-          "en": "Clashes",
-          "es": "Enfrentamientos"
+          "word": "resupply",
+          "meaning": "Reabastecimiento o provisión de suministros adicionales."
         },
         {
-          "en": "Dissent",
-          "es": "Disidencia / Desacuerdo"
+          "word": "bottleneck",
+          "meaning": "Cuello de botella o punto de estrangulamiento en una ruta."
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent"
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+        },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport"
         }
       ]
     },
@@ -235,172 +253,130 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/e3eb3bee-19cb-4c6d-8951-1a64edad9801_16-9-discover-aspect-ratio_default_0_x994y225.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
       "biasDistribution": {
-        "left": 1,
+        "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "La noticia refleja la división dentro del movimiento conservador en EE.UU. El Diario.es destaca la agresividad de Vance, mientras que la BBC ofrece un contexto más amplio sobre la organización Turning Point USA.",
+      "biasAnalysis": "Cobertura objetiva sobre la demostración de fuerza política en Beirut en medio de una profunda parálisis institucional y tensiones de seguridad en el país.",
       "es": {
-        "headline": "JD Vance se enfrenta a los abucheos en una convención conservadora tras las derrotas electorales",
-        "summary": "El vicepresidente de EE.UU. desafió a los críticos durante un tenso discurso en el evento anual de Turning Point USA.",
+        "headline": "Decenas de miles de simpatizantes de Hezbolá se manifiestan en Beirut",
+        "summary": "La masiva protesta refleja la creciente tensión entre el grupo armado y el Gobierno libanés tras semanas de desacuerdos institucionales.",
         "fullArticle": [
-          "El vicepresidente de los Estados Unidos, JD Vance, protagonizó un momento de alta tensión durante su intervención en la convención anual de Turning Point USA, conocida como AmericaFest. Al subir al escenario, Vance fue recibido con una mezcla de aplausos y abucheos audibles por parte de un sector del público descontento con los resultados de las recientes elecciones de mitad de legislatura.",
-          "Lejos de amedrentarse, Vance desafió directamente a quienes le increpaban desde las gradas. 'Moved el culo y venid a hablar cara a cara', espetó el vicepresidente, intentando proyectar una imagen de fortaleza ante la creciente división dentro del movimiento MAGA. El evento se produce en un clima de introspección para los republicanos, que buscan culpables tras no alcanzar las expectativas en las urnas.",
-          "La convención de este año ha estado marcada por la ausencia de Charlie Kirk, fundador de la organización y amigo cercano de Vance, quien falleció en un tiroteo en 2025. Esta pérdida ha dejado un vacío de liderazgo en Turning Point USA, una de las plataformas más influyentes para la movilización de los jóvenes conservadores en el país, lo que explica en parte la volatilidad del ambiente durante las ponencias.",
-          "Analistas políticos sugieren que el recibimiento hostil a Vance evidencia una pérdida de control de la facción de Donald Trump sobre las bases del partido. Mientras algunos sectores exigen una renovación de liderazgos, otros se radicalizan aún más, dejando al vicepresidente en una posición delicada de cara a la segunda mitad del mandato y las futuras aspiraciones presidenciales del movimiento."
+          "Las calles del centro de Beirut se han visto desbordadas por decenas de miles de manifiestantes en una contundente marcha convocada por los mandos de la organización chií Hezbolá. La concentración se produce en el momento de mayor fricción política con el Gobierno central en los últimos años.",
+          "Los asistentes expresaron su rechazo a los intentos parlamentarios de limitar la influencia del movimiento dentro del esquema institucional del país, exhibiendo banderas y pancartas en favor de mantener el estatus de sus fuerzas defensivas.",
+          "Analistas locales afirman que esta movilización busca enviar un mensaje claro a la administración nacional y a los observadores internacionales sobre la capacidad de resistencia del grupo frente a presiones internas o exteriores.",
+          "Las fuerzas de seguridad libanesas desplegaron perímetros de contención en las vías de acceso a las sedes ministeriales para prevenir altercados, mientras líderes de la oposición piden acelerar las reformas democráticas."
         ],
-        "whatHappened": "JD Vance fue abucheado en una conferencia conservadora y respondió con dureza a los críticos.",
-        "whyItMatters": "Muestra la fractura interna del Partido Republicano y el desgaste del liderazgo de Trump tras los malos resultados electorales.",
-        "perspectives": "Los seguidores más fieles ven en Vance a un luchador; los críticos dentro del partido lo ven como parte del problema que aleja a los votantes moderados."
+        "whatHappened": "Una multitudinaria manifestación en Beirut visibiliza el profundo pulso político entre Hezbolá y las autoridades del estado libanés.",
+        "whyItMatters": "La inestabilidad institucional en Líbano amenaza con desencadenar nuevas fricciones sociales en una región sumida en una elevada volatilidad.",
+        "perspectives": "Los partidarios de Hezbolá sostienen que defienden la soberanía del país, mientras detractores señalan que su autonomía paraliza el desarrollo democrático."
       },
       "en": {
-        "headline": "JD Vance confronts hecklers at conservative conference following election setbacks",
-        "summary": "The US Vice President challenged critics during a tense speech at the annual Turning Point USA event.",
+        "headline": "Tens of thousands of Hezbollah supporters march in central Beirut",
+        "summary": "Demonstrators took to the streets of the Lebanese capital amid escalating political friction with the national government.",
         "fullArticle": [
-          "US Vice President JD Vance faced a highly charged atmosphere during his keynote speech at the annual Turning Point USA convention, known as AmericaFest. As he took the stage, Vance was met with a mix of applause and audible boos from sections of the crowd dissatisfied with the results of the recent midterm elections.",
-          "Rather than backing down, Vance directly challenged those heckling him from the stands. 'Get off your butts and come talk to me face to face,' the Vice President retorted, attempting to project strength amidst growing divisions within the MAGA movement. The event comes at a time of deep soul-searching for Republicans as they seek answers for their underperformance at the polls.",
-          "This year's convention was overshadowed by the absence of Charlie Kirk, the organization's founder and a close friend of Vance, who was killed in a shooting in 2025. His death has left a leadership vacuum in Turning Point USA, one of the most influential platforms for mobilizing young conservatives, which partly explains the volatile mood during the presentations.",
-          "Political analysts suggest that the hostile reception for Vance highlights a loosening grip by Donald Trump's faction over the party's grassroots. While some sectors are calling for a leadership refresh, others are becoming even more radicalized, leaving the Vice President in a precarious position for the remainder of his term and the movement's future presidential hopes."
+          "Tens of thousands of Hezbollah supporters staged a massive rally in central Beirut, marking one of the largest public demonstrations in the Lebanese capital in recent years.",
+          "The crowd assembled to protest against recent executive decisions aimed at curtailing the political and security leverage of the movement within state institutions.",
+          "Security forces set up extensive roadblocks and checkpoints surrounding government buildings to maintain order as speeches were delivered by key party officials.",
+          "The demonstration comes during a prolonged political stalemate, underscoring deep sectarian divisions over the future governance of Lebanon."
         ],
-        "whatHappened": "JD Vance was booed at a conservative conference and responded aggressively to his detractors.",
-        "whyItMatters": "It illustrates the internal friction within the Republican Party and the waning influence of Trump's leadership after poor election results.",
-        "perspectives": "Loyalists see Vance as a fighter; critics within the party view him as part of a leadership style that alienates moderate voters."
+        "whatHappened": "Hezbollah organized a massive street protest in Beirut as political tensions with the Lebanese state reach high levels.",
+        "whyItMatters": "Escalating domestic friction threatens to further destabilize Lebanon's fragile governance and economic stability.",
+        "perspectives": "Demonstrators assert their right to maintain armed resistance, whereas government reformists call for unified state authority over national defense."
       },
       "vocab": [
         {
-          "en": "Hecklers",
-          "es": "Personas que interrumpen o increpan"
+          "word": "curtailing",
+          "meaning": "Recortar, restringir o limitar una actividad o derecho."
         },
         {
-          "en": "Setbacks",
-          "es": "Contratiempos / Reveses"
+          "word": "leverage",
+          "meaning": "Poder de negociación, influencia o ventaja estratégica."
         },
         {
-          "en": "Grassroots",
-          "es": "Las bases (de un partido o movimiento)"
+          "word": "stalemate",
+          "meaning": "Point muerto, parálisis o callejón sin salida."
         }
       ],
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/internacional/jd-vance-desafia-le-abucheaban-acto-organizacion-fundada-charlie-kirk-moved-culo-venid-hablar-cara-cara_1_13749068.html",
-          "originalTitle": "JD Vance desafía a quienes le abucheaban en un acto de la organización fundada por Charlie Kirk: \"Moved el culo y venid a hablar cara a cara\""
-        },
-        {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Vance calls out hecklers as he's booed at conservative conference"
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut"
         }
       ]
     },
     {
       "id": "int-3",
       "category": "internacional",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=140&quality=85&auto=format&fit=max&s=6cde8578909bbc22455fcbe0f6e7aa08",
+      "imageUrl": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d",
       "biasDistribution": {
         "left": 1,
         "center": 0,
         "right": 0
       },
-      "biasAnalysis": "The Guardian reporta sobre un acuerdo diplomático tangible. El enfoque es informativo, detallando los términos del acuerdo entre Egipto y la administración de Trump para la seguridad en Gaza.",
+      "biasAnalysis": "Reporte de catástrofe natural validado por informes de rescate costero e intervenciones del gabinete presidencial de Ecuador.",
       "es": {
-        "headline": "Egipto entrenará a una nueva policía civil para Gaza bajo un acuerdo con EE.UU.",
-        "summary": "El plan busca establecer una fuerza de seguridad que reemplace el control de Hamás en el territorio palestino.",
+        "headline": "Inundaciones catastróficas ligadas a El Niño provocan al menos 12 muertos en Ecuador",
+        "summary": "Las intensas lluvias han destruido infraestructuras costeras en la localidad de San Vicente y obligan a evacuar a miles de personas.",
         "fullArticle": [
-          "Egipto ha firmado un acuerdo estratégico con la Junta de Paz de Donald Trump y una administración palestina respaldada por Estados Unidos para entrenar a una nueva fuerza de policía civil destinada a la Franja de Gaza. Este movimiento representa uno de los pasos más concretos hasta la fecha para establecer un marco de seguridad post-conflicto que no dependa de la estructura de Hamás.",
-          "El programa de entrenamiento se llevará a cabo en territorio egipcio y contará con la supervisión de expertos internacionales. El objetivo es formar a miles de agentes en tareas de orden público, protección de infraestructuras críticas y gestión de ayuda humanitaria. Según los términos del acuerdo, esta fuerza será estrictamente civil y no tendrá funciones militares ofensivas.",
-          "La iniciativa es vista como un pilar fundamental para la reconstrucción de Gaza. Sin embargo, el plan enfrenta desafíos significativos, incluyendo la aceptación por parte de la población local y la posible resistencia de las facciones armadas que aún operan en el terreno. La administración estadounidense confía en que una presencia policial profesional y neutral facilite la llegada de inversiones para la reconstrucción.",
-          "Críticos del acuerdo señalan que la legitimidad de esta nueva fuerza dependerá de su integración en un proceso político más amplio que incluya a todas las partes interesadas. Mientras tanto, Egipto refuerza su papel como mediador clave en la región, asegurando que la estabilidad en su frontera norte es una prioridad absoluta para la seguridad nacional egipcia."
+          "Una concatenación de precipitaciones récord asociadas a un episodio de gran intensidad del fenómeno meteorológico El Niño ha dejado al menos doce víctimas mortales y numerosos desaparecidos en el litoral de Ecuador.",
+          "La población costera de San Vicente ha resultado severamente golpeada por riadas repentinas que han arrasado viviendas, puentes y vías de comunicación fundamentales, dejando aisladas a varias comunidades rurales.",
+          "El presidente ecuatoriano, Daniel Noboa, ha coordinado el despliegue de operativos militares de salvamento para evacuar a las familias afectadas hacia refugios temporales instalados en zonas elevadas.",
+          "Los expertos climáticos advierten de que las elevadas temperaturas del agua del océano Pacífico continuarán favoreciendo episodios torrenciales severos en la franja ecuatorial durante las próximas semanas."
         ],
-        "whatHappened": "Egipto y EE.UU. acuerdan crear y entrenar una policía civil para sustituir a Hamás en Gaza.",
-        "whyItMatters": "Es el primer plan detallado de gobernanza para Gaza que cuenta con el apoyo de potencias regionales y occidentales.",
-        "perspectives": "Los promotores lo ven como la única vía para la paz; los escépticos dudan de su viabilidad sin un acuerdo político previo con todas las facciones palestinas."
+        "whatHappened": "Lluvias torrenciales causadas por El Niño causan destrucción y víctimas mortales en municipios de la costa ecuatoriana.",
+        "whyItMatters": "Exige la movilización de ayuda humanitaria internacional y evidencia la vulnerabilidad infraestructural ante eventos climáticos extremos.",
+        "perspectives": "Las autoridades locales demandan recursos de emergencia inmediatos, mientras geólogos instan a rediseñar los planes urbanísticos fluviales."
       },
       "en": {
-        "headline": "Egypt to train new civilian police force for Gaza following deal with US",
-        "summary": "The plan aims to establish a security force to replace Hamas rule in the Palestinian territory.",
+        "headline": "Catastrophic El Niño downpours leave at least 12 dead in coastal Ecuador",
+        "summary": "Torrential rain and flash floods have devastated communities like San Vicente, triggering emergency evacuations.",
         "fullArticle": [
-          "Egypt has signed a strategic agreement with Donald Trump’s Board of Peace and a US-backed Palestinian administration to train a new civilian police force for the Gaza Strip. This move represents one of the most concrete steps taken so far to establish a post-conflict security framework that does not rely on Hamas's structure.",
-          "The training program will be conducted on Egyptian soil with oversight from international experts. The goal is to train thousands of officers in public order, protection of critical infrastructure, and humanitarian aid management. Under the terms of the deal, this force will be strictly civilian and will not have offensive military functions.",
-          "The initiative is seen as a fundamental pillar for the reconstruction of Gaza. However, the plan faces significant challenges, including acceptance by the local population and potential resistance from armed factions still operating on the ground. The US administration hopes that a professional and neutral police presence will facilitate the arrival of reconstruction investments.",
-          "Critics of the deal point out that the legitimacy of this new force will depend on its integration into a broader political process involving all stakeholders. Meanwhile, Egypt reinforces its role as a key regional mediator, ensuring that stability on its northern border remains a top priority for Egyptian national security."
+          "Severe flooding fueled by an extraordinarily potent El Niño climate pattern has resulted in at least twelve casualties across coastal Ecuador, emergency services confirmed.",
+          "The coastal town of San Vicente bore the brunt of the destruction, with violent flash floods washing away residential structures, bridges, and local power networks.",
+          "President Daniel Noboa announced the deployment of armed forces to assist search-and-rescue teams and facilitate airlifts for stranded residents.",
+          "Meteorologists warn that elevated sea surface temperatures across the equatorial Pacific will likely prolong heavy precipitation events through the coming weeks."
         ],
-        "whatHappened": "Egypt and the US agreed to create and train a civilian police force to replace Hamas in Gaza.",
-        "whyItMatters": "It is the first detailed governance plan for Gaza supported by both regional and Western powers.",
-        "perspectives": "Proponents see it as the only path to peace; skeptics doubt its viability without a prior political agreement involving all Palestinian factions."
+        "whatHappened": "Catastrophic rains from El Niño caused widespread flooding and deaths in several Ecuadorian coastal communities.",
+        "whyItMatters": "Highlights the humanitarian crisis caused by extreme weather and the urgent need for resilient infrastructure.",
+        "perspectives": "Government officials are focused on immediate disaster relief, while climate scientists emphasize long-term risk mitigation."
       },
       "vocab": [
         {
-          "en": "Oversight",
-          "es": "Supervisión"
+          "word": "downpour",
+          "meaning": "Aguacero o lluvia torrencial intensa."
         },
         {
-          "en": "Stakeholders",
-          "es": "Partes interesadas"
+          "word": "bore the brunt",
+          "meaning": "Llevarse la peor parte o sufrir el impacto principal."
         },
         {
-          "en": "Pillar",
-          "es": "Pilar / Base"
+          "word": "stranded",
+          "meaning": "Varado, aislado o atascado sin medios para salir."
         }
       ],
       "sources": [
         {
           "name": "The Guardian World",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-          "originalTitle": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace"
+          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+          "originalTitle": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Xataka realiza un análisis profundo sobre la propiedad intelectual y el acceso a la cultura. No hay sesgo partidista, sino un enfoque en la ética digital y el conflicto entre la industria y el usuario.",
-      "es": {
-        "headline": "Cierra Anna's Archive: desaparece el mayor buscador de libros pirata de internet",
-        "summary": "La plataforma, que ofrecía acceso a millones de artículos académicos y libros, ha perdido el acceso a sus servidores tras años de batallas legales.",
-        "fullArticle": [
-          "Anna's Archive, considerada la biblioteca digital 'en la sombra' más grande del mundo, ha dejado de funcionar de manera repentina. El equipo detrás del proyecto ha confirmado que han perdido el acceso a sus propios servidores y que la infraestructura del sitio ha sido desmantelada. Este cierre marca el fin de una era para millones de estudiantes e investigadores que utilizaban la plataforma para acceder a contenido académico de pago de forma gratuita.",
-          "El proyecto nació en 2022 como un espejo de otras bibliotecas piratas como Sci-Hub y Library Genesis, con el objetivo de preservar el conocimiento humano ante posibles cierres legales. Sin embargo, su éxito la convirtió en el blanco principal de las grandes editoriales y grupos de defensa de la propiedad intelectual, que han presionado a los proveedores de servicios de internet para bloquear sus dominios en todo el mundo.",
-          "El cierre de Anna's Archive ha reabierto el debate sobre el 'internet de dos velocidades'. Mientras que empresas de inteligencia artificial como Anthropic o OpenAI han sido acusadas de descargar millones de libros de estas plataformas para entrenar sus modelos (lucrándose con ello), los usuarios individuales se quedan sin herramientas para acceder a la cultura. Esta asimetría genera un profundo malestar en la comunidad digital.",
-          "Por el momento, no parece haber un sucesor claro para Anna's Archive. Aunque existen alternativas menores, la escala y la facilidad de uso de esta plataforma eran inigualables. Los defensores del acceso abierto lamentan que el conocimiento vuelva a quedar encerrado tras muros de pago inasumibles para gran parte de la población global, especialmente en países en vías de desarrollo."
-        ],
-        "whatHappened": "Anna's Archive ha cerrado tras perder el control de sus servidores y dominios.",
-        "whyItMatters": "Afecta al acceso gratuito a la literatura científica y académica en todo el mundo.",
-        "perspectives": "La industria editorial celebra la protección de sus derechos; los usuarios denuncian una privatización del conocimiento."
-      },
-      "sources": [
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-su-propios-servidores",
-          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
-        }
-      ]
-    },
-    {
-      "id": "vir-2",
-      "category": "viral",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
@@ -409,19 +385,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reporte sobre una iniciativa ciudadana ante una carencia institucional. El tono es de reconocimiento al esfuerzo técnico individual frente a la opacidad administrativa.",
+      "biasAnalysis": "Iniciativa civil de transparencia digital informante sobre ciberseguridad, nacida a raíz de la fragmentación de informes oficiales.",
       "es": {
-        "headline": "Un programador crea un registro público de ciberataques ante la falta de datos oficiales en España",
-        "summary": "La web recopila brechas de seguridad en empresas y administraciones públicas para concienciar sobre la vulnerabilidad digital del país.",
+        "headline": "Un programador crea un portal público para centralizar todos los ciberataques en España",
+        "summary": "Ante la falta de un registro oficial unificado, la comunidad técnica pone en marcha una plataforma de mapeo de filtraciones de datos.",
         "fullArticle": [
-          "Ante la creciente oleada de ciberataques que sufren tanto empresas privadas como instituciones públicas en España, un programador independiente ha decidido tomar la iniciativa. Ha lanzado una plataforma web que funciona como un registro público y actualizado de todos los incidentes de seguridad reportados, algo que la Administración española aún no ofrece de manera centralizada y transparente.",
-          "La web permite visualizar de forma sencilla qué entidades han sido atacadas, qué tipo de datos han sido expuestos (nombres, teléfonos, direcciones) y cuál ha sido la respuesta oficial. Según el creador de la página, la falta de un registro oficial fomenta la opacidad y permite que muchas empresas maquillen sus brechas de seguridad con eufemismos, dejando a los ciudadanos desprotegidos.",
-          "Solo en el último año, las notificaciones de brechas de datos se han triplicado en España, impulsadas en gran medida por el uso de la inteligencia artificial por parte de grupos criminales. Incidentes recientes en Red.es, la Agencia Tributaria o empresas de logística como GLS han puesto de manifiesto que incluso las infraestructuras críticas presentan vulnerabilidades básicas que podrían haberse evitado.",
-          "La iniciativa ha sido muy bien recibida por la comunidad de expertos en ciberseguridad, que ven en este registro una herramienta de presión para que las autoridades mejoren los protocolos de protección. El objetivo final es que la transparencia obligue a las organizaciones a invertir más en seguridad y a tratar los datos de los usuarios con la responsabilidad que exige la ley actual."
+          "Las recientes brechas de seguridad informáticas sufridas por importantes plataformas y pasarelas de pago han generado preocupación en el ecosistema digital español. La dispersión de avisos institucionales ha llevado a un desarrollador a crear una web independiente que recopila todos los ataques informáticos reportados.",
+          "El portal agrega las notificaciones públicas emitidas por la Agencia Española de Protección de Datos (AEPD), así como alertas de empresas vulneradas, ordenando los datos por fecha, impacto estimado y tipo de información comprometida.",
+          "La iniciativa busca ofrecer a los ciudadanos una herramienta sencilla para comprobar si sus proveedores de servicios han registrado fallos de seguridad recientes que pudieran exponer contraseñas o números de cuenta.",
+          "Especialistas en ciberseguridad han respaldado el proyecto, subrayando la importancia de que la Administración Central avance hacia un cuadro de mando oficial de brechas de seguridad accesible para el usuario común."
         ],
-        "whatHappened": "Un desarrollador ha lanzado una web que registra todos los ciberataques en España ante la inacción del Gobierno.",
-        "whyItMatters": "Permite a los ciudadanos saber si sus datos personales han sido comprometidos en ataques recientes.",
-        "perspectives": "El sector técnico aplaude la transparencia; la Administración mantiene su política de comunicación restringida por motivos de seguridad."
+        "whatHappened": "Se lanza una plataforma web de código abierto que reúne y categoriza los ciberataques conocidos que afectan a entidades españolas.",
+        "whyItMatters": "Ayuda a los ciudadanos a tomar conciencia sobre la seguridad de sus datos y exigir responsabilidad a las empresas afectadas.",
+        "perspectives": "Desarrolladores independientes impulsan la transparencia técnica mientras la administración busca endurecer las multas a empresas con brechas."
       },
       "sources": [
         {
@@ -433,9 +409,45 @@
       ]
     },
     {
+      "id": "vir-2",
+      "category": "viral",
+      "importance": 3,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "El cierre de la plataforma de referencias académicas aviva el debate entre el acceso abierto al conocimiento y el derecho de propiedad intelectual.",
+      "es": {
+        "headline": "El cierre forzado de Anna's Archive reabre el debate sobre la propiedad intelectual en internet",
+        "summary": "El famoso repositorio de libros y artículos pierde el acceso a sus servidores en medio de acusaciones de violaciones de derechos de autor.",
+        "fullArticle": [
+          "Anna's Archive, una de las mayores plataformas voluntarias de almacenamiento y búsqueda de literatura científica y libros descatalogados, ha dejado de prestar servicio tras perder el acceso técnico a sus servidores principales.",
+          "El proyecto justificaba su actividad en la democratización del conocimiento académico frente a las elevadas barreras de pago de la industria editorial. Sin embargo, gremios de autores y editores internacionales venían exigiendo su clausura legal por alojar material protegido sin licencias.",
+          "El cierre ha generado descontento entre estudiantes e investigadores independientes, quienes denuncian que la falta de alternativas accesibles entorpece la labor de divulgación global.",
+          "El debate coincide con las disputas regulatorias sobre las empresas de inteligencia artificial, cuestionadas por emplear repositorios masivos similares para entrenar sus modelos lingüísticos comerciales."
+        ],
+        "whatHappened": "Anna's Archive paraliza sus operaciones tras ser bloqueada por prestadores de infraestructura y denuncias por vulnerar derechos de autor.",
+        "whyItMatters": "Muestra la tensión estructural entre la protección económica del derecho de autor y la preservación del archivo científico abierto.",
+        "perspectives": "Académicos lamentan la pérdida de una herramienta clave para la investigación; la industria editorial defiende la legalidad y el valor del trabajo autoral."
+      },
+      "sources": [
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
+          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
+        }
+      ]
+    },
+    {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 5,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -445,19 +457,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información corporativa directa de Rockstar Games. El enfoque es artístico y narrativo, explicando la visión de los creadores sobre su obra más ambiciosa.",
+      "biasAnalysis": "Declaraciones oficiales de los desarrolladores del título que abordan el enfoque narrativo y la campaña publicitaria de la saga.",
       "es": {
-        "headline": "Rockstar defiende la historia de amor de GTA VI como un 'acto rebelde' en un mundo polarizado",
-        "summary": "Rob Nelson, jefe de Rockstar North, asegura que la relación entre Lucia y Jason es el corazón de una narrativa que rompe con la violencia tradicional.",
+        "headline": "Rockstar defiende el foco romántico de GTA VI como un elemento distintivo en la saga",
+        "summary": "El estudio subraya que la relación entre los protagonistas aportará una narrativa fresca en un panorama cultural saturado de polarización.",
         "fullArticle": [
-          "Rob Nelson, el máximo responsable de Rockstar North, ha salido en defensa de la dirección narrativa de Grand Theft Auto VI. En una entrevista reciente, Nelson ha calificado la historia de amor entre los protagonistas, Lucia y Jason, como un 'acto rebelde'. Según el directivo, en un mundo tan polarizado y cínico como el actual, centrar un juego de crimen masivo en una relación de confianza mutua es una apuesta arriesgada pero necesaria.",
-          "Aunque la saga GTA es mundialmente conocida por su sátira social, su violencia desenfrenada y su enfoque en el crimen organizado, esta sexta entrega busca profundizar en la conexión humana. Nelson asegura que la dinámica de pareja no es un añadido secundario, sino el motor que impulsa todas las misiones y decisiones del juego, ofreciendo una perspectiva más madura y emocional que sus predecesores.",
-          "La comunidad de jugadores ha recibido estas declaraciones con curiosidad. Si bien algunos temían que un enfoque romántico pudiera suavizar la esencia de la franquicia, Rockstar insiste en que la relación es 'muy GTA'. La pareja se enfrenta a un mundo hostil en el estado de Leonida, y su vínculo es lo único que les permite sobrevivir a las traiciones y al caos constante de Vice City.",
-          "Este enfoque narrativo también responde a una evolución tecnológica. Gracias al nuevo motor gráfico, las interacciones y expresiones faciales permiten transmitir emociones complejas que antes eran imposibles. Rockstar confía en que los jugadores conectarán con Lucia y Jason no solo como avatares de acción, sino como personajes con una historia profunda que resonará más allá de los tiroteos y las persecuciones."
+          "Rob Nelson, uno de los máximos responsables creativos de Rockstar North, ha querido salir al paso de los debates generados en la comunidad tras conocerse los detalles argumentales centrales de Grand Theft Auto VI.",
+          "El creativo defendió que articular la trama principal en torno a la dinámica de pareja entre Lucia y Jason constituye una decisión 'profundamente audaz', distanciándose del clásico esquema de criminales individuales.",
+          "Paralelamente, la compañía ha confirmado acuerdos comerciales de licenciamiento oficial con firmas de coleccionismo para elaborar figuras detalladas de los personajes principales antes del lanzamiento definitivo.",
+          "Los analistas del sector coinciden en que este giro narrativo mantendrá la sátira social característica de la franquicia, al tiempo que añadirá capas emocionales inéditas en los mundos abiertos del estudio."
         ],
-        "whatHappened": "El jefe de Rockstar defendió que el romance central de GTA VI es una propuesta innovadora y valiente para la saga.",
-        "whyItMatters": "Marca un cambio de tono en la franquicia más exitosa de la historia, priorizando la narrativa de personajes sobre el caos puro.",
-        "perspectives": "Los desarrolladores ven una evolución artística; parte de la base de fans espera que esto no sacrifique la jugabilidad clásica."
+        "whatHappened": "Rockstar justifica el protagonismo de la historia de amor central en GTA VI como una apuesta innovadora dentro de la franquicia.",
+        "whyItMatters": "Demuestra la evolución de las superproducciones de videojuegos hacia relatos narrativos más maduros y cuidados.",
+        "perspectives": "La dirección creativa confía en la acogida del argumento; parte de la comunidad debate si mantendrá la libertad y el tono de acción habitual."
       },
       "sources": [
         {
@@ -471,36 +483,42 @@
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 5,
-      "readMinutes": 2,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/15/2026121517522897_1.jpg",
+      "verdict": "opinativo",
+      "imageUrl": "https://i.blogs.es/edb233/original/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Datos de mercado confirmados por la editora Take-Two. Es una noticia de impacto económico y cultural sin sesgo político.",
+      "biasAnalysis": "El debate sobre la IA en el desarrollo de videojuegos refleja posturas divididas entre ejecutivos que buscan eficiencia financiera y creativos preocupados por la calidad artística.",
       "es": {
-        "headline": "Grand Theft Auto VI bate todos los récords y se convierte en el mayor estreno de la historia",
-        "summary": "Rockstar anuncia cifras de ventas sin precedentes, superando a cualquier película, disco o videojuego lanzado anteriormente.",
+        "headline": "Ejecutivos de PlayStation ven en la IA una vía para frenar los costes desorbitados de los videojuegos AAA",
+        "summary": "Sony explora el uso de herramientas de asistencia algorítmica para acelerar fases de producción sin elevar los presupuestos de desarrollo.",
         "fullArticle": [
-          "Rockstar Games y su matriz Take-Two Interactive han confirmado oficialmente que Grand Theft Auto VI ha batido todos los récords de ventas imaginables. En su primer mes en el mercado, el título se ha posicionado como el mayor estreno de la historia de la industria del entretenimiento, superando con creces los hitos logrados por su predecesor, GTA V, y por grandes superproducciones de Hollywood.",
-          "Aunque las cifras exactas de ingresos se mantienen bajo llave para el próximo informe financiero, los analistas estiman que el juego ha generado miles de millones de dólares en apenas unas semanas. Este éxito se debe no solo a la enorme expectación generada durante una década, sino también a un lanzamiento impecable en las consolas de nueva generación, PS5 y Xbox Series X/S, donde el juego exprime al máximo el hardware disponible.",
-          "Además del éxito comercial, Rockstar ha comenzado a desplegar los primeros parches de actualización para pulir la experiencia. La versión 01.003.000 incluye más de cien cambios técnicos, desde mejoras en la estabilidad del tráfico hasta correcciones en la inteligencia artificial de los peatones. Este soporte post-lanzamiento es clave para mantener la base de jugadores activa de cara al futuro modo online.",
-          "Por último, Take-Two ha dado una alegría a los usuarios de ordenador al confirmar que el 'lanzamiento comercial' en PC ya está en marcha, aunque sin una fecha cerrada definitiva. La compañía busca asegurar que la versión para compatibles mantenga los estándares de calidad que han convertido a la versión de consolas en un fenómeno cultural sin parangón en la historia moderna."
+          "El constante incremento en los presupuestos de producción de los videojuegos de gran formato (AAA) se ha convertido en una preocupación prioritaria para las grandes editoras. En recientes declaraciones, directivos de PlayStation señalaron que la inteligencia artificial podría ser la clave para equilibrar las cuentas.",
+          "Desde la firma sostienen que la meta no es reemplazar el talento creativo de los diseñadores, sino automatizar tareas mecánicas repetitivas como la generación de código base o la optimización de activos gráficos secundarios.",
+          "Sin embargo, desarrolladores independientes han alertado sobre los riesgos de saturar la industria con contenidos clonados o generados mediante procesos automatizados, lo que podría desmotivar el trabajo artesanal de los equipos.",
+          "El sector afronta un dilema estructural: mientras los jugadores demandan mapas más detallados e hiperrealistas, los costes financieros amenazan la sostenibilidad económica de los grandes estudios."
         ],
-        "whatHappened": "GTA VI ha superado todos los récords de ventas históricos en el sector del entretenimiento.",
-        "whyItMatters": "Consolida al videojuego como el medio de entretenimiento más lucrativo y relevante de la actualidad.",
-        "perspectives": "La industria lo ve como un motor económico vital; los analistas advierten que este éxito pone el listón casi inalcanzable para otros estudios."
+        "whatHappened": "Directivos de Sony abogan por la integración de IA generativa para abaratar los costes de creación en consolas de última generación.",
+        "whyItMatters": "Define cómo se estructurarán los presupuestos y puestos de trabajo en la industria del entretenimiento interactivo en los próximos años.",
+        "perspectives": "Las grandes tecnológicas buscan frenar la escalada de costes; creativos y sindicatos advierten sobre la precarización y la pérdida de originalidad."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026354011/rockstar-anuncia-las-ventas-de-gta-6-es-el-mayor-estreno-de-la-historia-del-entretenimiento/",
-          "originalTitle": "Rockstar anuncia las ventas de GTA 6: es el mayor estreno de la historia del entretenimiento"
+          "url": "https://vandal.elespanol.com/noticia/2026354011/un-directivo-de-playstation-cree-que-la-ia-puede-ser-la-cura-para-los-presupuestos-desorbitados-en-videojuegos/",
+          "originalTitle": "Un directivo de PlayStation cree que la IA puede ser la cura para los presupuestos desorbitados en videojuegos"
+        },
+        {
+          "name": "3DJuegos",
+          "bias": "center",
+          "url": "https://www.3djuegos.com/ps5/noticias/hay-contenido-que-suficiente-jefe-sony-tiene-claro-quiere-ia-no-para-hacer-juegos-especiales",
+          "originalTitle": "\"Ya no compites solo con las plataformas\". El jefe de Sony tiene claro para qué quiere la IA"
         }
       ]
     },
@@ -511,38 +529,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "imageUrl": "https://i.blogs.es/babbcb/tac/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Investigación técnica basada en ingeniería inversa de software. Los medios reportan el hallazgo de Rtings de forma objetiva, señalando la falta de ética de los fabricantes.",
+      "biasAnalysis": "Avance científico validado por equipos médicos oncológicos y respaldado por investigaciones clínicas nacionales.",
       "es": {
-        "headline": "Investigación revela que fabricantes de televisores 'trucan' el software para obtener mejores reseñas",
-        "summary": "Marcas como Samsung, LG y Hisense habrían incluido código específico para detectar pruebas de rendimiento y mejorar artificialmente la imagen.",
+        "headline": "Investigadores españoles emplean Inteligencia Artificial para detectar la desnutrición en pacientes con cáncer",
+        "summary": "El análisis automatizado de tomografías computarizadas permite identificar precozmente la pérdida muscular y adaptar el tratamiento médico.",
         "fullArticle": [
-          "Una investigación llevada a cabo por el prestigioso medio especializado Rtings ha destapado un escándalo en la industria de los televisores. Al analizar el firmware interno de varios modelos de gama alta, los ingenieros descubrieron líneas de código que mencionaban explícitamente el nombre de 'Rtings' junto a parámetros de sus pruebas de medición. Esto sugiere que los televisores están programados para reconocer cuándo están siendo examinados.",
-          "Cuando el software detecta los patrones de prueba utilizados por los analistas, el televisor activa un modo de rendimiento 'ultra-optimizado' que no está disponible para el usuario común en condiciones normales. Esto permite que el dispositivo muestre niveles de brillo, precisión de color y contraste muy superiores a los que realmente ofrece en una sala de estar convencional, engañando así a los compradores potenciales.",
-          "Las marcas señaladas, entre las que se encuentran gigantes como Samsung, LG, Hisense y TCL, han reaccionado de diversas maneras. Algunas alegan que se trata de 'optimizaciones de calidad', mientras que otras han guardado silencio. Sin embargo, la evidencia técnica es sólida: el televisor cambia su comportamiento de forma drástica solo cuando detecta las herramientas de medición específicas de los laboratorios de pruebas.",
-          "Este hallazgo pone en duda la validez de muchas de las reseñas publicadas en los últimos años. Los expertos recomiendan ahora a los consumidores buscar análisis que utilicen métodos de prueba menos predecibles o que realicen mediciones tras periodos prolongados de uso, donde estos 'trucos' de software suelen desactivarse para evitar daños en el panel por sobrecalentamiento."
+          "Un equipo multidisciplinar de investigadores españoles ha desarrollado un sistema de inteligencia artificial capaz de diagnosticar con precisión el deterioro muscular y la desnutrición en pacientes oncológicos mediante el examen de TAC rutinarios.",
+          "La pérdida de masa muscular (sarcopenia) es una complicación frecuente que afecta a casi la mitad de las personas tratadas por tumores digestivos, reduciendo la efectividad de las terapias y elevando la toxicidad de los fármacos.",
+          "Gracias a los algoritmos de visión por computador, la herramienta analiza automáticamente los escáneres tomográficos sin añadir pruebas adicionales ni demoras diagnósticas, alertando al personal de nutrición desde la primera consulta.",
+          "Los ensayos clínicos iniciales confirman que la intervención nutricional temprana basada en estos diagnósticos automatizados mejora significativamente la tolerancia a la quimioterapia y la calidad de vida de los enfermos."
         ],
-        "whatHappened": "Se ha descubierto que los televisores detectan las pruebas de los analistas para falsear sus resultados de calidad.",
-        "whyItMatters": "Afecta a la confianza del consumidor y demuestra prácticas poco éticas para inflar las notas en las comparativas de productos.",
-        "perspectives": "Los analistas denuncian el engaño; los fabricantes intentan justificarlo como una mejora técnica del software."
+        "whatHappened": "Un proyecto médico nacional aplica IA sobre escáneres de TAC para anticipar la desnutrición muscular en enfermos de cáncer.",
+        "whyItMatters": "Permite personalizaciones terapéuticas precoces que mejoran las tasas de recuperación y la resistencia a los tratamientos agresivos.",
+        "perspectives": "Los profesionales de la oncología destacan la utilidad práctica de reintegrar datos médicos ya existentes mediante herramientas de análisis predictivo."
       },
       "sources": [
         {
-          "name": "The Verge",
-          "bias": "center",
-          "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-          "originalTitle": "It sure looks like LG tried to cheat on TV benchmarks earlier this year"
-        },
-        {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/televisores/teles-querian-sacar-sobresaliente-reviews-investigacion-ha-descubierto-que-algunas-solo-mejoraban-cuando-las-examinaban",
-          "originalTitle": "Las teles querían sacar sobresaliente en las reviews. Una investigación ha descubierto que algunas solo mejoraban cuando las examinaban"
+          "url": "https://www.xataka.com/medicina-y-salud/desnutricion-enemigo-silencioso-cancer-equipo-espanol-quiere-usar-ia-tac-para-detectarla-cuanto-antes",
+          "originalTitle": "La desnutrición es un enemigo silencioso del cáncer. Un equipo español quiere usar IA y los TAC para detectarla cuanto antes"
         }
       ]
     },
@@ -552,26 +564,26 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "verdict": "viral_sin_confirmar",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia científica de alto impacto. El medio reporta la afirmación de OpenAI con cautela, esperando la verificación por pares de la comunidad matemática.",
+      "biasAnalysis": "Anuncio corporativo de alto impacto de OpenAI pendiente de revisión por pares independiente por parte de la comunidad matemática internacional.",
       "es": {
-        "headline": "OpenAI afirma haber resuelto uno de los 'Problemas del Milenio' en matemáticas",
-        "summary": "La compañía asegura que su nueva IA ha superado un desafío matemático que ha eludido a los expertos durante décadas.",
+        "headline": "OpenAI afirma haber resuelto otro célebre problema matemático del milenio mediante IA",
+        "summary": "La tecnológica asegura que sus nuevos modelos de razonamiento avanzado han formulado una demostración inédita frente a un reto histórico.",
         "fullArticle": [
-          "OpenAI ha sacudido a la comunidad científica al anunciar que uno de sus modelos de inteligencia artificial más avanzados ha logrado resolver uno de los prestigiosos Problemas del Milenio. Estos desafíos, planteados por el Instituto Clay de Matemáticas, cuentan con una recompensa de un millón de dólares cada uno y son considerados los pilares de la matemática moderna que aún no han sido descifrados.",
-          "Aunque la compañía no ha especificado de inmediato cuál de los problemas ha sido resuelto (entre los que se encuentran la Hipótesis de Riemann o la Conjetura de Birch y Swinnerton-Dyer), aseguran que la solución ha sido generada de forma autónoma por la IA. El modelo habría desarrollado una demostración lógica completa que ahora está siendo revisada por matemáticos de primer nivel mundial.",
-          "De confirmarse, este hito marcaría un antes y un después en la historia de la ciencia. Hasta ahora, la IA se había mostrado eficaz en tareas creativas y de programación, pero la resolución de problemas teóricos de esta magnitud requiere una capacidad de abstracción y razonamiento lógico que se creía exclusiva del cerebro humano. Este avance situaría a la IA no solo como una herramienta, sino como un colaborador científico capaz de expandir las fronteras del conocimiento.",
-          "La comunidad matemática internacional ha recibido la noticia con una mezcla de escepticismo y fascinación. Muchos expertos advierten que las demostraciones matemáticas complejas pueden contener errores sutiles que la IA podría haber pasado por alto. El proceso de verificación por pares podría tardar meses o incluso años, pero el simple hecho de que una IA sea capaz de proponer una solución coherente ya es un salto tecnológico sin precedentes."
+          "OpenAI ha anunciado públicamente que sus sistemas avanzados de razonamiento matemático han logrado resolver uno de los célebres Problemas del Milenio, desafíos complejos que han permanecido sin respuesta durante décadas.",
+          "De confirmarse mediante la preceptiva revisión académica por pares, el logro supondría un hito histórico en la capacidad de la inteligencia artificial para generar conocimiento teórico original en ciencias puras.",
+          "Comunidades de matemáticos han recibido el anuncio con cautela, señalando que las demostraciones complejas requieren meses de verificación minuciosa para descartar sesgos o fallos lógicos sutiles en los pasos de la prueba.",
+          "El avance reaviva el debate científico sobre la transición desde modelos lingüísticos puramente predictivos hacia verdaderos asistentes de investigación autónoma."
         ],
-        "whatHappened": "OpenAI afirma que su IA ha resuelto un problema matemático histórico de extrema complejidad.",
-        "whyItMatters": "Podría acelerar avances en criptografía, física y computación de forma exponencial.",
-        "perspectives": "OpenAI lo presenta como el inicio de la era de la IA científica; los matemáticos piden cautela y pruebas rigurosas."
+        "whatHappened": "OpenAI sostiene que sus nuevos modelos de Inteligencia Artificial han hallado la solución a un problema matemático abierto histórico.",
+        "whyItMatters": "Demuestra la expansión del potencial de la IA desde tareas operativas hacia el descubrimiento de teorías científicas de vanguardia.",
+        "perspectives": "La empresa celebra el progreso técnico; investigadores independientes exigen prudencia hasta que la prueba sea validada minuciosamente."
       },
       "sources": [
         {
@@ -589,38 +601,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/HYAKBDNIYZHVXJFMK562DC2PF4.jpeg?auth=fb0b27f7ac8e3fb584df2abaf880f2e6aeea687d0bd144aa1070f5bc603f1d0d",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/CU3TUPVBO5KUDI2IFFVBVKQWXM.jpg?auth=5972c381a340aec72967a65a01dce54a2b2345a5f77fb882b7f87cfb21608343",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo estándar que agrupa los eventos más relevantes del día en la liga española y competiciones internacionales.",
+      "biasAnalysis": "Crónica deportiva objetiva sobre la última jornada liguera y los principales enfrentamientos en el fútbol europeo.",
       "es": {
-        "headline": "Mourinho recupera su once de gala para Riazor y tensión en el Camp Nou con Marc Márquez",
-        "summary": "El Real Madrid vuelve a su alineación principal tras las rotaciones en Copa, mientras que el piloto de MotoGP fue abucheado en Barcelona.",
+        "headline": "El Real Madrid visita Riazor en plena lucha por la cabeza liguera y el Atlético consolida su racha",
+        "summary": "Resumen de lo más destacado de la jornada: triunfo del Atlético ante el Celta y máxima expectación por el duelo en A Coruña.",
         "fullArticle": [
-          "El Real Madrid de José Mourinho se prepara para su visita a Riazor con el regreso de todas sus estrellas. Tras una rotación extrema en el partido de Copa del Rey contra el Ávila, el técnico portugués volverá a contar con Mbappé, Bellingham y Valverde desde el inicio. El objetivo es mantener el liderato en una Liga EA Sports que entra en su fase más exigente antes del parón navideño.",
-          "En Barcelona, la noticia ha saltado fuera del césped. El piloto Marc Márquez fue recibido con pitos y abucheos por un sector del público en el Camp Nou. El motivo parece ser la reciente celebración de su título mundial con la bandera de España, lo que provocó gritos de 'Independencia' por parte de algunos aficionados. El club blaugrana ha intentado restar importancia al incidente, calificándolo de hecho aislado.",
-          "En la jornada de hoy, el Rayo Vallecano y el Málaga se enfrentan en un duelo directo por la permanencia, con ambos equipos necesitados de puntos para salir de la zona baja de la tabla. Por otro lado, el mundo del motor se ha visto sacudido por la condena al piloto Joey Mawson por agresión sexual a una enfermera, un caso que ha generado una fuerte condena institucional en la Fórmula 1.",
-          "Finalmente, en el ámbito internacional, Thierry Henry ha sorprendido a sus seguidores al mostrar su imponente estado físico a los 49 años. El exjugador del Barça ha revelado sus estrictas rutinas de entrenamiento, asegurando que disfruta del desafío físico tanto como en su etapa profesional. En la Conference League, la preocupación se centra en el portero Svedkauskas, quien perdió el conocimiento tras un fuerte golpe en el último encuentro."
+          "La jornada de LaLiga EA Sports deja como gran foco de atención el duelo entre el Deportivo de la Coruña y el Real Madrid en el estadio de Riazor. El conjunto blanco busca sumar tres puntos fundamentales para no ceder terreno en lo más alto de la clasificación antes del parón navideño.",
+          "Por su parte, el Atlético de Madrid logró una importante victoria basada en la efectividad defensiva frente al Celta de Vigo, con tantos firmados por Marcos Llorente y Hancko que consolidan la dinámica positiva del equipo dirigido por Diego Simeone.",
+          "En el plano internacional, destaca la severa crisis del Manchester United en la Premier League tras sufrir una nueva derrota frente al Arsenal que le deja situado en la última posición del campeonato británico en vísperas de las fechas navideñas.",
+          "La jornada en el baloncesto de la Liga Endesa confirmó el sólido liderato del Real Madrid tras conseguir su decimotercera victoria consecutiva apuntalada por la actuación decisiva de Walter Tavares."
         ],
-        "whatHappened": "El Real Madrid recupera a sus titulares; Marc Márquez es abucheado en el Camp Nou y Henry sorprende con su físico.",
-        "whyItMatters": "Muestra la actualidad deportiva mezclada con tensiones políticas y sociales que afectan a los deportistas de élite.",
-        "perspectives": "La prensa deportiva se centra en lo táctico (Mourinho) y en la polémica social (Márquez)."
+        "whatHappened": "Resumen de los marcadores más relevantes de la jornada liguera nacional e internacional.",
+        "whyItMatters": "Define las posiciones en las tablas clasificatorias de fútbol y baloncesto antes de los compromisos de fin de año.",
+        "perspectives": "Los cronistas destacan la contundencia de las áreas en el triunfo rojiblanco y el ambiente festivo de la afición en Riazor."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/mourinho-vuelve-al-plan-a-f202612-n/",
-          "originalTitle": "Mourinho vuelve al plan A"
+          "url": "https://as.com/futbol/primera/deportivo-de-la-coruna-real-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202612-d/",
+          "originalTitle": "Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo"
         },
         {
-          "name": "Marca",
+          "name": "AS Deportes",
           "bias": "center",
-          "url": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html",
-          "originalTitle": "Henry presume de físico con 49 años y revela sus entrenamientos"
+          "url": "https://as.com/futbol/simeone-recupera-el-cholismo-f202612-n/",
+          "originalTitle": "El Atleti se levanta en Cholismo"
         }
       ]
     }
