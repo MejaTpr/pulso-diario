@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T14:30:10.459Z",
-  "dailyDigest": "La política española avanza hacia la investidura con pactos entre PP y Vox en las Cortes, mientras la Lotería de Navidad riega Aranda de Duero. En el plano global y tecnológico, crecen las tensiones comerciales por chips de IA y Microsoft sufre incidencias generalizadas en Xbox.",
+  "generatedAt": "2026-12-22T22:40:00.068Z",
+  "dailyDigest": "La política española vive una jornada de relevos institucionales con el nombramiento de Cayetana Álvarez de Toledo para presidir el Congreso. En el ámbito internacional, la justicia argentina dicta sentencia por la muerte de Maradona mientras SpaceX marca un hito histórico en la carrera espacial.",
   "articles": [
     {
       "id": "esp-1",
@@ -9,33 +9,33 @@
       "importance": 5,
       "readMinutes": 4,
       "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978787044637.jpg",
+      "verdict": "contrastado",
+      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/cayetana-martes-U209789089590FB-U4010123643820YD-1200x840@diario_abc.jpg",
       "biasDistribution": {
         "left": 2,
-        "center": 2,
+        "center": 1,
         "right": 2
       },
-      "biasAnalysis": "La cobertura oscila entre el énfasis progresista en la falta de programa común y cesiones de sillones, frente al enfoque conservador que prioriza la solidez de la mayoría numérica para desbancar la etapa anterior.",
+      "biasAnalysis": "La noticia es un hecho institucional confirmado. Los medios de izquierda subrayan el perfil 'aristocrático' y 'radical' de la candidata, mientras que la derecha destaca su capacidad intelectual y el giro estratégico de Feijóo.",
       "es": {
-        "headline": "PP y Vox encarrilan la investidura de Feijóo y acuerdan el control de las Cortes sin cerrar el programa de gobierno",
-        "summary": "Alberto Núñez Feijóo asegura el respaldo de Vox para la Mesa del Congreso y su investidura, aunque Santiago Abascal avisa de que el acuerdo de legislatura sigue sin firmarse.",
+        "headline": "Cayetana Álvarez de Toledo presidirá el Congreso tras el acuerdo entre PP y Vox",
+        "summary": "Alberto Núñez Feijóo designa a la diputada por Madrid para liderar la Cámara Baja en la nueva legislatura.",
         "fullArticle": [
-          "El panorama político nacional entra en una fase decisiva tras los últimos contactos entre el Partido Popular y Vox. Ambas formaciones han alcanzado un acuerdo inicial para conformar las Mesas del Congreso de los Diputados y del Senado, designando a Cayetana Álvarez de Toledo para presidir la Cámara Baja y manteniendo a Pedro Rollán al frente de la Cámara Alta. Este entendimiento institucional garantiza una mayoría parlamentaria de derechas en el inicio del nuevo ciclo legislativo.",
-          "Sin embargo, el frente programático permanece abierto. El líder de Vox, Santiago Abascal, ha asegurado públicamente que la investidura de Alberto Núñez Feijóo está garantizada numéricamente, pero ha advertido de que su formación podría presentarse a la ronda de consultas con el Rey sin haber rubricado un acuerdo programático exhaustivo ni haber resuelto si se integrará en el futuro Consejo de Ministros.",
-          "Las negociaciones se desarrollan en paralelo a movimientos en plazas estratégicas como Ceuta, donde el Partido Popular ha flexibilizado su relación con la formación de Abascal para facilitar acuerdos presupuestarios. En las filas populares insisten en transmitir una imagen de estabilidad institucional, mientras que los equipos negociadores de Vox sostienen que los asuntos de mayor fricción ideológica todavía están sobre la mesa.",
-          "Desde los partidos que componen el bloque progresista saliente se critica este acercamiento como un reparto de puestos sin un proyecto transparente para el país. En las próximas jornadas, las conversaciones deberán concretar si el respaldo parlamentario derivará en un gabinete monocolor del PP con apoyos puntuales o en una coalición formal con ministros de ambas fuerzas."
+          "El líder del Partido Popular, Alberto Núñez Feijóo, ha despejado la incógnita sobre la tercera autoridad del Estado al proponer a Cayetana Álvarez de Toledo como presidenta del Congreso de los Diputados. Esta decisión se produce apenas 24 horas después de que el PP y Vox sellaran un acuerdo para el control de las Mesas de ambas cámaras, asegurando así una mayoría conservadora en los órganos de gobierno del Parlamento.",
+          "Álvarez de Toledo, que ya ejerció como portavoz del grupo parlamentario popular, regresa a la primera línea institucional con un perfil marcado por su dialéctica incisiva y su firme defensa del constitucionalismo frente a los movimientos independentistas. Por su parte, Pedro Rollán se mantendrá al frente del Senado, consolidando el dominio territorial y legislativo de la formación popular tras los últimos resultados electorales.",
+          "La reacción de la oposición no se ha hecho esperar. Desde el PSOE, Francina Armengol ha calificado el nombramiento de 'sectario' y 'radical', augurando una legislatura de alta tensión parlamentaria. Los socios habituales del bloque de investidura saliente también han criticado la elección, viéndola como una concesión ideológica directa a las exigencias de Vox para facilitar la investidura de Feijóo.",
+          "A pesar de las críticas, el Partido Popular defiende que la elección de Álvarez de Toledo responde a la necesidad de recuperar el prestigio de las instituciones y garantizar un debate riguroso. La votación oficial tendrá lugar en la sesión constitutiva de las Cortes, donde se espera que la mayoría absoluta conformada por PP y Vox ratifique el nombramiento sin contratiempos."
         ],
-        "whatHappened": "PP y Vox sellaron un acuerdo para presidir el Congreso y el Senado, garantizando los votos para Feijóo, aunque persisten desacuerdos en el pacto de gobierno.",
-        "whyItMatters": "Determina quién dirigirá las instituciones legislativas del Estado y define la estabilidad del próximo Ejecutivo nacional.",
-        "perspectives": "La izquierda censura concesiones a la ultraderecha; los medios de centro y derecha destacan el pragmatismo numérico para facilitar la alternancia."
+        "whatHappened": "Feijóo ha elegido a Cayetana Álvarez de Toledo para presidir el Congreso y a Pedro Rollán para el Senado.",
+        "whyItMatters": "Define el tono de la legislatura y asegura el control de la agenda legislativa por parte del bloque de centroderecha.",
+        "perspectives": "La izquierda lo ve como una radicalización del PP; la derecha como una apuesta por la excelencia intelectual y la firmeza institucional."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-          "originalTitle": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático"
+          "url": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
+          "originalTitle": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados"
         },
         {
           "name": "elDiario.es",
@@ -44,28 +44,22 @@
           "originalTitle": "Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso"
         },
         {
-          "name": "20Minutos Nacional",
+          "name": "20Minutos",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/pp-presidira-congreso-senado-tras-alcanzar-un-pacto-con-vox_7076226_0.html",
-          "originalTitle": "El PP presidirá el Congreso y el Senado tras alcanzar un pacto con Vox"
-        },
-        {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-22/constitucional-ley-valenciana-prioridad-nacional_4492052/",
-          "originalTitle": "El Constitucional suspende la ley valenciana con la \"prioridad nacional\" tras el recurso del Gobierno"
+          "url": "https://www.20minutos.es/nacional/feijoo-propone-cayetana-alvarez-toledo-para-presidir-congreso-pedro-rollan-para-senado_7076348_0.html",
+          "originalTitle": "Cayetana Álvarez de Toledo será la presidenta del Congreso y Pedro Rollán repetirá en el Senado"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html",
-          "originalTitle": "\"La investidura está hecha\": Abascal garantiza su apoyo a Feijóo pero mantiene en el aire la \"posición de Vox después\""
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a7445e4d4d8352d8b4596.html",
+          "originalTitle": "El PSOE y Frente Amplio cargan Álvarez de Toledo tildándola de 'derecha radical'"
         },
         {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/ultima-hora-sobre-actualidad-politica-directo-negociaciones-pp-vox-20261221112606-di.html",
-          "originalTitle": "Última hora de las negociaciones de PP y Vox: segunda reunión en Moncloa para el traspaso de poderes y la convalidación de decretos por la Diputación Permanente del Congreso"
+          "url": "https://www.abc.es/espana/cayetana-alvarez-toledo-presidira-congreso-diputados-20261222130208-nt.html",
+          "originalTitle": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados"
         }
       ]
     },
@@ -75,51 +69,51 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/06/10/6a2983d225d6c5-44702710.webp",
+      "verdict": "opinativo",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/3OET4JHESFF5ZHIRP2UJVKFT3E.jpg?auth=f205449a7caa4a882dd91456a796d86bf24295682c747bac8e71ffc30d84b04d",
       "biasDistribution": {
-        "left": 0,
-        "center": 4,
-        "right": 0
+        "left": 2,
+        "center": 1,
+        "right": 1
       },
-      "biasAnalysis": "El Gobierno fundamenta la medida de gracia en la protección institucional, mientras la oposición y la acusación particular denuncian impunidad y anuncian recursos judiciales inmediatos.",
+      "biasAnalysis": "La información sobre el pacto en Ceuta es factual, pero las implicaciones sobre la investidura nacional son interpretativas. La izquierda enfatiza la ruptura del 'cordón sanitario', mientras la derecha lo justifica por estabilidad presupuestaria.",
       "es": {
-        "headline": "El Gobierno en funciones aprueba el indulto a Álvaro García Ortiz y la oposición anuncia acciones legales",
-        "summary": "El Ejecutivo defiende el perdón al ex fiscal general para reparar lo que considera un fallo desproporcionado, mientras González Amador recurrirá ante el Tribunal Supremo.",
+        "headline": "El PP normaliza relaciones con Vox en Ceuta para asegurar los presupuestos",
+        "summary": "Juan Vivas rompe el veto histórico a la formación de Abascal ante la necesidad de estabilidad financiera en la ciudad autónoma.",
         "fullArticle": [
-          "El Consejo de Ministros en funciones ha tramitado la concesión del indulto a Álvaro García Ortiz, tras la condena judicial impuesta al anterior titular de la Fiscalía General del Estado por el delito de revelación de secretos. El Ejecutivo sostiene formalmente que la actuación del jurista buscó salvaguardar el prestigio del ministerio público y califica la respuesta penal previa como manifiestamente desproporcionada.",
-          "El propio García Ortiz ha manifestado públicamente su satisfacción por la decisión administrativa, valorándola como un desagravio ante un procedimiento que calificó de profundamente injusto. La resolución gubernamental pone punto final a la vía ejecutiva de la condena, pero reabre una intensa pugna jurídica en los tribunales ordinarios.",
-          "Por su parte, Alberto González Amador, parte acusadora en la causa de origen, ha comunicado a través de su representación legal la interposición inmediata de un recurso contencioso-administrativo ante la Sala Tercera del Tribunal Supremo para impugnar el real decreto. La defensa sostiene que la medida de gracia carece de motivación objetiva y vulnera preceptos legales básicos.",
-          "La oposición parlamentaria, encabezada por PP y Vox, ha criticado duramente el indulto calificándolo como un acto que consuma la desprotección judicial en favor de afines políticos. La convalidación del texto y el eventual pronunciamiento del Supremo marcarán los límites competenciales de un Ejecutivo en fase de transición."
+          "En un giro político significativo, el presidente de Ceuta, Juan Vivas (PP), ha anunciado la apertura de negociaciones con Vox para garantizar la aprobación de los presupuestos de 2027. Este movimiento supone el fin del 'cordón sanitario' que el propio Vivas había defendido durante años, llegando a declarar a Santiago Abascal como persona 'non grata' en el pasado.",
+          "Vivas ha justificado este acercamiento argumentando que las cuentas públicas son 'inviables' sin el apoyo de la formación de derecha, especialmente tras la presión migratoria sufrida por la ciudad. Asegura, no obstante, que este pacto no dañará la convivencia multicultural de Ceuta, un pilar fundamental de su discurso político previo.",
+          "A nivel nacional, Santiago Abascal ha confirmado que la investidura de Alberto Núñez Feijóo está 'garantizada', aunque advierte que podrían llegar a la ronda de consultas con el Rey sin un acuerdo programático cerrado. Vox mantiene la incógnita sobre si exigirá entrar en el Gobierno o si se limitará a un apoyo externo condicionado.",
+          "Este escenario en Ceuta se interpreta como un laboratorio de lo que podría ser la gobernabilidad en España. Mientras el PP busca proyectar una imagen de centralidad, la realidad de los números parlamentarios le obliga a estrechar lazos con Vox, un equilibrio que será puesto a prueba en las próximas semanas durante el traspaso de poderes."
         ],
-        "whatHappened": "El Gobierno indultó al ex fiscal general Álvaro García Ortiz y la parte perjudicada anunció un recurso de impugnación ante el Tribunal Supremo.",
-        "whyItMatters": "Afecta a la separación de poderes, a los límites del indulto gubernamental y a la credibilidad de las altas instituciones del poder judicial.",
-        "perspectives": "El Ejecutivo arguye desproporción penal y defensa de la institución; la oposición conservadora lo tilda de uso partidista del Estado."
+        "whatHappened": "El PP de Ceuta pacta con Vox por primera vez para aprobar presupuestos, mientras Abascal confirma el apoyo a Feijóo.",
+        "whyItMatters": "Muestra la dependencia real del PP respecto a Vox para gobernar en distintos niveles de la administración.",
+        "perspectives": "La izquierda denuncia la 'entrega' del PP a la ultraderecha; el PP lo define como pragmatismo necesario para la estabilidad."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
-          "originalTitle": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio de la Fiscalía\""
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
+          "originalTitle": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España"
         },
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-ante-supremo_7076107_0.html",
-          "originalTitle": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/abascal-advierte-pp-vox-llegar-consultas-rey-acuerdo-investidura-feijoo_1_13753740.html",
+          "originalTitle": "Abascal advierte de que PP y Vox pueden llegar a las consultas con el rey sin acuerdo"
         },
         {
-          "name": "20Minutos Nacional",
+          "name": "20Minutos",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/feijoo-acusa-sanchez-cerrar-ocho-anos-impunidad-con-perdon-fiscal-general-promete-no-indultar-corruptos_7076091_0.html",
-          "originalTitle": "Feijóo acusa a Sánchez de cerrar \"ocho años de impunidad\" con el perdón al fiscal general y promete no indultar a corruptos"
+          "url": "https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada_7076735_0.html",
+          "originalTitle": "Abascal confirma que la investidura de Feijóo está garantizada"
         },
         {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-22/gobierno-marlaska-gran-cruz-orden-san-raimundo-penafort_4490572/",
-          "originalTitle": "El Gobierno premia a Marlaska concediéndole la Gran Cruz de la Orden de San Raimundo de Peñafort"
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a491ee85eceaa558b4571.html",
+          "originalTitle": "Vivas rompe el histórico veto a Vox en Ceuta para salvar los presupuestos"
         }
       ]
     },
@@ -130,143 +124,149 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/279f1ee5-ed4d-46e7-95f9-0998d24ee94f_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageUrl": "https://images.ecestaticos.com/OZ0v9Pt25DW8AXNWCVcho8gRQYY=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F9ab%2Fd60%2F1f1%2F9abd601f1a6828befc1faec354a45abf.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 1,
+        "left": 0,
+        "center": 2,
         "right": 1
       },
-      "biasAnalysis": "Hecho puramente informativo y financiero. Todos los medios coinciden en cifras, localidades y volumen histórico de premios repartidos por Loterías y Apuestas del Estado.",
+      "biasAnalysis": "Información legislativa técnica. Los medios de centro se enfocan en el contenido de las medidas, mientras que el medio de derecha destaca la tensión política entre los partidos durante la votación.",
       "es": {
-        "headline": "El número 11.076 riega de millones Aranda de Duero con el premio Gordo de la Lotería de Navidad",
-        "summary": "El Sorteo Extraordinario de 2026 reparte 2.870 millones de euros, con el primer premio vendido casi íntegramente en la localidad burgalesa.",
+        "headline": "Luz verde a la subida de las pensiones y a la prórroga del impuesto a la banca",
+        "summary": "La Diputación Permanente convalida decretos clave antes del cambio de Gobierno, con el apoyo parcial del PP y el rechazo de Vox.",
         "fullArticle": [
-          "El Sorteo Extraordinario de la Lotería de Navidad ha celebrado su tradicional cita anual este 22 de diciembre en el Teatro Real de Madrid, marcando un récord de masa dineraria repartida con 2.870 millones de euros distribuidos en premios en todo el país. La cifra supone un incremento de 98 millones de euros respecto al ejercicio precedente.",
-          "El codiciado primer premio, correspondiente al número 11.076 y agraciado con 400.000 euros al décimo (cuatro millones de euros a la serie), ha salido de los bombos al filo de las 11:30 de la mañana. La mayor parte de la fortuna se ha concentrado en Aranda de Duero (Burgos), donde se han consignado 202 series que suman 808 millones de euros.",
-          "Otras fracciones menores del Gordo se vendieron en administraciones de Cádiz, Málaga y Plasencia (Cáceres). El segundo premio correspondió al 41.078, mientras cuadrillas de trabajadores y clientes de distintos puntos de la geografía española celebraron las pedreas y quintos premios distribuidos.",
-          "El gasto medio estimado por habitante en este sorteo rozó los 73,3 euros, consolidando la campaña como el acontecimiento de juego más extendido socialmente en España. A partir de la tarde del mismo día, tras la verificación informática de las actas oficiales, ha quedado abierto el plazo de cobro de los décimos afortunados."
+          "En una de sus últimas sesiones antes del relevo ejecutivo, la Diputación Permanente del Congreso ha convalidado este martes varias medidas económicas de calado. Entre ellas destaca la subida de las pensiones contributivas para 2027, que ha contado con el respaldo del Partido Popular, desmarcándose de Vox, que ha votado en contra.",
+          "Asimismo, se ha aprobado la prórroga del impuesto extraordinario a la banca, una medida que ha salido adelante gracias al apoyo de Junts. Los ingresos derivados de este tributo, estimados en unos 1.400 millones de euros, se destinarán según el decreto a reforzar las políticas públicas de vivienda en todo el territorio nacional.",
+          "La sesión también ha servido para ampliar los permisos por nacimiento y fallecimiento, así como para prorrogar los descuentos en el transporte público. No obstante, en este último punto, el PP ha forzado una cláusula de revisión a mitad de año, supeditando la continuidad de las ayudas al rigor presupuestario y a la adhesión de las comunidades autónomas al abono único.",
+          "El debate ha estado marcado por un tono de 'ajuste de cuentas' entre el bloque saliente y el entrante. Mientras el PSOE defendía su legado social, el PP ha criticado duramente a la presidencia de la Cámara por haber puesto, a su juicio, la institución al servicio de los intereses del Gobierno de Pedro Sánchez durante la legislatura."
         ],
-        "whatHappened": "El sorteo de Navidad dejó 808 millones del primer premio (11.076) principalmente en Aranda de Duero.",
-        "whyItMatters": "Constituye un acontecimiento económico y social de enorme alcance en vísperas de las fiestas de invierno.",
-        "perspectives": "Cobertura unánime y festiva en todos los espectros informativos, combinada con datos del gasto per cápita."
+        "whatHappened": "Se aprueba la subida de pensiones, el impuesto a la banca y ayudas al transporte para 2027.",
+        "whyItMatters": "Afecta directamente al bolsillo de pensionistas y usuarios del transporte, además de marcar la política fiscal inmediata.",
+        "perspectives": "El Gobierno saliente lo ve como blindaje de derechos; el PP apoya el fondo pero critica las formas y exige control del gasto."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/loteria-de-navidad/gordo-loteria-navidad-2026-11-076_1_13740698.html",
-          "originalTitle": "El Gordo de la Lotería de Navidad 2026 es el 11.076"
-        },
-        {
-          "name": "Newtral (Verificación)",
+          "name": "20Minutos",
           "bias": "center",
-          "url": "https://www.newtral.es/datos-loteria-navidad/20261222/",
-          "originalTitle": "Datos de la Lotería de Navidad: los españoles gastan 73,3 euros de media y Madrid es donde más cae “El Gordo”"
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/congreso-da-luz-verde-subida-las-pensiones-impuesto-banca_7076779_0.html",
+          "originalTitle": "El Congreso da luz verde a la subida de las pensiones, el impuesto a la banca"
         },
         {
-          "name": "ABC",
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-22/congreso-convalida-impuesto-banca-autonomos-1tps_4492315/",
+          "originalTitle": "El Congreso aprueba la prórroga del impuesto a la banca con el apoyo de Junts"
+        },
+        {
+          "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.abc.es/espana/castilla-leon/gordo-navidad-deja-historico-premio-808-millones-20261222115133-nt.html",
-          "originalTitle": "El Gordo riega Aranda de Duero (Burgos) de millones, alegría y Ribera"
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html",
+          "originalTitle": "La Diputación Permanente convalida la subida de las pensiones con apoyo del PP"
         }
       ]
     },
     {
       "id": "esp-4",
       "category": "espana",
-      "importance": 3,
-      "readMinutes": 3,
+      "importance": 2,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b2a5cf9a8504mejorar-fondo-de-foto-10-webp.webp",
+      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/Diseno-sin-titulo-60-1024x576.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación empírica de un vídeo viral sacado de contexto con fines de confrontación ideológica y religiosa en redes sociales.",
+      "biasAnalysis": "Verificación técnica de imagen. Se identifica el uso de herramientas de IA para generar desinformación con tintes xenófobos durante un evento tradicional español.",
       "es": {
-        "headline": "Es falso que inmigrantes hayan quemado árboles de Navidad en Francia: el vídeo procede de Albania",
-        "summary": "Las imágenes difundidas en redes sociales durante la campaña navideña corresponden en realidad a protestas políticas celebradas en Tirana.",
+        "headline": "Desmentido: La imagen de niñas con hiyab en el Sorteo de Navidad es falsa",
+        "summary": "Verificadores confirman que la fotografía que circula en redes sociales fue generada mediante inteligencia artificial.",
         "fullArticle": [
-          "Durante las últimas semanas se ha intensificado en redes sociales y plataformas de mensajería una corriente de contenidos desinformativos que alertan sobre supuestos boicots violentos a las celebraciones navideñas en distintas ciudades de Europa. Uno de los vídeos con mayor viralidad mostraba a un grupo quemando elementos festivos urbanos, atribuido presuntamente a 'inmigrantes musulmanes en Francia'.",
-          "Las comprobaciones de geolocalización y contraste visual efectuadas por verificadores independientes han demostrado que la grabación no se realizó en ningún municipio francés. Las imágenes corresponden a la plaza Skanderbeg, situada en el centro neurálgico de Tirana, capital de Albania, durante unas manifestaciones de carácter opositor.",
-          "Los altercados originales tuvieron su origen en protestas vecinales y políticas contra el gobierno albanés, sin ninguna vinculación confesional ni relación con actos vandálicos de carácter anticristiano en territorio comunitario. Los elementos incendiados formaban parte del mobiliario temporal de dicha plaza durante las protestas.",
-          "Los expertos en alfabetización mediática recuerdan que en periodos festivos suele registrarse un repunte coordinado de grabaciones descontextualizadas para alimentar debates identitarios y crispación social. Ante este tipo de contenidos audiovisuales se recomienda acudir a fuentes de contraste fiables antes de amplificar su distribución."
+          "Durante la celebración del Sorteo Extraordinario de Navidad este 22 de diciembre, ha circulado con fuerza en redes sociales una imagen que supuestamente mostraba a varias niñas de San Ildefonso portando el hiyab (velo islámico). La imagen ha sido utilizada por diversos perfiles para generar mensajes de odio y críticas a la supuesta pérdida de tradiciones cristianas.",
+          "Sin embargo, tras un análisis técnico realizado por Newtral y otros verificadores, se ha confirmado que la imagen es 100% sintética. La fotografía presenta errores anatómicos típicos de la IA en las manos y los ojos de las niñas, además de una iluminación inconsistente con el escenario real del Teatro Real de Madrid.",
+          "Un detalle definitivo es la presencia de la marca de agua invisible 'SynthID', una tecnología de Google que identifica contenidos generados por inteligencia artificial. El origen de la imagen se ha rastreado hasta foros conocidos por la creación de contenido desinformativo diseñado para volverse viral durante eventos de gran audiencia.",
+          "Las autoridades y expertos en ciberseguridad recuerdan la importancia de contrastar este tipo de contenidos visuales antes de compartirlos, especialmente cuando apelan a emociones fuertes o prejuicios sociales. El Sorteo de Navidad de este año se ha desarrollado con total normalidad y sin cambios en la vestimenta tradicional de los niños participantes."
         ],
-        "whatHappened": "Se desmintió la autoría y la localización de un vídeo viral que atribuía a inmigrantes el incendio de adornos navideños en Francia.",
-        "whyItMatters": "Frena la difusión de falsedades diseñadas para polarizar a la sociedad sobre inmigración y religión en Navidad.",
-        "perspectives": "Plataformas de fact-checking documentan el origen exacto de los altercados en Albania para frenar la manipulación digital."
+        "whatHappened": "Una foto falsa de niñas con hiyab en la lotería se hizo viral; es una creación de IA.",
+        "whyItMatters": "Advierte sobre el uso de la IA para manipular la opinión pública y fomentar la polarización social.",
+        "perspectives": "Los verificadores actúan de forma neutral para señalar la falsedad técnica del contenido."
       },
       "sources": [
         {
-          "name": "Maldita.es (Verificación)",
+          "name": "Newtral",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261222/un-video-muestra-a-inmigrantes-africanos-y-musulmanes-prendiendo-fuego-a-decoraciones-navidenas-en-francia-durante-una-protesta-por-la-educacion/",
-          "originalTitle": "No, este vídeo no muestra a “inmigrantes africanos y musulmanes” prendiendo fuego a decoraciones navideñas en Francia: se grabó en Albania durante unas protestas contra el Gobierno"
+          "url": "https://www.newtral.es/no-ninas-sorteo-navidad-hiyab/20261222/",
+          "originalTitle": "Esta foto de niñas con hiyab en el Sorteo de Navidad de 2026 está hecha con IA"
         }
       ]
     },
     {
       "id": "int-1",
       "category": "internacional",
-      "importance": 5,
+      "importance": 4,
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/444c5b6bb8014584722854c473d6f80f2ae12862/972_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7e7a906a83f4cd18bcb6605132a8aaff",
       "biasDistribution": {
-        "left": 0,
+        "left": 1,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información económica y geopolítica equilibrada que refleja el desacuerdo conjunto de Beijing y Bruselas frente a las medidas unilaterales estadounidenses.",
+      "biasAnalysis": "Sentencia judicial firme. Los medios internacionales cubren el hecho con rigor, centrándose en las negligencias médicas probadas.",
       "es": {
-        "headline": "China y la Unión Europea critican las nuevas restricciones de Estados Unidos a la exportación de chips para IA",
-        "summary": "Beijing advierte de posibles contramedidas comerciales tras la aprobación en Washington de nuevas trabas tecnológicas que también inquietan a Europa.",
+        "headline": "Condenados seis miembros del equipo médico de Maradona por su muerte",
+        "summary": "Un tribunal argentino declara culpables a los profesionales que atendieron al astro por negligencia y omisión de cuidados.",
         "fullArticle": [
-          "La confrontación por el control de la cadena global de semiconductores ha sumado un nuevo capítulo de fricción diplomática. Tanto las autoridades chinas como representantes de la Unión Europea han manifestado su disconformidad ante la decisión de Estados Unidos de endurecer los controles para la exportación de circuitos integrados diseñados para inteligencia artificial.",
-          "El Ministerio de Comercio de China ha advertido formalmente de que adoptará las represalias necesarias en caso de que Washington continúe desplegando normativas que limiten el acceso de sus tecnológicas a componentes punteros. Por su parte, capitales europeas temen que la fragmentación del mercado de hardware penalice la competitividad de las industrias comunitarias.",
-          "La medida adoptada por los legisladores estadounidenses busca frenar la modernización militar y tecnológica de sus rivales estratégicos, imponiendo revisiones exhaustivas y autorizaciones previas a los fabricantes de microprocesadores más avanzados del sector.",
-          "El endurecimiento normativo coincide con un proceso de aceleración interna dentro de la industria tecnológica china, que ya está rediseñando modelos de algoritmos para optimizarlos sobre arquitecturas de fabricación doméstica y mitigar así la dependencia exterior."
+          "Seis años después del fallecimiento de Diego Armando Maradona, la justicia argentina ha dictado sentencia contra seis integrantes de su equipo médico. El tribunal ha concluido que los acusados incurrieron en graves negligencias y omisiones que derivaron en la muerte del futbolista en noviembre de 2020, mientras se recuperaba de una cirugía cerebral.",
+          "Tres de los acusados han sido condenados por 'homicidio con dolo eventual', al considerar que eran conscientes del riesgo de muerte y no actuaron para evitarlo. Los otros tres han sido hallados culpables de homicidio negligente. Entre los condenados se encuentran enfermeros y coordinadores médicos que supervisaban la internación domiciliaria del 'Diez'.",
+          "La sentencia subraya que el cuidado proporcionado fue 'deficiente e insuficiente', dejando al paciente a su suerte en un entorno que no contaba con el equipamiento necesario para una emergencia cardíaca. La familia de Maradona ha expresado su alivio tras conocer el fallo, aunque aseguran que seguirán luchando por la memoria del ídolo.",
+          "Este caso ha conmocionado a Argentina y al mundo del deporte, poniendo el foco en la responsabilidad profesional de los equipos médicos que atienden a figuras de alto perfil. Las penas definitivas se conocerán en los próximos días, cerrando así uno de los capítulos judiciales más mediáticos de la historia reciente del país."
         ],
-        "whatHappened": "China y la Unión Europea rechazaron el nuevo paquete de controles de exportación de microchips de inteligencia artificial decretado por Washington.",
-        "whyItMatters": "Condiciona las cadenas de suministro tecnológico mundiales y el desarrollo de centros de datos en todo el planeta.",
-        "perspectives": "Washington prioriza la seguridad nacional; la UE pide reglas claras de mercado multilateral y China amenaza con represalias comerciales."
+        "whatHappened": "Justicia argentina condena a 6 médicos/enfermeros por la muerte de Maradona.",
+        "whyItMatters": "Cierra un largo proceso judicial sobre la muerte de una de las figuras más icónicas del siglo XX.",
+        "perspectives": "La fiscalía pedía penas máximas; la defensa argumentó que el entorno de Maradona era ingobernable."
       },
       "en": {
-        "headline": "China and European Union Criticise US Curbs on Artificial Intelligence Chip Exports",
-        "summary": "Beijing cautions it will roll out countermeasures following Washington's legislative moves to tighten high-end technology exports.",
+        "headline": "Six medical team members convicted over Diego Maradona's death",
+        "summary": "An Argentine court has found healthcare professionals guilty of homicide and negligence in the 2020 passing of the football legend.",
         "fullArticle": [
-          "The diplomatic struggle over the semiconductor supply chain entered a more volatile phase as both China and the European Union voiced significant misgivings about Washington's newly ratified export controls on advanced artificial intelligence microchips.",
-          "China's Commerce Ministry underscored that it retains the right to implement proportional countermeasures should the United States continue enacting unilateral export restrictions. Concurrently, European policymakers remain wary that fractured supply chains could hinder continental innovation and disrupt integrated global commerce.",
-          "Legislators in Washington defend the regulatory measures as an indispensable tool for national defense, arguing that uncontrolled access to bleeding-edge computing power could inadvertently accelerate rival defense capabilities and state-sponsored cyber operations.",
-          "Analysts note that while the export controls are already impacting international tech trade, they are simultaneously prompting Chinese research firms to pivot aggressively towards optimizing domestic chip architectures to sustain their technological independence."
+          "Six years after the passing of Diego Armando Maradona, an Argentine court has delivered a landmark verdict against six members of his medical team. The judges concluded that the defendants were responsible for serious failings and inadequate care that led to the football legend's death in November 2020, following brain surgery.",
+          "Three defendants were found guilty of 'homicide with conditional intent by omission,' meaning they were aware of the life-threatening risks but failed to act. The remaining three were convicted of negligent homicide. The group includes nurses and medical coordinators who were tasked with supervising Maradona's home care during his recovery.",
+          "The court's ruling highlighted that the treatment provided was 'deficient and reckless,' effectively leaving the patient to his fate in an environment lacking the necessary equipment for a cardiac emergency. Maradona's family expressed a sense of justice being served, though they emphasized that the legal battle for his memory continues.",
+          "This case has deeply affected Argentina and the global sporting community, raising critical questions about professional accountability for high-profile medical teams. Final sentencing details are expected in the coming days, marking the end of one of the most followed legal sagas in recent history."
         ],
-        "whatHappened": "Both China and the European Union criticized new export curbs on AI chips introduced by the United States.",
-        "whyItMatters": "It reshapes international supply lines, technology trade agreements, and global advancements in high-end computing.",
-        "perspectives": "The US frames the curbs as national security imperatives, while international partners view them as disruptive to open global trade."
+        "whatHappened": "Argentine court convicts 6 medical staff for Maradona's death due to negligence.",
+        "whyItMatters": "It provides legal closure to the controversial death of a global cultural icon.",
+        "perspectives": "Prosecutors sought maximum penalties while defense lawyers argued Maradona's lifestyle made care impossible."
       },
       "vocab": [
         {
-          "term": "countermeasures",
-          "meaning": "contramedidas o represalias diplomáticas y comerciales"
+          "en": "Conditional intent",
+          "es": "Dolo eventual"
         },
         {
-          "term": "supply chain",
-          "meaning": "cadena de suministro o red de distribución de componentes"
+          "en": "Home care",
+          "es": "Internación domiciliaria"
         },
         {
-          "term": "bleeding-edge",
-          "meaning": "de vanguardia extrema o última tecnología disponible"
+          "en": "Reckless",
+          "es": "Temerario/Imprudente"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
+          "name": "BBC News",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "China and EU criticise US move to restrict AI chip exports"
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Six members of Maradona's medical team guilty of contributing to his death"
+        },
+        {
+          "name": "The Guardian",
+          "bias": "left",
+          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+          "originalTitle": "Six members of Diego Maradona’s medical team convicted over footballer’s death"
         }
       ]
     },
@@ -274,125 +274,131 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información procedente de diligencias judiciales y comunicados de organismos reguladores de consumo en Estados Unidos.",
+      "biasAnalysis": "Reporte de conflicto bélico. Se observa un equilibrio entre los avances militares ucranianos y la posibilidad diplomática de una tregua navideña.",
       "es": {
-        "headline": "La Comisión Federal de Comercio de EE. UU. demanda a Roblox por vulnerar la seguridad infantil",
-        "summary": "El regulador estadounidense acusa a la plataforma de videojuegos y a su consejero delegado de anteponer los ingresos a la protección de los menores.",
+        "headline": "Ucrania estrena misil balístico propio en vísperas de una posible tregua navideña",
+        "summary": "Zelensky confirma el primer ataque exitoso con tecnología nacional mientras se negocia un alto el fuego por las fiestas.",
         "fullArticle": [
-          "La Comisión Federal de Comercio de Estados Unidos (FTC, por sus siglas en inglés) ha interpuesto una demanda judicial contra la plataforma de entretenimiento digital Roblox y su consejero delegado, acusando a la corporación de realizar promesas engañosas respecto a la seguridad de los niños que participan en su ecosistema virtual.",
-          "El expediente legal detalla que la compañía habría priorizado intencionadamente la monetización de las cuentas y el incremento del volumen de negocio sobre la implementación de salvaguardas efectivas de moderación frente a abusos, estafas y accesos indebidos de adultos a espacios de menores.",
-          "Roblox, que reúne a decenas de millones de jugadores adolescentes y menores de edad a escala internacional, había asegurado en repetidas ocasiones contar con filtros automatizados e inspección manual suficiente para garantizar un entorno familiar seguro.",
-          "La acción judicial del regulador estadounidense podría traducirse en elevadas sanciones económicas y en la obligación vinculante de remodelar los algoritmos de interacción social y procesamiento de micropagos dentro de la plataforma."
+          "El presidente ucraniano, Volodímir Zelensky, ha anunciado un hito en la capacidad militar del país: el primer uso exitoso de un misil balístico de fabricación nacional contra un objetivo ruso. Este avance tecnológico busca reducir la dependencia de Ucrania del armamento occidental y equilibrar la balanza en el campo de batalla.",
+          "Simultáneamente, Rusia y Ucrania han intensificado sus ataques sobre infraestructuras críticas, especialmente puentes, en lo que los analistas consideran un intento de ganar posiciones antes de que entre en vigor una posible tregua navideña. Las negociaciones para este cese al fuego temporal están en marcha, buscando un respiro para la población civil durante las festividades ortodoxas.",
+          "Expertos consultados por medios internacionales sugieren que ambas partes necesitan esta pausa para reabastecerse y reorganizar sus filas tras meses de intensos combates. Sin embargo, el escepticismo impera, ya que treguas anteriores han sido violadas sistemáticamente por ambos bandos.",
+          "La comunidad internacional observa con cautela estos movimientos. Mientras que el nuevo misil ucraniano representa una escalada en la capacidad de respuesta, la tregua podría abrir una ventana de oportunidad para diálogos más profundos, aunque las posturas políticas siguen pareciendo irreconciliables a corto plazo."
         ],
-        "whatHappened": "La FTC demandó a Roblox y a su máximo responsable por engañar presuntamente a las familias sobre los sistemas de seguridad infantil.",
-        "whyItMatters": "Marca un precedente relevante para la regulación de plataformas de juego online orientadas a la infancia en todo el mundo.",
-        "perspectives": "El regulador denuncia negligencia interesada, mientras las plataformas digitales defienden la complejidad de moderar contenidos generados por millones de usuarios."
+        "whatHappened": "Ucrania usó su primer misil balístico propio; se negocia una tregua por Navidad.",
+        "whyItMatters": "Muestra la creciente autonomía militar de Ucrania y la posibilidad de un breve alivio humanitario.",
+        "perspectives": "Ucrania enfatiza su soberanía tecnológica; Rusia minimiza el impacto del nuevo armamento."
       },
       "en": {
-        "headline": "US Trade Agency Sues Roblox and CEO Over Alleged Child Safety Lapses",
-        "summary": "The Federal Trade Commission alleges the popular gaming platform misled parents and prioritized revenue over children's online protection.",
+        "headline": "Ukraine deploys new domestic ballistic missile ahead of potential Christmas truce",
+        "summary": "President Zelensky claims a successful strike with home-grown technology as ceasefire talks for the holidays continue.",
         "fullArticle": [
-          "The US Federal Trade Commission has filed a major lawsuit targeting gaming giant Roblox and its chief executive, alleging that the company made false and misleading representations regarding the scope of its child safety protocols.",
-          "According to regulatory filings, investigators determined that executive management routinely sidelined automated and manual safety checks whenever moderation requirements threatened platform engagement and microtransaction monetization.",
-          "Roblox has long framed itself as a secure, family-friendly sandbox, relying heavily on community moderation and parental control toggles to reassure parents across the globe about the safety of its vast virtual worlds.",
-          "The ongoing lawsuit could force significant regulatory changes, including steep monetary penalties and binding requirements to completely overhaul youth data handling and social communication frameworks within the ecosystem."
+          "Ukrainian President Volodymyr Zelensky has announced a significant milestone in the nation's military capabilities: the first successful deployment of a domestically produced ballistic missile against a Russian target. This technological breakthrough aims to decrease Ukraine's reliance on Western weaponry and shift the battlefield dynamics.",
+          "At the same time, both Russia and Ukraine have ramped up strikes on critical infrastructure, particularly bridges. Analysts view this as a strategic move to secure positions before a potential Christmas ceasefire takes effect. Negotiations for this temporary pause are ongoing, aiming to provide relief for civilians during the Orthodox holiday season.",
+          "Experts interviewed by international outlets suggest that both sides require this break to resupply and reorganize their forces after months of grueling combat. Nevertheless, skepticism remains high, as previous truces have been frequently violated by both parties.",
+          "The international community is watching these developments closely. While the new Ukrainian missile represents an escalation in strike capabilities, the proposed truce could offer a narrow window for diplomatic engagement, despite the fact that political stances remain deeply entrenched."
         ],
-        "whatHappened": "The US FTC filed a federal lawsuit against Roblox, citing misleading statements about youth protection.",
-        "whyItMatters": "It establishes crucial regulatory oversight for online safety standards in children's virtual environments worldwide.",
-        "perspectives": "Federal enforcers claim commercial negligence, whereas tech platforms stress the continuous technical challenge of content moderation at scale."
+        "whatHappened": "Ukraine successfully tested its first domestic ballistic missile; a holiday truce is being discussed.",
+        "whyItMatters": "It demonstrates Ukraine's growing military self-sufficiency and the potential for a brief humanitarian pause.",
+        "perspectives": "Ukraine highlights its technological sovereignty; Russia downplays the impact of the new weapon."
       },
       "vocab": [
         {
-          "term": "lawsuit",
-          "meaning": "demanda judicial o proceso legal formal"
+          "en": "Ceasefire",
+          "es": "Alto el fuego"
         },
         {
-          "term": "sidelined",
-          "meaning": "relegado, dejado en segundo plano u orillado"
+          "en": "Home-grown",
+          "es": "De fabricación nacional"
         },
         {
-          "term": "safeguards",
-          "meaning": "salvaguardas, protecciones o garantías operativas"
+          "en": "Entrenched",
+          "es": "Atrincherado/Inamovible"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
+          "name": "BBC News",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims"
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "What we know about Ukraine's new ballistic missile"
+        },
+        {
+          "name": "DW",
+          "bias": "center",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?"
         }
       ]
     },
     {
       "id": "int-3",
       "category": "internacional",
-      "importance": 4,
-      "readMinutes": 4,
+      "importance": 3,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Tratamiento prudente de un suceso con implicaciones de seguridad internacional, reflejando tanto las pesquisas locales como el desmentido oficial del Kremlin.",
+      "biasAnalysis": "Noticia sobre transacciones de la administración Trump. El enfoque es administrativo y legal, mencionando las críticas de sectores opositores sobre el valor real del inmueble.",
       "es": {
-        "headline": "Aumentan a veinte los fallecidos por una explosión en Serbia mientras Moscú rechaza cualquier implicación",
-        "summary": "Las autoridades balcánicas prosiguen la investigación del incidente sin descartar ninguna hipótesis, incluido un posible sabotaje.",
+        "headline": "Trump confirma la venta de un edificio histórico a su propia fundación",
+        "summary": "La administración vende la sede de la Cruz Roja cerca de la Casa Blanca por 25 millones de dólares para albergar su biblioteca presidencial.",
         "fullArticle": [
-          "El balance de víctimas mortales como consecuencia de una potente detonación ocurrida en territorio serbio ha ascendido a veinte personas, según los últimos informes hospitalarios y de los servicios de emergencia desplegados en la zona afectada.",
-          "Las autoridades de Belgrado mantienen abiertas todas las líneas de investigación judicial y policial, habiendo señalado que la hipótesis de un sabotaje contra infraestructuras estratégicas no puede ser descartada en este punto de los peritajes técnicos.",
-          "Desde la capital rusa, el portavoz del Kremlin ha calificado de totalmente infundadas las sugerencias emitidas por observadores regionales que apuntaban a una eventual responsabilidad de operativos vinculados a Moscú en el suceso.",
-          "La tensión en la región balcánica se ha visto incrementada por este trágico suceso, que coincide con un clima de profunda polarización diplomática y estrecha vigilancia sobre instalaciones de suministro clave en el este de Europa."
+          "Donald Trump ha confirmado un acuerdo para vender el histórico edificio de la Cruz Roja, situado a escasos metros de la Casa Blanca, a su propia fundación bibliotecaria. La operación se ha cerrado por un importe de 25 millones de dólares, una cifra que ha generado una intensa polémica en los círculos inmobiliarios de Washington.",
+          "Críticos y expertos aseguran que el precio de venta representa apenas una fracción del valor real de mercado de una propiedad de tal importancia histórica y ubicación privilegiada. Denuncian que la transacción podría constituir un conflicto de intereses al utilizar activos públicos para fines personales o fundacionales del presidente.",
+          "Por su parte, la administración Trump ha defendido la legalidad del proceso, asegurando que se han seguido todos los protocolos establecidos por la ley. Argumentan que la creación de la biblioteca presidencial en ese emplazamiento servirá para preservar el legado histórico de su mandato en un lugar emblemático.",
+          "Este movimiento se produce en un momento de gran actividad administrativa antes del cierre del año. La fundación de Trump ya ha comenzado los planes de remodelación del edificio, que se espera se convierta en un centro de peregrinación para sus seguidores y un archivo detallado de su paso por la presidencia."
         ],
-        "whatHappened": "El número de fallecidos en una explosión en Serbia se elevó a 20 mientras las autoridades investigan la causa.",
-        "whyItMatters": "Afecta a la estabilidad geopolítica de los Balcanes y a la seguridad de las infraestructuras estratégicas de la región.",
-        "perspectives": "Las autoridades locales investigan sin descartar sabotaje, mientras el Kremlin niega de plano cualquier relación con el siniestro."
+        "whatHappened": "Trump vendió un edificio público a su fundación por 25M$ para su biblioteca.",
+        "whyItMatters": "Plantea dudas sobre la ética en la gestión de patrimonio público y el uso de edificios históricos.",
+        "perspectives": "La administración dice que es legal; la oposición lo califica de 'regalo' con dinero público."
       },
       "en": {
-        "headline": "Death Toll Rises to Twenty in Serbia Explosion as Moscow Denies Responsibility",
-        "summary": "Serbian investigators continue probing the fatal blast, keeping sabotage as an active line of inquiry.",
+        "headline": "Trump confirms deal to sell historic building to his library foundation",
+        "summary": "The administration is selling the Red Cross headquarters near the White House for $25m to house his presidential library.",
         "fullArticle": [
-          "The total number of fatalities resulting from a severe explosion in Serbia has risen to twenty, local healthcare authorities and civil defense emergency teams confirmed in their latest casualty assessments.",
-          "Authorities in Belgrade have stated that investigators are currently pursuing multiple investigative avenues, refusing to rule out sabotage against sensitive regional infrastructure while forensic assessments remain underway.",
-          "In response to international speculation connecting Russian intelligence services to the disaster, the Kremlin dismissed the accusations as entirely groundless and lacking empirical substantiation.",
-          "The deadly incident has heightened security concerns across the Western Balkans, a territory already navigating intricate diplomatic dynamics amid wider regional geopolitical friction."
+          "Donald Trump has confirmed a deal to sell the historic Red Cross headquarters, located just steps away from the White House, to his own library foundation. The transaction was finalized for $25 million, a figure that has sparked intense controversy within Washington's real estate circles.",
+          "Critics and experts claim that the sale price represents only a fraction of the actual market value for a property of such historical significance and prime location. They argue that the deal could constitute a conflict of interest by using public assets for the president's personal or foundational purposes.",
+          "On the other hand, the Trump administration has defended the legality of the process, asserting that all protocols established by law were strictly followed. They maintain that establishing the presidential library at this site will serve to preserve the historical legacy of his term in an iconic setting.",
+          "This move comes during a period of high administrative activity before the end of the year. Trump's foundation has already begun remodeling plans for the building, which is expected to become a hub for his supporters and a detailed archive of his presidency."
         ],
-        "whatHappened": "At least 20 people died following a blast in Serbia with authorities investigating all scenarios.",
-        "whyItMatters": "It raises critical security concerns around key regional infrastructure across the Balkan corridor.",
-        "perspectives": "Serbian officials refuse to rule out foul play, while Russian officials condemn the allegations as completely baseless."
+        "whatHappened": "Trump sold a public building to his foundation for $25M for his library.",
+        "whyItMatters": "It raises ethical questions regarding the management of public heritage and potential conflicts of interest.",
+        "perspectives": "The administration claims it followed the law; critics call it a 'giveaway' of public assets."
       },
       "vocab": [
         {
-          "term": "death toll",
-          "meaning": "número total de fallecidos o balance de víctimas mortales"
+          "en": "Price tag",
+          "es": "Precio/Etiqueta de precio"
         },
         {
-          "term": "sabotage",
-          "meaning": "sabotaje o destrucción intencionada de bienes"
+          "en": "Fraction",
+          "es": "Fracción/Pequeña parte"
         },
         {
-          "term": "groundless",
-          "meaning": "infundado, sin base probatoria ni justificación"
+          "en": "Legacy",
+          "es": "Legado"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
+          "name": "BBC News",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Serbia blast death toll rises to 20 as Russia continues to deny involvement"
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Trump confirms deal to sell historic building near White House to his library foundation"
         }
       ]
     },
@@ -406,29 +412,35 @@
       "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Tendencia tecnológica y ciudadana ante la falta de una base de datos centralizada de incidentes informáticos en el país.",
+      "biasAnalysis": "Noticia de interés ciudadano sobre seguridad digital. Se destaca la iniciativa civil ante la falta de transparencia institucional en el registro de ciberataques.",
       "es": {
-        "headline": "Crean un registro ciudadano independiente para recopilar la oleada de ciberataques en España",
-        "summary": "Un programador pone en marcha una web comunitaria para mapear las brechas de seguridad tras incidentes que han afectado a millones de usuarios.",
+        "headline": "Un programador crea el primer registro público de ciberataques en España",
+        "summary": "Ante la oleada de hackeos a instituciones y empresas, la iniciativa ciudadana 'brechas.es' busca dar transparencia a la falta de datos oficiales.",
         "fullArticle": [
-          "En respuesta a la concatenación de incidentes cibernéticos que han sacudido a servicios esenciales y grandes empresas en España durante las últimas semanas, un desarrollador independiente ha lanzado un portal web abierto dedicado a registrar cada brecha de seguridad pública.",
-          "La iniciativa surge tras la preocupación ciudadana provocada por filtraciones que han afectado a pasarelas de pago bancario como Redsys, empresas logísticas como GLS o sistemas de transporte de Renfe, dejando al descubierto datos de millones de ciudadanos.",
-          "En la actualidad, España carece de un portal centralizado de acceso ciudadano donde se detallen cronológicamente las intrusiones notificadas a la Agencia de Protección de Datos, lo que genera confusión sobre el alcance real de cada filtración.",
-          "El proyecto se ha convertido en tendencia en comunidades informáticas y redes sociales, abriendo el debate sobre la necesidad de que los organismos públicos ofrezcan mayor transparencia en tiempo real frente al cibercrimen."
+          "España atraviesa una de las peores rachas de seguridad digital de su historia reciente, con ataques confirmados a la Agencia Tributaria, Redsys y Booking en las últimas semanas. Ante la ausencia de un registro oficial centralizado y accesible para el ciudadano, un programador independiente ha lanzado una web que recopila todos estos incidentes en tiempo real.",
+          "La plataforma, que ya se ha vuelto viral en círculos tecnológicos, permite a los usuarios consultar qué empresas han sufrido filtraciones de datos y qué tipo de información personal podría estar comprometida. Su creador argumenta que la opacidad de las instituciones solo beneficia a los ciberdelincuentes y deja desprotegidos a los usuarios.",
+          "Según datos de la Agencia Española de Protección de Datos (AEPD), en 2026 se han recibido más de 8.800 avisos de brechas de datos, lo que triplica las cifras del año anterior. La irrupción de la inteligencia artificial ha facilitado a los hackers la detección de vulnerabilidades, acelerando el ritmo de los ataques durante este mes de diciembre.",
+          "Expertos en ciberseguridad recomiendan a la población extremar las precauciones: cambiar contraseñas periódicamente, activar la verificación en dos pasos y desconfiar de correos electrónicos sospechosos. La iniciativa ciudadana pone en evidencia la necesidad de que el Estado asuma un papel más activo en la comunicación de estos riesgos."
         ],
-        "whatHappened": "Un informático creó una plataforma abierta para seguir los ciberataques en España ante la falta de un registro público central.",
-        "whyItMatters": "Permite a los usuarios comprobar qué servicios han sufrido incidentes que comprometen su privacidad financiera o personal.",
-        "perspectives": "Expertos en ciberseguridad valoran la transparencia comunitaria, aunque señalan la necesidad de verificación formal de las notificaciones."
+        "whatHappened": "Un desarrollador lanzó una web para seguir los ciberataques en España ante la falta de un registro oficial.",
+        "whyItMatters": "Permite a los ciudadanos saber si sus datos han sido robados y presiona a las autoridades para ser más transparentes.",
+        "perspectives": "El sector tech aplaude la iniciativa; las autoridades recuerdan que ya existen canales de denuncia oficiales aunque menos visibles."
       },
       "sources": [
         {
-          "name": "Xataka Magnet",
+          "name": "Xataka",
           "bias": "center",
           "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace, así que un programador los está recopilando todos en una web"
+          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace"
+        },
+        {
+          "name": "Newtral",
+          "bias": "center",
+          "url": "https://www.newtral.es/ciberataques-ola-ia-estafas/20261222/",
+          "originalTitle": "La IA acelera el descubrimiento de puntos débiles y siembra el calendario de ciberataques"
         }
       ]
     },
@@ -436,77 +448,71 @@
       "id": "vir-2",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Refleja el dilema de fondo entre la protección del derecho de autor y el acceso a la investigación académica frente al entrenamiento masivo de IA.",
+      "biasAnalysis": "Análisis de cultura digital. Se trata de un hecho confirmado (el cierre del servicio) con una reflexión sobre la propiedad intelectual y el acceso a la cultura.",
       "es": {
-        "headline": "La desconexión repentina de Anna’s Archive aviva el debate sobre el libre acceso y el copyright frente a la IA",
-        "summary": "El mayor repositorio no oficial de libros y artículos científicos queda fuera de servicio tras perder el control de su infraestructura digital.",
+        "headline": "Desaparece Anna's Archive, la mayor biblioteca 'pirata' de internet",
+        "summary": "El buscador de libros y artículos académicos deja de funcionar tras perder el acceso a sus servidores, reabriendo el debate sobre el acceso libre a la cultura.",
         "fullArticle": [
-          "La desaparición súbita de Anna’s Archive, uno de los repositorios de literatura y literatura científica de libre acceso más utilizados a nivel global, ha generado un intenso revuelo entre investigadores, estudiantes y desarrolladores tecnológicos en internet.",
-          "Los responsables de la plataforma han confirmado la pérdida de acceso técnico a sus propios servidores de almacenamiento, poniendo fin temporal o definitivo a un buscador de referencias que agrupaba millones de volúmenes digitalizados sin licencia editorial formal.",
-          "El cierre ha reactivado una discusión de gran calado en la comunidad digital sobre lo que muchos analistas denominan un 'internet de dos velocidades': mientras los usuarios individuales enfrentan cierres legales por compartir material, grandes corporaciones de inteligencia artificial emplean esos mismos volúmenes para entrenar modelos lingüísticos comerciales.",
-          "Diversos foros académicos advierten de que la inaccesibilidad de artículos científicos de pago en países de renta media y baja intensifica la dependencia de estas bibliotecas no oficiales para sostener investigaciones básicas."
+          "Anna's Archive, uno de los repositorios de libros y artículos científicos más grandes y polémicos del mundo, ha desaparecido de la red. El equipo detrás del proyecto ha comunicado que han perdido el acceso a sus propios servidores, lo que supone un golpe definitivo para millones de usuarios que utilizaban la plataforma para acceder a contenido académico de pago.",
+          "El servicio funcionaba como un buscador que indexaba millones de referencias, muchas de ellas obtenidas sin permiso de los editores. Su cierre se produce en un contexto de creciente presión legal por parte de la industria editorial, que ha intensificado sus acciones contra los sitios de descarga gratuita en el último año.",
+          "La desaparición de Anna's Archive ha generado un intenso debate en redes sociales sobre la 'internet de dos velocidades'. Mientras que las grandes empresas de inteligencia artificial utilizan estos repositorios para entrenar sus modelos de lenguaje, el usuario individual ve cómo se cierran las puertas al acceso gratuito a la información científica.",
+          "Para muchos académicos y estudiantes de países en desarrollo, este tipo de plataformas eran la única vía para consultar investigaciones punteras. El cierre forzoso deja un vacío difícil de llenar y plantea interrogantes sobre el futuro del movimiento 'Open Access' y la protección de la propiedad intelectual en la era digital."
         ],
-        "whatHappened": "Anna’s Archive quedó inoperativo tras perder el acceso a sus servidores, reabriendo la controversia sobre el acceso abierto a la cultura.",
-        "whyItMatters": "Afecta el acceso al conocimiento académico y plantea preguntas sobre la asimetría legal entre usuarios e industrias de inteligencia artificial.",
-        "perspectives": "Defensores de los derechos de autor celebran el cese del tráfico no autorizado; la comunidad académica lamenta las barreras comerciales al conocimiento."
+        "whatHappened": "Anna's Archive cerró tras perder sus servidores; era una gran biblioteca de libros gratuitos.",
+        "whyItMatters": "Afecta al acceso a la educación y la ciencia, y destaca la lucha entre la industria y el libre acceso.",
+        "perspectives": "Los defensores del libre acceso lamentan la pérdida; las editoriales lo celebran como una victoria de la legalidad."
       },
       "sources": [
         {
-          "name": "Xataka Magnet",
+          "name": "Xataka",
           "bias": "center",
           "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
-          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
-        },
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
-          "originalTitle": "El cierre de Anna's Archive refrenda el internet de dos velocidades: privilegios para la industria, perjuicios para el individuo"
+          "originalTitle": "Anna's Archive ha desaparecido de Internet"
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/e4144c/grand_theft_auto_vi-6038178/1024_2000.jpeg",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-gun-1797959430619.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis estadístico contrastado sobre el ritmo de progresión de los usuarios en el mapa de mundo abierto de Rockstar Games.",
+      "biasAnalysis": "Información directa de la desarrolladora. Se analizan decisiones creativas de Rockstar que afectan a la narrativa del juego más esperado de la década.",
       "es": {
-        "headline": "Solo el 11% de los jugadores ha completado la historia de GTA 6 un mes después de su estreno",
-        "summary": "Los datos de telemetría y logros reflejan la colosal densidad de actividades que retienen a los usuarios en las primeras fases del juego.",
+        "headline": "Rockstar revela por qué recuperó a un personaje clásico para la historia de GTA VI",
+        "summary": "La desarrolladora explica las razones narrativas tras el regreso de un rostro conocido y detalla los experimentos fallidos con el 'endgame'.",
         "fullArticle": [
-          "Transcurrido más de un mes desde el estreno mundial de Grand Theft Auto VI, las estadísticas de logros en consolas revelan un comportamiento singular entre la comunidad de jugadores: apenas el 11% ha llegado a los créditos finales de la campaña principal.",
-          "Lejos de indicar desinterés por la trama protagonizada por Jason y Lucía, los análisis de la comunidad evidencian una dedicación extrema a las misiones secundarias, la exploración de los ecosistemas del estado de Leonida y las mecánicas emergentes de interacción.",
-          "El título de Rockstar Games ha pulverizado récords de ventas globales, pero su escala masiva está provocando que la inmensa mayoría de los usuarios avance a un ritmo pausado, dedicando decenas de horas a detalles ambientales antes de progresar en los arcos narrativos centrales.",
-          "La desarrolladora ha acompañado este mes de estreno con diversas actualizaciones de estabilidad, mientras el público general continúa diseccionando los secretos que esconde el mapa recreado."
+          "Rockstar Games ha roto su habitual silencio para ofrecer detalles fascinantes sobre el proceso creativo de Grand Theft Auto VI. En una reciente comunicación, los responsables del estudio han explicado la decisión de traer de vuelta a un personaje clave de entregas anteriores, asegurando que su presencia es vital para conectar la nueva trama de Leonida con el legado de la franquicia.",
+          "Según los desarrolladores, este personaje no aparece por simple nostalgia, sino que actúa como un puente narrativo que ayuda a los protagonistas, Lucía y Jason, a entender las complejidades del submundo criminal moderno. Su integración fue uno de los retos más difíciles de la escritura del guion para evitar que eclipsara a los nuevos héroes.",
+          "Además, Rockstar ha revelado que intentaron diseñar un 'endgame' (contenido tras la historia principal) que se extendiera mucho más allá de la misión final, permitiendo cambios permanentes en el mundo abierto. Sin embargo, admiten que la idea 'no estaba funcionando' a nivel de ritmo y decidieron centrarse en una conclusión más sólida y cinematográfica.",
+          "Estas revelaciones coinciden con el lanzamiento de un nuevo parche masivo que introduce 117 cambios técnicos en las versiones de PS5 y Xbox Series. La compañía sigue puliendo la experiencia mientras la comunidad descubre cada día nuevos secretos en el mapa más denso jamás creado por el estudio."
         ],
-        "whatHappened": "Las métricas oficiales de telemetría muestran que casi el 90% de los usuarios no ha completado aún la campaña principal de GTA 6.",
-        "whyItMatters": "Demuestra la gigantesca escala de los desarrollos modernos de mundo abierto y cómo los hábitos de consumo premian la exploración.",
-        "perspectives": "La prensa especializada y la comunidad coinciden en que la inmersión del entorno ralentiza deliberadamente el ritmo de avance de los jugadores."
+        "whatHappened": "Rockstar explicó el regreso de un personaje clásico y por qué descartaron un final extendido en GTA VI.",
+        "whyItMatters": "Aclara dudas narrativas de los fans y muestra la honestidad del estudio sobre su proceso de desarrollo.",
+        "perspectives": "Los fans celebran el regreso del personaje; los analistas valoran la transparencia sobre el contenido descartado."
       },
       "sources": [
         {
-          "name": "3DJuegos",
+          "name": "IGN",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/mes-despues-su-lanzamiento-solo-11-jugadores-ha-completado-gta-6-estadisticas-muestran-enorme-escala-mundo-abierto-rockstar",
-          "originalTitle": "Más de un mes después de su lanzamiento, solo el 11% de los jugadores ha completado GTA 6. Las estadísticas muestran la enorme escala del mundo abierto de Rockstar"
+          "url": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+          "originalTitle": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story"
         }
       ]
     },
@@ -517,74 +523,80 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/77e363/zelda-3-/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/e4144c/grand_theft_auto_vi-6038178/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Lanzamiento oficial de material cinematográfico por parte de Nintendo y Sony Pictures, con unánime recepción informativa en los medios del sector.",
+      "biasAnalysis": "Análisis estadístico de comportamiento de jugadores. Los datos reflejan la inmensidad del juego y un cambio en la forma de consumir mundos abiertos.",
       "es": {
-        "headline": "Nintendo publica el primer tráiler de la película de acción real de The Legend of Zelda",
-        "summary": "La producción cinematográfica revela su estética con una ambientación que evoca las obras de fantasía clásica.",
+        "headline": "Solo el 11% de los jugadores ha completado la historia de GTA VI un mes después",
+        "summary": "Las estadísticas de Rockstar muestran que la inmensa mayoría de los usuarios prefiere explorar el mundo abierto que avanzar en la trama principal.",
         "fullArticle": [
-          "Nintendo ha desvelado este martes el primer adelanto audiovisual de la adaptación cinematográfica con actores reales de The Legend of Zelda, uno de los proyectos de entretenimiento más esperados de la década, coincidiendo con el 40 aniversario de la icónica franquicia.",
-          "El avance ha sido emitido a través de una retransmisión especial y cuenta con la producción de Nintendo en colaboración con Columbia Pictures, OddBall Entertainment y Sony Pictures, mostrando por primera vez el diseño de Hyrule y símbolos universales de la saga como la Trifuerza.",
-          "La dirección artística ha sorprendido a la crítica por alejarse del tono desenfadado de otras producciones recientes de animación y apostar por una estética visual de fantasía épica de gran escala, recordando a clásicos del género como El Señor de los Anillos.",
-          "El lanzamiento del tráiler se produce en un año especialmente fructífero para la saga, tras la aclamación crítica cosechada en el sector por el remake de Ocarina of Time en el terreno de los videojuegos."
+          "Un mes después del lanzamiento más exitoso de la historia de los videojuegos, los datos revelan una tendencia curiosa: solo el 11% de los jugadores de Grand Theft Auto VI han visto los créditos finales. Esta cifra, lejos de ser un fracaso, es interpretada por los analistas como una prueba de la escala sin precedentes del mundo diseñado por Rockstar.",
+          "La mayoría de los usuarios están dedicando decenas de horas a actividades secundarias, exploración de entornos y minijuegos, dejando la trama de Lucía y Jason en un segundo plano. 'Apenas he completado el primer acto' es la frase más repetida en foros, lo que sugiere que el contenido del juego es capaz de retener al público sin necesidad de recurrir a la historia principal.",
+          "Este fenómeno también se ha visto afectado por la reciente caída de los servicios de Xbox Live, que impidió a miles de jugadores iniciar sesión durante varias horas este martes. Microsoft ha confirmado que el servicio ya se ha restablecido, pero el incidente subraya la dependencia de la conexión permanente incluso para títulos con fuerte carga individual.",
+          "Mientras tanto, el interés por el juego no decae. Celebridades como Cara Delevingne han confesado haber invertido más de 55 horas en el título, llevándose incluso la consola en sus viajes de trabajo. GTA VI no es solo un juego, se ha convertido en el ecosistema digital donde medio mundo está pasando sus vacaciones de Navidad."
         ],
-        "whatHappened": "Se presentó en sociedad el primer tráiler oficial de la película de acción real de The Legend of Zelda.",
-        "whyItMatters": "Representa el salto definitivo de una de las mayores franquicias del videojuego al cine de acción real de gran presupuesto.",
-        "perspectives": "La crítica especializada y los aficionados han elogiado el tono épico y respetuoso del avance con el material de los juegos."
+        "whatHappened": "Las estadísticas muestran que muy pocos jugadores han terminado GTA VI porque prefieren explorar.",
+        "whyItMatters": "Demuestra que el diseño de mundo abierto de Rockstar ha logrado su objetivo de inmersión total.",
+        "perspectives": "Los desarrolladores lo ven como un éxito de diseño; los inversores vigilan el ritmo de finalización para el futuro contenido online."
       },
       "sources": [
         {
-          "name": "Vandal",
-          "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026356014/sigue-aqui-en-directo-el-nintendo-direct-de-la-pelicula-de-the-legend-of-zelda/",
-          "originalTitle": "Sigue aqu en directo el Nintendo Direct de la pelcula de The Legend of Zelda: Primer triler confirmado"
-        },
-        {
           "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.3djuegos.com/nintendo-switch-2/noticias/primer-trailer-pelicula-the-legend-of-zelda-perfecto-cruce-juegos-nintendo-senor-anillos",
-          "originalTitle": "El primer tráiler de la película de The Legend of Zelda es perfecto. Un cruce entre los juegos de Nintendo y El Señor de los Anillos"
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/mes-despues-su-lanzamiento-solo-11-jugadores-ha-completado-gta-6-estadisticas-muestran-enorme-escala-mundo-abierto-rockstar",
+          "originalTitle": "Solo el 11% de los jugadores lo ha terminado"
+        },
+        {
+          "name": "IGN",
+          "bias": "center",
+          "url": "https://www.ign.com/articles/cara-delevingne-loves-gta-6-so-much-that-shes-played-55-hours",
+          "originalTitle": "Cara Delevingne Loves GTA 6 So Much That She's Played 55 Hours"
         }
       ]
     },
     {
       "id": "tec-1",
       "category": "tecnologia",
-      "importance": 4,
+      "importance": 5,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://i.blogs.es/929c76/exito-vuelo-16-starship/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia contrastada basada en declaraciones corporativas de Google que confirman la reducción del tráfico web hacia páginas de terceros debido a los resúmenes de IA.",
+      "biasAnalysis": "Hito tecnológico y aeroespacial. La cobertura es técnica y entusiasta, destacando la eficiencia económica que supone la reutilización total de cohetes.",
       "es": {
-        "headline": "Google admite que los resúmenes de búsqueda con IA reducen drásticamente las visitas a las webs de origen",
-        "summary": "Una publicación eliminada de su división en la nube confirma el impacto negativo que sufren los editores independientes al responder la IA directamente a los usuarios.",
+        "headline": "SpaceX hace historia al recuperar las dos etapas de Starship en un solo vuelo",
+        "summary": "El vuelo 16 de la nave de Elon Musk logra por primera vez el retorno controlado tanto del propulsor como de la etapa superior.",
         "fullArticle": [
-          "La integración de modelos de lenguaje generativo directamente en la interfaz del buscador de Google está transformando de manera irreversible el tráfico en la red. Representantes de la compañía tecnológica han admitido que estas funciones de síntesis provocan que muchas menos personas pinchen en los enlaces de las fuentes originales.",
-          "La revelación, inicialmente expuesta en un artículo del blog técnico de Google Cloud que fue borrado con posterioridad, constata las denuncias sistemáticas realizadas durante los últimos dos años por medios de comunicación y editores de contenido web de todo el mundo.",
-          "Al facilitar respuestas completas redactadas sintéticamente en la parte superior de la pantalla, el usuario resuelve su consulta inmediata sin necesidad de navegar hacia el sitio que originalmente investigó y redactó la información.",
-          "El modelo plantea un desafío económico crítico para el ecosistema informativo de internet, cuya sostenibilidad financiera depende en gran medida de las visitas directas y los ingresos por publicidad digital vinculados al tráfico orgánico."
+          "SpaceX ha marcado un antes y un después en la exploración espacial este martes. Durante el vuelo de prueba número 16 de la Starship, la compañía ha logrado recuperar con éxito las dos etapas del cohete en una misma misión. El propulsor Super Heavy regresó a la torre de lanzamiento para ser 'atrapado' por los brazos mecánicos, mientras que la nave superior realizó un amerizaje controlado.",
+          "Este hito es fundamental para la visión de Elon Musk de hacer que los viajes espaciales sean totalmente reutilizables y, por tanto, mucho más económicos. Hasta ahora, SpaceX había logrado recuperar la primera etapa en varios vuelos, pero la recuperación de la etapa orbital era el gran desafío pendiente para considerar el sistema como plenamente operativo.",
+          "Además del éxito en la recuperación, la misión cumplió con su objetivo principal: poner en órbita 24 satélites Starlink de nueva generación (V3). Estos satélites prometen mejorar la latencia y la cobertura de internet global, consolidando la posición dominante de SpaceX en el mercado de las telecomunicaciones espaciales.",
+          "La comunidad científica y la industria aeroespacial han reaccionado con asombro ante la precisión de las maniobras. Con este éxito, el programa Starship se acerca a su fase operativa, lo que abre la puerta a las futuras misiones tripuladas a la Luna bajo el programa Artemis de la NASA y, eventualmente, a Marte."
         ],
-        "whatHappened": "Google reconoció internamente que sus resúmenes de IA provocan un descenso notable en las visitas que reciben los sitios web.",
-        "whyItMatters": "Amenaza la viabilidad financiera de los medios y creadores independientes de contenido que nutren la red.",
-        "perspectives": "Los gigantes tecnológicos buscan agilizar la experiencia de búsqueda, mientras los editores denuncian canibalización de sus audiencias."
+        "whatHappened": "SpaceX recuperó ambas partes de su cohete Starship en el mismo lanzamiento por primera vez.",
+        "whyItMatters": "Reduce drásticamente el coste de ir al espacio, permitiendo misiones más frecuentes y ambiciosas.",
+        "perspectives": "Los expertos lo ven como el fin de la era de los cohetes desechables; los competidores intentan acelerar sus propios programas de reutilización."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.verge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-          "originalTitle": "Google admits AI search is making ‘far fewer people’ visit websites"
+          "url": "https://www.xataka.com/espacio/spacex-ha-conseguido-starship-recupera-sus-dos-etapas-vuelo-abre-nueva-era-espacial",
+          "originalTitle": "SpaceX lo ha conseguido: Starship recupera sus dos etapas en un mismo vuelo"
+        },
+        {
+          "name": "BBC News",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "SpaceX makes historic double catch of Starship rocket"
         }
       ]
     },
@@ -595,74 +607,74 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://i.blogs.es/66f381/crater-marte/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Incidencia técnica confirmada por el fabricante tecnológico y respaldada por monitorización de servicios de telecomunicaciones globales.",
+      "biasAnalysis": "Divulgación científica basada en estudios recientes. El enfoque es educativo y prospectivo sobre el futuro de la colonización espacial.",
       "es": {
-        "headline": "Una avería técnica a escala global deja sin acceso a los servicios de Xbox Live",
-        "summary": "Microsoft reconoce fallos de autenticación que impiden iniciar sesión y ejecutar videojuegos en consolas y ordenadores.",
+        "headline": "Identifican glaciares subterráneos en el ecuador de Marte",
+        "summary": "Un nuevo estudio revela que el agua en el planeta rojo no solo está en los polos, sino escondida bajo la superficie en zonas más cálidas.",
         "fullArticle": [
-          "Miles de usuarios en Europa, América y Asia han experimentado serias dificultades para iniciar sesión en los servidores de Xbox Live este martes, en lo que representa una de las incidencias técnicas más amplias sufridas por la plataforma de Microsoft en el último trimestre.",
-          "El fallo, detectado en plena víspera del periodo vacacional de invierno, ha bloqueado el arranque de partidas multijugador e incluso el acceso a títulos para un solo jugador con verificación periódica de licencias digitales en la nube.",
-          "El equipo técnico de Xbox ha confirmado la existencia de la anomalía en sus canales oficiales de soporte, asegurando que sus ingenieros se encuentran trabajando de forma prioritaria para restaurar el servicio con total normalidad.",
-          "El problema ha suscitado numerosas quejas entre los consumidores, reabriendo la controversia sobre la dependencia constante de internet que exigen las plataformas digitales de entretenimiento de última generación."
+          "Durante décadas, la búsqueda de agua en Marte se ha centrado casi exclusivamente en sus polos helados. Sin embargo, un reciente estudio científico ha identificado 29 posibles glaciares subterráneos situados cerca del ecuador marciano. Este hallazgo es un 'tesoro escondido' que podría cambiar los planes de las futuras misiones tripuladas.",
+          "El agua se encuentra protegida bajo capas de regolito (polvo y rocas), lo que ha evitado su sublimación a pesar de las temperaturas más altas de la zona ecuatorial. Disponer de agua en estas latitudes es crucial, ya que el ecuador ofrece mejores condiciones de luz solar para la energía fotovoltaica y temperaturas menos extremas para los astronautas.",
+          "Los investigadores utilizaron datos de radares orbitales para detectar estas formaciones, que presentan estructuras idénticas a los glaciares de escombros que encontramos en la Tierra. La cantidad de agua almacenada en estos depósitos podría ser suficiente para sostener colonias humanas durante décadas sin depender del transporte desde nuestro planeta.",
+          "Este descubrimiento obliga a las agencias espaciales como la NASA y la ESA a replantear los lugares de aterrizaje de sus próximas misiones. El ecuador de Marte, que antes se consideraba un desierto árido, se posiciona ahora como el lugar más lógico para establecer la primera base permanente fuera de la Tierra."
         ],
-        "whatHappened": "Xbox Live sufrió una caída generalizada en sus servidores que impidió conectarse a millones de usuarios.",
-        "whyItMatters": "Evidencia la fragilidad del ecosistema digital moderno y el impacto del bloqueo de licencias cuando fallan los servidores centrales.",
-        "perspectives": "Microsoft trabaja en resolver la falla en sus centros de datos mientras los usuarios exigen mayor autonomía para juegos sin conexión."
+        "whatHappened": "Científicos hallaron 29 glaciares bajo el suelo del ecuador de Marte.",
+        "whyItMatters": "Facilita enormemente la futura colonización humana al haber agua en las zonas más habitables del planeta.",
+        "perspectives": "La comunidad científica celebra el hallazgo como un cambio de paradigma en la geología marciana."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-          "originalTitle": "Xbox is down, stopping users from signing in and playing games"
-        },
-        {
-          "name": "Vandal",
-          "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026356018/no-eres-tu-es-xbox-microsoft-confirma-una-caida-en-xbox-live-y-ya-trabaja-para-restablecer-el-servicio/",
-          "originalTitle": "No eres tu, es XBOX: Microsoft confirma una cada en XBOX Live y ya trabaja para restablecer el servicio"
+          "url": "https://www.xataka.com/espacio/llevabamos-decadas-buscando-agua-polos-marte-verdadero-tesoro-estaba-escondido-a-plena-vista-ecuador",
+          "originalTitle": "Llevábamos décadas buscando agua en los polos de Marte. El verdadero tesoro estaba en el ecuador"
         }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/XOTHTNWEJVDDZNTLSWGWFE6UG4.jpg?auth=e2a746ebf14b8a032beaf84a7385a52245c02f5ff59b9aaa44fb77100d6fd89e",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/N52GZC6BGNAPRDHYRLDEW43X5E.jpg?auth=5fb82466a66db4ebbcc5f60ee3a1051d7f5118694f7338340f503fdf70f73949",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resolución firme del Tribunal Supremo que agota la vía judicial ordinaria; la cobertura mediática se ciñe a los fundamentos jurídicos del fallo.",
+      "biasAnalysis": "Resumen de actualidad deportiva. Se cubren los resultados de la Euroliga y declaraciones clave de figuras del fútbol sin sesgos evidentes.",
       "es": {
-        "headline": "El Tribunal Supremo ratifica la condena a Luis Rubiales por agresión sexual",
-        "summary": "El alto tribunal confirma por cuatro votos a uno la sentencia por el beso no consentido a la futbolista Jenni Hermoso tras la final del Mundial.",
+        "headline": "El Real Madrid cae en Bolonia y Vinicius reafirma su lucha contra el racismo",
+        "summary": "Jornada agridulce para el deporte español con derrotas en baloncesto y un mensaje de firmeza del delantero brasileño.",
         "fullArticle": [
-          "La Sala de lo Penal del Tribunal Supremo ha ratificado de manera definitiva la condena impuesta a Luis Rubiales, expresidente de la Real Federación Española de Fútbol, por un delito de agresión sexual cometido contra la jugadora Jenni Hermoso durante la entrega de trofeos del Mundial femenino.",
-          "El tribunal ha desestimado los recursos presentados por la defensa de Rubiales y ha respaldado el criterio previo de la Audiencia Nacional por una mayoría de cuatro votos a uno, descartando que el acto pudiera considerarse consentido o fruto de un contexto de euforia deportiva admisible.",
-          "La resolución cierra de manera taxativa el recorrido ordinario del proceso en la justicia española, ratificando las penas e inhabilitaciones correspondientes impuestas en primera instancia.",
-          "Este dictamen judicial sienta una jurisprudencia de notable relevancia sobre el consentimiento en el ámbito del deporte profesional y despeja cualquier opción de retorno del exdirigente a la esfera directiva del fútbol nacional."
+          "En la Euroliga de baloncesto, el Real Madrid ha sufrido un duro revés al caer derrotado en Bolonia ante una Virtus muy superior. El equipo blanco suma ya siete derrotas fuera de casa en diez partidos, evidenciando una falta de arsenal ofensivo que preocupa al cuerpo técnico al cierre de la primera vuelta. Por contra, el Barça ha logrado resucitar gracias a su nuevo fichaje, Dainja, quien lideró la remontada ante el Asvel.",
+          "En el mundo del fútbol, Vinicius Jr. ha concedido una extensa entrevista en la que asegura que no conseguirán 'hundirle' y que seguirá luchando activamente contra el racismo en los estadios. El brasileño reafirmó su compromiso con el baile y la alegría en el campo como forma de resistencia ante los insultos.",
+          "Por otro lado, Jude Bellingham protagonizó la imagen emotiva del día al romper a llorar en su regreso a Dudley, su localidad natal, donde recibió la máxima distinción civil. El centrocampista dedicó el premio a su familia, destacando la figura de su abuela como la persona más fuerte que ha conocido.",
+          "Finalmente, el Real Madrid ha cerrado la puerta a la salida de Militao hacia el Manchester United debido a la plaga de lesiones en defensa, mientras que el mundo del motor se viste de luto por el fallecimiento de una trabajadora en las obras del nuevo circuito urbano de Adelaida."
         ],
-        "whatHappened": "El Tribunal Supremo confirmó la condena a Luis Rubiales por agresión sexual a Jenni Hermoso tras desestimar su recurso.",
-        "whyItMatters": "Establece un hito legal firme sobre los límites del consentimiento y cierra judicialmente el mayor caso federativo de los últimos años.",
-        "perspectives": "Unanimidad jurídica mayoritaria en el tribunal, frente al voto particular minoritario que cuestionaba la tipificación penal."
+        "whatHappened": "Derrota del Madrid en Euroliga, victoria del Barça y declaraciones potentes de Vinicius.",
+        "whyItMatters": "Resume los puntos clave del día para el aficionado español: crisis en el Madrid de basket y liderazgo social de Vinicius.",
+        "perspectives": "La prensa deportiva destaca la crisis de resultados del Madrid fuera de casa y el carisma de sus estrellas de fútbol."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/el-supremo-confirma-la-condena-a-rubiales-por-su-beso-a-jenni-hermoso-f202612-n/",
-          "originalTitle": "El Supremo confirma la condena a Rubiales por su beso a Jenni Hermoso"
+          "url": "https://as.com/baloncesto/euroliga/al-madrid-le-falta-arsenal-f202612-n/",
+          "originalTitle": "Al Madrid le falta arsenal"
+        },
+        {
+          "name": "Marca",
+          "bias": "center",
+          "url": "https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-f202612-n/",
+          "originalTitle": "Vinicius: 'No van a conseguir hundirme'"
         }
       ]
     }
