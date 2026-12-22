@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-21T23:57:55.701Z",
-  "dailyDigest": "El indulto parcial al ex fiscal general Álvaro García Ortiz y el pacto entre PP y Vox para la Mesa de las Cortes marcan el inicio de una semana política decisiva en España. En el panorama internacional, Estados Unidos endurece las restricciones a la exportación de microchips tras la controversia en Nvidia.",
+  "generatedAt": "2026-12-22T14:30:10.459Z",
+  "dailyDigest": "La política española avanza hacia la investidura con pactos entre PP y Vox en las Cortes, mientras la Lotería de Navidad riega Aranda de Duero. En el plano global y tecnológico, crecen las tensiones comerciales por chips de IA y Microsoft sufre incidencias generalizadas en Xbox.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,56 +10,62 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "opinativo",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/06/10/6a2983d225d6c5-44702710.webp",
+      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978787044637.jpg",
       "biasDistribution": {
         "left": 2,
         "center": 2,
-        "right": 1
+        "right": 2
       },
-      "biasAnalysis": "La medida de gracia suscita una fuerte polarización ideológica. La prensa progresista destaca la desproporción penal y el respaldo institucional de sectores judiciales, mientras que la cabecera conservadora califica la decisión de blindaje de impunidad y anuncia batallas en los tribunales ordinarios.",
+      "biasAnalysis": "La cobertura oscila entre el énfasis progresista en la falta de programa común y cesiones de sillones, frente al enfoque conservador que prioriza la solidez de la mayoría numérica para desbancar la etapa anterior.",
       "es": {
-        "headline": "El Gobierno indulta parcialmente al ex fiscal general y la oposición anuncia recursos judiciales",
-        "summary": "El Ejecutivo en funciones reduce a un mes la inhabilitación de Álvaro García Ortiz, argumentando justicia y equidad institucional, mientras PP, Vox y la acusación particular preparan su recurso ante el Supremo.",
+        "headline": "PP y Vox encarrilan la investidura de Feijóo y acuerdan el control de las Cortes sin cerrar el programa de gobierno",
+        "summary": "Alberto Núñez Feijóo asegura el respaldo de Vox para la Mesa del Congreso y su investidura, aunque Santiago Abascal avisa de que el acuerdo de legislatura sigue sin firmarse.",
         "fullArticle": [
-          "El Consejo de Ministros en funciones ha aprobado este lunes la concesión de un indulto parcial a favor del ex fiscal general del Estado, Álvaro García Ortiz, una decisión que rebaja sustancialmente el periodo de inhabilitación especial pendiente hasta dejarlo en tan solo un mes. El Ejecutivo fundamenta la medida de gracia en razones de justicia material y equidad, defendiendo que la actuación que motivó la condena por revelación de secretos buscaba únicamente preservar la honorabilidad de la Fiscalía frente a informaciones falsas.",
-          "La resolución ha generado una respuesta inmediata en el ámbito judicial y político. La defensa de Alberto González Amador ha confirmado que presentará de forma inminente un recurso contencioso-administrativo ante la Sala Tercera del Tribunal Supremo al entender que el perdón gubernamental carece de amparo legal y atenta contra el principio de igualdad ante la ley, abriendo una nueva vía de confrontación jurídica.",
-          "Por su parte, el líder del Partido Popular, Alberto Núñez Feijóo, ha criticado con dureza la decisión del presidente Pedro Sánchez, calificándola como el cierre de un periodo de impunidad institucional y asegurando que un futuro gobierno bajo su mando no concederá indultos por delitos vinculados a la administración pública. En la misma línea, Vox ha calificado la resolución como una quiebra inadmisible de la confianza ciudadana en las instituciones del Estado.",
-          "En el plano interno del socialismo, el presidente de Castilla-La Mancha, Emiliano García-Page, ha expresado públicamente su desacuerdo con la medida y ha reclamado acotar legislativamente las competencias gubernamentales para otorgar perdones que afecten a causas de trascendencia política. En contraste, sectores jurídicos progresistas y representantes de audiencias provinciales han saludado el indulto considerándolo una reparación necesaria ante un fallo que tildan de desmedido."
+          "El panorama político nacional entra en una fase decisiva tras los últimos contactos entre el Partido Popular y Vox. Ambas formaciones han alcanzado un acuerdo inicial para conformar las Mesas del Congreso de los Diputados y del Senado, designando a Cayetana Álvarez de Toledo para presidir la Cámara Baja y manteniendo a Pedro Rollán al frente de la Cámara Alta. Este entendimiento institucional garantiza una mayoría parlamentaria de derechas en el inicio del nuevo ciclo legislativo.",
+          "Sin embargo, el frente programático permanece abierto. El líder de Vox, Santiago Abascal, ha asegurado públicamente que la investidura de Alberto Núñez Feijóo está garantizada numéricamente, pero ha advertido de que su formación podría presentarse a la ronda de consultas con el Rey sin haber rubricado un acuerdo programático exhaustivo ni haber resuelto si se integrará en el futuro Consejo de Ministros.",
+          "Las negociaciones se desarrollan en paralelo a movimientos en plazas estratégicas como Ceuta, donde el Partido Popular ha flexibilizado su relación con la formación de Abascal para facilitar acuerdos presupuestarios. En las filas populares insisten en transmitir una imagen de estabilidad institucional, mientras que los equipos negociadores de Vox sostienen que los asuntos de mayor fricción ideológica todavía están sobre la mesa.",
+          "Desde los partidos que componen el bloque progresista saliente se critica este acercamiento como un reparto de puestos sin un proyecto transparente para el país. En las próximas jornadas, las conversaciones deberán concretar si el respaldo parlamentario derivará en un gabinete monocolor del PP con apoyos puntuales o en una coalición formal con ministros de ambas fuerzas."
         ],
-        "whatHappened": "El Gobierno en funciones ha rebajado la inhabilitación del ex fiscal general García Ortiz a un mes, lo que ha provocado el anuncio de recursos ante el Tribunal Supremo por parte de la acusación y duras críticas de la oposición.",
-        "whyItMatters": "Afecta a la separación de poderes, a los límites éticos de los indultos concedidos por ejecutivos salientes y a la estabilidad institucional de la Fiscalía General del Estado.",
-        "perspectives": "La izquierda defiende la medida como una rectificación moral proporcionada para proteger el prestigio de la Fiscalía; la derecha y barones críticos del PSOE lo ven como un uso partidista del indulto para blindar a afines."
+        "whatHappened": "PP y Vox sellaron un acuerdo para presidir el Congreso y el Senado, garantizando los votos para Feijóo, aunque persisten desacuerdos en el pacto de gobierno.",
+        "whyItMatters": "Determina quién dirigirá las instituciones legislativas del Estado y define la estabilidad del próximo Ejecutivo nacional.",
+        "perspectives": "La izquierda censura concesiones a la ultraderecha; los medios de centro y derecha destacan el pragmatismo numérico para facilitar la alternancia."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
-          "originalTitle": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes"
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+          "originalTitle": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático"
         },
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html",
-          "originalTitle": "El Gobierno indulta al ex fiscal general y afirma que actuó para “preservar el prestigio” de la Fiscalía"
+          "url": "https://www.eldiario.es/politica/feijoo-elige-cayetana-alvarez-toledo-presidenta-congreso_1_13753468.html",
+          "originalTitle": "Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
-          "originalTitle": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio de la Fiscalía\""
+          "url": "https://www.20minutos.es/nacional/pp-presidira-congreso-senado-tras-alcanzar-un-pacto-con-vox_7076226_0.html",
+          "originalTitle": "El PP presidirá el Congreso y el Senado tras alcanzar un pacto con Vox"
         },
         {
-          "name": "20Minutos Nacional",
+          "name": "El Confidencial",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/feijoo-acusa-sanchez-cerrar-ocho-anos-impunidad-con-perdon-fiscal-general-promete-no-indultar-corruptos_7076091_0.html",
-          "originalTitle": "Feijóo acusa a Sánchez de cerrar \"ocho años de impunidad\" con el perdón al fiscal general y promete no indultar a corruptos"
+          "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-22/constitucional-ley-valenciana-prioridad-nacional_4492052/",
+          "originalTitle": "El Constitucional suspende la ley valenciana con la \"prioridad nacional\" tras el recurso del Gobierno"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html",
+          "originalTitle": "\"La investidura está hecha\": Abascal garantiza su apoyo a Feijóo pero mantiene en el aire la \"posición de Vox después\""
         },
         {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/castilla-la-mancha/page-rechaza-indulto-garcia-ortiz-reclama-acotar-20261221230204-nt.html",
-          "originalTitle": "Page rechaza el indulto a García Ortiz y reclama acotar por ley la amnistía"
+          "url": "https://www.abc.es/espana/ultima-hora-sobre-actualidad-politica-directo-negociaciones-pp-vox-20261221112606-di.html",
+          "originalTitle": "Última hora de las negociaciones de PP y Vox: segunda reunión en Moncloa para el traspaso de poderes y la convalidación de decretos por la Diputación Permanente del Congreso"
         }
       ]
     },
@@ -70,92 +76,98 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/s-Y51512_V678mToWNUHbBCynTw=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F032%2F54d%2F0d2%2F03254d0d2848d0724bddadf21df6596b.jpg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/06/10/6a2983d225d6c5-44702710.webp",
       "biasDistribution": {
-        "left": 1,
-        "center": 2,
-        "right": 1
+        "left": 0,
+        "center": 4,
+        "right": 0
       },
-      "biasAnalysis": "El pacto parlamentario entre conservadores y la formación de Abascal está completamente documentado y contrastado por ambas partes, si bien los medios progresistas enfatizan la entrada de la extrema derecha en los órganos de control y los conservadores destacan la mayoría parlamentaria articulada.",
+      "biasAnalysis": "El Gobierno fundamenta la medida de gracia en la protección institucional, mientras la oposición y la acusación particular denuncian impunidad y anuncian recursos judiciales inmediatos.",
       "es": {
-        "headline": "PP y Vox pactan el control de las Cortes y el PSOE cede asientos para reforzar a sus aliados",
-        "summary": "El Partido Popular se asegura las presidencias del Congreso y del Senado tras pactar con Vox, mientras el PSOE cede puestos a ERC y al Frente Amplio para organizar el bloque opositor.",
+        "headline": "El Gobierno en funciones aprueba el indulto a Álvaro García Ortiz y la oposición anuncia acciones legales",
+        "summary": "El Ejecutivo defiende el perdón al ex fiscal general para reparar lo que considera un fallo desproporcionado, mientras González Amador recurrirá ante el Tribunal Supremo.",
         "fullArticle": [
-          "A escasas horas de que se constituyan formalmente las nuevas Cortes Generales, el Partido Popular y Vox han sellado su primer acuerdo de la legislatura para la composición de las Mesas de ambas cámaras. Según los términos negociados por las direcciones de Génova y Bambú, los populares asumirán tanto la Presidencia del Congreso de los Diputados como la del Senado, garantizando a la formación de Santiago Abascal representación institucional en ambos órganos de gobierno.",
-          "Las conversaciones programáticas entre ambos partidos siguen abiertas de cara a la sesión de investidura, con la fecha límite del 23 de diciembre fijada en el calendario. Portavoces de Vox han señalado que, si bien existen aún materias de fricción en materia económica e institucional, el reparto alcanzado en el poder legislativo refleja de manera proporcional el veredicto de las urnas.",
-          "En el bloque de la izquierda, el PSOE ha respondido moviendo ficha para asegurar la cohesión de su espacio político. Los socialistas han acordado ceder una plaza en la Mesa de la Cámara Baja a Esquerra Republicana de Catalunya y otro asiento en la Cámara Alta al Frente Amplio, facilitando cuatro puestos representativos para las fuerzas progresistas y consolidando un frente opositor coordinado.",
-          "Asimismo, la comisión gestora del PSOE ha ratificado la continuidad de Patxi López y Juan Espadas como portavoces parlamentarios, encomendando a Francina Armengol la tarea de dar la réplica a Alberto Núñez Feijóo en el debate de investidura, aplazando el debate sobre el futuro liderazgo orgánico del partido."
+          "El Consejo de Ministros en funciones ha tramitado la concesión del indulto a Álvaro García Ortiz, tras la condena judicial impuesta al anterior titular de la Fiscalía General del Estado por el delito de revelación de secretos. El Ejecutivo sostiene formalmente que la actuación del jurista buscó salvaguardar el prestigio del ministerio público y califica la respuesta penal previa como manifiestamente desproporcionada.",
+          "El propio García Ortiz ha manifestado públicamente su satisfacción por la decisión administrativa, valorándola como un desagravio ante un procedimiento que calificó de profundamente injusto. La resolución gubernamental pone punto final a la vía ejecutiva de la condena, pero reabre una intensa pugna jurídica en los tribunales ordinarios.",
+          "Por su parte, Alberto González Amador, parte acusadora en la causa de origen, ha comunicado a través de su representación legal la interposición inmediata de un recurso contencioso-administrativo ante la Sala Tercera del Tribunal Supremo para impugnar el real decreto. La defensa sostiene que la medida de gracia carece de motivación objetiva y vulnera preceptos legales básicos.",
+          "La oposición parlamentaria, encabezada por PP y Vox, ha criticado duramente el indulto calificándolo como un acto que consuma la desprotección judicial en favor de afines políticos. La convalidación del texto y el eventual pronunciamiento del Supremo marcarán los límites competenciales de un Ejecutivo en fase de transición."
         ],
-        "whatHappened": "PP y Vox han acordado presidir el Congreso y el Senado repartiéndose puestos en la Mesa, mientras el PSOE ha cedido asientos a ERC y Frente Amplio para blindar su bloque.",
-        "whyItMatters": "El control de las Mesas de las Cámaras determina el ritmo legislativo, la admisión a trámite de leyes y la capacidad de control al futuro gobierno.",
-        "perspectives": "El PP destaca la estabilidad institucional y el respeto a la mayoría de las urnas; la izquierda advierte de la normalización del cogobierno con Vox."
+        "whatHappened": "El Gobierno indultó al ex fiscal general Álvaro García Ortiz y la parte perjudicada anunció un recurso de impugnación ante el Tribunal Supremo.",
+        "whyItMatters": "Afecta a la separación de poderes, a los límites del indulto gubernamental y a la credibilidad de las altas instituciones del poder judicial.",
+        "perspectives": "El Ejecutivo arguye desproporción penal y defensa de la institución; la oposición conservadora lo tilda de uso partidista del Estado."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
-          "originalTitle": "El PP presidirá el Congreso y el Senado tras llegar a su primer acuerdo con Vox"
-        },
-        {
-          "name": "El Confidencial",
+          "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-21/el-pp-cierra-un-primpresidira-el-congreso-y-el-senado-tras-cerrar-un-primer-acuerdo-con-vox_4489305/",
-          "originalTitle": "Feijóo cierra un acuerdo con Vox para el Congreso y el Senado: el PP presidirá las dos Cámaras"
+          "url": "https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html",
+          "originalTitle": "El Gobierno justifica el indulto a García Ortiz en que \"su finalidad fue preservar el prestigio de la Fiscalía\""
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/pp-presidira-congreso-senado-tras-alcanzar-un-pacto-con-vox_7076226_0.html",
-          "originalTitle": "El PP presidirá el Congreso y el Senado tras alcanzar un pacto con Vox"
+          "url": "https://www.20minutos.es/nacional/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-ante-supremo_7076107_0.html",
+          "originalTitle": "González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo"
         },
         {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-          "originalTitle": "El 'sanchismo' controla las Cortes post Sánchez con cuota territorial para contentar a los barones"
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/feijoo-acusa-sanchez-cerrar-ocho-anos-impunidad-con-perdon-fiscal-general-promete-no-indultar-corruptos_7076091_0.html",
+          "originalTitle": "Feijóo acusa a Sánchez de cerrar \"ocho años de impunidad\" con el perdón al fiscal general y promete no indultar a corruptos"
+        },
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-22/gobierno-marlaska-gran-cruz-orden-san-raimundo-penafort_4490572/",
+          "originalTitle": "El Gobierno premia a Marlaska concediéndole la Gran Cruz de la Orden de San Raimundo de Peñafort"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978735685156.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/279f1ee5-ed4d-46e7-95f9-0998d24ee94f_16-9-discover-aspect-ratio_default_0.jpg",
       "biasDistribution": {
-        "left": 0,
-        "center": 0,
-        "right": 2
+        "left": 1,
+        "center": 1,
+        "right": 1
       },
-      "biasAnalysis": "Hecho policial comprobado mediante diligencias judiciales y comparecencia voluntaria del sospechoso. La cobertura en medios generalistas se ciñe a la investigación de los hechos y la cronología del altercado.",
+      "biasAnalysis": "Hecho puramente informativo y financiero. Todos los medios coinciden en cifras, localidades y volumen histórico de premios repartidos por Loterías y Apuestas del Estado.",
       "es": {
-        "headline": "Se entrega a la Policía el joven acusado de agredir al expresidente valenciano Carlos Mazón",
-        "summary": "El sospechoso, un hombre de 22 años, compareció voluntariamente en dependencias policiales de Alicante tras haber atacado al dirigente popular en la vía pública.",
+        "headline": "El número 11.076 riega de millones Aranda de Duero con el premio Gordo de la Lotería de Navidad",
+        "summary": "El Sorteo Extraordinario de 2026 reparte 2.870 millones de euros, con el primer premio vendido casi íntegramente en la localidad burgalesa.",
         "fullArticle": [
-          "Un joven de 22 años se ha presentado voluntariamente en una comisaría de la Policía Nacional de Alicante tras haber sido identificado como el presunto autor de la agresión física sufrida por el expresidente de la Generalitat Valenciana y actual diputado autonómico del Partido Popular, Carlos Mazón.",
-          "El altercado tuvo lugar a plena luz del día en el centro urbano de Alicante, cuando el agresor se aproximó por la espalda al político valenciano y le propinó varios golpes acompañados de insultos y descalificaciones, dándose a la fuga inmediatamente después entre los transeúntes.",
-          "Testigos presenciales aportaron grabaciones audiovisuales y descripciones morfológicas que permitieron a las fuerzas de seguridad cercar su entorno cercano. Al verse acorralado por el dispositivo policial en marcha, el presunto autor decidió personarse en dependencias oficiales para prestar declaración.",
-          "La delegación policial instruye ahora el atestado correspondiente por presuntos delitos de atentado a la autoridad y lesiones leves. Las formaciones parlamentarias de la Comunidad Valenciana han expresado su condena unánime frente a cualquier manifestación de violencia en el debate público."
+          "El Sorteo Extraordinario de la Lotería de Navidad ha celebrado su tradicional cita anual este 22 de diciembre en el Teatro Real de Madrid, marcando un récord de masa dineraria repartida con 2.870 millones de euros distribuidos en premios en todo el país. La cifra supone un incremento de 98 millones de euros respecto al ejercicio precedente.",
+          "El codiciado primer premio, correspondiente al número 11.076 y agraciado con 400.000 euros al décimo (cuatro millones de euros a la serie), ha salido de los bombos al filo de las 11:30 de la mañana. La mayor parte de la fortuna se ha concentrado en Aranda de Duero (Burgos), donde se han consignado 202 series que suman 808 millones de euros.",
+          "Otras fracciones menores del Gordo se vendieron en administraciones de Cádiz, Málaga y Plasencia (Cáceres). El segundo premio correspondió al 41.078, mientras cuadrillas de trabajadores y clientes de distintos puntos de la geografía española celebraron las pedreas y quintos premios distribuidos.",
+          "El gasto medio estimado por habitante en este sorteo rozó los 73,3 euros, consolidando la campaña como el acontecimiento de juego más extendido socialmente en España. A partir de la tarde del mismo día, tras la verificación informática de las actas oficiales, ha quedado abierto el plazo de cobro de los décimos afortunados."
         ],
-        "whatHappened": "Un joven de 22 años se ha entregado en una comisaría de Alicante tras agredir físicamente en plena calle al expresidente valenciano Carlos Mazón.",
-        "whyItMatters": "Refleja el incremento de la tensión y los incidentes violentos dirigidos hacia figuras públicas en el espacio urbano.",
-        "perspectives": "La condena institucional al ataque ha sido compartida por los partidos, mientras la policía completa el expediente judicial del detenido."
+        "whatHappened": "El sorteo de Navidad dejó 808 millones del primer premio (11.076) principalmente en Aranda de Duero.",
+        "whyItMatters": "Constituye un acontecimiento económico y social de enorme alcance en vísperas de las fiestas de invierno.",
+        "perspectives": "Cobertura unánime y festiva en todos los espectros informativos, combinada con datos del gasto per cápita."
       },
       "sources": [
         {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b29612021efa06b248b4576.html",
-          "originalTitle": "Se entrega el joven al que buscaba la Policía por agredir a Mazón: un veinteañero que le atacó por sorpresa y salió huyendo"
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/loteria-de-navidad/gordo-loteria-navidad-2026-11-076_1_13740698.html",
+          "originalTitle": "El Gordo de la Lotería de Navidad 2026 es el 11.076"
+        },
+        {
+          "name": "Newtral (Verificación)",
+          "bias": "center",
+          "url": "https://www.newtral.es/datos-loteria-navidad/20261222/",
+          "originalTitle": "Datos de la Lotería de Navidad: los españoles gastan 73,3 euros de media y Madrid es donde más cae “El Gordo”"
         },
         {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/comunidad-valenciana/agresor-carlos-mazon-entrega-comisaria-alicante-20261221213721-nt.html",
-          "originalTitle": "El agresor de Carlos Mazón se entrega en una comisaría de Alicante"
+          "url": "https://www.abc.es/espana/castilla-leon/gordo-navidad-deja-historico-premio-808-millones-20261222115133-nt.html",
+          "originalTitle": "El Gordo riega Aranda de Duero (Burgos) de millones, alegría y Ribera"
         }
       ]
     },
@@ -166,32 +178,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/09/6aaa7bdc94fd920260915-portada-definitiva-mujer-feijoo-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b2a5cf9a8504mejorar-fondo-de-foto-10-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Se trata de un bulo digital manufacturado mediante la alteración deliberada de imágenes reales para alimentar desinformación sobre la identidad de una personalidad pública. Maldita.es desmonta la manipulación con las imágenes de origen.",
+      "biasAnalysis": "Verificación empírica de un vídeo viral sacado de contexto con fines de confrontación ideológica y religiosa en redes sociales.",
       "es": {
-        "headline": "Desmentido: la fotografía manipulada que pretende cuestionar el género de Eva Cárdenas",
-        "summary": "Imágenes alteradas de la esposa de Núñez Feijóo circularon en redes sociales con afirmaciones falsas sobre su identidad biológica a partir de una foto tomada en abril de 2024.",
+        "headline": "Es falso que inmigrantes hayan quemado árboles de Navidad en Francia: el vídeo procede de Albania",
+        "summary": "Las imágenes difundidas en redes sociales durante la campaña navideña corresponden en realidad a protestas políticas celebradas en Tirana.",
         "fullArticle": [
-          "Durante las últimas semanas ha circulado con insistencia en diversas redes sociales y canales de mensajería una teoría conspirativa que asegura falsamente que Eva Cárdenas, ejecutiva y pareja del líder del Partido Popular, Alberto Núñez Feijóo, es un varón transicionando bajo una identidad encubierta.",
-          "El equipo de verificación de Maldita.es ha localizado el origen de la imagen utilizada como supuesta prueba gráfica: se trata de una instantánea tomada el 6 de abril de 2024 durante la celebración del enlace matrimonial del alcalde de Madrid, José Luis Martínez-Almeida.",
-          "El análisis forense de la imagen revela que las publicaciones desinformadoras manipularon digitalmente los rasgos faciales de Cárdenas mediante filtros de ensanchamiento de mandíbula y alteración de contraste para atribuirle facciones masculinizadas que no se corresponden con el retrato fotoperiodístico original.",
-          "Este tipo de desinformación basada en la transposición artificial de género contra parejas de líderes políticos sigue un patrón recurrente ya detectado en otros países europeos, concebido para amplificar narrativas descalificatorias a través de la viralización de contenidos visuales falseados."
+          "Durante las últimas semanas se ha intensificado en redes sociales y plataformas de mensajería una corriente de contenidos desinformativos que alertan sobre supuestos boicots violentos a las celebraciones navideñas en distintas ciudades de Europa. Uno de los vídeos con mayor viralidad mostraba a un grupo quemando elementos festivos urbanos, atribuido presuntamente a 'inmigrantes musulmanes en Francia'.",
+          "Las comprobaciones de geolocalización y contraste visual efectuadas por verificadores independientes han demostrado que la grabación no se realizó en ningún municipio francés. Las imágenes corresponden a la plaza Skanderbeg, situada en el centro neurálgico de Tirana, capital de Albania, durante unas manifestaciones de carácter opositor.",
+          "Los altercados originales tuvieron su origen en protestas vecinales y políticas contra el gobierno albanés, sin ninguna vinculación confesional ni relación con actos vandálicos de carácter anticristiano en territorio comunitario. Los elementos incendiados formaban parte del mobiliario temporal de dicha plaza durante las protestas.",
+          "Los expertos en alfabetización mediática recuerdan que en periodos festivos suele registrarse un repunte coordinado de grabaciones descontextualizadas para alimentar debates identitarios y crispación social. Ante este tipo de contenidos audiovisuales se recomienda acudir a fuentes de contraste fiables antes de amplificar su distribución."
         ],
-        "whatHappened": "Verificadores desmienten una teoría conspirativa viral que utiliza una fotografía alterada digitalmente para afirmar en falso que Eva Cárdenas es un hombre.",
-        "whyItMatters": "La manipulación de imágenes íntimas o públicas para denigrar a figuras asociadas a la política erosiona la calidad de la información y la confianza pública.",
-        "perspectives": "Las plataformas de verificación identifican el uso de filtros artificiales y técnicas de engaño para generar desinformación deliberada."
+        "whatHappened": "Se desmintió la autoría y la localización de un vídeo viral que atribuía a inmigrantes el incendio de adornos navideños en Francia.",
+        "whyItMatters": "Frena la difusión de falsedades diseñadas para polarizar a la sociedad sobre inmigración y religión en Navidad.",
+        "perspectives": "Plataformas de fact-checking documentan el origen exacto de los altercados en Albania para frenar la manipulación digital."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261221/eva-o-evo-la-teoria-de-la-conspiracion-que-asegura-que-eva-cardenas-la-mujer-de-feijoo-es-un-hombre/ ",
-          "originalTitle": "\"¿Eva o Evo?\": la teoría de la conspiración que asegura que Eva Cárdenas, la mujer de Feijóo, es un hombre"
+          "url": "https://maldita.es/desinfo/20261222/un-video-muestra-a-inmigrantes-africanos-y-musulmanes-prendiendo-fuego-a-decoraciones-navidenas-en-francia-durante-una-protesta-por-la-educacion/",
+          "originalTitle": "No, este vídeo no muestra a “inmigrantes africanos y musulmanes” prendiendo fuego a decoraciones navideñas en Francia: se grabó en Albania durante unas protestas contra el Gobierno"
         }
       ]
     },
@@ -202,51 +214,51 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información regulatoria objetiva respaldada por votaciones formales en las cámaras legislativas de Estados Unidos tras incidentes de cumplimiento normativo en el sector de semiconductores.",
+      "biasAnalysis": "Información económica y geopolítica equilibrada que refleja el desacuerdo conjunto de Beijing y Bruselas frente a las medidas unilaterales estadounidenses.",
       "es": {
-        "headline": "El Congreso de Estados Unidos restringe la venta exterior de chips de IA tras el escándalo de Nvidia",
-        "summary": "La Cámara Baja aprueba por unanimidad un paquete legislativo de tres proyectos para blindar la ventaja tecnológica frente a China e impedir fugas en el suministro de semiconductores.",
+        "headline": "China y la Unión Europea critican las nuevas restricciones de Estados Unidos a la exportación de chips para IA",
+        "summary": "Beijing advierte de posibles contramedidas comerciales tras la aprobación en Washington de nuevas trabas tecnológicas que también inquietan a Europa.",
         "fullArticle": [
-          "El Congreso de los Estados Unidos ha aprobado de manera definitiva un ambicioso paquete de medidas legislativas diseñado para endurecer drásticamente los controles sobre la exportación de semiconductores avanzados e inteligencia artificial. La iniciativa, que contó con el respaldo unánime de la Cámara de Representantes en una votación de 331 votos a favor y ninguno en contra, llega directamente a la mesa del presidente para su firma inmediata.",
-          "La premura de esta regulación surge a raíz de una sonada polémica de seguridad corporativa en Nvidia, que destapó supuestas irregularidades en las vías indirectas de suministro de procesadores de alta capacidad hacia el mercado asiático. Las autoridades estadounidenses temían que los controles vigentes estuvieran siendo esquivados a través de intermediarios en terceros países.",
-          "El paquete legal agrupa normativas específicas como la ley AI OVERWATCH y la ley MATCH, cuyo objetivo primordial consiste en auditar exhaustivamente las cadenas de distribución tecnológica y garantizar que los avances de computación de vanguardia no fortalezcan las capacidades militares o industriales de Pekín.",
-          "Los analistas del sector advierten que la medida acelerará la fragmentación del mercado global de componentes informáticos, forzando a los gigantes de Silicon Valley a reconfigurar sus ventas internacionales y obligando a los clientes asiáticos a redoblar esfuerzos para lograr la autosuficiencia tecnológica."
+          "La confrontación por el control de la cadena global de semiconductores ha sumado un nuevo capítulo de fricción diplomática. Tanto las autoridades chinas como representantes de la Unión Europea han manifestado su disconformidad ante la decisión de Estados Unidos de endurecer los controles para la exportación de circuitos integrados diseñados para inteligencia artificial.",
+          "El Ministerio de Comercio de China ha advertido formalmente de que adoptará las represalias necesarias en caso de que Washington continúe desplegando normativas que limiten el acceso de sus tecnológicas a componentes punteros. Por su parte, capitales europeas temen que la fragmentación del mercado de hardware penalice la competitividad de las industrias comunitarias.",
+          "La medida adoptada por los legisladores estadounidenses busca frenar la modernización militar y tecnológica de sus rivales estratégicos, imponiendo revisiones exhaustivas y autorizaciones previas a los fabricantes de microprocesadores más avanzados del sector.",
+          "El endurecimiento normativo coincide con un proceso de aceleración interna dentro de la industria tecnológica china, que ya está rediseñando modelos de algoritmos para optimizarlos sobre arquitecturas de fabricación doméstica y mitigar así la dependencia exterior."
         ],
-        "whatHappened": "El Congreso de EE.UU. aprobó con apoyo bipartidista tres leyes que endurecen el control de exportación de chips de inteligencia artificial tras anomalías detectadas en Nvidia.",
-        "whyItMatters": "Modifica las cadenas globales de suministro tecnológico y agudiza la pugna geopolítica entre Estados Unidos y China por el dominio de la IA.",
-        "perspectives": "Demócratas y republicanos coinciden en la seguridad nacional como prioridad absoluta, mientras la industria tecnológica teme pérdidas de ingresos en mercados clave."
+        "whatHappened": "China y la Unión Europea rechazaron el nuevo paquete de controles de exportación de microchips de inteligencia artificial decretado por Washington.",
+        "whyItMatters": "Condiciona las cadenas de suministro tecnológico mundiales y el desarrollo de centros de datos en todo el planeta.",
+        "perspectives": "Washington prioriza la seguridad nacional; la UE pide reglas claras de mercado multilateral y China amenaza con represalias comerciales."
       },
       "en": {
-        "headline": "US Congress passes strict AI chip export curbs following Nvidia investigation",
-        "summary": "Lawmakers have cleared sweeping export controls to protect strategic computing assets and prevent unauthorized technology transfers to Chinese competitors.",
+        "headline": "China and European Union Criticise US Curbs on Artificial Intelligence Chip Exports",
+        "summary": "Beijing cautions it will roll out countermeasures following Washington's legislative moves to tighten high-end technology exports.",
         "fullArticle": [
-          "The United States Congress has formally approved an extensive legislative package aimed at tightening export controls on cutting-edge artificial intelligence semiconductors. The measure cleared the House of Representatives with overwhelming bipartisan backing in a decisive 331-0 vote, sending the statutory framework directly to the presidential desk for final enactment.",
-          "The decisive push follows weeks of heightened scrutiny over corporate compliance at graphics giant Nvidia, where federal reviews revealed vulnerabilities in commercial distribution networks that could allow advanced processors to reach restricted foreign markets through third-party intermediaries.",
-          "The combined regulatory package incorporates the AI OVERWATCH Act alongside the MATCH Act, establishing mandatory tracking requirements for commercial hardware shipments and equipping trade authorities with broader inspection powers across international logistics hubs.",
-          "Industry observers anticipate that the new restrictions will reinforce systemic decoupling within global semiconductor markets, compelling multinational chip designers to adjust sales forecasts while spurring Asian economies to accelerate domestic hardware fabrication."
+          "The diplomatic struggle over the semiconductor supply chain entered a more volatile phase as both China and the European Union voiced significant misgivings about Washington's newly ratified export controls on advanced artificial intelligence microchips.",
+          "China's Commerce Ministry underscored that it retains the right to implement proportional countermeasures should the United States continue enacting unilateral export restrictions. Concurrently, European policymakers remain wary that fractured supply chains could hinder continental innovation and disrupt integrated global commerce.",
+          "Legislators in Washington defend the regulatory measures as an indispensable tool for national defense, arguing that uncontrolled access to bleeding-edge computing power could inadvertently accelerate rival defense capabilities and state-sponsored cyber operations.",
+          "Analysts note that while the export controls are already impacting international tech trade, they are simultaneously prompting Chinese research firms to pivot aggressively towards optimizing domestic chip architectures to sustain their technological independence."
         ],
-        "whatHappened": "The US House unanimously approved three landmark bills to curb advanced AI chip exports in the aftermath of regulatory findings involving Nvidia.",
-        "whyItMatters": "It establishes permanent trade barriers in the global hardware market, directly impacting semiconductor developers and transatlantic technology supply chains.",
-        "perspectives": "US lawmakers present the move as essential national security protection, while commercial vendors warn against market bifurcation."
+        "whatHappened": "Both China and the European Union criticized new export curbs on AI chips introduced by the United States.",
+        "whyItMatters": "It reshapes international supply lines, technology trade agreements, and global advancements in high-end computing.",
+        "perspectives": "The US frames the curbs as national security imperatives, while international partners view them as disruptive to open global trade."
       },
       "vocab": [
         {
-          "term": "export controls",
-          "meaning": "controles o restricciones oficiales a la venta de bienes o tecnología a otros países"
+          "term": "countermeasures",
+          "meaning": "contramedidas o represalias diplomáticas y comerciales"
         },
         {
-          "term": "bipartisan backing",
-          "meaning": "apoyo conjunto y consensuado de los dos principales partidos políticos"
+          "term": "supply chain",
+          "meaning": "cadena de suministro o red de distribución de componentes"
         },
         {
-          "term": "decoupling",
-          "meaning": "desacoplamiento o separación gradual entre dos economías o sectores interconectados"
+          "term": "bleeding-edge",
+          "meaning": "de vanguardia extrema o última tecnología disponible"
         }
       ],
       "sources": [
@@ -254,13 +266,7 @@
           "name": "BBC News World",
           "bias": "center",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
-        },
-        {
-          "name": "The Verge",
-          "bias": "center",
-          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-          "originalTitle": "Nvidia scandal propels Congress to crack down on chip exports"
+          "originalTitle": "China and EU criticise US move to restrict AI chip exports"
         }
       ]
     },
@@ -271,59 +277,59 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 0,
+        "left": 0,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura medioambiental documentada por The Guardian sobre las contingencias de extracción minera y las repercusiones en cauces fluviales de Chile.",
+      "biasAnalysis": "Información procedente de diligencias judiciales y comunicados de organismos reguladores de consumo en Estados Unidos.",
       "es": {
-        "headline": "Un vertido minero de Anglo American en un río chileno desata una alerta ecológica",
-        "summary": "La multinacional minera intenta contener una crisis de contaminación fluvial atribuida a los deshielos extraordinarios en la cordillera de los Andes.",
+        "headline": "La Comisión Federal de Comercio de EE. UU. demanda a Roblox por vulnerar la seguridad infantil",
+        "summary": "El regulador estadounidense acusa a la plataforma de videojuegos y a su consejero delegado de anteponer los ingresos a la protección de los menores.",
         "fullArticle": [
-          "La multinacional minera Anglo American se encuentra bajo escrutinio público e institucional en Chile tras registrarse un vertido contaminante de relaves en un cauce fluvial cercano a sus instalaciones extractivas en la región andina, provocando una severa contingencia ambiental.",
-          "La compañía minera ha señalado en sus informes preliminares que las descargas ya han sido interrumpidas y atribuyó el desbordamiento de las balsas a un incremento anómalo y repentino del deshielo en las cumbres montañosas, lo que habría superado las capacidades de diseño de sus sistemas de drenaje.",
-          "Comunidades locales y organizaciones ecologistas han denunciado el impacto que estos residuos tóxicos tienen sobre la flora, la fauna y el abastecimiento de agua para regadío en los valles circundantes, exigiendo auditorías independientes sobre la solidez de las infraestructuras de la explotación.",
-          "Las autoridades de supervisión ambiental chilenas han abierto expedientes sancionadores para verificar si se activaron a tiempo los protocolos de emergencia y determinar si existió negligencia operativa en la gestión de los embalses ante condiciones meteorológicas adversas."
+          "La Comisión Federal de Comercio de Estados Unidos (FTC, por sus siglas en inglés) ha interpuesto una demanda judicial contra la plataforma de entretenimiento digital Roblox y su consejero delegado, acusando a la corporación de realizar promesas engañosas respecto a la seguridad de los niños que participan en su ecosistema virtual.",
+          "El expediente legal detalla que la compañía habría priorizado intencionadamente la monetización de las cuentas y el incremento del volumen de negocio sobre la implementación de salvaguardas efectivas de moderación frente a abusos, estafas y accesos indebidos de adultos a espacios de menores.",
+          "Roblox, que reúne a decenas de millones de jugadores adolescentes y menores de edad a escala internacional, había asegurado en repetidas ocasiones contar con filtros automatizados e inspección manual suficiente para garantizar un entorno familiar seguro.",
+          "La acción judicial del regulador estadounidense podría traducirse en elevadas sanciones económicas y en la obligación vinculante de remodelar los algoritmos de interacción social y procesamiento de micropagos dentro de la plataforma."
         ],
-        "whatHappened": "Un derrame de sustancias contaminantes procedentes de una mina de Anglo American en Chile ha afectado a un río local tras episodios de deshielo acelerado.",
-        "whyItMatters": "Pone en relieve la vulnerabilidad de los ecosistemas fluviales frente a la minería a gran escala y la presión climática en zonas cordilleranas.",
-        "perspectives": "La empresa alega factores climáticos imprevistos mientras las comunidades locales y grupos ecologistas exigen responsabilidades por falta de previsión."
+        "whatHappened": "La FTC demandó a Roblox y a su máximo responsable por engañar presuntamente a las familias sobre los sistemas de seguridad infantil.",
+        "whyItMatters": "Marca un precedente relevante para la regulación de plataformas de juego online orientadas a la infancia en todo el mundo.",
+        "perspectives": "El regulador denuncia negligencia interesada, mientras las plataformas digitales defienden la complejidad de moderar contenidos generados por millones de usuarios."
       },
       "en": {
-        "headline": "Toxic spill from Anglo American copper mine contaminates Chilean river basin",
-        "summary": "Mining operations face intense scrutiny after emergency discharges trigger an environmental alert across sensitive mountain waterways in central Chile.",
+        "headline": "US Trade Agency Sues Roblox and CEO Over Alleged Child Safety Lapses",
+        "summary": "The Federal Trade Commission alleges the popular gaming platform misled parents and prioritized revenue over children's online protection.",
         "fullArticle": [
-          "Global mining giant Anglo American is working to mitigate the fallout of an environmental emergency in Chile after toxic waste discharges from its copper processing operations escaped into a nearby river system in the central Andean region.",
-          "Company spokespersons reported that active spillages have been brought to a halt, arguing that unseasonably intense snowmelt across surrounding peaks overwhelmed regional containment infrastructure and led to unexpected slurry overflow.",
-          "Environmental groups and agricultural communities located downstream have raised urgent alarms over potential chemical contamination in irrigation networks, demanding comprehensive water sampling and permanent monitoring of downstream basins.",
-          "Chilean regulatory bodies have initiated formal inspections to ascertain whether containment protocols were executed in accordance with environmental licenses or whether preventative maintenance failures contributed to the breach."
+          "The US Federal Trade Commission has filed a major lawsuit targeting gaming giant Roblox and its chief executive, alleging that the company made false and misleading representations regarding the scope of its child safety protocols.",
+          "According to regulatory filings, investigators determined that executive management routinely sidelined automated and manual safety checks whenever moderation requirements threatened platform engagement and microtransaction monetization.",
+          "Roblox has long framed itself as a secure, family-friendly sandbox, relying heavily on community moderation and parental control toggles to reassure parents across the globe about the safety of its vast virtual worlds.",
+          "The ongoing lawsuit could force significant regulatory changes, including steep monetary penalties and binding requirements to completely overhaul youth data handling and social communication frameworks within the ecosystem."
         ],
-        "whatHappened": "A toxic discharge from an Anglo American copper mine entered a Chilean river system following severe mountain snowmelt.",
-        "whyItMatters": "It threatens water supplies for nearby rural communities and highlights the heightened ecological risks of extractive industries in warming mountain zones.",
-        "perspectives": "The mining company cites exceptional natural meltwaters, whereas local environmental advocates accuse the operator of inadequate infrastructure safeguarding."
+        "whatHappened": "The US FTC filed a federal lawsuit against Roblox, citing misleading statements about youth protection.",
+        "whyItMatters": "It establishes crucial regulatory oversight for online safety standards in children's virtual environments worldwide.",
+        "perspectives": "Federal enforcers claim commercial negligence, whereas tech platforms stress the continuous technical challenge of content moderation at scale."
       },
       "vocab": [
         {
-          "term": "toxic spill",
-          "meaning": "vertido o derrame de sustancias tóxicas y contaminantes"
+          "term": "lawsuit",
+          "meaning": "demanda judicial o proceso legal formal"
         },
         {
-          "term": "snowmelt",
-          "meaning": "agua procedente del deshielo estacional de la nieve o glaciares"
+          "term": "sidelined",
+          "meaning": "relegado, dejado en segundo plano u orillado"
         },
         {
-          "term": "containment infrastructure",
-          "meaning": "infraestructuras o diques destinados a la contención segura de residuos"
+          "term": "safeguards",
+          "meaning": "salvaguardas, protecciones o garantías operativas"
         }
       ],
       "sources": [
         {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "originalTitle": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis"
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims"
         }
       ]
     },
@@ -334,66 +340,66 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Descubrimiento patrimonial contrastado por el Ministerio de Cultura de Grecia con documentación gráfica e histórica de primer nivel.",
+      "biasAnalysis": "Tratamiento prudente de un suceso con implicaciones de seguridad internacional, reflejando tanto las pesquisas locales como el desmentido oficial del Kremlin.",
       "es": {
-        "headline": "Descubren un mosaico clásico en el enclave donde Aristóteles formó a Alejandro Magno",
-        "summary": "Arqueólogos griegos desentierran una pieza de excepcional valor artístico en el antiguo centro de enseñanza de Mieze, en el norte del país.",
+        "headline": "Aumentan a veinte los fallecidos por una explosión en Serbia mientras Moscú rechaza cualquier implicación",
+        "summary": "Las autoridades balcánicas prosiguen la investigación del incidente sin descartar ninguna hipótesis, incluido un posible sabotaje.",
         "fullArticle": [
-          "Un equipo multidisciplinar de arqueólogos ha sacado a la luz en el norte de Grecia un impresionante mosaico de grandes dimensiones perteneciente a la época clásica, localizado en el complejo histórico donde el filósofo Aristóteles impartió lecciones al joven Alejandro Magno.",
-          "El Ministerio de Cultura griego ha celebrado el hallazgo calificándolo como una de las representaciones decorativas más sobresalientes de la Antigüedad clásica jamás recuperadas en la región macedonia, tanto por su refinamiento técnico como por su excelente estado de conservación.",
-          "La pieza, elaborada con teselas de piedra natural minuciosamente encajadas, presenta complejas figuras geométricas y motivos mitológicos que aportan valiosa información sobre la vida cultural y el refinamiento de la corte macedonia durante el siglo IV antes de Cristo.",
-          "Las autoridades patrimoniales han anunciado que se implementarán obras de preservación y consolidación de emergencia para proteger el pavimento del desgaste ambiental antes de acondicionar el yacimiento para futuras investigaciones académicas y visitas públicas."
+          "El balance de víctimas mortales como consecuencia de una potente detonación ocurrida en territorio serbio ha ascendido a veinte personas, según los últimos informes hospitalarios y de los servicios de emergencia desplegados en la zona afectada.",
+          "Las autoridades de Belgrado mantienen abiertas todas las líneas de investigación judicial y policial, habiendo señalado que la hipótesis de un sabotaje contra infraestructuras estratégicas no puede ser descartada en este punto de los peritajes técnicos.",
+          "Desde la capital rusa, el portavoz del Kremlin ha calificado de totalmente infundadas las sugerencias emitidas por observadores regionales que apuntaban a una eventual responsabilidad de operativos vinculados a Moscú en el suceso.",
+          "La tensión en la región balcánica se ha visto incrementada por este trágico suceso, que coincide con un clima de profunda polarización diplomática y estrecha vigilancia sobre instalaciones de suministro clave en el este de Europa."
         ],
-        "whatHappened": "Arqueólogos hallan un mosaico clásico de enorme valor en el sitio histórico griego donde Aristóteles fue maestro de Alejandro Magno.",
-        "whyItMatters": "Amplía el conocimiento sobre el patrimonio artístico y el contexto educativo de dos figuras cumbre de la historia y el pensamiento universal.",
-        "perspectives": "Expertos e instituciones culturales coinciden en destacar el rigor del rescate arqueológico y su trascendencia para la conservación histórica europea."
+        "whatHappened": "El número de fallecidos en una explosión en Serbia se elevó a 20 mientras las autoridades investigan la causa.",
+        "whyItMatters": "Afecta a la estabilidad geopolítica de los Balcanes y a la seguridad de las infraestructuras estratégicas de la región.",
+        "perspectives": "Las autoridades locales investigan sin descartar sabotaje, mientras el Kremlin niega de plano cualquier relación con el siniestro."
       },
       "en": {
-        "headline": "Ancient mosaic unearthed at Macedonian site where Aristotle taught Alexander",
-        "summary": "Archaeologists in northern Greece have uncovered a monumental Classical-era floor mosaic in exceptional condition at the historic school of Mieze.",
+        "headline": "Death Toll Rises to Twenty in Serbia Explosion as Moscow Denies Responsibility",
+        "summary": "Serbian investigators continue probing the fatal blast, keeping sabotage as an active line of inquiry.",
         "fullArticle": [
-          "Archaeologists working in northern Greece have discovered a remarkably intact large-scale mosaic dating to the Classical period, located directly within the historic grounds where Aristotle tutored Alexander the Great.",
-          "The Greek Ministry of Culture praised the excavation outcome, describing the uncovered artwork as one of the most exquisite preserved pavements from the era and a prime testament to Macedonian decorative sophistication.",
-          "Crafted from natural pebbles and stones, the detailed compositions incorporate intricate geometric bands alongside narrative motifs, yielding valuable historical insights into the intellectual haven established during the fourth century BCE.",
-          "Specialized conservation teams have already been deployed to stabilize the delicate tesserae against moisture and winter elements before museum specialists outline permanent display strategies for the archaeological park."
+          "The total number of fatalities resulting from a severe explosion in Serbia has risen to twenty, local healthcare authorities and civil defense emergency teams confirmed in their latest casualty assessments.",
+          "Authorities in Belgrade have stated that investigators are currently pursuing multiple investigative avenues, refusing to rule out sabotage against sensitive regional infrastructure while forensic assessments remain underway.",
+          "In response to international speculation connecting Russian intelligence services to the disaster, the Kremlin dismissed the accusations as entirely groundless and lacking empirical substantiation.",
+          "The deadly incident has heightened security concerns across the Western Balkans, a territory already navigating intricate diplomatic dynamics amid wider regional geopolitical friction."
         ],
-        "whatHappened": "A major Classical floor mosaic has been discovered at the Greek site where Aristotle instructed Alexander the Great.",
-        "whyItMatters": "It enriches global classical history and provides unique archaeological evidence of elite education in ancient Macedonia.",
-        "perspectives": "Historians and cultural authorities emphasize the artistic precision of the mosaic and its exceptional historical relevance."
+        "whatHappened": "At least 20 people died following a blast in Serbia with authorities investigating all scenarios.",
+        "whyItMatters": "It raises critical security concerns around key regional infrastructure across the Balkan corridor.",
+        "perspectives": "Serbian officials refuse to rule out foul play, while Russian officials condemn the allegations as completely baseless."
       },
       "vocab": [
         {
-          "term": "unearthed",
-          "meaning": "desenterrado o descubierto bajo tierra durante una excavación"
+          "term": "death toll",
+          "meaning": "número total de fallecidos o balance de víctimas mortales"
         },
         {
-          "term": "pavement",
-          "meaning": "pavimento o suelo decorativo de piedra o mosaico"
+          "term": "sabotage",
+          "meaning": "sabotaje o destrucción intencionada de bienes"
         },
         {
-          "term": "tesserae",
-          "meaning": "teselas; pequeñas piezas de piedra, vidrio o barro con las que se forma un mosaico"
+          "term": "groundless",
+          "meaning": "infundado, sin base probatoria ni justificación"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Large mosaic unearthed at school where Aristotle taught Alexander the Great"
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Serbia blast death toll rises to 20 as Russia continues to deny involvement"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -403,19 +409,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información sobre iniciativa civil independiente respaldada por análisis de ciberseguridad en medios tecnológicos españoles.",
+      "biasAnalysis": "Tendencia tecnológica y ciudadana ante la falta de una base de datos centralizada de incidentes informáticos en el país.",
       "es": {
-        "headline": "Un programador crea un registro público ante la ausencia de un portal oficial sobre ciberataques en España",
-        "summary": "La iniciativa web 'brechas.es' recopila incidentes de seguridad que afectan a entidades nacionales tras los recientes hackeos a organismos públicos y pasarelas de pago.",
+        "headline": "Crean un registro ciudadano independiente para recopilar la oleada de ciberataques en España",
+        "summary": "Un programador pone en marcha una web comunitaria para mapear las brechas de seguridad tras incidentes que han afectado a millones de usuarios.",
         "fullArticle": [
-          "Ante la recurrencia de incidentes informáticos que han comprometido a plataformas críticas como la Agencia Tributaria, la Dirección General de Tráfico o la pasarela de pagos Redsys, un desarrollador de software español ha puesto en marcha un repositorio de acceso abierto para documentar las brechas de datos que se producen en el país.",
-          "La plataforma, bautizada como brechas.es, recopila de forma estructurada los ataques cibernéticos confirmados, el tipo de datos expuestos y el estado de mitigación comunicado por las compañías o instituciones afectadas, supliendo lo que muchos expertos consideran un vacío de transparencia institucional.",
-          "El proyecto se ha viralizado rápidamente entre profesionales de la informática, técnicos de seguridad y usuarios particulares en redes sociales, en un momento en que la concienciación ciudadana sobre la custodia de datos personales se ha convertido en una preocupación cotidiana.",
-          "Diversos especialistas del sector aplauden la iniciativa comunitaria, recordando que en varios países de nuestro entorno existen observatorios obligatorios y públicos donde las administraciones deben rendir cuentas con celeridad ante cualquier vulnerabilidad detectada."
+          "En respuesta a la concatenación de incidentes cibernéticos que han sacudido a servicios esenciales y grandes empresas en España durante las últimas semanas, un desarrollador independiente ha lanzado un portal web abierto dedicado a registrar cada brecha de seguridad pública.",
+          "La iniciativa surge tras la preocupación ciudadana provocada por filtraciones que han afectado a pasarelas de pago bancario como Redsys, empresas logísticas como GLS o sistemas de transporte de Renfe, dejando al descubierto datos de millones de ciudadanos.",
+          "En la actualidad, España carece de un portal centralizado de acceso ciudadano donde se detallen cronológicamente las intrusiones notificadas a la Agencia de Protección de Datos, lo que genera confusión sobre el alcance real de cada filtración.",
+          "El proyecto se ha convertido en tendencia en comunidades informáticas y redes sociales, abriendo el debate sobre la necesidad de que los organismos públicos ofrezcan mayor transparencia en tiempo real frente al cibercrimen."
         ],
-        "whatHappened": "Un ingeniero crea un portal colaborativo para registrar los ciberataques en España tras no existir una base de datos pública y unificada del Estado.",
-        "whyItMatters": "Facilita que los ciudadanos sepan si sus contraseñas, cuentas bancarias o registros públicos han sido expuestos a atacantes informáticos.",
-        "perspectives": "La comunidad técnica celebra la transparencia del proyecto, mientras administraciones recuerdan que ya colaboran reservadamente a través de canales de respuesta ante emergencias."
+        "whatHappened": "Un informático creó una plataforma abierta para seguir los ciberataques en España ante la falta de un registro público central.",
+        "whyItMatters": "Permite a los usuarios comprobar qué servicios han sufrido incidentes que comprometen su privacidad financiera o personal.",
+        "perspectives": "Expertos en ciberseguridad valoran la transparencia comunitaria, aunque señalan la necesidad de verificación formal de las notificaciones."
       },
       "sources": [
         {
@@ -439,19 +445,19 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "El cese forzado de la plataforma comunitaria y la pérdida de servidores fue confirmado por sus promotores y ampliamente debatido en comunidades académicas digitales.",
+      "biasAnalysis": "Refleja el dilema de fondo entre la protección del derecho de autor y el acceso a la investigación académica frente al entrenamiento masivo de IA.",
       "es": {
-        "headline": "La clausura repentina de Anna's Archive desata un debate global sobre el acceso al conocimiento y los derechos de autor",
-        "summary": "El mayor repositorio abierto de libros y literatura científica desaparece de la red tras perder el control de su infraestructura informática.",
+        "headline": "La desconexión repentina de Anna’s Archive aviva el debate sobre el libre acceso y el copyright frente a la IA",
+        "summary": "El mayor repositorio no oficial de libros y artículos científicos queda fuera de servicio tras perder el control de su infraestructura digital.",
         "fullArticle": [
-          "Anna's Archive, una de las mayores plataformas comunitarias de consulta bibliográfica y académica que ofrecía libre acceso a millones de libros y artículos científicos, ha quedado completamente fuera de servicio tras perder su equipo promotor la conectividad y el control técnico sobre sus servidores.",
-          "La desaparición del portal ha generado una enorme oleada de reacciones en universidades, foros de divulgación y redes sociales, donde investigadores de países en vías de desarrollo han manifestado su inquietud por la pérdida de una herramienta que utilizaban para sortear los elevados muros de pago de las grandes editoriales científicas.",
-          "Al mismo tiempo, la controversia ha cobrado fuerza tras recordarse que estas inmensas bases de datos textuales fueron empleadas de forma masiva por corporaciones tecnológicas privadas para entrenar modelos comerciales de inteligencia artificial sin remunerar a los autores originales.",
-          "La caída del archivo subraya la brecha existente entre la protección legal de los derechos editoriales y las demandas de acceso universal a la investigación académica financiada con fondos públicos en la era digital."
+          "La desaparición súbita de Anna’s Archive, uno de los repositorios de literatura y literatura científica de libre acceso más utilizados a nivel global, ha generado un intenso revuelo entre investigadores, estudiantes y desarrolladores tecnológicos en internet.",
+          "Los responsables de la plataforma han confirmado la pérdida de acceso técnico a sus propios servidores de almacenamiento, poniendo fin temporal o definitivo a un buscador de referencias que agrupaba millones de volúmenes digitalizados sin licencia editorial formal.",
+          "El cierre ha reactivado una discusión de gran calado en la comunidad digital sobre lo que muchos analistas denominan un 'internet de dos velocidades': mientras los usuarios individuales enfrentan cierres legales por compartir material, grandes corporaciones de inteligencia artificial emplean esos mismos volúmenes para entrenar modelos lingüísticos comerciales.",
+          "Diversos foros académicos advierten de que la inaccesibilidad de artículos científicos de pago en países de renta media y baja intensifica la dependencia de estas bibliotecas no oficiales para sostener investigaciones básicas."
         ],
-        "whatHappened": "El sitio de consulta bibliográfica Anna's Archive cesó sus operaciones tras perder el acceso a sus servidores, reabriendo la pugna legal sobre piratería y literatura académica.",
-        "whyItMatters": "Afecta a la comunidad investigadora y pone en evidencia el contraste entre el uso corporativo de textos para entrenar IA y el acceso de los particulares a la cultura.",
-        "perspectives": "Defensores del conocimiento libre lamentan la pérdida de acceso bibliográfico, mientras la industria editorial defiende la estricta protección de los derechos de autor."
+        "whatHappened": "Anna’s Archive quedó inoperativo tras perder el acceso a sus servidores, reabriendo la controversia sobre el acceso abierto a la cultura.",
+        "whyItMatters": "Afecta el acceso al conocimiento académico y plantea preguntas sobre la asimetría legal entre usuarios e industrias de inteligencia artificial.",
+        "perspectives": "Defensores de los derechos de autor celebran el cese del tráfico no autorizado; la comunidad académica lamenta las barreras comerciales al conocimiento."
       },
       "sources": [
         {
@@ -471,42 +477,36 @@
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 5,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/21/202612211638449_1.jpg",
+      "imageUrl": "https://i.blogs.es/e4144c/grand_theft_auto_vi-6038178/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Valoraciones profesionales de la industria y datos de actualización de software confirmados por Rockstar Games y cubiertos por los principales portales de videojuegos.",
+      "biasAnalysis": "Análisis estadístico contrastado sobre el ritmo de progresión de los usuarios en el mapa de mundo abierto de Rockstar Games.",
       "es": {
-        "headline": "Ken Levine elogia el nivel de inmersión técnica alcanzado por Rockstar en Grand Theft Auto VI",
-        "summary": "El creador de BioShock define la obra como el primer salto auténtico de nueva generación mientras Rockstar despliega un parche con 117 mejoras para consolas.",
+        "headline": "Solo el 11% de los jugadores ha completado la historia de GTA 6 un mes después de su estreno",
+        "summary": "Los datos de telemetría y logros reflejan la colosal densidad de actividades que retienen a los usuarios en las primeras fases del juego.",
         "fullArticle": [
-          "Ken Levine, el aclamado diseñador y mente creativa detrás de obras cumbre del medio como BioShock y System Shock 2, ha hecho públicas sus impresiones sobre el desembarco de Grand Theft Auto VI, elogiando con entusiasmo el nivel de interacción, detalle ambiental y densidad escénica alcanzado por Rockstar Games.",
-          "Para Levine, el título representa la primera obra contemporánea que materializa verdaderamente las promesas tecnológicas de la actual generación de hardware, trascendiendo la mera mejora en resolución gráfica para ofrecer simulaciones de comportamiento social y ambiental nunca vistas en un entorno abierto.",
-          "Las declaraciones del creativo coinciden con la publicación de un nuevo parche correctivo por parte de Rockstar, que introduce hasta 117 ajustes de optimización técnica, refinamiento de inteligencia artificial y estabilidad de rendimiento para las versiones de PlayStation 5 y Xbox Series X|S.",
-          "El continuo soporte poslanzamiento de los desarrolladores busca consolidar el juego como el mayor hito comercial y técnico de la historia del entretenimiento digital, afianzando una base que marcará el estándar productivo del sector para la próxima década."
+          "Transcurrido más de un mes desde el estreno mundial de Grand Theft Auto VI, las estadísticas de logros en consolas revelan un comportamiento singular entre la comunidad de jugadores: apenas el 11% ha llegado a los créditos finales de la campaña principal.",
+          "Lejos de indicar desinterés por la trama protagonizada por Jason y Lucía, los análisis de la comunidad evidencian una dedicación extrema a las misiones secundarias, la exploración de los ecosistemas del estado de Leonida y las mecánicas emergentes de interacción.",
+          "El título de Rockstar Games ha pulverizado récords de ventas globales, pero su escala masiva está provocando que la inmensa mayoría de los usuarios avance a un ritmo pausado, dedicando decenas de horas a detalles ambientales antes de progresar en los arcos narrativos centrales.",
+          "La desarrolladora ha acompañado este mes de estreno con diversas actualizaciones de estabilidad, mientras el público general continúa diseccionando los secretos que esconde el mapa recreado."
         ],
-        "whatHappened": "El creador de BioShock alabó públicamente la inmersión de GTA 6, coincidiendo con un parche de 117 mejoras técnicas lanzado por Rockstar para consolas.",
-        "whyItMatters": "Valida el impacto transformador del juego en los estándares de desarrollo de software y producción de mundos abiertos a nivel mundial.",
-        "perspectives": "Figuras de la industria elogian el despliegue técnico del juego, aunque usuarios y analistas señalan el gran esfuerzo de optimización que siguen requiriendo estas producciones masivas."
+        "whatHappened": "Las métricas oficiales de telemetría muestran que casi el 90% de los usuarios no ha completado aún la campaña principal de GTA 6.",
+        "whyItMatters": "Demuestra la gigantesca escala de los desarrollos modernos de mundo abierto y cómo los hábitos de consumo premian la exploración.",
+        "perspectives": "La prensa especializada y la comunidad coinciden en que la inmersión del entorno ralentiza deliberadamente el ritmo de avance de los jugadores."
       },
       "sources": [
         {
-          "name": "Vandal",
-          "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026355029/ken-levine-creador-de-bioshock-aplaude-gta-6-y-su-inmersion-algo-verdaderamente-de-proxima-generacion/",
-          "originalTitle": "Ken Levine, creador de BioShock, aplaude GTA 6 y su inmersin: 'Algo verdaderamente de prxima generacin'"
-        },
-        {
           "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/mayor-piropo-padre-bioshock-a-gta-6-tambien-mazazo-a-6-anos-que-llevamos-generacion",
-          "originalTitle": "El mayor piropo del padre de BioShock a GTA 6 es también un mazazo a los 6 años que llevamos de generación"
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/mes-despues-su-lanzamiento-solo-11-jugadores-ha-completado-gta-6-estadisticas-muestran-enorme-escala-mundo-abierto-rockstar",
+          "originalTitle": "Más de un mes después de su lanzamiento, solo el 11% de los jugadores ha completado GTA 6. Las estadísticas muestran la enorme escala del mundo abierto de Rockstar"
         }
       ]
     },
@@ -517,32 +517,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/21/2026122116353527_1.jpg",
+      "imageUrl": "https://i.blogs.es/77e363/zelda-3-/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Modificación formal y legal de los términos de servicio documentada en los comunicados corporativos oficiales de Epic Games.",
+      "biasAnalysis": "Lanzamiento oficial de material cinematográfico por parte de Nintendo y Sony Pictures, con unánime recepción informativa en los medios del sector.",
       "es": {
-        "headline": "Epic Games prohíbe el uso de Fortnite y de su catálogo para el entrenamiento de inteligencias artificiales",
-        "summary": "La compañía actualiza sus condiciones de servicio y blinda sus mundos virtuales y el motor Unreal Engine frente al rastreo no autorizado de algoritmos.",
+        "headline": "Nintendo publica el primer tráiler de la película de acción real de The Legend of Zelda",
+        "summary": "La producción cinematográfica revela su estética con una ambientación que evoca las obras de fantasía clásica.",
         "fullArticle": [
-          "Epic Games ha actualizado de forma vinculante sus condiciones generales de servicio para prohibir expresamente que sus videojuegos, entornos interactivos y activos técnicos —incluyendo Fortnite, Rocket League y el ecosistema Unreal Engine— sean utilizados como datos de entrenamiento para modelos de inteligencia artificial.",
-          "La cláusula restringe de forma taxativa tanto a usuarios particulares como a empresas el raspado de información, la extracción masiva de datos visuales o de audio y el empleo de mecánicas jugables para alimentar redes neuronales generativas sin una autorización comercial explícita.",
-          "Con este movimiento regulatorio, la corporación de Tim Sweeney establece un importante precedente en la industria del videojuego, levantando una barrera jurídica ante el avance de las empresas tecnológicas que recopilan material multimedia en plataformas masivas.",
-          "La decisión coincide con un debate generalizado sobre los límites éticos del entrenamiento algorítmico, protegiendo tanto la propiedad intelectual de los desarrolladores como la privacidad y las creaciones originales dentro del juego."
+          "Nintendo ha desvelado este martes el primer adelanto audiovisual de la adaptación cinematográfica con actores reales de The Legend of Zelda, uno de los proyectos de entretenimiento más esperados de la década, coincidiendo con el 40 aniversario de la icónica franquicia.",
+          "El avance ha sido emitido a través de una retransmisión especial y cuenta con la producción de Nintendo en colaboración con Columbia Pictures, OddBall Entertainment y Sony Pictures, mostrando por primera vez el diseño de Hyrule y símbolos universales de la saga como la Trifuerza.",
+          "La dirección artística ha sorprendido a la crítica por alejarse del tono desenfadado de otras producciones recientes de animación y apostar por una estética visual de fantasía épica de gran escala, recordando a clásicos del género como El Señor de los Anillos.",
+          "El lanzamiento del tráiler se produce en un año especialmente fructífero para la saga, tras la aclamación crítica cosechada en el sector por el remake de Ocarina of Time en el terreno de los videojuegos."
         ],
-        "whatHappened": "Epic Games modificó sus términos de servicio para impedir que terceras empresas utilicen el contenido de sus juegos o motores en el entrenamiento de IA.",
-        "whyItMatters": "Sienta jurisprudencia corporativa en el sector audiovisual sobre la explotación no consentida de mecánicas y contenidos virtuales interactivos.",
-        "perspectives": "Creadores y diseñadores respaldan la protección de sus activos creativos, mientras desarrolladores de IA reclaman flexibilizar el acceso a entornos simulados complejos."
+        "whatHappened": "Se presentó en sociedad el primer tráiler oficial de la película de acción real de The Legend of Zelda.",
+        "whyItMatters": "Representa el salto definitivo de una de las mayores franquicias del videojuego al cine de acción real de gran presupuesto.",
+        "perspectives": "La crítica especializada y los aficionados han elogiado el tono épico y respetuoso del avance con el material de los juegos."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026355028/epic-games-prohibe-usar-fortnite-y-sus-demas-juegos-para-entrenar-modelos-de-inteligencia-artificial/",
-          "originalTitle": "Epic Games prohbe usar Fortnite y sus dems juegos para entrenar modelos de inteligencia artificial"
+          "url": "https://vandal.elespanol.com/noticia/2026356014/sigue-aqui-en-directo-el-nintendo-direct-de-la-pelicula-de-the-legend-of-zelda/",
+          "originalTitle": "Sigue aqu en directo el Nintendo Direct de la pelcula de The Legend of Zelda: Primer triler confirmado"
+        },
+        {
+          "name": "3DJuegos",
+          "bias": "center",
+          "url": "https://www.3djuegos.com/nintendo-switch-2/noticias/primer-trailer-pelicula-the-legend-of-zelda-perfecto-cruce-juegos-nintendo-senor-anillos",
+          "originalTitle": "El primer tráiler de la película de The Legend of Zelda es perfecto. Un cruce entre los juegos de Nintendo y El Señor de los Anillos"
         }
       ]
     },
@@ -553,38 +559,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/030e55/satya/1024_2000.png",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Declaraciones oficiales de la presidencia de Microsoft analizadas desde una perspectiva técnica y respaldadas por incidentes reales en infraestructuras españolas.",
+      "biasAnalysis": "Noticia contrastada basada en declaraciones corporativas de Google que confirman la reducción del tráfico web hacia páginas de terceros debido a los resúmenes de IA.",
       "es": {
-        "headline": "Satya Nadella alerta de que la inteligencia artificial ha abaratado radicalmente los ciberataques a escala global",
-        "summary": "El máximo ejecutivo de Microsoft advierte de una bajada drástica en la barrera técnica para ejecutar sabotajes informáticos, en plena oleada de incidentes contra organismos públicos.",
+        "headline": "Google admite que los resúmenes de búsqueda con IA reducen drásticamente las visitas a las webs de origen",
+        "summary": "Una publicación eliminada de su división en la nube confirma el impacto negativo que sufren los editores independientes al responder la IA directamente a los usuarios.",
         "fullArticle": [
-          "El director ejecutivo de Microsoft, Satya Nadella, ha emitido una severa advertencia sobre el impacto de la inteligencia artificial generativa en el ecosistema mundial de la seguridad informática, asegurando que las barreras de coste y destreza técnica para lanzar ofensivas cibernéticas de gran alcance 'se han desplomado por completo'.",
-          "A través de un análisis publicado en sus canales oficiales, Nadella explicó que las herramientas algorítmicas avanzadas permiten ahora automatizar el descubrimiento de fallos de día cero, diseñar campañas de phishing altamente personalizadas y orquestar denegaciones de servicio con un esfuerzo económico mínimo para atacantes individuales o pequeños grupos.",
-          "El diagnóstico del directivo tecnológico coincide en el tiempo con incidentes notorios en España, donde la Dirección General de Tráfico (DGT) ha tenido que restringir el acceso a su sede electrónica y a la aplicación miDGT tras detectar una intrusión de seguridad aún bajo evaluación forense.",
-          "Expertos en protección de infraestructuras críticas reclaman acelerar la adopción de arquitecturas de confianza cero (Zero Trust) y reforzar los sistemas de respuesta autónoma, subrayando que la única manera de contrarrestar ataques automatizados por IA es con defensas igualmente inteligentes."
+          "La integración de modelos de lenguaje generativo directamente en la interfaz del buscador de Google está transformando de manera irreversible el tráfico en la red. Representantes de la compañía tecnológica han admitido que estas funciones de síntesis provocan que muchas menos personas pinchen en los enlaces de las fuentes originales.",
+          "La revelación, inicialmente expuesta en un artículo del blog técnico de Google Cloud que fue borrado con posterioridad, constata las denuncias sistemáticas realizadas durante los últimos dos años por medios de comunicación y editores de contenido web de todo el mundo.",
+          "Al facilitar respuestas completas redactadas sintéticamente en la parte superior de la pantalla, el usuario resuelve su consulta inmediata sin necesidad de navegar hacia el sitio que originalmente investigó y redactó la información.",
+          "El modelo plantea un desafío económico crítico para el ecosistema informativo de internet, cuya sostenibilidad financiera depende en gran medida de las visitas directas y los ingresos por publicidad digital vinculados al tráfico orgánico."
         ],
-        "whatHappened": "El CEO de Microsoft advirtió que la IA permite lanzar ataques cibernéticos mucho más baratos y veloces, coincidiendo con incidentes en organismos españoles como la DGT.",
-        "whyItMatters": "Afecta a la seguridad de servicios públicos básicos, la privacidad bancaria y la estabilidad de las infraestructuras digitales comunitarias.",
-        "perspectives": "Empresas tecnológicas instan a priorizar la inversión en defensas automatizadas con IA, mientras defensores de la privacidad recuerdan que la centralización de datos amplía el impacto de cada brecha."
+        "whatHappened": "Google reconoció internamente que sus resúmenes de IA provocan un descenso notable en las visitas que reciben los sitios web.",
+        "whyItMatters": "Amenaza la viabilidad financiera de los medios y creadores independientes de contenido que nutren la red.",
+        "perspectives": "Los gigantes tecnológicos buscan agilizar la experiencia de búsqueda, mientras los editores denuncian canibalización de sus audiencias."
       },
       "sources": [
         {
-          "name": "Xataka",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
-          "originalTitle": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\""
-        },
-        {
-          "name": "Xataka",
-          "bias": "center",
-          "url": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
-          "originalTitle": "La DGT sufre un ciberataque y tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan"
+          "url": "https://www.verge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "originalTitle": "Google admits AI search is making ‘far fewer people’ visit websites"
         }
       ]
     },
@@ -595,73 +595,74 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/a94b17/chatbots-ia-portada/1024_2000.jpeg",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis técnico de privacidad y funcionamiento del almacenamiento persistente de memoria en modelos de lenguaje comerciales.",
+      "biasAnalysis": "Incidencia técnica confirmada por el fabricante tecnológico y respaldada por monitorización de servicios de telecomunicaciones globales.",
       "es": {
-        "headline": "Borrar el historial de ChatGPT o Claude no elimina lo que los modelos han memorizado del usuario",
-        "summary": "Expertos en privacidad explican cómo las memorias persistentes de las IA retienen datos personales y preferencias incluso tras eliminar manualmente las conversaciones visibles.",
+        "headline": "Una avería técnica a escala global deja sin acceso a los servicios de Xbox Live",
+        "summary": "Microsoft reconoce fallos de autenticación que impiden iniciar sesión y ejecutar videojuegos en consolas y ordenadores.",
         "fullArticle": [
-          "Miles de usuarios asumen que eliminar el historial de conversaciones en aplicaciones de inteligencia artificial como ChatGPT, Claude o Gemini equivale a restaurar un estado de anonimato inicial. Sin embargo, análisis técnicos recientes demuestran que las capas de 'memoria de usuario' y aprendizaje continuo conservan información de perfilado a menos que se purge explícitamente la base de datos de contexto.",
-          "Estas funciones de memoria personalizada, introducidas para facilitar una interlocución fluida y recordar detalles biográficos, proyectos de trabajo o gustos personales, se almacenan en módulos independientes del registro visual del chat, manteniendo su influencia sobre las respuestas futuras.",
-          "Para lograr una desvinculación efectiva, los especialistas señalan que los usuarios deben acudir a los paneles de configuración avanzada de cada proveedor y eliminar de forma manual las entradas individuales del registro de personalización y entrenamiento de modelos.",
-          "La persistencia de estos identificadores abre un debate sobre la claridad con la que las compañías tecnológicas informan sobre el ciclo de vida de los datos, en un contexto regulatorio europeo que exige el cumplimiento estricto del derecho al olvido digital."
+          "Miles de usuarios en Europa, América y Asia han experimentado serias dificultades para iniciar sesión en los servidores de Xbox Live este martes, en lo que representa una de las incidencias técnicas más amplias sufridas por la plataforma de Microsoft en el último trimestre.",
+          "El fallo, detectado en plena víspera del periodo vacacional de invierno, ha bloqueado el arranque de partidas multijugador e incluso el acceso a títulos para un solo jugador con verificación periódica de licencias digitales en la nube.",
+          "El equipo técnico de Xbox ha confirmado la existencia de la anomalía en sus canales oficiales de soporte, asegurando que sus ingenieros se encuentran trabajando de forma prioritaria para restaurar el servicio con total normalidad.",
+          "El problema ha suscitado numerosas quejas entre los consumidores, reabriendo la controversia sobre la dependencia constante de internet que exigen las plataformas digitales de entretenimiento de última generación."
         ],
-        "whatHappened": "Informes técnicos revelan que vaciar el historial de un chatbot de IA no elimina la memoria de contexto permanente que la máquina guarda sobre el usuario.",
-        "whyItMatters": "Tiene implicaciones directas en la privacidad individual, la seguridad de contraseñas u opiniones compartidas con asistentes virtuales.",
-        "perspectives": "Las tecnológicas sostienen que la memoria mejora la experiencia del usuario y es gestionable, mientras colectivos de privacidad exigen borrados automáticos e integrales por defecto."
+        "whatHappened": "Xbox Live sufrió una caída generalizada en sus servidores que impidió conectarse a millones de usuarios.",
+        "whyItMatters": "Evidencia la fragilidad del ecosistema digital moderno y el impacto del bloqueo de licencias cuando fallan los servidores centrales.",
+        "perspectives": "Microsoft trabaja en resolver la falla en sus centros de datos mientras los usuarios exigen mayor autonomía para juegos sin conexión."
       },
       "sources": [
         {
-          "name": "Xataka",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
-          "originalTitle": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA"
+          "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+          "originalTitle": "Xbox is down, stopping users from signing in and playing games"
+        },
+        {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026356018/no-eres-tu-es-xbox-microsoft-confirma-una-caida-en-xbox-live-y-ya-trabaja-para-restablecer-el-servicio/",
+          "originalTitle": "No eres tu, es XBOX: Microsoft confirma una cada en XBOX Live y ya trabaja para restablecer el servicio"
         }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/AANWH3V42BHGDOD7CK4V4UZUTI.webp?auth=3a55fca9ebf82ccb9459e8d696dc3fae25b63d5d67c994e30ad2ea2d30495655",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/XOTHTNWEJVDDZNTLSWGWFE6UG4.jpg?auth=e2a746ebf14b8a032beaf84a7385a52245c02f5ff59b9aaa44fb77100d6fd89e",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Resumen factual de calendarios y resultados deportivos oficiales sin sesgo ideológico.",
+      "biasAnalysis": "Resolución firme del Tribunal Supremo que agota la vía judicial ordinaria; la cobertura mediática se ciñe a los fundamentos jurídicos del fallo.",
       "es": {
-        "headline": "La Copa del Rey fija los horarios de octavos y el Athletic firma una épica victoria en San Mamés",
-        "summary": "La RFEF oficializa los emparejamientos coperos de enero mientras los rojiblancos se imponen con nueve jugadores al Betis en una jornada liguera accidentada.",
+        "headline": "El Tribunal Supremo ratifica la condena a Luis Rubiales por agresión sexual",
+        "summary": "El alto tribunal confirma por cuatro votos a uno la sentencia por el beso no consentido a la futbolista Jenni Hermoso tras la final del Mundial.",
         "fullArticle": [
-          "La Real Federación Española de Fútbol ha confirmado el calendario de los octavos de final de la Copa del Rey para el próximo mes de enero. La eliminatoria arrancará con el duelo madrileño entre el Rayo Majadahonda y el Atlético de Madrid el martes, seguido por la visita del Real Madrid al Club Esportiu Europa el miércoles, y concluirá el jueves con el desplazamiento del FC Barcelona a El Molinón para medirse al Real Sporting de Gijón.",
-          "En la competición liguera, el Athletic Club protagonizó un duelo para el recuerdo en San Mamés al culminar una agónica remontada ante el Real Betis a pesar de finalizar el encuentro con solo nueve futbolistas sobre el césped. La gesta bilbaína dejó, no obstante, un balance médico preocupante con las lesiones de tres centrocampistas, destacando el estado de la rodilla derecha de Beñat Prados, retirado en camilla.",
-          "En el fútbol internacional, el Aston Villa de Unai Emery amplió su racha con su duodécimo triunfo consecutivo tras vencer en Stamford Bridge, mientras en el FC Barcelona las miradas en el mercado invernal se concentran en la continuidad del canterano Alejandro Balde."
+          "La Sala de lo Penal del Tribunal Supremo ha ratificado de manera definitiva la condena impuesta a Luis Rubiales, expresidente de la Real Federación Española de Fútbol, por un delito de agresión sexual cometido contra la jugadora Jenni Hermoso durante la entrega de trofeos del Mundial femenino.",
+          "El tribunal ha desestimado los recursos presentados por la defensa de Rubiales y ha respaldado el criterio previo de la Audiencia Nacional por una mayoría de cuatro votos a uno, descartando que el acto pudiera considerarse consentido o fruto de un contexto de euforia deportiva admisible.",
+          "La resolución cierra de manera taxativa el recorrido ordinario del proceso en la justicia española, ratificando las penas e inhabilitaciones correspondientes impuestas en primera instancia.",
+          "Este dictamen judicial sienta una jurisprudencia de notable relevancia sobre el consentimiento en el ámbito del deporte profesional y despeja cualquier opción de retorno del exdirigente a la esfera directiva del fútbol nacional."
         ],
-        "whatHappened": "Se fijaron los horarios para los octavos de la Copa del Rey y el Athletic logró una heroica victoria con nueve futbolistas en LaLiga frente al Betis.",
-        "whyItMatters": "Organiza las fechas del torneo del KO para los grandes clubes españoles y aprieta la pugna por las plazas continentales en Primera División.",
-        "perspectives": "La prensa deportiva destaca el pundonor del Athletic en San Mamés frente a la preocupación médica por el carrusel de lesiones en su medular."
+        "whatHappened": "El Tribunal Supremo confirmó la condena a Luis Rubiales por agresión sexual a Jenni Hermoso tras desestimar su recurso.",
+        "whyItMatters": "Establece un hito legal firme sobre los límites del consentimiento y cierra judicialmente el mayor caso federativo de los últimos años.",
+        "perspectives": "Unanimidad jurídica mayoritaria en el tribunal, frente al voto particular minoritario que cuestionaba la tipificación penal."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/copa_del_rey/fechas-y-horarios-de-los-octavos-de-final-de-la-copa-del-rey-f202612-n/",
-          "originalTitle": "Fechas y horarios de los octavos de final de la Copa del Rey"
-        },
-        {
-          "name": "AS Deportes",
-          "bias": "center",
-          "url": "https://as.com/futbol/el-athletic-es-indestructible-f202612-n/",
-          "originalTitle": "Un Athletic indestructible"
+          "url": "https://as.com/futbol/el-supremo-confirma-la-condena-a-rubiales-por-su-beso-a-jenni-hermoso-f202612-n/",
+          "originalTitle": "El Supremo confirma la condena a Rubiales por su beso a Jenni Hermoso"
         }
       ]
     }
