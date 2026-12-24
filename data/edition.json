@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T14:17:52.053Z",
-  "dailyDigest": "La sesión constitutiva de las Cortes marca el inicio de la XVI Legislatura con fuertes debates sobre el reglamento parlamentario y las lenguas cooficiales. En el ámbito internacional, Europa presiona para extender la tregua navideña en Ucrania mientras los tribunales bloquean decisiones migratorias y tecnológicas clave.",
+  "generatedAt": "2026-12-24T22:25:11.240Z",
+  "dailyDigest": "España inicia una nueva etapa parlamentaria marcada por la alianza PP-Vox en la Mesa del Congreso, mientras el Rey Felipe VI centra su mensaje navideño en la protección de los servicios públicos. En el ámbito internacional, una tregua frágil permite un respiro en Ucrania bajo la vigilancia de ambos bandos.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,157 +10,25 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2bb6079c2047-75098460.webp",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2bccc11b65b2-61773474.jpeg",
       "biasDistribution": {
-        "left": 2,
+        "left": 1,
         "center": 1,
         "right": 1
       },
-      "biasAnalysis": "La información sobre la conformación de la Mesa es plenamente verídica y constatada por las actas parlamentarias. El centro y la derecha enfatizan la pluralidad institucional y la renovación de cargos, mientras que los medios afines a la izquierda remarcan la tensión ideológica previa entre Núñez Feijóo y Álvarez de Toledo.",
+      "biasAnalysis": "La noticia está ampliamente cubierta. Los medios de izquierda enfatizan la tensión por las lenguas cooficiales, mientras que los de derecha resaltan el cambio de ciclo y la 'regeneración' institucional.",
       "es": {
-        "headline": "Cayetana Álvarez de Toledo es elegida presidenta del Congreso tras el acuerdo entre PP y Vox",
-        "summary": "La Cámara Baja inicia la XVI Legislatura constituyendo su Mesa con mayoría del bloque conservador y relevando a la anterior dirección parlamentaria.",
+        "headline": "Cayetana Álvarez de Toledo asume la presidencia del Congreso en una legislatura de contrastes",
+        "summary": "La nueva Mesa del Congreso arranca con mayoría de PP y Vox, priorizando la reforma del reglamento y el uso del castellano.",
         "fullArticle": [
-          "La XVI Legislatura del Congreso de los Diputados ha arrancado formalmente con la sesión constitutiva en la que la representante del Partido Popular, Cayetana Álvarez de Toledo, ha sido proclamada presidenta de la Cámara Baja. La elección ha sido posible gracias al pacto alcanzado entre el Partido Popular y Vox, que ha permitido estructurar una Mesa con mayoría absoluta conservadora.",
-          "En el reparto del órgano rector de la Cámara, la diputada de Vox Pepa Millán ha asumido la vicepresidencia primera, tras la cesión de apoyos por parte del grupo popular. La expresidenta Francina Armengol ocupará la vicepresidencia segunda por parte del PSOE, completando los puestos directivos junto a Rafael Simancas y Jaime de Olano.",
-          "Tras tomar posesión de la presidencia, Álvarez de Toledo anunció una batería de medidas enfocadas a reformar el funcionamiento interno del Congreso. Entre las primeras decisiones operativas destaca el cese del letrado mayor Fernando Galindo, movimiento ampliamente debatido por los distintos grupos políticos representados en el hemiciclo.",
-          "El arranque del curso parlamentario deja ver la nueva dinámica política en la Carrera de San Jerónimo, con un gobierno entrante que buscará afianzar sus mayorías y una oposición defensora del legado de la legislatura previa."
+          "La sesión constitutiva de las Cortes ha dado paso a una nueva etapa política en España con la elección de Cayetana Álvarez de Toledo como presidenta del Congreso de los Diputados. La candidatura, respaldada por el Partido Popular y Vox, marca un giro respecto a la anterior presidencia de Francina Armengol, con una Mesa donde tres mujeres ocupan los puestos de mayor relevancia institucional.",
+          "En su primer discurso, Álvarez de Toledo ha defendido el español como 'lengua común' y ha planteado una reforma 'ambiciosa' del reglamento de la Cámara. Entre las primeras medidas de la nueva mayoría destaca la destitución del letrado mayor de confianza de la anterior etapa y la propuesta de reducir las subvenciones fijas a los grupos parlamentarios, una medida que la oposición califica como un intento de asfixiar a las minorías.",
+          "La tensión lingüística ha protagonizado el arranque de la legislatura. Mientras Vox garantiza el fin del uso de pinganillos para la traducción de lenguas cooficiales, grupos como ERC han anunciado que desobedecerán cualquier restricción al uso del catalán. El PP, por su parte, busca equilibrar su relación con Vox sin abandonar la institucionalidad, en lo que analistas definen como la gestión de las 'dos derechas'.",
+          "El Senado también ha quedado constituido con la reelección de Pedro Rollán, consolidando la mayoría conservadora en ambas cámaras. Este nuevo escenario legislativo servirá de contrapeso al Gobierno en funciones, estableciendo un frente de supervisión constante sobre las políticas del Ejecutivo de Pedro Sánchez en las próximas semanas de consultas para la investidura."
         ],
-        "whatHappened": "Cayetana Álvarez de Toledo asume la Presidencia del Congreso con apoyos de PP y Vox, otorgando la vicepresidencia primera a Pepa Millán y destituyendo al letrado mayor.",
-        "whyItMatters": "Determina el equilibrio de poder en el órgano que regula los debates legislativos y los tiempos políticos de la nueva legislatura en España.",
-        "perspectives": "La derecha defiende la necesidad de una 'legislatura de regeneración' e imparcialidad, mientras que la izquierda alerta contra la ruptura del arbitraje parlamentario y el entendimiento con fuerzas minoritarias."
-      },
-      "sources": [
-        {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-24/cuando-feijoo-criticaba-a-alvarez-de-toledo-por-perder-los-papeles-y-ella-le-afeaba-sus-gallegadas.html",
-          "originalTitle": "Cuando Feijóo criticaba a Álvarez de Toledo por “perder los papeles” y ella le afeaba sus “gallegadas”"
-        },
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/alvarez-toledo-cesa-letrado-mayor-congreso-releva-candidata-pp-ayuso-constitucional_1_13756922.html",
-          "originalTitle": "Álvarez de Toledo cesa al letrado mayor del Congreso y lo releva por la candidata del PP de Ayuso al Constitucional"
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/cayetana-alvarez-toledo-es-proclamada-presidenta-congreso-pp-cede-vox-vicepresidencia-primera_7077052_0.html",
-          "originalTitle": "Cayetana Álvarez de Toledo es proclamada presidenta del Congreso y el PP cede a Pepa Millán, de Vox, la vicepresidencia primera"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html",
-          "originalTitle": "Álvarez de Toledo promete un giro radical frente a la etapa de Armengol en la Presidencia del Congreso"
-        }
-      ]
-    },
-    {
-      "id": "esp-2",
-      "category": "espana",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b2d0f6e51d0bmejorar-fondo-de-foto-2-webp.webp",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Maldita.es analiza una imagen manipulada que circulaba en redes sociales atribuyendo a Ada Colau falsas quejas tras los juramentos de la sesión constitutiva. La verificación desmiente categóricamente las afirmaciones mediante la revisión del archivo audiovisual original.",
-      "es": {
-        "headline": "Desmentido el bulo sobre falsas declaraciones atribuidas a Ada Colau en la constitución del Congreso",
-        "summary": "Plataformas de verificación desmienten los contenidos manipulados que afirmaban que la exalcaldesa se sintió atacada durante los acatamientos constitucionales.",
-        "fullArticle": [
-          "En las últimas horas se ha difundido masivamente en redes sociales una imagen de la exalcaldesa de Barcelona, Ada Colau, acompañada de afirmaciones falsas según las cuales habría exigido prohibir consignas como 'Viva España' en el hemiciclo tras sentirse agredida verbalmente.",
-          "El equipo de verificación de Maldita.es ha revisado las secuencias originales grabadas por las agencias de prensa durante la sesión constitutiva de las Cortes para comprobar la veracidad del contenido atribuido a la dirigente política.",
-          "El análisis del vídeo original demuestra que las frases atribuidas no fueron pronunciadas en ningún momento de la jornada parlamentaria. Se trata de un montaje gráfico diseñado para generar crispación identitaria a partir del ambiente vivido en la Carrera de San Jerónimo.",
-          "Las organizaciones dedicadas al contraste de datos recuerdan la importancia de verificar la procedencia de cortes de vídeo e imágenes de líderes políticos en jornadas de alto voltaje institucional."
-        ],
-        "whatHappened": "Se desmiente un contenido en redes que atribuía a Ada Colau declaraciones inexistentes sobre las fórmulas de acatamiento a la Constitución.",
-        "whyItMatters": "Protege el debate público de desinformaciones orientadas a acrecentar la polarización tras acontecimientos políticos clave.",
-        "perspectives": "La verificación rigurosa por parte de organismos independientes expone las técnicas de desinformación utilizadas en redes sociales contra figuras públicas."
-      },
-      "sources": [
-        {
-          "name": "Maldita.es (Verificación)",
-          "bias": "center",
-          "url": "https://maldita.es/desinfo/20261224/ada-colau-exige-que-no-se-vuelva-a-decir-viva-espana-en-el-congreso-y-afirma-que-se-sintio-violada-y-que-cree-que-es-un-acto-de-machismo/",
-          "originalTitle": "No hay pruebas de que Ada Colau exigiera que no se grite “viva España” en el Congreso ni de que dijera “me sentí violada y creo que es un acto de machismo”"
-        }
-      ]
-    },
-    {
-      "id": "esp-3",
-      "category": "espana",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/B3ot1wHo6J-QUQegFAEIH039-XU=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fbcb%2F0d5%2F8da%2Fbcb0d58da10d6680cc1456bb134661dd.jpg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "biasAnalysis": "Noticia objetiva basada en la resolución oficial emitida por la DGT para amortiguar el impacto del ciberataque detectado la semana pasada. Medios de centro y fact-checkers reportan el aplazamiento sin sesgos políticos significativos.",
-      "es": {
-        "headline": "La DGT amplía los plazos administrativos tras sufrir un ciberincidente en sus plataformas",
-        "summary": "Tráfico suspende los vencimientos de trámites y sanciones para evitar perjuicios a los ciudadanos mientras restablece sus sistemas informáticos.",
-        "fullArticle": [
-          "La Dirección General de Tráfico (DGT) ha decretado la ampliación extraordinaria de todos los plazos y términos para la realización de trámites administrativos a causa de la interrupción sufrida en sus infraestructuras digitales.",
-          "El fallo, originado por un ciberincidente detectado en vísperas de las fiestas navideñas, forzó al organismo público a deshabilitar de forma preventiva sus portales telemáticos para garantizar la seguridad de los registros de conductores y vehículos.",
-          "Con esta medida, ningún ciudadano se verá penalizado ni perderá la validez de permisos de conducir o renovaciones cuyo vencimiento haya coincidido con los días de inoperatividad del sistema informático central.",
-          "Los equipos técnicos del Gobierno continúan trabajando junto al INCIBE en el análisis del incidente de ciberseguridad para restaurar la totalidad de los servicios telemáticos de forma progresiva."
-        ],
-        "whatHappened": "La DGT pospone vencimientos de multas y trámites telemáticos bloqueados tras detectar una brecha de ciberseguridad.",
-        "whyItMatters": "Evita recargos y pérdida de vigencia en licencias para miles de conductores imposibilitados de operar por la caída del sistema.",
-        "perspectives": "Existe consenso institucional en priorizar la seguridad del registro informático frente a la celeridad administrativa."
-      },
-      "sources": [
-        {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-24/dgt-amplia-plazos-tras-ciberataque-1tps_4493728/",
-          "originalTitle": "La DGT amplía los plazos de todos los trámites tras el reciente cibertaque que sufrió"
-        },
-        {
-          "name": "Maldita.es (Verificación)",
-          "bias": "center",
-          "url": "https://maldita.es/desinfo/20261224/la-dgt-informa-de-un-ciberataque-y-suspende-temporalmente-sus-servicios-telematicos/",
-          "originalTitle": "Qué sabemos del ciberataque a la DGT: el organismo ha suspendido “temporalmente todos los servicios” telemáticos el 22 de diciembre"
-        }
-      ]
-    },
-    {
-      "id": "esp-4",
-      "category": "espana",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/YLQOKNCGHBNNDGU6U5KCRDVTK4.jpg?auth=84a1023448016b6937ca5310e5e59396a24944a20b7486f58fffd322780e088a",
-      "biasDistribution": {
-        "left": 2,
-        "center": 1,
-        "right": 1
-      },
-      "biasAnalysis": "El debate en torno a los pinganillos y las subvenciones refleja visiones ideológicas encontradas. La izquierda califica las reformas propuestas de ofensiva recentralizadora, mientras que el espectro diestro defiende el ahorro económico y la unidad lingüística estatal.",
-      "es": {
-        "headline": "El uso de las lenguas cooficiales y la asignación a los grupos centran los primeros roces parlamentarios",
-        "summary": "La nueva mayoría conservadora estudia revisar el reglamento del Congreso para eliminar la traducción simultánea y ajustar las subvenciones fijas.",
-        "fullArticle": [
-          "Apenas constituidas las Cortes Generales, las propuestas formuladas por el bloque del Partido Popular y Vox han reactivado el enfrentamiento ideológico con los partidos de la oposición en torno a las reglas del funcionamiento parlamentario.",
-          "Entre las medidas planteadas por la nueva presidencia de la Cámara figura una reforma reglamentaria orientada a suprimir la traducción simultánea de lenguas cooficiales e incentivar el empleo exclusivo del castellano en los debates de comisión y pleno.",
-          "De forma paralela, se sopesa una minoración en la cuantía fija percibida por los grupos parlamentarios, iniciativa interpretada por los partidos minoritarios como un intento deliberado de recortar su capacidad operativa.",
-          "Representantes de formaciones autonómicas como ERC han adelantado que mantendrán el uso de sus lenguas maternas amparándose en el derecho de representación, lo que anticipa un choque reglamentario en las próximas convocatorias del hemiciclo."
-        ],
-        "whatHappened": "PP y Vox plantean reformar el reglamento del Congreso para acotar las traducciones simultáneas y reducir la financiación fija a los grupos.",
-        "whyItMatters": "Afecta directamente a la visibilidad política de las minorías territoriales y a los recursos económicos disponibles para la actividad parlamentaria.",
-        "perspectives": "Para el bloque del cambio institucional es una medida de sentido común presupuestario y lingüístico; para la izquierda y soberanistas supone un retroceso en derechos de representación plural."
+        "whatHappened": "Cayetana Álvarez de Toledo ha sido elegida presidenta del Congreso con el apoyo de Vox, iniciando una reforma del reglamento que busca limitar el uso de lenguas cooficiales y reducir gastos parlamentarios.",
+        "whyItMatters": "Define el equilibrio de poder en la nueva legislatura, donde el poder legislativo actuará como un contrapeso más rígido frente al Ejecutivo.",
+        "perspectives": "La izquierda ve un retroceso en derechos lingüísticos y un ataque a la pluralidad; la derecha lo enmarca como una recuperación del prestigio institucional y la unidad lingüística."
       },
       "sources": [
         {
@@ -170,22 +38,136 @@
           "originalTitle": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales"
         },
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html",
-          "originalTitle": "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales"
-        },
-        {
-          "name": "20Minutos Nacional",
+          "name": "20Minutos",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/rufian-afirma-que-erc-desobedecera-si-se-eliminan-los-pinganillos-congreso_7077108_0.html",
-          "originalTitle": "Rufián afirma que ERC desobedecerá si se eliminan los 'pinganillos' en el Congreso"
+          "url": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+          "originalTitle": "Álvarez de Toledo plantea una \"legislatura de regeneración\""
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0851e4d4d8f5718b456f.html",
-          "originalTitle": "PP y Vox plantean recortar a la mitad la subvención fija a los grupos y la oposición denuncia un intento de \"asfixiar\" a las minorías"
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html",
+          "originalTitle": "Álvarez de Toledo promete un giro radical frente a la etapa de Armengol"
+        }
+      ]
+    },
+    {
+      "id": "esp-2",
+      "category": "espana",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/24/007_JST_0448-k3kF-RugG4mSkzAJjHcfxRyi4rKJ-1200x840@diario_abc.jpg",
+      "biasDistribution": {
+        "left": 1,
+        "center": 0,
+        "right": 1
+      },
+      "biasAnalysis": "Ambos espectros coinciden en los temas tratados, pero ABC resalta los gestos simbólicos y la tradición, mientras elDiario.es subraya la advertencia sobre el Estado del bienestar.",
+      "es": {
+        "headline": "El Rey Felipe VI alerta sobre el deterioro del Estado del bienestar en su mensaje de Navidad",
+        "summary": "El Monarca pide proteger los derechos de los inmigrantes y advierte sobre la degradación de los servicios públicos en España.",
+        "fullArticle": [
+          "En su decimotercer mensaje de Navidad, el Rey Felipe VI ha dirigido un discurso marcado por la preocupación socioeconómica y la convivencia ciudadana. El Monarca ha alertado de forma explícita sobre la 'preocupante sensación de deterioro del Estado del bienestar' y la degradación de servicios públicos esenciales, instando a las instituciones a garantizar la calidad de vida de los ciudadanos frente a la pérdida de poder adquisitivo.",
+          "Un punto destacado de su intervención ha sido la llamada a proteger los derechos básicos de los inmigrantes. En un contexto de fuerte debate político sobre la gestión migratoria, el Rey ha recordado tragedias recientes y ha apelado a la 'conciencia nítida de la innegociable dignidad de la persona', evitando menciones directas a conflictos diplomáticos pero subrayando la necesidad de humanidad en las fronteras.",
+          "El mensaje también ha incluido gestos de proximidad territorial, con felicitaciones en las lenguas cooficiales del Estado. La puesta en escena, que incluía un belén napolitano e imágenes de dron, ha buscado proyectar una imagen de una Corona moderna pero anclada en la tradición, centrada en los problemas cotidianos de la población más que en las disputas partidistas.",
+          "Finalmente, el Rey ha convocado la ronda de consultas para la investidura de Alberto Núñez Feijóo para los días 28 y 29 de diciembre. Con este movimiento, la Casa Real busca agilizar los plazos institucionales tras la constitución de las Cortes, en un intento de dar estabilidad al país antes de que finalice el año."
+        ],
+        "whatHappened": "Felipe VI ha pronunciado su discurso de Nochebuena centrado en la defensa de los servicios públicos y la dignidad de los inmigrantes, además de convocar consultas para la investidura.",
+        "whyItMatters": "Es el posicionamiento anual de la Jefatura del Estado sobre los retos sociales y políticos del país.",
+        "perspectives": "La derecha destaca el tono institucional y la defensa de la convivencia; la izquierda valora positivamente la mención a los derechos de los inmigrantes y la crítica al deterioro de lo público."
+      },
+      "sources": [
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/casa-real/rey-alerta-sobre-deterioro-estado-bienestar-servicios-20261224211005-nt.html",
+          "originalTitle": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»"
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html",
+          "originalTitle": "El rey reclama \"proteger los derechos básicos de los inmigrantes\""
+        }
+      ]
+    },
+    {
+      "id": "esp-3",
+      "category": "espana",
+      "importance": 3,
+      "readMinutes": 2,
+      "bilingual": false,
+      "verdict": "bulo_desmentido",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b2d0f6e51d0bmejorar-fondo-de-foto-2-webp.webp",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Verificación de hechos basada en el análisis de grabaciones oficiales del Congreso. No hay pruebas que sustenten la acusación viral.",
+      "es": {
+        "headline": "Desmentido: Ada Colau no exigió prohibir el grito de 'viva España' en el Congreso",
+        "summary": "Verificadores confirman que las declaraciones atribuidas a la exalcaldesa sobre el 'machismo' de dicha expresión son falsas.",
+        "fullArticle": [
+          "En las últimas horas ha circulado por redes sociales un vídeo y varias publicaciones afirmando que Ada Colau, presente en el Congreso durante la sesión constitutiva, habría exigido que no se gritara 'viva España' en la cámara. Según estos contenidos, Colau habría calificado el gesto como un 'acto de machismo' y habría afirmado sentirse 'violada' por dicha expresión.",
+          "Sin embargo, tras revisar las grabaciones de Europa Press del 22 de diciembre y las intervenciones públicas de la política, no existe registro alguno de tales declaraciones. Las imágenes utilizadas para difundir el bulo corresponden a su llegada al Congreso, donde no realizó ninguna declaración de ese tipo ante los medios ni en el hemiciclo.",
+          "Este tipo de desinformación suele repuntar durante eventos de alta tensión política, como la constitución de las Cortes, buscando polarizar la opinión pública mediante la atribución de frases incendiarias a figuras de la izquierda. Los verificadores instan a la cautela antes de compartir contenidos que no provengan de fuentes oficiales o medios acreditados.",
+          "La propia exalcaldesa no ha entrado a valorar el bulo, pero su entorno confirma que se trata de una manipulación burda de su presencia institucional en Madrid. El caso se suma a una lista creciente de 'fake news' diseñadas para desgastar la imagen de representantes políticos durante el periodo navideño."
+        ],
+        "whatHappened": "Se ha difundido un bulo que afirmaba que Ada Colau vinculó el grito de 'viva España' con el machismo y la agresión sexual. Es falso.",
+        "whyItMatters": "La desinformación digital puede alterar la percepción de la realidad política y fomentar el odio injustificado.",
+        "perspectives": "Los verificadores actúan de forma neutral analizando pruebas gráficas; los creadores del bulo buscan la reacción emocional negativa del lector."
+      },
+      "sources": [
+        {
+          "name": "Maldita.es",
+          "bias": "center",
+          "url": "https://maldita.es/desinfo/20261224/ada-colau-exige-que-no-se-vuelva-a-decir-viva-espana-en-el-congreso-y-afirma-que-se-sintio-violada-y-que-cree-que-es-un-acto-de-machismo/",
+          "originalTitle": "No hay pruebas de que Ada Colau exigiera que no se grite “viva España” en el Congreso"
+        }
+      ]
+    },
+    {
+      "id": "esp-4",
+      "category": "espana",
+      "importance": 3,
+      "readMinutes": 2,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://images.ecestaticos.com/B3ot1wHo6J-QUQegFAEIH039-XU=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fbcb%2F0d5%2F8da%2Fbcb0d58da10d6680cc1456bb134661dd.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "Información técnica y de servicio público. Los medios se centran en la utilidad para el ciudadano tras el incidente de seguridad.",
+      "es": {
+        "headline": "La DGT suspende servicios telemáticos y amplía plazos tras un incidente de ciberseguridad",
+        "summary": "Tráfico garantiza que los conductores no perderán la vigencia de sus permisos ni sufrirán recargos por el parón digital.",
+        "fullArticle": [
+          "La Dirección General de Tráfico (DGT) ha confirmado que sufrió un 'incidente de ciberseguridad' el pasado 21 de diciembre, lo que ha obligado a la suspensión temporal de la mayoría de sus servicios telemáticos. Ante la imposibilidad de realizar trámites habituales a través de la web o la aplicación oficial, el organismo ha decidido ampliar de oficio todos los plazos administrativos.",
+          "Esta medida asegura que los conductores que necesiten renovar su permiso de conducir o realizar transferencias de vehículos no se vean perjudicados por la caída del sistema. Asimismo, la DGT ha aclarado que no se aplicarán recargos en las sanciones cuyo periodo de pago voluntario haya coincidido con la interrupción del servicio digital.",
+          "Fuentes de la investigación apuntan a que los atacantes habrían intentado explotar una vulnerabilidad en los sistemas de acceso, lo que llevó a la desconexión preventiva de los servidores. Aunque no se ha confirmado una filtración masiva de datos personales, el organismo trabaja con equipos especializados para restaurar la normalidad de forma segura.",
+          "Se recomienda a los ciudadanos evitar el uso de gestorías online que prometan agilizar trámites de la DGT durante este parón, ya que el bloqueo afecta a todas las plataformas externas conectadas. La reapertura de los servicios se comunicará de forma progresiva una vez se garantice la integridad de la red."
+        ],
+        "whatHappened": "Un ciberataque ha bloqueado la web de la DGT, obligando a retrasar los plazos de renovación de carnés y pagos de multas sin penalización.",
+        "whyItMatters": "Afecta a miles de ciudadanos que realizan trámites administrativos obligatorios al final del año.",
+        "perspectives": "La administración prioriza la seguridad de los datos sobre la rapidez del servicio; los expertos en ciberseguridad señalan la vulnerabilidad de las infraestructuras críticas."
+      },
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/2026-12-24/dgt-amplia-plazos-tras-ciberataque-1tps_4493728/",
+          "originalTitle": "La DGT amplía los plazos de todos los trámites tras el reciente cibertaque"
+        },
+        {
+          "name": "Maldita.es",
+          "bias": "center",
+          "url": "https://maldita.es/desinfo/20261224/la-dgt-informa-de-un-ciberataque-y-suspende-temporalmente-sus-servicios-telematicos/",
+          "originalTitle": "Qué sabemos del ciberataque a la DGT"
         }
       ]
     },
@@ -199,62 +181,56 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reporte diplomático objetivo sostenido por declaraciones públicas de mandatarios europeos. Las agencias británicas y alemanas destacan el consenso cauteloso entre los aliados occidentales para afianzar el alto el fuego.",
+      "biasAnalysis": "Reporte neutral basado en declaraciones oficiales de ambos mandatarios. Se mantiene la cautela sobre la duración de la tregua.",
       "es": {
-        "headline": "Ucrania y sus aliados europeos proponen extender la tregua navideña hasta enero",
-        "summary": "Kiev y varios países europeos presionan para convertir el cese del fuego temporal de 48 horas en un alto el fuego prolongado al arranque del año.",
+        "headline": "Zelenski y Putin confirman que la tregua navideña se mantiene en la mayoría de sectores",
+        "summary": "A pesar de incidentes aislados, ambos líderes reconocen un descenso significativo de los combates durante la Nochebuena.",
         "fullArticle": [
-          "El gobierno ucraniano, junto con un bloque de aliados europeos que incluye al Reino Unido y Francia, ha presentado una propuesta para ampliar el cese de hostilidades decretado durante la festividad navideña.",
-          "La iniciativa busca transformar la pausa humanitaria inicial de 48 horas en una tregua formal de al menos dos semanas, sentando las bases para negociaciones diplomáticas de mayor calado en el inicio de 2027.",
-          "Analistas internacionales destacan que ambas partes muestran signos de desgaste logístico en el frente bélico, lo que podría facilitar la aprobación del cese el fuego prolongado a pesar de la reticencia inicial de los mandos del Kremlin.",
-          "La mediación de diplomáticos comunitarios continuará durante las próximas horas para verificar la consolidación de la tregua en los sectores más disputados del este del país."
+          "El presidente ucraniano, Volodymyr Zelenski, y su homólogo ruso, Vladimir Putin, han emitido declaraciones sugiriendo que el alto el fuego temporal pactado para las festividades navideñas se está cumpliendo de manera generalizada. Zelenski afirmó que la situación permanece 'en calma en la mayoría de los sectores', permitiendo un respiro necesario para las tropas en primera línea.",
+          "Por su parte, el Kremlin ha reconocido la existencia de 'violaciones menores' por parte de fuerzas locales, pero ha restado importancia a estos incidentes asegurando que no tienen una 'consecuencia significativa' para el acuerdo global. Esta es la primera vez en meses que ambos bandos coinciden en una reducción drástica de la actividad bélica.",
+          "Sin embargo, la desconfianza sigue siendo la tónica dominante. Tropas ucranianas cerca de la región de Sumy han comunicado a observadores internacionales que se mantienen en 'alerta de combate constante', preparadas para responder ante cualquier movimiento sospechoso que sugiera un reagrupamiento ruso para una ofensiva posterior a las fiestas.",
+          "Los aliados occidentales de Ucrania han aprovechado este paréntesis para pedir una extensión de la tregua que permita la entrada de ayuda humanitaria a las zonas más castigadas. Aunque no hay compromisos en firme, la comunidad internacional observa este respiro como una oportunidad mínima para retomar canales de comunicación diplomática."
         ],
-        "whatHappened": "Ucrania y aliados europeos proponen prorrogar el alto el fuego navideño durante quince días adicionales.",
-        "whyItMatters": "Podría suponer la mayor interrupción continuada de los combates desde el estallido del conflicto a gran escala.",
-        "perspectives": "Los aliados europeos consideran la ventana festiva como una oportunidad pragmática para la vía diplomática, mientras los analistas militares llaman a la cautela sobre su cumplimiento efectivo."
+        "whatHappened": "Rusia y Ucrania respetan mayoritariamente un alto el fuego temporal por Navidad, aunque mantienen sus tropas en alerta máxima.",
+        "whyItMatters": "Es un alivio humanitario temporal en el conflicto más sangriento de Europa en décadas.",
+        "perspectives": "Ucrania lo ve como una pausa táctica necesaria pero peligrosa; Rusia lo presenta como un gesto de voluntad propia mientras consolida posiciones."
       },
       "en": {
-        "headline": "Ukraine and European Allies Propose Extending Christmas Truce into January",
-        "summary": "Kyiv and key European partners are lobbying to extend the initial 48-hour festive ceasefire into a longer diplomatic window.",
+        "headline": "Zelensky and Putin confirm Christmas truce largely holding across sectors",
+        "summary": "Despite isolated incidents, both leaders acknowledge a significant drop in fighting during Christmas Eve.",
         "fullArticle": [
-          "The Ukrainian government, supported by European partners including France and the United Kingdom, has put forward a strategic proposal to extend the Christmas ceasefire.",
-          "The initiative aims to convert the brief 48-hour humanitarian pause into a binding two-week truce, creating a foundation for prospective diplomatic discussions in early 2027.",
-          "International observers suggest both forces face significant operational fatigue, which may increase the likelihood of maintaining the ceasefire despite ongoing skepticism from military command centers.",
-          "European diplomatic channels remain active over the holiday period to monitor front-line compliance and ensure the cessation of military engagements holds."
+          "Ukrainian President Volodymyr Zelensky and his Russian counterpart Vladimir Putin have issued statements suggesting that the temporary ceasefire agreed upon for the Christmas holidays is generally being respected. Zelensky stated that the situation remains 'calm in most sectors,' providing a much-needed respite for frontline troops.",
+          "For its part, the Kremlin has acknowledged the existence of 'minor violations' by local forces but downplayed these incidents, asserting they have 'no significant consequence' for the overall agreement. This marks the first time in months that both sides have agreed on a drastic reduction in military activity.",
+          "However, distrust remains the dominant theme. Ukrainian troops near the Sumy region have told international observers they remain on 'constant combat alert,' ready to respond to any suspicious movements suggesting a Russian regrouping for a post-holiday offensive.",
+          "Ukraine's Western allies have taken advantage of this hiatus to call for an extension of the truce to allow humanitarian aid into the hardest-hit areas. While there are no firm commitments, the international community views this breather as a minimal opportunity to reopen diplomatic communication channels."
         ],
-        "whatHappened": "Ukraine and its European allies are advocating for a 15-day extension of the initial 48-hour Christmas truce.",
-        "whyItMatters": "This initiative could mark the most sustained interruption in active combat operations in recent months.",
-        "perspectives": "Western diplomats view the holiday period as a realistic window for de-escalation, while defense analysts urge caution regarding implementation on the ground."
+        "whatHappened": "Russia and Ukraine are mostly respecting a temporary Christmas ceasefire, though they keep their troops on high alert.",
+        "whyItMatters": "It provides a temporary humanitarian relief in Europe's bloodiest conflict in decades.",
+        "perspectives": "Ukraine sees it as a necessary but dangerous tactical pause; Russia presents it as a self-willed gesture while consolidating positions."
       },
       "vocab": [
         {
-          "word": "ceasefire",
-          "meaning": "alto el fuego / tregua"
+          "en": "Respite",
+          "es": "Respiro / Alivio temporal"
         },
         {
-          "word": "hostilities",
-          "meaning": "hostilidades / enfrentamientos armados"
+          "en": "Hiatus",
+          "es": "Paréntesis / Interrupción"
         },
         {
-          "word": "de-escalation",
-          "meaning": "desescalada de la tensión militar"
+          "en": "Holding",
+          "es": "Manteniéndose (en este contexto de tregua)"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
+          "name": "BBC News",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Ukraine and European allies call for 48-hour truce to extend into January"
-        },
-        {
-          "name": "DW World",
-          "bias": "center",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?"
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+          "originalTitle": "Zelensky and Putin say truce largely holding"
         }
       ]
     },
@@ -262,62 +238,68 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 0,
+        "left": 0,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información judicial verificable. The Guardian pone el acento en la vertiente humanitaria y en las acciones legales impulsadas por organizaciones de derechos civiles para frenar las deportaciones masivas.",
+      "biasAnalysis": "Información meteorológica y logística. Los medios se centran en el impacto para los viajeros y la seguridad ciudadana.",
       "es": {
-        "headline": "Un juez federal paraliza temporalmente la orden de deportación de refugiados somalíes en EE. UU.",
-        "summary": "La justicia estadounidense detiene la instrucción del Departamento de Seguridad Nacional que obligaba a abandonar el país a más de 4.400 ciudadanos de Somalia.",
+        "headline": "Fuertes tormentas causan el caos en los viajes de Nochebuena en Estados Unidos",
+        "summary": "Miles de vuelos cancelados y alertas por inundaciones empañan las celebraciones en la costa este y el centro del país.",
         "fullArticle": [
-          "Un juzgado federal con sede en Boston ha emitido una orden cautelar que suspende de forma inmediata la directiva del Departamento de Seguridad Nacional destinada a expulsar a más de 4.400 refugiados procedentes de Somalia.",
-          "La medida ejecutiva, impulsada por la administración federal, fijaba como fecha límite el 15 de febrero para que los ciudadanos somalíes acogidos bajo estatus de protección abandonasen el territorio estadounidense.",
-          "Diversas entidades defensoras de los derechos de los migrantes presentaron recursos de urgencia alegando vulneraciones del debido proceso legal y riesgos evidentes para la integridad física de las familias afectadas.",
-          "El tribunal analizará a lo largo del mes de enero los argumentos jurídicos de ambas partes antes de emitir un dictamen definitivo sobre la legalidad de la suspensión de las garantías de asilo."
+          "Un sistema de tormentas severas ha atravesado gran parte de los Estados Unidos durante la jornada de Nochebuena, provocando interrupciones masivas en uno de los días de mayor tráfico aéreo del año. Miles de vuelos han sido cancelados o retrasados, dejando a miles de pasajeros varados en aeropuertos clave como Chicago, Nueva York y Atlanta.",
+          "Además del caos en el transporte, el Servicio Meteorológico Nacional ha emitido alertas por inundaciones costeras en estados como Connecticut y Massachusetts. Las intensas lluvias, combinadas con fuertes rachas de viento, han provocado cortes de luz intermitentes que afectan a decenas de miles de hogares en plena celebración familiar.",
+          "En Canadá, la situación es similar, con advertencias de tormentas invernales que han obligado a cerrar carreteras principales en las provincias del este. Las autoridades han instado a la población a evitar desplazamientos innecesarios y a mantenerse informados sobre la evolución de los frentes fríos que se esperan para el día de Navidad.",
+          "Las aerolíneas han comenzado a ofrecer cambios de billete gratuitos para los próximos días, aunque la saturación de las rutas dificulta encontrar plazas disponibles antes de fin de año. Los expertos advierten que este patrón climático extremo podría ser una señal de un invierno especialmente crudo bajo la influencia del fenómeno de El Niño."
         ],
-        "whatHappened": "La justicia federal de EE. UU. bloquea la orden ejecutiva que obligaba a salir del país a miles de refugiados somalíes.",
-        "whyItMatters": "Sienta un precedente judicial importante en el control de las políticas migratorias ejecutivas por parte de los tribunales norteamericanos.",
-        "perspectives": "Las organizaciones sociales celebran la intervención judicial para salvar vidas, mientras la administración defiende la vigencia del estricto cumplimiento del marco legal de fronteras."
+        "whatHappened": "Un temporal de lluvia y viento ha paralizado aeropuertos y carreteras en EE.UU. y Canadá durante la Nochebuena.",
+        "whyItMatters": "Afecta a la movilidad de millones de personas en una de las festividades más importantes del año.",
+        "perspectives": "Los viajeros expresan frustración por la falta de previsión de algunas aerolíneas; los meteorólogos subrayan la intensidad inusual de las tormentas."
       },
       "en": {
-        "headline": "Federal Judge Temporarily Halts Trump Administration Order to Deport Somali Refugees",
-        "summary": "A US federal court steps in to freeze a Department of Homeland Security measure targeting thousands of Somali nationals.",
+        "headline": "Severe storms trigger Christmas Eve travel chaos across the US",
+        "summary": "Thousands of flights canceled and flood warnings in place as storms hit the East Coast and Midwest.",
         "fullArticle": [
-          "A federal judge in Boston has issued a temporary injunction halting the administration's directive that sought to deport more than 4,400 Somali refugees.",
-          "The executive decision by the Department of Homeland Security had instructed affected foreign nationals to depart the United States by mid-February or face immediate removal procedures.",
-          "Civil rights legal advocacy groups filed urgent court motions contending the administrative policy violates long-standing statutory protections for refugees.",
-          "The federal court will hold further hearings in January to review the constitutional validity of the administration's attempt to revoke refugee status en masse."
+          "A system of severe storms has swept across much of the United States on Christmas Eve, causing massive disruptions on one of the busiest air travel days of the year. Thousands of flights have been canceled or delayed, leaving thousands of passengers stranded at key hubs such as Chicago, New York, and Atlanta.",
+          "In addition to the transportation chaos, the National Weather Service has issued coastal flood warnings for states including Connecticut and Massachusetts. Heavy rains, combined with strong wind gusts, have caused intermittent power outages affecting tens of thousands of homes in the middle of family celebrations.",
+          "In Canada, the situation is similar, with winter storm warnings forcing the closure of major highways in eastern provinces. Authorities have urged the public to avoid unnecessary travel and to stay informed about the evolution of the cold fronts expected for Christmas Day.",
+          "Airlines have begun offering free ticket changes for the coming days, although the saturation of routes makes it difficult to find available seats before the end of the year. Experts warn that this extreme weather pattern could be a sign of a particularly harsh winter under the influence of the El Niño phenomenon."
         ],
-        "whatHappened": "A federal court has blocked an executive order ordering thousands of Somali refugees to leave the United States.",
-        "whyItMatters": "Demonstrates the key role of the US judicial system in reviewing government immigration policies.",
-        "perspectives": "Advocacy groups highlight humanitarian compliance obligations, whereas executive officials maintain the mandate aligns with strict national enforcement priorities."
+        "whatHappened": "A storm of rain and wind has paralyzed airports and roads in the US and Canada during Christmas Eve.",
+        "whyItMatters": "It affects the mobility of millions of people during one of the most important holidays of the year.",
+        "perspectives": "Travelers express frustration over the lack of foresight by some airlines; meteorologists highlight the unusual intensity of the storms."
       },
       "vocab": [
         {
-          "word": "injunction",
-          "meaning": "orden judicial cautelar"
+          "en": "Stranded",
+          "es": "Varado / Atrapado"
         },
         {
-          "word": "refugee",
-          "meaning": "refugiado"
+          "en": "Gusts",
+          "es": "Rachas de viento"
         },
         {
-          "word": "deportation",
-          "meaning": "deportación / expulsión"
+          "en": "Stricken",
+          "es": "Afectado / Azotado (por el temporal)"
         }
       ],
       "sources": [
         {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-          "originalTitle": "Trump administration blocked from deporting Somali immigrants admitted as refugees"
+          "name": "BBC News",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+          "originalTitle": "Christmas Eve storms bring flight chaos"
+        },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334",
+          "originalTitle": "Storms spark US holiday travel chaos"
         }
       ]
     },
@@ -328,59 +310,251 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679",
+      "biasDistribution": {
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "biasAnalysis": "The Guardian ofrece una cobertura detallada centrada en los derechos civiles y el impacto humano de las políticas migratorias de la administración Trump.",
+      "es": {
+        "headline": "Un juez federal bloquea temporalmente la deportación de refugiados somalíes en EE.UU.",
+        "summary": "La orden judicial paraliza la expulsión de más de 4.400 inmigrantes mientras se evalúa la legalidad de la medida.",
+        "fullArticle": [
+          "Un juez federal en Boston ha emitido una orden de restricción temporal que impide a la administración Trump proceder con la deportación de más de 4.400 inmigrantes somalíes que ingresaron al país como refugiados. La decisión judicial llega tras una demanda presentada por grupos de defensa de los derechos civiles, quienes argumentan que la medida vulnera los procedimientos legales establecidos.",
+          "El Departamento de Seguridad Nacional, bajo la dirección de Markwayne Mullin, había ordenado previamente a los ciudadanos somalíes abandonar el país antes del 15 de febrero o enfrentarse a la expulsión forzosa. La administración sostiene que las condiciones en Somalia han mejorado lo suficiente como para retirar el estatus de protección, una afirmación que los abogados de los refugiados rechazan tajantemente.",
+          "Los demandantes alegan que muchos de los afectados han vivido en Estados Unidos durante décadas, tienen hijos ciudadanos estadounidenses y enfrentarían peligros extremos si fueran devueltos a un país que aún lidia con la inestabilidad política y el terrorismo. El juez ha fijado enero como fecha para revisar el fondo del desafío legal, manteniendo el 'statu quo' hasta entonces.",
+          "Este enfrentamiento judicial es el último capítulo de una serie de políticas migratorias restrictivas que han generado protestas en varias ciudades del país. Mientras el gobierno insiste en su autoridad para gestionar las fronteras, los tribunales se están convirtiendo en el principal campo de batalla para determinar los límites del poder ejecutivo en materia de asilo y refugio."
+        ],
+        "whatHappened": "La justicia estadounidense ha frenado el plan del gobierno de expulsar a miles de somalíes, dándoles un margen legal hasta enero.",
+        "whyItMatters": "Sienta un precedente sobre la capacidad del gobierno para revocar el estatus de refugiado de forma masiva.",
+        "perspectives": "El gobierno defiende la soberanía nacional y el cumplimiento de las leyes migratorias; las ONG denuncian una violación de los derechos humanos y del debido proceso."
+      },
+      "en": {
+        "headline": "US federal judge temporarily blocks deportation of Somali refugees",
+        "summary": "Court order halts the expulsion of over 4,400 immigrants while the legality of the measure is evaluated.",
+        "fullArticle": [
+          "A federal judge in Boston has issued a temporary restraining order preventing the Trump administration from proceeding with the deportation of more than 4,400 Somali immigrants who entered the country as refugees. The judicial decision follows a lawsuit filed by civil rights advocacy groups, who argue that the measure violates established legal procedures.",
+          "The Department of Homeland Security, led by Secretary Markwayne Mullin, had previously ordered Somali nationals to leave the country by February 15 or face forced expulsion. The administration contends that conditions in Somalia have improved sufficiently to withdraw protection status, a claim that the refugees' lawyers flatly reject.",
+          "The plaintiffs allege that many of those affected have lived in the United States for decades, have American citizen children, and would face extreme danger if returned to a country still grappling with political instability and terrorism. The judge has set January as the date to review the merits of the legal challenge, maintaining the status quo until then.",
+          "This judicial standoff is the latest chapter in a series of restrictive immigration policies that have sparked protests in several cities across the country. While the government insists on its authority to manage borders, the courts are becoming the primary battlefield for determining the limits of executive power regarding asylum and refuge."
+        ],
+        "whatHappened": "US justice has halted the government's plan to expel thousands of Somalis, giving them a legal window until January.",
+        "whyItMatters": "It sets a precedent on the government's ability to revoke refugee status on a massive scale.",
+        "perspectives": "The government defends national sovereignty and the enforcement of immigration laws; NGOs denounce a violation of human rights and due process."
+      },
+      "vocab": [
+        {
+          "en": "Restraining order",
+          "es": "Orden de alejamiento / Medida cautelar"
+        },
+        {
+          "en": "Grappling",
+          "es": "Lidiando / Enfrentándose a"
+        },
+        {
+          "en": "Standoff",
+          "es": "Callejón sin salida / Confrontación"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "bias": "left",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+          "originalTitle": "Trump administration blocked from deporting Somali immigrants"
+        }
+      ]
+    },
+    {
+      "id": "vir-1",
+      "category": "viral",
+      "importance": 3,
+      "readMinutes": 2,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Xataka ofrece una perspectiva técnica y social sobre la falta de transparencia institucional en ciberseguridad.",
+      "es": {
+        "headline": "Un programador crea un registro público de ciberataques ante el silencio institucional en España",
+        "summary": "La iniciativa ciudadana surge tras la oleada de hackeos a entidades como la DGT, la Agencia Tributaria y Redsys.",
+        "fullArticle": [
+          "Ante la ausencia de un registro oficial y transparente por parte del Gobierno sobre los incidentes de ciberseguridad, un desarrollador español ha decidido lanzar una plataforma web que recopila todos los ataques informáticos reportados en el país. La iniciativa ha ganado tracción viral en redes sociales, donde los usuarios comparten sus experiencias con servicios caídos.",
+          "El proyecto nace en un contexto crítico: en las últimas semanas, España ha sufrido una oleada de ataques que han afectado a infraestructuras clave como la Agencia Tributaria, el sistema de pagos Redsys y la propia Dirección General de Tráfico. La falta de información centralizada dificulta que ciudadanos y empresas comprendan la magnitud del riesgo real.",
+          "El portal permite visualizar cronológicamente los incidentes, el tipo de ataque (ransomware, denegación de servicio, etc.) y si ha habido filtración de datos confirmada. Aunque no tiene carácter oficial, expertos en seguridad informática valoran positivamente que exista una base de datos que presione a las instituciones a mejorar su comunicación de crisis.",
+          "La tendencia refleja una creciente desconfianza del usuario digital hacia la opacidad administrativa. Mientras los ciberdelincuentes profesionalizan sus ataques, la respuesta ciudadana se organiza para monitorizar una amenaza que ya afecta al día a día de millones de personas en España."
+        ],
+        "whatHappened": "Un desarrollador ha creado una web para listar los ciberataques en España debido a que el Estado no ofrece datos claros al respecto.",
+        "whyItMatters": "La transparencia en ciberseguridad es vital para que los usuarios protejan sus datos y exijan mejores defensas.",
+        "perspectives": "El creador busca transparencia; las autoridades suelen alegar razones de seguridad nacional para no publicar detalles de los ataques."
+      },
+      "sources": [
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
+          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace"
+        }
+      ]
+    },
+    {
+      "id": "vir-2",
+      "category": "viral",
+      "importance": 3,
+      "readMinutes": 2,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Análisis sobre la ética del acceso a la información y el poder de las grandes tecnológicas frente al usuario individual.",
+      "es": {
+        "headline": "La caída de Anna’s Archive reabre el debate sobre el 'internet de dos velocidades'",
+        "summary": "El buscador de libros y artículos académicos desaparece tras perder el acceso a sus servidores, dejando a millones de usuarios sin recursos.",
+        "fullArticle": [
+          "Anna’s Archive, uno de los mayores repositorios de libros y artículos académicos del mundo, ha dejado de funcionar de forma repentina. El equipo detrás del proyecto ha anunciado que han perdido el acceso a sus propios servidores, lo que apunta a una acción coordinada por parte de las industrias editoriales para cerrar el servicio por infracción de derechos de autor.",
+          "La desaparición de este 'buscador de buscadores' ha generado una ola de nostalgia y debate en internet. Muchos usuarios defienden que estas plataformas son esenciales para el acceso a la cultura en países con pocos recursos, mientras que los autores y editores denuncian el robo sistemático de propiedad intelectual que supone su existencia.",
+          "El caso ha puesto de relieve lo que algunos analistas llaman el 'internet de dos velocidades'. Mientras empresas de Inteligencia Artificial como Anthropic o OpenAI utilizan repositorios similares para entrenar sus modelos sin pagar licencias, el usuario individual se queda sin acceso a las fuentes originales cuando estas son clausuradas por la ley.",
+          "La caída de Anna’s Archive sigue la estela de otros cierres famosos como el de Z-Library, demostrando que la lucha por el control de la información digital está en su punto más álgido. La comunidad académica teme que la privatización total del conocimiento dificulte la investigación independiente fuera de las grandes instituciones."
+        ],
+        "whatHappened": "Anna's Archive, una biblioteca digital masiva, ha sido cerrada, provocando un debate sobre el acceso libre a la cultura vs. el copyright.",
+        "whyItMatters": "Afecta a estudiantes e investigadores que dependen de estas fuentes para acceder a material que de otro modo sería inasequible.",
+        "perspectives": "Los defensores del acceso libre ven una pérdida cultural; la industria editorial celebra la protección de sus derechos comerciales."
+      },
+      "sources": [
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
+          "originalTitle": "Anna's Archive ha desaparecido de Internet"
+        }
+      ]
+    },
+    {
+      "id": "gta-1",
+      "category": "gtavi",
+      "importance": 5,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://media.vandal.net/m/12-2026/24/2026122416225234_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre un fallo legal confirmado. Los medios de comunicación abordan la resolución analizando los choques normativos entre la regulación europea de privacidad (RGPD) y las ambiciones del sector tecnológico en materia de wearables.",
+      "biasAnalysis": "Información de industria basada en declaraciones de desarrolladores y analistas de mercado. Enfoque técnico y comercial.",
       "es": {
-        "headline": "La justicia holandesa prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
-        "summary": "Un tribunal de Países Bajos dictamina que el dispositivo no garantiza la protección de datos de terceros durante la grabación de imágenes en espacios públicos.",
+        "headline": "Rockstar Games prepara el salto de GTA VI a PC tras un 2026 histórico",
+        "summary": "Take-Two confirma el lanzamiento comercial para ordenadores mientras el juego sigue batiendo récords en consolas.",
         "fullArticle": [
-          "Un fallo emitido por los tribunales de Países Bajos ha ordenado la paralización inmediata del comercio y distribución de las gafas inteligentes fabricadas por Meta en todo el territorio nacional.",
-          "La decisión judicial fundamenta la prohibición en el incumplimiento del Reglamento General de Protección de Datos (RGPD) europeo, señalando la escasez de salvaguardas para advertir a los viandantes cuando están siendo grabados.",
-          "Meta ha anunciado la interposición de un recurso de apelación, argumentando que la interpretación del juez distorsiona las características de seguridad e indicadores lumínicos integrados en el producto.",
-          "El dictamen sienta un relevante precedente reglamentario en Europa que podría extender la prohibición del wearable a otras jurisdicciones comunitarias si se confirman los riesgos sobre el tratamiento no consentido de imágenes."
+          "Tras dominar el mercado de los videojuegos durante todo el año 2026, Grand Theft Auto VI se prepara para su siguiente gran hito: el desembarco en PC. Take-Two, la empresa matriz de Rockstar Games, ha confirmado que el desarrollo para esta plataforma sigue el calendario previsto y que el lanzamiento comercial buscará aprovechar al máximo el hardware de última generación.",
+          "El impacto de GTA VI ha sido tal que figuras de la industria, como Ken Levine (creador de BioShock), han afirmado que este título demuestra que a la actual generación de consolas (PS5 y Xbox Series) aún le queda mucha vida por delante. La optimización lograda por Rockstar ha silenciado los rumores sobre una obsolescencia prematura del hardware actual.",
+          "De cara a 2027, los planes no solo incluyen la versión de PC, sino también una expansión masiva para el modo Online y posibles contenidos descargables para la historia principal. La comunidad de jugadores espera que Rockstar mantenga el ritmo de actualizaciones que ha convertido a esta entrega en el 'juego de nuestras vidas' para millones de fans.",
+          "A pesar del éxito, el camino no ha estado exento de polémicas. Algunos actores de doblaje han denunciado acoso por parte de sectores tóxicos de la comunidad, lo que ha llevado a Rockstar a reforzar sus políticas de protección y moderación en sus canales oficiales. El fenómeno GTA VI trasciende lo lúdico para convertirse en un barómetro cultural."
         ],
-        "whatHappened": "Un tribunal en Holanda decreta la suspensión de las ventas de las gafas inteligentes de Meta por vulnerar el RGPD.",
-        "whyItMatters": "Plantea serios retos regulatorios a la expansión de los dispositivos portátiles con cámaras y funciones de inteligencia artificial integradas.",
-        "perspectives": "La justicia prioriza la protección del derecho a la privacidad individual frente a la posición de la multinacional tecnológica, que defiende la suficiencia de sus controles técnicos."
+        "whatHappened": "Take-Two ha confirmado que GTA VI llegará a PC próximamente y que el juego ha revitalizado la confianza en las consolas actuales.",
+        "whyItMatters": "Es el producto de entretenimiento más exitoso de la década y marca el estándar técnico de la industria.",
+        "perspectives": "Los analistas ven un crecimiento financiero sin precedentes para Take-Two; los jugadores celebran la longevidad del título."
       },
-      "en": {
-        "headline": "Dutch Court Halts Sales of Meta Smart Glasses Over Privacy Concerns",
-        "summary": "A court in the Netherlands bans the commercial sale of Meta smart glasses due to violations of European data privacy regulations.",
-        "fullArticle": [
-          "A Dutch court has ordered Meta to immediately cease all sales of its smart glasses hardware within the country.",
-          "The presiding judge ruled that the tech giant failed to implement adequate safeguards to protect bystander privacy under the EU's General Data Protection Regulation (GDPR).",
-          "Meta confirmed plans to appeal the ruling, claiming the court based its prohibition on an incorrect assessment of its privacy features and device notifications.",
-          "This legal decision highlights increasing European scrutiny of smart wearable technology that records audio and visual data in public spaces."
-        ],
-        "whatHappened": "Dutch judicial authorities banned the commercialization of Meta's smart glasses over GDPR non-compliance.",
-        "whyItMatters": "It establishes a regulatory hurdle for big tech firms rolling out AI-assisted visual wearables across European markets.",
-        "perspectives": "Regulators prioritize strict privacy protections for citizens, while Meta maintains its hardware incorporates appropriate user transparency mechanisms."
-      },
-      "vocab": [
-        {
-          "word": "bystander",
-          "meaning": "transeúnte / observador presente"
-        },
-        {
-          "word": "safeguard",
-          "meaning": "salvaguarda / medida de protección"
-        },
-        {
-          "word": "scrutiny",
-          "meaning": "escrutinio / inspección rigurosa"
-        }
-      ],
       "sources": [
         {
-          "name": "BBC News World",
+          "name": "Vandal",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Sale of Meta smart glasses banned in Netherlands"
+          "url": "https://vandal.elespanol.com/noticia/2026358024/el-creador-de-bioshock-cree-que-gta-6-demuestra-que-a-ps5-y-xbox-series-les-queda-vida-por-delante/",
+          "originalTitle": "El creador de Bioshock cree que GTA 6 demuestra que a PS5 y XBOX Series les queda vida"
+        },
+        {
+          "name": "Google News — GTA VI",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdTUxNEV5MnMtbGdOclNQUUcwUFZBSEdYbVVfdW1ZR3hlX3k1bGdlcTkyTGRXeHI1Rkt6eFJFdTdYSEg3U1c0aURxeGszUU9CSWYzeHpkd1hNTXNPTHkyWm5uU3ZwZHBaaDNBZXcyVjRaM2pBZzZwZkc3ZEwwNXRtdUdOMGxIU1JUcDNLcW4yXzJQY2ViUEc0TVVObnJ5YzFTRWl4UzBGakJ3dXRRWFE3VnVESWpFcC1nR294eGsyN3NtemJQN0I0M3dmeU9JUVhWY2xUV3RWQlNtV0IwMW9fUVpfV2o0eGlKeHh30gHwAUFVX3lxTFBjODFOQnRkdlJaaXNzMVZLaFNvcmF4M3pxY1lTUjI0ZGRodWl1aXdSV1ZiUTRPalZ1SEIyRFI5aVVmUjBFLTRlNVNjMTRhblFzWjRiVFp2NF9qVTBvckpJWHExOG1IS2l0QjZacklDRWVycUU3ZTRJdGY4NmRfdnRYeE1EV2s4cDU4WHFUYmJzWHJHNnZFQy1STnNKdUdwZFJLSmhjeDJMV3dTVE1zLVhvZU82TnZXbUZKb01Xd25DRk4xRkZIQ1J3QjlaTU5SaGpBSzVrc3lPZzExOEhDNWVKanhSbmhDcXUxOEZwTGc2Qw?oc=5",
+          "originalTitle": "GTA 6 ha conquistado 2026, pero lo mejor podría estar por llegar en 2027"
+        }
+      ]
+    },
+    {
+      "id": "gta-2",
+      "category": "gtavi",
+      "importance": 4,
+      "readMinutes": 2,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://media.vandal.net/m/12-2026/24/202612241763081_1.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "Información técnica sobre parches y promociones navideñas en tiendas digitales. Neutral y directa.",
+      "es": {
+        "headline": "Rockstar lanza un parche masivo para GTA VI con más de cien mejoras técnicas",
+        "summary": "La actualización corrige errores en PS5 y Xbox Series mientras Epic Games regala 'Sea of Stars' por Navidad.",
+        "fullArticle": [
+          "Rockstar Games ha publicado hoy una de las actualizaciones más importantes para Grand Theft Auto VI desde su lanzamiento. El parche incluye exactamente 117 cambios destinados a mejorar la estabilidad del juego en PlayStation 5 y Xbox Series, corrigiendo errores visuales menores y optimizando el rendimiento en las zonas más densas de Vice City.",
+          "Entre las mejoras destacan ajustes en la inteligencia artificial de los peatones y una mayor fluidez en las transiciones entre personajes. Esta actualización llega justo a tiempo para el periodo navideño, cuando se espera un nuevo pico de jugadores simultáneos gracias a las ventas de hardware de final de año.",
+          "Paralelamente, el sector de los videojuegos celebra la Navidad con regalos para los usuarios. La Epic Games Store ha anunciado que su 'juego misterioso' gratuito para el 24 de diciembre es 'Sea of Stars', uno de los JRPG modernos más aclamados por la crítica. Los jugadores tienen solo 24 horas para reclamar este título de forma permanente.",
+          "Estas noticias cierran un año de consolidación para la industria, donde los grandes lanzamientos como GTA VI conviven con el éxito de producciones independientes de alta calidad. La tendencia para 2027 apunta a una mayor integración de tecnologías de reescalado para exprimir al máximo la potencia de las consolas actuales."
+        ],
+        "whatHappened": "GTA VI ha recibido una gran actualización técnica y Epic Games regala el premiado juego Sea of Stars.",
+        "whyItMatters": "Mantiene la calidad del juego estrella del año y ofrece contenido gratuito de alto valor para los jugadores.",
+        "perspectives": "Los jugadores técnicos valoran la optimización; el público general aprovecha las ofertas y regalos de las tiendas digitales."
+      },
+      "sources": [
+        {
+          "name": "Xataka",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTUZicGl3NmtROGh5enBvYlFnbVFYMDFkMGo1NkhnZzNNMHFUVXNwOFcyUmxvTTl5U0Z3TEZuZVlCNS1jR2VLU3NWQXk5TmJYZmZxX0Jpd3JESlUxUTk4SkpoS3pzOHJzN0tjdUJKV3RLVnBxbFpVWHgtVEJoUTFVZktYMi1PajZ0aEJfTkVSWThJTlNONlVGY1JNOElOcDVXX25B0gHDAUFVX3lxTE8yRlFxN3ZXZllaVlluSkF5bHZzakEtb1ZwVjRvYWpGc0lTNzlJU0ZmQlp2VDFwNjlEZ3p4OXFXaUtMQllRdVZHN0E3cHVsQ1gtMktxeFNDSUpwZzRURG1ZaFFxYXUyNEdTZVVVTFlsaEFfaHNidUp6MEdMMVBNYlg0azFBSWtpc2s5emRvbkFzUXVFUXE2S29nLVZRMGdTTmE4ZTdUMDd1Rk5CREN6b01KdkJkTUxfT3VPZk16blFoNU5yaw?oc=5",
+          "originalTitle": "Nuevo parche de GTA 6: aquí tienes los 117 cambios"
+        },
+        {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026358027/el-nuevo-juego-gratis-de-epic-games-store-es-uno-de-los-jrpg-modernos-mas-aclamados-sea-of-stars/",
+          "originalTitle": "El nuevo juego gratis de Epic Games Store es Sea of Stars"
+        }
+      ]
+    },
+    {
+      "id": "tech-1",
+      "category": "tecnologia",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/bf5368/gafas/1024_2000.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "biasAnalysis": "Reporte sobre una decisión judicial europea. Se enfoca en las implicaciones legales del RGPD y la privacidad.",
+      "es": {
+        "headline": "Países Bajos prohíbe las gafas inteligentes de Meta por vulnerar la privacidad",
+        "summary": "Un tribunal de Ámsterdam ordena el cese inmediato de las ventas al considerar que el dispositivo viola el reglamento europeo de protección de datos.",
+        "fullArticle": [
+          "En una decisión que podría sentar un precedente en toda la Unión Europea, un tribunal de los Países Bajos ha prohibido de forma cautelar la venta de las gafas inteligentes de Meta, incluyendo los modelos desarrollados en colaboración con Ray-Ban. El juez ha dictaminado que el dispositivo no implementa salvaguardas suficientes para proteger la privacidad de terceros.",
+          "La sentencia subraya que la capacidad de las gafas para grabar vídeo y audio de forma discreta vulnera el Reglamento General de Protección de Datos (RGPD). Según el tribunal, el pequeño indicador LED que avisa de la grabación es insuficiente para que las personas en el entorno del usuario den su consentimiento o sean conscientes de que están siendo filmadas.",
+          "Meta ha anunciado que apelará la decisión, calificándola de 'evaluación incorrecta' de sus productos y de las medidas de privacidad que ya integran. Sin embargo, la orden de cese de ventas es de ejecución inmediata en territorio neerlandés, lo que obliga a retirar el stock de las tiendas físicas y detener los envíos online.",
+          "Este revés judicial llega en un momento en que Meta intenta posicionar sus 'smart glasses' como el siguiente gran paso en la computación personal. Otros países europeos están observando de cerca el caso, lo que podría derivar en una regulación mucho más estricta para los dispositivos 'wearables' con cámaras integradas en todo el continente."
+        ],
+        "whatHappened": "La justicia neerlandesa ha vetado las gafas de Meta porque permiten grabar a gente sin un aviso claro, violando las leyes de privacidad.",
+        "whyItMatters": "Podría forzar a Meta a rediseñar sus dispositivos para el mercado europeo o enfrentarse a prohibiciones en más países.",
+        "perspectives": "Los defensores de la privacidad celebran el límite a la vigilancia discreta; la industria tecnológica teme que se frene la innovación en realidad aumentada."
+      },
+      "sources": [
+        {
+          "name": "Xataka",
+          "bias": "center",
+          "url": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
+          "originalTitle": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta"
         },
         {
           "name": "The Verge",
@@ -391,230 +565,38 @@
       ]
     },
     {
-      "id": "vir-1",
-      "category": "viral",
-      "importance": 3,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/81dd87/cable-submarino-medusa/1024_2000.jpeg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "biasAnalysis": "Reportajes de divulgación tecnológica que abordan tendencias reales en redes y foros sobre la infraestructura digital y la inquietud social por la ciberseguridad.",
-      "es": {
-        "headline": "El interés por el cable de fibra Medusa y los registros de ciberataques impulsan el debate sobre la red en España",
-        "summary": "La construcción del gran cable submarino de internet y las iniciativas ciudadanas para monitorizar ciberincidentes acaparan la conversación digital.",
-        "fullArticle": [
-          "En las últimas semanas, la atención de los usuarios españoles en redes y portales especializados se ha centrado en el devenir de las grandes infraestructuras que sostienen el tráfico web del país.",
-          "Por un lado, el proyecto del cable submarino Medusa, que recorrerá 8.700 kilómetros enlazando varios puntos de la costa peninsular, se ha convertido en tendencia por su importancia estratégica de cara a 2027.",
-          "Paralelamente, tras la reciente sucesión de fallos informáticos en organismos oficiales, proyectos colaborativos creados por programadores independientes para mapear ataques cibernéticos han logrado gran difusión viral.",
-          "Ambas tendencias reflejan una mayor concienciación pública acerca del peso real que las conexiones físicas y la ciberseguridad tienen sobre la vida cotidiana digital."
-        ],
-        "whatHappened": "Se viralizan contenidos divulgativos sobre el despliegue del cable Medusa y herramientas para mapear ataques informáticos.",
-        "whyItMatters": "Muestra el creciente interés social por comprender los cimientos de la infraestructura digital y sus vulnerabilidades.",
-        "perspectives": "La comunidad técnica valora la transparencia de datos, mientras los internautas demandan mayor protección y divulgación institucional."
-      },
-      "sources": [
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace, así que un programador los está recopilando todos en una web"
-        },
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
-          "originalTitle": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa"
-        }
-      ]
-    },
-    {
-      "id": "vir-2",
-      "category": "viral",
-      "importance": 3,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Crónica de análisis cultural sobre la cultura de internet y los derechos de autor en la era de los grandes modelos de lenguaje, libre de exageraciones sensacionalistas.",
-      "es": {
-        "headline": "El cierre forzado de Anna's Archive reabre el debate en redes sobre el acceso a la cultura y la IA",
-        "summary": "La suspensión del conocido buscador de literatura científica provoca un encendido análisis sobre los límites de la propiedad intelectual.",
-        "fullArticle": [
-          "El repentino cierre y pérdida de acceso a los servidores del proyecto Anna's Archive ha provocado una intensa oleada de comentarios entre estudiantes, académicos y entusiastas de la cultura libre.",
-          "El repositorio, que agregaba millones de libros y artículos científicos sin contar con autorización de los titulares de derechos, justificaba su actividad en la divulgación del conocimiento universal.",
-          "Sin embargo, la clausura ha servido para reavivar la polémica sobre la doble vara de medir en internet: mientras que proyectos comunitarios sufren cierres por infracciones de copyright, grandes multinacionales usan bases de datos masivas para entrenar sus IA.",
-          "El episodio deja al descubierto la profunda transformación de la red y las fricciones éticas en torno a la regulación del contenido digital."
-        ],
-        "whatHappened": "Desaparece de internet la plataforma Anna's Archive tras perder el control de sus servidores por reclamaciones de derechos.",
-        "whyItMatters": "Ilustra el conflicto permanente entre el acceso abierto al conocimiento académico y la protección de los derechos de explotación editorial.",
-        "perspectives": "Defensores del conocimiento libre critican el modelo comercial rígido, mientras la industria editorial defiende la legalidad e integridad de las obras."
-      },
-      "sources": [
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
-          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
-        }
-      ]
-    },
-    {
-      "id": "gta-1",
-      "category": "gtavi",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/23/image-20-1798057110054.png",
-      "biasDistribution": {
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "biasAnalysis": "Noticia contrastada procedentes de medios especializados en videojuegos y entretenimiento. Se confirma el cruce promocional entre la industria musical y el título estrella de Rockstar Games.",
-      "es": {
-        "headline": "La actriz principal de GTA VI coprotagoniza el nuevo videoclip del rapero Travis Scott",
-        "summary": "Manni L. Pérez encarna nuevamente al personaje de Lucía en la producción audiovisual de una de las canciones oficiales de la banda sonora.",
-        "fullArticle": [
-          "El lanzamiento audiovisual del tema 'Burn This Shit Down', interpretado por el artista internacional Travis Scott, ha sorprendido a la comunidad de jugadores al contar con la presencia destacada de la actriz Manni L. Pérez.",
-          "La intérprete, encargada de dar vida a Lucía —una de las protagonistas principales de Grand Theft Auto VI—, retoma de esta forma su caracterización en secuencias en vivo rodadas para el metraje promocional.",
-          "La canción forma parte de la banda sonora seleccionada por Rockstar Games para acompañar las emisiones de radio y ambientación interna del ansiado título ambientado en el estado de Leonida.",
-          "Esta iniciativa refuerza la estrategia del estudio de entrelazar la producción del videojuego con la cultura pop contemporánea y la industria discográfica mundial."
-        ],
-        "whatHappened": "Manni L. Pérez actúa en el videoclip oficial de Travis Scott interpretando a su personaje de GTA VI.",
-        "whyItMatters": "Demuestra la enorme convergencia de la industria del videojuego con el circuito musical y publicitario global.",
-        "perspectives": "Seguidores y analistas del sector valoran positivamente la cuidada campaña transmedia orquestada antes del estreno del título."
-      },
-      "sources": [
-        {
-          "name": "Vandal",
-          "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026358014/la-actriz-de-lucia-en-gta-6-recupera-su-papel-para-el-nuevo-videoclip-del-rapero-travis-scott/",
-          "originalTitle": "La actriz de Lucía en GTA 6 recupera su papel para el nuevo videoclip del rapero Travis Scott"
-        },
-        {
-          "name": "IGN Games",
-          "bias": "center",
-          "url": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
-          "originalTitle": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video"
-        }
-      ]
-    },
-    {
-      "id": "gta-2",
-      "category": "gtavi",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/97e00a/openai/1024_2000.jpeg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Noticia sobre tecnología aplicada al entretenimiento. Los datos provienen de demostraciones públicas de OpenAI y declaraciones del sector del videojuego respecto a la recreación de entornos tridimensionales mediante IA.",
-      "es": {
-        "headline": "OpenAI publica experimentos jugables en medio del debate técnico generado por las complejas mecánicas de GTA VI",
-        "summary": "La firma de IA muestra pequeñas experiencias interactivas en tiempo récord tras las valoraciones del sector sobre la dificultad de emular mundos complejos.",
-        "fullArticle": [
-          "OpenAI ha captado el interés de la industria del videojuego tras liberar dos demostraciones técnicas jugables creadas íntegramente mediante sus últimos modelos de inteligencia artificial.",
-          "El movimiento llega tras el intenso debate generado entre desarrolladores acerca de si la IA actual podría replicar los complejos sistemas de física y detalle gráfico característicos del estándar impuesto por títulos de gran presupuesto como GTA VI.",
-          "Las pruebas publicadas muestran entornos funcionales pero acotados, lejos de la inmensidad narrativa de un producto comercial, aunque evidencian el avance en la generación de código y gráficos en tiempo real.",
-          "Los expertos coinciden en que, aunque la tecnología promete agilizar las labores del desarrollo independiente, la creación de grandes superproducciones mantendrá el factor humano como eje vertebrador."
-        ],
-        "whatHappened": "OpenAI lanza demostraciones de juegos creados por IA tras el debate en el sector sobre la viabilidad de emular grandes superproducciones.",
-        "whyItMatters": "Plantea interrogantes sobre el impacto directo de la inteligencia artificial generativa en los procesos de creación de videojuegos.",
-        "perspectives": "Los tecnólogos consideran la demostración como un hito de productividad; los diseñadores tradicionales recuerdan que la dirección artística no es sustituible por algoritmos."
-      },
-      "sources": [
-        {
-          "name": "3DJuegos",
-          "bias": "center",
-          "url": "https://www.3djuegos.com/pc/noticias/tiene-mejores-graficos-que-medio-steam-creadores-chatgpt-han-hecho-dos-juegos-gratis-tiempo-record-hablan-hito-industria",
-          "originalTitle": "\"Tiene mejores gráficos que medio Steam\". Los creadores de ChatGPT han hecho dos juegos gratis en tiempo récord y ya hablan de hito en la industria"
-        }
-      ]
-    },
-    {
-      "id": "tec-1",
+      "id": "tech-2",
       "category": "tecnologia",
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/8a7b87/jensen-huang/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/adbdd7/guerra-de-ucrania/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información corporativa objetiva sobre la reestructuración y planes de sucesión del líder del mercado de procesadores para inteligencia artificial.",
+      "biasAnalysis": "Información basada en el reconocimiento oficial de la empresa. Se analiza el conflicto entre el uso civil y militar de la tecnología satelital.",
       "es": {
-        "headline": "Jensen Huang acepta planificar la sucesión en la cúpula de Nvidia tras tres décadas de liderazgo",
-        "summary": "El máximo ejecutivo del gigante tecnológico aborda el proceso de transición directiva evaluando a decenas de ejecutivos internos.",
+        "headline": "SpaceX admite haber limitado la velocidad de Starlink en Ucrania para frenar el uso de drones",
+        "summary": "La compañía de Elon Musk alega que el contrato con la Fuerza Aérea de EE.UU. no permitía el uso de su red para operaciones ofensivas.",
         "fullArticle": [
-          "Jensen Huang, fundador y consejero delegado de Nvidia, ha modificado su habitual postura contraria a nombrar sucesor y ha aceptado poner en marcha la planificación de la transición en la cúpula directiva de la corporación.",
-          "Con más de treinta años al frente de la multinacional que lidera el desarrollo de chips para la revolución de la inteligencia artificial, Huang considera oportuno diseñar un esquema de relevo paulatino para garantizar la estabilidad accionarial.",
-          "El directivo ha precisado que el plan no supondrá un retiro inminente y que baraja más de sesenta candidaturas internas con potencial para tomar el testigo ejecutando las directrices estratégicas de la empresa.",
-          "El mercado ha acogido con calma el anuncio, entendiendo que la medida profesionaliza el futuro institucional del mayor fabricante de hardware de cálculo de datos del planeta."
+          "SpaceX ha reconocido oficialmente que el pasado mes de octubre limitó de forma deliberada la velocidad de su red de satélites Starlink en territorio ucraniano. La compañía justifica esta medida tras detectar que las fuerzas locales estaban utilizando la conexión para pilotar drones de combate, algo que, según SpaceX, viola las condiciones de uso acordadas.",
+          "La empresa de Elon Musk sostiene que el contrato firmado con la Fuerza Aérea de los Estados Unidos, que financia parte de las terminales, estaba destinado exclusivamente a fines humanitarios y de defensa de comunicaciones terrestres, no para ser integrado en sistemas de armamento ofensivo.",
+          "Desde Ucrania han negado que se estuvieran saltando las normas y critican que la limitación de velocidad ha puesto en peligro operaciones críticas en el frente. El Gobierno de Zelenski ha reiterado en varias ocasiones que Starlink es una infraestructura vital para la supervivencia del país y pide que no se convierta en una herramienta de presión política.",
+          "Este incidente reabre el debate sobre el poder que ejercen las corporaciones tecnológicas privadas en conflictos bélicos internacionales. La dependencia de una sola empresa para las comunicaciones de un Estado en guerra plantea dilemas éticos y estratégicos sobre la soberanía tecnológica y el control de la información en tiempo real."
         ],
-        "whatHappened": "Jensen Huang aprueba formalmente estructurar su plan de sucesión ejecutiva en la dirección de Nvidia.",
-        "whyItMatters": "La gobernanza de Nvidia resulta clave para la estabilidad de toda la industria de la inteligencia artificial mundial.",
-        "perspectives": "Inversores y analistas valoran positivamente la previsión directiva para evitar vacíos de poder en una compañía estratégica."
+        "whatHappened": "SpaceX frenó la conexión de Starlink en Ucrania al detectar que se usaba para guiar drones de ataque, alegando incumplimiento de contrato.",
+        "whyItMatters": "Muestra cómo una empresa privada puede influir directamente en el desarrollo de una guerra moderna.",
+        "perspectives": "SpaceX defiende el uso civil de su red; Ucrania lo ve como una traición técnica en un momento de necesidad extrema."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos",
-          "originalTitle": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos"
-        }
-      ]
-    },
-    {
-      "id": "tec-2",
-      "category": "tecnologia",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Noticia sobre un procedimiento judicial en EE. UU. donde la divulgación de documentos internos revela conversaciones de directivos sobre la propiedad intelectual y las ganancias del sector tecnológico a costa de los medios.",
-      "es": {
-        "headline": "Documentos judiciales revelan que Meta conocía el impacto económico de su IA en los medios de comunicación",
-        "summary": "Litigios por derechos de autor hacen públicos correos internos donde empleados admitían beneficiarse de contenidos web sin compensar a los creadores.",
-        "fullArticle": [
-          "Documentos sin redactar presentados ante los tribunales norteamericanos en el marco de una demanda por derechos de autor contra Meta han sacado a la luz correos electrónicos internos de sus ingenieros y directivos.",
-          "En las comunicaciones interceptadas, los empleados del gigante tecnológico debatían abiertamente cómo la respuesta de sus modelos de IA reduciría el tráfico de visitas directo hacia los sitios web originales que sirvieron para entrenarlos.",
-          "Uno de los intercambios más comentados refleja el reconocimiento explícito de que la empresa obtenía retornos económicos usando contenido ajeno sin compartir los beneficios con los editores y medios de comunicación.",
-          "La revelación añade presión regulatoria sobre las grandes compañías de Silicon Valley en un momento en que los grupos de prensa europeos y norteamericanos exigen compensaciones justa por el uso masivo de su producción periodística."
-        ],
-        "whatHappened": "Salen a la luz correos donde personal de Meta admite que el entrenamiento de sus algoritmos perjudica el tráfico web de los editores de contenidos.",
-        "whyItMatters": "Refuerza los argumentos de la industria de la prensa en las demandas judiciales sobre derechos de autor e IA.",
-        "perspectives": "Editores reclaman una retribución equitativa por el contenido utilizado; Meta defiende la legalidad del entrenamiento bajo la doctrina del uso legítimo."
-      },
-      "sources": [
-        {
-          "name": "The Verge",
-          "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-          "originalTitle": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
+          "url": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega",
+          "originalTitle": "SpaceX admite que frenó Starlink en Ucrania"
         }
       ]
     },
@@ -622,41 +604,38 @@
       "id": "dep-1",
       "category": "deportes",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 1,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/232H67TR4NOC5PAJWPVX6PVQGM.jpg?auth=f00befe4cb9d1a74ed826bb48b8639e26d4f12eada00fc021725170c93ef4bba",
+      "imageUrl": "https://e01-xlk-ue-marca.uecdn.es/files/article_main_microformat/uploads/2026/12/23/6b2baa4f20502.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo imparcial que aglutina el parte médico oficial del Real Madrid de baloncesto junto con el seguimiento a las novedades del mercado del fútbol nacional.",
+      "biasAnalysis": "Resumen de actualidad deportiva basado en declaraciones directas y partes médicos oficiales.",
       "es": {
-        "headline": "Facundo Campazzo se perderá el Clásico por lesión mientras el fútbol fija sus decisiones clave",
-        "summary": "El base madridista sufre una fisura en las costillas y queda descartado ante el Barça, en una jornada previa al inicio del mercado invernal.",
+        "headline": "Rodri llega al Barça con ambición europea y Campazzo se pierde el Clásico",
+        "summary": "El centrocampista español busca dar el 'empujón' definitivo al Barcelona en Champions, mientras el Real Madrid pierde a su base estrella por lesión.",
         "fullArticle": [
-          "El Real Madrid de baloncesto ha confirmado oficialmente que su base titular, Facundo Campazzo, causa baja obligatoria para el inminente Clásico frente al FC Barcelona tras diagnosticársele una fractura en una costilla que precisa reposo.",
-          "La afección supone un serio contratiempo para el esquema técnico del conjunto blanco en un tramo exigente del calendario europeo y doméstico.",
-          "Por otro lado, en el panorama del fútbol profesional, los clubes aceleran sus gestiones ante la inminente apertura del mercado invernal de fichajes mientras se aguardan resoluciones judiciales decisivas para la estabilidad institucional de LaLiga.",
-          "La actualidad se completa con el seguimiento de los entrenamientos de los planteles de Primera División, ajustando sus dinámicas antes de la breve pausa festiva de fin de año."
+          "El mercado invernal de fichajes se calienta con la llegada de Rodri al FC Barcelona. El mediocentro español ha declarado en su presentación que su objetivo es ayudar al club a conquistar la Champions League, un trofeo que se le resiste a la entidad azulgrana en los últimos años. Por otro lado, el Real Madrid de baloncesto sufre un duro revés antes del Clásico: Facundo Campazzo será baja por una fractura de costilla, dejando al equipo sin su director de juego para el duelo contra el Barça de este domingo. Mientras tanto, en el fútbol internacional, Kylian Mbappé sigue pulverizando registros y se acerca a los promedios goleadores históricos de Cristiano Ronaldo en su etapa blanca."
         ],
-        "whatHappened": "El Real Madrid confirma la lesión de costeja de Campazzo antes del Clásico de baloncesto; el mercado de fútbol perfila sus movimientos.",
-        "whyItMatters": "Modifica la rotación directriz del Real Madrid en la Euroliga y marca la antesala de los movimientos de plantilla en el fútbol nacional.",
-        "perspectives": "Los servicios médicos recomiendan cautela en la recuperación del base argentino mientras la dirección deportiva analiza alternativas tácticas."
+        "whatHappened": "Rodri ficha por el Barça para ganar la Champions; Campazzo es baja en el Madrid por lesión; Mbappé mantiene un ritmo goleador de récord.",
+        "whyItMatters": "Son movimientos y noticias que definen las opciones de títulos para los grandes clubes españoles en 2027.",
+        "perspectives": "El barcelonismo se ilusiona con un refuerzo de élite; el madridismo se preocupa por la salud de su plantilla en un tramo clave."
       },
       "sources": [
+        {
+          "name": "Marca",
+          "bias": "center",
+          "url": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
+          "originalTitle": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions\""
+        },
         {
           "name": "AS Deportes",
           "bias": "center",
           "url": "https://as.com/baloncesto/facundo-campazzo-se-pierde-el-clasico-f202612-n/",
           "originalTitle": "Facundo Campazzo se pierde el Clásico"
-        },
-        {
-          "name": "Marca",
-          "bias": "center",
-          "url": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
-          "originalTitle": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\""
         }
       ]
     }
