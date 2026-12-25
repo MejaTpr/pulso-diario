@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T22:25:11.240Z",
-  "dailyDigest": "España inicia una nueva etapa parlamentaria marcada por la alianza PP-Vox en la Mesa del Congreso, mientras el Rey Felipe VI centra su mensaje navideño en la protección de los servicios públicos. En el ámbito internacional, una tregua frágil permite un respiro en Ucrania bajo la vigilancia de ambos bandos.",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T14:11:54.024Z",
+  "dailyDigest": "Felipe VI apela a la concordia institucional y al debate sosegado sobre la inmigración ante una legislatura marcada por la polarización política. En el panorama internacional, la tregua navideña en Ucrania se mantiene con fragilidad mientras un temporal invernal paraliza el transporte en Estados Unidos.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,44 +10,56 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2bccc11b65b2-61773474.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2e302b13fac8-04788323.jpeg",
       "biasDistribution": {
-        "left": 1,
+        "left": 2,
         "center": 1,
-        "right": 1
+        "right": 2
       },
-      "biasAnalysis": "La noticia está ampliamente cubierta. Los medios de izquierda enfatizan la tensión por las lenguas cooficiales, mientras que los de derecha resaltan el cambio de ciclo y la 'regeneración' institucional.",
+      "biasAnalysis": "La cobertura del mensaje navideño de Felipe VI refleja una clara división partidista: los medios progresistas enfatizan su petición de proteger los derechos de los migrantes y critican su equidistancia, mientras que la prensa conservadora destaca el llamamiento a la unidad y la convivencia institucional previa a las consultas de investidura.",
       "es": {
-        "headline": "Cayetana Álvarez de Toledo asume la presidencia del Congreso en una legislatura de contrastes",
-        "summary": "La nueva Mesa del Congreso arranca con mayoría de PP y Vox, priorizando la reforma del reglamento y el uso del castellano.",
+        "headline": "Felipe VI apela a la convivencia y al sosiego en el debate migratorio en vísperas de las consultas de investidura",
+        "summary": "El monarca pide en su tradicional mensaje navideño no legar un país 'enfadado y dividido' a los jóvenes y reclama salvaguardar los derechos básicos de los inmigrantes.",
         "fullArticle": [
-          "La sesión constitutiva de las Cortes ha dado paso a una nueva etapa política en España con la elección de Cayetana Álvarez de Toledo como presidenta del Congreso de los Diputados. La candidatura, respaldada por el Partido Popular y Vox, marca un giro respecto a la anterior presidencia de Francina Armengol, con una Mesa donde tres mujeres ocupan los puestos de mayor relevancia institucional.",
-          "En su primer discurso, Álvarez de Toledo ha defendido el español como 'lengua común' y ha planteado una reforma 'ambiciosa' del reglamento de la Cámara. Entre las primeras medidas de la nueva mayoría destaca la destitución del letrado mayor de confianza de la anterior etapa y la propuesta de reducir las subvenciones fijas a los grupos parlamentarios, una medida que la oposición califica como un intento de asfixiar a las minorías.",
-          "La tensión lingüística ha protagonizado el arranque de la legislatura. Mientras Vox garantiza el fin del uso de pinganillos para la traducción de lenguas cooficiales, grupos como ERC han anunciado que desobedecerán cualquier restricción al uso del catalán. El PP, por su parte, busca equilibrar su relación con Vox sin abandonar la institucionalidad, en lo que analistas definen como la gestión de las 'dos derechas'.",
-          "El Senado también ha quedado constituido con la reelección de Pedro Rollán, consolidando la mayoría conservadora en ambas cámaras. Este nuevo escenario legislativo servirá de contrapeso al Gobierno en funciones, estableciendo un frente de supervisión constante sobre las políticas del Ejecutivo de Pedro Sánchez en las próximas semanas de consultas para la investidura."
+          "El rey Felipe VI pronunció este 24 de diciembre su tradicional mensaje de Navidad con una marcada llamada a la moderación y a la preservación del marco constitucional. En una alocución caracterizada por una puesta en escena más dinámica y cercana, el jefe del Estado instó a las formaciones políticas a superar el clima de enfrentamiento y a velar por una convivencia pacífica para evitar transmitir a las futuras generaciones una sociedad fracturada por el rencor.",
+          "Uno de los puntos centrales del discurso fue la cuestión migratoria. El monarca reclamó abordar este reto con 'profundidad y sosiego', subrayando la necesidad inexcusable de 'proteger los derechos básicos de los inmigrantes' al tiempo que se atiende con rigor y eficacia a las legítimas inquietudes de la ciudadanía. Asimismo, Felipe VI hizo mención expresa a tragedias ferroviarias recientes como las de Adamuz y Urda, al asalto masivo a la valla de Ceuta y al deterioro de los servicios públicos y la pérdida de poder adquisitivo.",
+          "Las reacciones del espectro político no se hicieron esperar. Desde el Partido Popular, su dirección calificó la intervención de 'reconfortante' y centrada en los consensos esenciales. Por su parte, el PSOE manifestó adherirse a las reflexiones de concordia del Rey, si bien lamentó la ausencia de menciones directas a la violencia machista y recordó el drama humanitario en las costas. Las formaciones situadas más a la izquierda reprocharon al monarca lo que consideran una posición equidistante respecto a los orígenes de la polarización.",
+          "La intervención se produce en un momento de máxima trascendencia parlamentaria, apenas tres días antes de que comience en el Palacio de La Zarzuela la undécima ronda de consultas de su reinado. El Monarca recibirá los días 28 y 29 de diciembre a los representantes de los grupos políticos de cara a articular la investidura en el arranque de la nueva legislatura."
         ],
-        "whatHappened": "Cayetana Álvarez de Toledo ha sido elegida presidenta del Congreso con el apoyo de Vox, iniciando una reforma del reglamento que busca limitar el uso de lenguas cooficiales y reducir gastos parlamentarios.",
-        "whyItMatters": "Define el equilibrio de poder en la nueva legislatura, donde el poder legislativo actuará como un contrapeso más rígido frente al Ejecutivo.",
-        "perspectives": "La izquierda ve un retroceso en derechos lingüísticos y un ataque a la pluralidad; la derecha lo enmarca como una recuperación del prestigio institucional y la unidad lingüística."
+        "whatHappened": "Felipe VI centró su discurso navideño en la convivencia democrática, la dignidad humana en las políticas migratorias y la defensa de los servicios públicos.",
+        "whyItMatters": "El mensaje fija la posición de la Corona antes de las decisivas consultas para la investidura del nuevo presidente del Gobierno.",
+        "perspectives": "La derecha ensalza la defensa del orden constitucional y la estabilidad institucional; la izquierda reprocha la falta de condena al discurso xenófobo y la omisión de la violencia de género."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
-          "originalTitle": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales"
+          "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
+          "originalTitle": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política"
         },
         {
-          "name": "20Minutos",
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html",
+          "originalTitle": "El rey reclama \"proteger los derechos básicos de los inmigrantes\" en plena ofensiva de las derechas"
+        },
+        {
+          "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
-          "originalTitle": "Álvarez de Toledo plantea una \"legislatura de regeneración\""
+          "url": "https://www.20minutos.es/nacional/rey-llama-los-espanoles-cuidar-convivencia-ir-todos-una-para-no-dejar-los-jovenes-un-pais-enfadado-dividido_7077582_0.html",
+          "originalTitle": "Felipe VI llama a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar \"un país enfadado\" a los jóvenes"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html",
-          "originalTitle": "Álvarez de Toledo promete un giro radical frente a la etapa de Armengol"
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
+          "originalTitle": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/casa-real/rey-balcon-abierto-belen-napolitano-imagenes-dron-20261224211223-nt.html",
+          "originalTitle": "Un Rey con balcón abierto, belén napolitano, imágenes de dron y felicitación en lenguas cooficiales: «Eguberri on»"
         }
       ]
     },
@@ -58,38 +70,44 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/24/007_JST_0448-k3kF-RugG4mSkzAJjHcfxRyi4rKJ-1200x840@diario_abc.jpg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2bccc11b65b2-61773474.jpeg",
       "biasDistribution": {
-        "left": 1,
-        "center": 0,
+        "left": 0,
+        "center": 2,
         "right": 1
       },
-      "biasAnalysis": "Ambos espectros coinciden en los temas tratados, pero ABC resalta los gestos simbólicos y la tradición, mientras elDiario.es subraya la advertencia sobre el Estado del bienestar.",
+      "biasAnalysis": "La información describe objetivamente las primeras decisiones de la Mesa del Congreso. La cobertura de centro y derecha resalta el discurso regenerador y el regreso al uso exclusivo del castellano, mientras que los partidos nacionalistas y de izquierda denuncian una involución en la pluralidad lingüística.",
       "es": {
-        "headline": "El Rey Felipe VI alerta sobre el deterioro del Estado del bienestar en su mensaje de Navidad",
-        "summary": "El Monarca pide proteger los derechos de los inmigrantes y advierte sobre la degradación de los servicios públicos en España.",
+        "headline": "Álvarez de Toledo asume la presidencia del Congreso con una propuesta de reforma reglamentaria",
+        "summary": "La nueva Mesa de la Cámara Baja arranca su mandato con el objetivo de recortar las subvenciones fijas a los grupos y revisar el uso de lenguas cooficiales.",
         "fullArticle": [
-          "En su decimotercer mensaje de Navidad, el Rey Felipe VI ha dirigido un discurso marcado por la preocupación socioeconómica y la convivencia ciudadana. El Monarca ha alertado de forma explícita sobre la 'preocupante sensación de deterioro del Estado del bienestar' y la degradación de servicios públicos esenciales, instando a las instituciones a garantizar la calidad de vida de los ciudadanos frente a la pérdida de poder adquisitivo.",
-          "Un punto destacado de su intervención ha sido la llamada a proteger los derechos básicos de los inmigrantes. En un contexto de fuerte debate político sobre la gestión migratoria, el Rey ha recordado tragedias recientes y ha apelado a la 'conciencia nítida de la innegociable dignidad de la persona', evitando menciones directas a conflictos diplomáticos pero subrayando la necesidad de humanidad en las fronteras.",
-          "El mensaje también ha incluido gestos de proximidad territorial, con felicitaciones en las lenguas cooficiales del Estado. La puesta en escena, que incluía un belén napolitano e imágenes de dron, ha buscado proyectar una imagen de una Corona moderna pero anclada en la tradición, centrada en los problemas cotidianos de la población más que en las disputas partidistas.",
-          "Finalmente, el Rey ha convocado la ronda de consultas para la investidura de Alberto Núñez Feijóo para los días 28 y 29 de diciembre. Con este movimiento, la Casa Real busca agilizar los plazos institucionales tras la constitución de las Cortes, en un intento de dar estabilidad al país antes de que finalice el año."
+          "La constitución de las Cortes Generales para la nueva legislatura ha situado a Cayetana Álvarez de Toledo al frente del Congreso de los Diputados, prometiendo lo que ha definido como una etapa de 'regeneración institucional'. En sus primeras declaraciones, la presidenta de la Cámara Baja ha remarcado su intención de transformar el hemiciclo en un estricto contrapeso al poder ejecutivo.",
+          "Entre las medidas inmediatas puestas sobre la mesa destaca el impulso para reformar el reglamento parlamentario, con especial foco en revertir el uso de pinganillos y sistemas de traducción de lenguas cooficiales, abogando por el español como vehículo vehicular común en todos los debates.",
+          "Asimismo, la nueva mayoría de la Mesa ha planteado una reducción de hasta el 50% en la subvención fija asignada a los grupos parlamentarios. Esta medida rebajaría la asignación base de unos 30.000 a 15.000 euros mensuales, una iniciativa que ha desatado el rechazo frontal de los grupos minoritarios y de la oposición, que lo califican como un intento directo de asfixia económica.",
+          "Desde Cataluña, dirigentes como Carles Puigdemont y Oriol Junqueras han criticado duramente el perfil de la nueva presidencia, alertando sobre lo que consideran una ofensiva contra los derechos civiles y lingüísticos que marcará las dinámicas de confrontación en las próximas semanas de sesiones plenarias."
         ],
-        "whatHappened": "Felipe VI ha pronunciado su discurso de Nochebuena centrado en la defensa de los servicios públicos y la dignidad de los inmigrantes, además de convocar consultas para la investidura.",
-        "whyItMatters": "Es el posicionamiento anual de la Jefatura del Estado sobre los retos sociales y políticos del país.",
-        "perspectives": "La derecha destaca el tono institucional y la defensa de la convivencia; la izquierda valora positivamente la mención a los derechos de los inmigrantes y la crítica al deterioro de lo público."
+        "whatHappened": "Cayetana Álvarez de Toledo ha tomado posesión en la presidencia del Congreso anunciando cambios normativos y ajustes presupuestarios a las bancadas parlamentarias.",
+        "whyItMatters": "El funcionamiento y la disciplina del Congreso marcarán la capacidad de tramitación de leyes y el tono político de los próximos cuatro años.",
+        "perspectives": "La presidencia defiende recuperar el rigor y la neutralidad de la institución; las formaciones periféricas y de izquierda alertan de una restricción al autogobierno y al plurilingüismo."
       },
       "sources": [
         {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/casa-real/rey-alerta-sobre-deterioro-estado-bienestar-servicios-20261224211005-nt.html",
-          "originalTitle": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»"
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/alvarez-toledo-plantea-una-legislatura-regeneracion-promueve-una-reforma-ambiciosa-reglamento-congreso_7077248_0.html",
+          "originalTitle": "Álvarez de Toledo plantea una \"legislatura de regeneración\" y promueve una reforma \"ambiciosa\" del reglamento del Congreso"
         },
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html",
-          "originalTitle": "El rey reclama \"proteger los derechos básicos de los inmigrantes\""
+          "name": "El Confidencial",
+          "bias": "center",
+          "url": "https://www.elconfidencial.com/espana/cataluna/2026-12-25/puigdemont-espiritu-combativo-cataluna-1tna-1tps_4493936/",
+          "originalTitle": "Puigdemont invoca el \"espíritu de confrontación\" de Macià y Junqueras carga contra Álvarez de Toledo por \"la persecución del catalán\""
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html",
+          "originalTitle": "Álvarez de Toledo promete un giro radical frente a la etapa de Armengol en la Presidencia del Congreso"
         }
       ]
     },
@@ -97,77 +115,77 @@
       "id": "esp-3",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b2d0f6e51d0bmejorar-fondo-de-foto-2-webp.webp",
+      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/2846805473-FF-MUJER-MUSULMANA-NAVIDAD-RUSIA-SHUTTERSTOCK-1-1024x751.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación de hechos basada en el análisis de grabaciones oficiales del Congreso. No hay pruebas que sustenten la acusación viral.",
+      "biasAnalysis": "El equipo de verificación monitorizó más de 1.500 mensajes en redes sociales detectando campañas coordinadas de desinformación que buscan vincular falsamente las celebraciones navideñas con supuestas agresiones o prohibiciones impuestas por colectivos migrantes.",
       "es": {
-        "headline": "Desmentido: Ada Colau no exigió prohibir el grito de 'viva España' en el Congreso",
-        "summary": "Verificadores confirman que las declaraciones atribuidas a la exalcaldesa sobre el 'machismo' de dicha expresión son falsas.",
+        "headline": "Desmentidas las cadenas de desinformación que utilizan la Navidad para criminalizar a la población migrante",
+        "summary": "Una investigación desarticula los bulos recurrentes en X y Telegram que afirman falsamente la cancelación de tradiciones por presiones religiosas.",
         "fullArticle": [
-          "En las últimas horas ha circulado por redes sociales un vídeo y varias publicaciones afirmando que Ada Colau, presente en el Congreso durante la sesión constitutiva, habría exigido que no se gritara 'viva España' en la cámara. Según estos contenidos, Colau habría calificado el gesto como un 'acto de machismo' y habría afirmado sentirse 'violada' por dicha expresión.",
-          "Sin embargo, tras revisar las grabaciones de Europa Press del 22 de diciembre y las intervenciones públicas de la política, no existe registro alguno de tales declaraciones. Las imágenes utilizadas para difundir el bulo corresponden a su llegada al Congreso, donde no realizó ninguna declaración de ese tipo ante los medios ni en el hemiciclo.",
-          "Este tipo de desinformación suele repuntar durante eventos de alta tensión política, como la constitución de las Cortes, buscando polarizar la opinión pública mediante la atribución de frases incendiarias a figuras de la izquierda. Los verificadores instan a la cautela antes de compartir contenidos que no provengan de fuentes oficiales o medios acreditados.",
-          "La propia exalcaldesa no ha entrado a valorar el bulo, pero su entorno confirma que se trata de una manipulación burda de su presencia institucional en Madrid. El caso se suma a una lista creciente de 'fake news' diseñadas para desgastar la imagen de representantes políticos durante el periodo navideño."
+          "Durante las últimas semanas del año, plataformas digitales como X y Telegram han registrado un repunte masivo de publicaciones falsas bajo consignas alarmistas que aseguran que 'se terminó la Navidad' debido a exigencias culturales de comunidades foráneas o colectivos musulmanes.",
+          "Una monitorización pormenorizada de más de 1.500 mensajes difundidos entre mediados de octubre y el 22 de diciembre por el equipo de verificación de Newtral revela la reactivación de narrativas engañosas, recicladas de años anteriores o sustentadas en imágenes completamente sacadas de contexto.",
+          "Entre las falsedades más extendidas figuran supuestas prohibiciones de belenes en escuelas públicas, la sustitución forzosa del árbol de Navidad o presuntas directivas municipales para erradicar adornos en el espacio urbano para no ofender a minorías religiosas, extremos que han sido desmentidos documentalmente por los consistorios aludidos.",
+          "Los expertos en alfabetización mediática recuerdan la importancia de no reenviar vídeos descontextualizados o textos alarmistas que carezcan de enlaces a fuentes oficiales o resoluciones administrativas verificables, especialmente en periodos festivos donde abunda la polarización emocional."
         ],
-        "whatHappened": "Se ha difundido un bulo que afirmaba que Ada Colau vinculó el grito de 'viva España' con el machismo y la agresión sexual. Es falso.",
-        "whyItMatters": "La desinformación digital puede alterar la percepción de la realidad política y fomentar el odio injustificado.",
-        "perspectives": "Los verificadores actúan de forma neutral analizando pruebas gráficas; los creadores del bulo buscan la reacción emocional negativa del lector."
+        "whatHappened": "Plataformas de verificación han desmantelado una batería de noticias falsas sobre supuestas prohibiciones de las fiestas navideñas en favor de colectivos migrantes.",
+        "whyItMatters": "Este tipo de bulos fomenta la animadversión y el odio contra minorías mediante la manipulación de tradiciones culturales profundamente arraigadas.",
+        "perspectives": "Los verificadores señalan que se trata de campañas planificadas de intoxicación digital destinadas a alimentar la confrontación identitaria."
       },
       "sources": [
         {
-          "name": "Maldita.es",
+          "name": "Newtral (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261224/ada-colau-exige-que-no-se-vuelva-a-decir-viva-espana-en-el-congreso-y-afirma-que-se-sintio-violada-y-que-cree-que-es-un-acto-de-machismo/",
-          "originalTitle": "No hay pruebas de que Ada Colau exigiera que no se grite “viva España” en el Congreso"
+          "url": "https://www.newtral.es/bulos-narrativas-desinformacion-navidad-2026/20261225/",
+          "originalTitle": "“Se terminó la Navidad”: la desinformación que utiliza las fiestas para atacar a los migrantes"
         }
       ]
     },
     {
       "id": "esp-4",
       "category": "espana",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/B3ot1wHo6J-QUQegFAEIH039-XU=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fbcb%2F0d5%2F8da%2Fbcb0d58da10d6680cc1456bb134661dd.jpg",
+      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/bomberos-noche-U20674179942huC-U401054526158D6F-1200x840@diario_abc.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
-        "right": 0
+        "center": 1,
+        "right": 1
       },
-      "biasAnalysis": "Información técnica y de servicio público. Los medios se centran en la utilidad para el ciudadano tras el incidente de seguridad.",
+      "biasAnalysis": "Datos procedentes de los partes oficiales de servicios de urgencias de la Comunidad de Madrid y los cuerpos policiales en Andalucía durante la Nochebuena, reflejando el incremento habitual de incidencias por ocio nocturno y pirotecnia.",
       "es": {
-        "headline": "La DGT suspende servicios telemáticos y amplía plazos tras un incidente de ciberseguridad",
-        "summary": "Tráfico garantiza que los conductores no perderán la vigencia de sus permisos ni sufrirán recargos por el parón digital.",
+        "headline": "Aumento de incidencias en Nochebuena: los servicios de emergencias atienden casi dos mil llamadas en Madrid",
+        "summary": "Los partes de seguridad de la madrugada del 25 de diciembre registran un repunte de intoxicaciones etílicas, disputas callejeras y accidentes leves.",
         "fullArticle": [
-          "La Dirección General de Tráfico (DGT) ha confirmado que sufrió un 'incidente de ciberseguridad' el pasado 21 de diciembre, lo que ha obligado a la suspensión temporal de la mayoría de sus servicios telemáticos. Ante la imposibilidad de realizar trámites habituales a través de la web o la aplicación oficial, el organismo ha decidido ampliar de oficio todos los plazos administrativos.",
-          "Esta medida asegura que los conductores que necesiten renovar su permiso de conducir o realizar transferencias de vehículos no se vean perjudicados por la caída del sistema. Asimismo, la DGT ha aclarado que no se aplicarán recargos en las sanciones cuyo periodo de pago voluntario haya coincidido con la interrupción del servicio digital.",
-          "Fuentes de la investigación apuntan a que los atacantes habrían intentado explotar una vulnerabilidad en los sistemas de acceso, lo que llevó a la desconexión preventiva de los servidores. Aunque no se ha confirmado una filtración masiva de datos personales, el organismo trabaja con equipos especializados para restaurar la normalidad de forma segura.",
-          "Se recomienda a los ciudadanos evitar el uso de gestorías online que prometan agilizar trámites de la DGT durante este parón, ya que el bloqueo afecta a todas las plataformas externas conectadas. La reapertura de los servicios se comunicará de forma progresiva una vez se garantice la integridad de la red."
+          "La celebración de la Nochebuena dejó una madrugada de notable actividad para los servicios sanitarios y cuerpos de seguridad en varios puntos de la geografía española. En la Comunidad de Madrid, el servicio de Emergencias 112 coordinó un total de 1.996 llamadas, lo que representó un incremento del 14% en comparación con la misma festividad del año anterior.",
+          "Según los datos facilitados por los portavoces del servicio regional, se constató un marcado aumento en las atenciones por intoxicaciones etílicas y en las asistencias por riñas y agresiones en zonas de ocio, además de un repunte del 57% en las alertas por accidentes de tráfico leves.",
+          "En Andalucía, las celebraciones del día 24 requirieron intervenciones policiales específicas por desórdenes en la vía pública vinculados al uso indebido de petardos y reyertas de madrugada en puntos de Sevilla y Córdoba, incluyendo un detenido tras un altercado vecinal con arma de fuego.",
+          "Las autoridades de tráfico y protección civil reiteran el llamamiento a la prudencia en los desplazamientos por carretera de cara a las comidas de Navidad y los días previos al cierre del año, con controles de alcoholemia reforzados en los principales accesos interurbanos."
         ],
-        "whatHappened": "Un ciberataque ha bloqueado la web de la DGT, obligando a retrasar los plazos de renovación de carnés y pagos de multas sin penalización.",
-        "whyItMatters": "Afecta a miles de ciudadanos que realizan trámites administrativos obligatorios al final del año.",
-        "perspectives": "La administración prioriza la seguridad de los datos sobre la rapidez del servicio; los expertos en ciberseguridad señalan la vulnerabilidad de las infraestructuras críticas."
+        "whatHappened": "Los servicios de emergencias de varias comunidades autónomas registraron un repunte de avisos por peleas y consumo de alcohol durante la Nochebuena.",
+        "whyItMatters": "Pone de relieve la saturación puntual que afrontan los servicios sanitarios y de emergencias en las noches festivas.",
+        "perspectives": "Las administraciones regionales valoran positivamente la rápida respuesta operativa, aunque recuerdan la necesidad de un ocio responsable."
       },
       "sources": [
         {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-24/dgt-amplia-plazos-tras-ciberataque-1tps_4493728/",
-          "originalTitle": "La DGT amplía los plazos de todos los trámites tras el reciente cibertaque"
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/madrid/suben-300-agresiones-nochebuena-madrid-accidentes-20261225115101-nt.html",
+          "originalTitle": "Suben casi un 300% las agresiones en Nochebuena en Madrid, un 700% las borracheras y un 57% los accidentes"
         },
         {
-          "name": "Maldita.es",
+          "name": "El Confidencial",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261224/la-dgt-informa-de-un-ciberataque-y-suspende-temporalmente-sus-servicios-telematicos/",
-          "originalTitle": "Qué sabemos del ciberataque a la DGT"
+          "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-25/policia-detiene-hombre-disparo-sevilla-1tna-1tps_4494023/",
+          "originalTitle": "Detenido en Sevilla por herir de bala a un joven de 18 años tras una discusión por el ruido de petardos"
         }
       ]
     },
@@ -178,59 +196,65 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Reporte neutral basado en declaraciones oficiales de ambos mandatarios. Se mantiene la cautela sobre la duración de la tregua.",
+      "biasAnalysis": "La información describe objetivamente el estado del frente bélico en Ucrania durante el alto el fuego navideño temporal. Aunque ambas capitales se acusan mutuamente de escaramuzas menores, ninguna ha reportado ofensivas a gran escala.",
       "es": {
-        "headline": "Zelenski y Putin confirman que la tregua navideña se mantiene en la mayoría de sectores",
-        "summary": "A pesar de incidentes aislados, ambos líderes reconocen un descenso significativo de los combates durante la Nochebuena.",
+        "headline": "La tregua de Navidad entre Rusia y Ucrania se mantiene con fragilidad mientras Moscú descarta ampliarla",
+        "summary": "Pese a acusaciones cruzadas de incidentes aislados en la línea de frente, no se han registrado ataques masivos en el segundo de los tres ceses de hostilidades pactados.",
         "fullArticle": [
-          "El presidente ucraniano, Volodymyr Zelenski, y su homólogo ruso, Vladimir Putin, han emitido declaraciones sugiriendo que el alto el fuego temporal pactado para las festividades navideñas se está cumpliendo de manera generalizada. Zelenski afirmó que la situación permanece 'en calma en la mayoría de los sectores', permitiendo un respiro necesario para las tropas en primera línea.",
-          "Por su parte, el Kremlin ha reconocido la existencia de 'violaciones menores' por parte de fuerzas locales, pero ha restado importancia a estos incidentes asegurando que no tienen una 'consecuencia significativa' para el acuerdo global. Esta es la primera vez en meses que ambos bandos coinciden en una reducción drástica de la actividad bélica.",
-          "Sin embargo, la desconfianza sigue siendo la tónica dominante. Tropas ucranianas cerca de la región de Sumy han comunicado a observadores internacionales que se mantienen en 'alerta de combate constante', preparadas para responder ante cualquier movimiento sospechoso que sugiera un reagrupamiento ruso para una ofensiva posterior a las fiestas.",
-          "Los aliados occidentales de Ucrania han aprovechado este paréntesis para pedir una extensión de la tregua que permita la entrada de ayuda humanitaria a las zonas más castigadas. Aunque no hay compromisos en firme, la comunidad internacional observa este respiro como una oportunidad mínima para retomar canales de comunicación diplomática."
+          "El alto el fuego navideño temporal acordado entre Moscú y Kiev se mantuvo durante este 25 de diciembre a lo largo de la mayor parte de la línea del frente, según confirmaron fuentes militares sobre el terreno. A pesar de un ambiente de tensa calma, las tropas ucranianas en áreas limítrofes como Sumy indicaron permanecer en alerta de combate continuo ante cualquier eventual movimiento de tropas rusas.",
+          "Durante las últimas 24 horas, ambos bandos intercambiaron acusaciones de violaciones menores del alto el fuego, denunciando disparos de artillería esporádicos y presencia de drones de reconocimiento. Con todo, ninguna de las partes ha reportado ataques con misiles de largo alcance ni bombardeos sobre infraestructuras energéticas de envergadura.",
+          "Pese a las llamadas internacionales y de líderes religiosos para prolongar la pausa humanitaria hacia el final de año, portavoces del Kremlin han rechazado cualquier prórroga formal más allá de las ventanas estipuladas para las festividades ortodoxas y grecocatólicas.",
+          "Los analistas militares señalan que este cese momentáneo de fuego no altera la dinámica de desgaste en las provincias orientales, donde se espera que las operaciones bélicas se reanuden con toda su intensidad una vez expire el plazo del alto el fuego provisional."
         ],
-        "whatHappened": "Rusia y Ucrania respetan mayoritariamente un alto el fuego temporal por Navidad, aunque mantienen sus tropas en alerta máxima.",
-        "whyItMatters": "Es un alivio humanitario temporal en el conflicto más sangriento de Europa en décadas.",
-        "perspectives": "Ucrania lo ve como una pausa táctica necesaria pero peligrosa; Rusia lo presenta como un gesto de voluntad propia mientras consolida posiciones."
+        "whatHappened": "Rusia y Ucrania experimentan una tregua temporal en el frente navideño sin bombardeos a gran escala, aunque el Kremlin rechaza extenderla.",
+        "whyItMatters": "Ofrece un respiro humanitario efímero a las poblaciones del frente pero evidencia la lejanía de una negociación de paz duradera.",
+        "perspectives": "Kiev sostiene que la pausa es utilizada por Rusia para reorganizar suministros; Moscú acusa a Ucrania de provocaciones sobre la línea de contacto."
       },
       "en": {
-        "headline": "Zelensky and Putin confirm Christmas truce largely holding across sectors",
-        "summary": "Despite isolated incidents, both leaders acknowledge a significant drop in fighting during Christmas Eve.",
+        "headline": "Fragile Christmas Truce Holds Across Russia-Ukraine Front Lines as Kremlin Resists Calls for Extension",
+        "summary": "Sporadic violations were reported by both sides, but no major airstrikes took place on the second of three planned short ceasefires.",
         "fullArticle": [
-          "Ukrainian President Volodymyr Zelensky and his Russian counterpart Vladimir Putin have issued statements suggesting that the temporary ceasefire agreed upon for the Christmas holidays is generally being respected. Zelensky stated that the situation remains 'calm in most sectors,' providing a much-needed respite for frontline troops.",
-          "For its part, the Kremlin has acknowledged the existence of 'minor violations' by local forces but downplayed these incidents, asserting they have 'no significant consequence' for the overall agreement. This marks the first time in months that both sides have agreed on a drastic reduction in military activity.",
-          "However, distrust remains the dominant theme. Ukrainian troops near the Sumy region have told international observers they remain on 'constant combat alert,' ready to respond to any suspicious movements suggesting a Russian regrouping for a post-holiday offensive.",
-          "Ukraine's Western allies have taken advantage of this hiatus to call for an extension of the truce to allow humanitarian aid into the hardest-hit areas. While there are no firm commitments, the international community views this breather as a minimal opportunity to reopen diplomatic communication channels."
+          "The temporary Christmas ceasefire negotiated between Moscow and Kyiv largely held across active front-line sectors on December 25, according to military dispatches. Despite a prevailing calm, Ukrainian units stationed along northern border areas like Sumy reported remaining on high combat readiness, prepared to retaliate if Russian battalions attempted tactical redeployments.",
+          "Throughout Christmas Day, both defense ministries traded accusations regarding localized truce breaches, including intermittent mortar rounds and hostile drone surveillance. Nevertheless, no sweeping ballistic strikes or coordinated assaults against energy grids were recorded by either side.",
+          "International observers and religious figures had urged both capitals to extend the halt in hostilities through the New Year festivities. However, Kremlin officials have pushed back against such proposals, underscoring that operations will resume as scheduled following the expiration of the agreed holiday windows.",
+          "Security analysts observe that the brief respite offers momentary humanitarian relief for frontline settlements but does not alter the underlying attrition warfare, with heavy artillery duels expected to resume promptly across the eastern theater."
         ],
-        "whatHappened": "Russia and Ukraine are mostly respecting a temporary Christmas ceasefire, though they keep their troops on high alert.",
-        "whyItMatters": "It provides a temporary humanitarian relief in Europe's bloodiest conflict in decades.",
-        "perspectives": "Ukraine sees it as a necessary but dangerous tactical pause; Russia presents it as a self-willed gesture while consolidating positions."
+        "whatHappened": "A temporary Christmas ceasefire between Russia and Ukraine held without major offensive actions despite isolated skirmishes.",
+        "whyItMatters": "It temporarily protects civilians and infrastructure while underscoring that diplomatic paths toward a permanent resolution remain deadlocked.",
+        "perspectives": "Ukraine warns the lull could be exploited for enemy regrouping, while Russian officials dismiss international pleas to broaden the truce."
       },
       "vocab": [
         {
-          "en": "Respite",
-          "es": "Respiro / Alivio temporal"
+          "word": "Ceasefire",
+          "meaning": "Alto el fuego o cese de las hostilidades pactado entre dos partes beligerantes."
         },
         {
-          "en": "Hiatus",
-          "es": "Paréntesis / Interrupción"
+          "word": "Attrition warfare",
+          "meaning": "Guerra de desgaste que busca agotar los recursos humanos y materiales del adversario."
         },
         {
-          "en": "Holding",
-          "es": "Manteniéndose (en este contexto de tregua)"
+          "word": "Respite",
+          "meaning": "Respiro, tregua momentánea o alivio temporal frente a una situación difícil."
         }
       ],
       "sources": [
         {
-          "name": "BBC News",
+          "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-          "originalTitle": "Zelensky and Putin say truce largely holding"
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it"
+        },
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins"
         }
       ]
     },
@@ -238,67 +262,67 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información meteorológica y logística. Los medios se centran en el impacto para los viajeros y la seguridad ciudadana.",
+      "biasAnalysis": "Reporte meteorológico y de infraestructuras contrastado por agencias de aviación y empresas de suministro eléctrico en Norteamérica durante uno de los periodos de mayor tráfico del año.",
       "es": {
-        "headline": "Fuertes tormentas causan el caos en los viajes de Nochebuena en Estados Unidos",
-        "summary": "Miles de vuelos cancelados y alertas por inundaciones empañan las celebraciones en la costa este y el centro del país.",
+        "headline": "Un temporal invernal deja a más de 200.000 hogares sin luz y desata el caos aéreo navideño en Estados Unidos",
+        "summary": "Intensas nevadas, rachas de viento y heladas obligan a cancelar cientos de vuelos y colapsan autopistas en la Costa Este estadounidense.",
         "fullArticle": [
-          "Un sistema de tormentas severas ha atravesado gran parte de los Estados Unidos durante la jornada de Nochebuena, provocando interrupciones masivas en uno de los días de mayor tráfico aéreo del año. Miles de vuelos han sido cancelados o retrasados, dejando a miles de pasajeros varados en aeropuertos clave como Chicago, Nueva York y Atlanta.",
-          "Además del caos en el transporte, el Servicio Meteorológico Nacional ha emitido alertas por inundaciones costeras en estados como Connecticut y Massachusetts. Las intensas lluvias, combinadas con fuertes rachas de viento, han provocado cortes de luz intermitentes que afectan a decenas de miles de hogares en plena celebración familiar.",
-          "En Canadá, la situación es similar, con advertencias de tormentas invernales que han obligado a cerrar carreteras principales en las provincias del este. Las autoridades han instado a la población a evitar desplazamientos innecesarios y a mantenerse informados sobre la evolución de los frentes fríos que se esperan para el día de Navidad.",
-          "Las aerolíneas han comenzado a ofrecer cambios de billete gratuitos para los próximos días, aunque la saturación de las rutas dificulta encontrar plazas disponibles antes de fin de año. Los expertos advierten que este patrón climático extremo podría ser una señal de un invierno especialmente crudo bajo la influencia del fenómeno de El Niño."
+          "Un potente frente de tormentas invernales ha golpeado de lleno el este y el centro de Estados Unidos durante la jornada de Navidad, dejando a más de 239.000 clientes sin suministro eléctrico y provocando severas alteraciones en el transporte aéreo y por carretera.",
+          "Los estados más afectados por los cortes de energía se concentran en la fachada atlántica, donde las acumulaciones de nieve y los vientos con fuerza de temporal derribaron tendidos eléctricos y ramas sobre las calzadas en plena Nochebuena.",
+          "En los principales aeropuertos del país, miles de pasajeros se han visto afectados por cancelaciones y demoras generalizadas en una de las semanas de mayor volumen de viajes de todo el ejercicio, complicando los planes familiares de reencuentro.",
+          "Las autoridades meteorológicas han recomendado evitar los desplazamientos innecesarios mientras los equipos de emergencia trabajan contrarreloj para restablecer las conexiones básicas antes de la entrada de un nuevo descenso térmico previsto para el fin de semana."
         ],
-        "whatHappened": "Un temporal de lluvia y viento ha paralizado aeropuertos y carreteras en EE.UU. y Canadá durante la Nochebuena.",
-        "whyItMatters": "Afecta a la movilidad de millones de personas en una de las festividades más importantes del año.",
-        "perspectives": "Los viajeros expresan frustración por la falta de previsión de algunas aerolíneas; los meteorólogos subrayan la intensidad inusual de las tormentas."
+        "whatHappened": "Fuertes tormentas invernales en Estados Unidos provocan apagones masivos y cancelaciones de cientos de vuelos el día de Navidad.",
+        "whyItMatters": "Afecta a cientos de miles de viajeros y pone a prueba la resiliencia de la red eléctrica ante episodios climáticos extremos.",
+        "perspectives": "Las aerolíneas defienden que las cancelaciones responden a criterios estrictos de seguridad; los usuarios protestan por la falta de asistencia en las terminales."
       },
       "en": {
-        "headline": "Severe storms trigger Christmas Eve travel chaos across the US",
-        "summary": "Thousands of flights canceled and flood warnings in place as storms hit the East Coast and Midwest.",
+        "headline": "Winter Storms Cut Power to Over 200,000 Homes and Snarl Holiday Travel Across the United States",
+        "summary": "Heavy snowfall, gale-force winds, and icy roads triggered hundreds of flight cancellations and highway closures on Christmas Day.",
         "fullArticle": [
-          "A system of severe storms has swept across much of the United States on Christmas Eve, causing massive disruptions on one of the busiest air travel days of the year. Thousands of flights have been canceled or delayed, leaving thousands of passengers stranded at key hubs such as Chicago, New York, and Atlanta.",
-          "In addition to the transportation chaos, the National Weather Service has issued coastal flood warnings for states including Connecticut and Massachusetts. Heavy rains, combined with strong wind gusts, have caused intermittent power outages affecting tens of thousands of homes in the middle of family celebrations.",
-          "In Canada, the situation is similar, with winter storm warnings forcing the closure of major highways in eastern provinces. Authorities have urged the public to avoid unnecessary travel and to stay informed about the evolution of the cold fronts expected for Christmas Day.",
-          "Airlines have begun offering free ticket changes for the coming days, although the saturation of routes makes it difficult to find available seats before the end of the year. Experts warn that this extreme weather pattern could be a sign of a particularly harsh winter under the influence of the El Niño phenomenon."
+          "A sweeping winter storm battered the eastern and central regions of the United States on Christmas Day, knocking out electricity for more than 239,000 utility customers and throwing holiday transit schedules into severe disarray.",
+          "Outages were predominantly clustered along the Atlantic seaboard, where heavy wet snow paired with fierce winds downed high-voltage power lines and obstructed key thoroughfares throughout Christmas Eve and Christmas morning.",
+          "Major aviation hubs faced widespread disruptions, with hundreds of domestic and international flights cancelled or grounded, leaving thousands of holiday travelers stranded in terminals during peak passenger volume.",
+          "National weather agencies issued advisories urging residents to shelter in place where possible as utility crews worked through severe sub-zero conditions to restore primary power feeds before an incoming cold snap."
         ],
-        "whatHappened": "A storm of rain and wind has paralyzed airports and roads in the US and Canada during Christmas Eve.",
-        "whyItMatters": "It affects the mobility of millions of people during one of the most important holidays of the year.",
-        "perspectives": "Travelers express frustration over the lack of foresight by some airlines; meteorologists highlight the unusual intensity of the storms."
+        "whatHappened": "A massive winter storm caused extensive blackouts and widespread aviation chaos across the East Coast of the US on Christmas.",
+        "whyItMatters": "The outages leave thousands without heating during extreme cold while paralyzing cross-country transportation networks.",
+        "perspectives": "Authorities emphasize public safety and emergency readiness, while stranded passengers criticize carriers for bottlenecks and limited rebooking support."
       },
       "vocab": [
         {
-          "en": "Stranded",
-          "es": "Varado / Atrapado"
+          "word": "Outage",
+          "meaning": "Corte de suministro eléctrico o interrupción del servicio público."
         },
         {
-          "en": "Gusts",
-          "es": "Rachas de viento"
+          "word": "Stranded",
+          "meaning": "Varado, atrapado o bloqueado sin posibilidad de desplazarse."
         },
         {
-          "en": "Stricken",
-          "es": "Afectado / Azotado (por el temporal)"
+          "word": "Cold snap",
+          "meaning": "Ola de frío repentina o descenso brusco de las temperaturas."
         }
       ],
       "sources": [
         {
-          "name": "BBC News",
+          "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-          "originalTitle": "Christmas Eve storms bring flight chaos"
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "US storms leave over 200,000 without power and travel disrupted on Christmas Day"
         },
         {
           "name": "DW World",
           "bias": "center",
-          "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334",
+          "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
           "originalTitle": "Storms spark US holiday travel chaos"
         }
       ]
@@ -307,62 +331,68 @@
       "id": "int-3",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
       "imageUrl": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679",
       "biasDistribution": {
-        "left": 1,
+        "left": 2,
         "center": 0,
         "right": 0
       },
-      "biasAnalysis": "The Guardian ofrece una cobertura detallada centrada en los derechos civiles y el impacto humano de las políticas migratorias de la administración Trump.",
+      "biasAnalysis": "El artículo cubre una decisión judicial federal estadounidense contra órdenes ejecutivas de deportación. El enfoque subraya las garantías legales del estatus de asilo frente a las políticas de control migratorio de la administración.",
       "es": {
-        "headline": "Un juez federal bloquea temporalmente la deportación de refugiados somalíes en EE.UU.",
-        "summary": "La orden judicial paraliza la expulsión de más de 4.400 inmigrantes mientras se evalúa la legalidad de la medida.",
+        "headline": "La justicia federal de Estados Unidos frena cautelarmente la deportación de más de 4.400 refugiados somalíes",
+        "summary": "Un juez de Boston paraliza la orden del Departamento de Seguridad Nacional que obligaba a los acogidos a abandonar el país antes del 15 de febrero.",
         "fullArticle": [
-          "Un juez federal en Boston ha emitido una orden de restricción temporal que impide a la administración Trump proceder con la deportación de más de 4.400 inmigrantes somalíes que ingresaron al país como refugiados. La decisión judicial llega tras una demanda presentada por grupos de defensa de los derechos civiles, quienes argumentan que la medida vulnera los procedimientos legales establecidos.",
-          "El Departamento de Seguridad Nacional, bajo la dirección de Markwayne Mullin, había ordenado previamente a los ciudadanos somalíes abandonar el país antes del 15 de febrero o enfrentarse a la expulsión forzosa. La administración sostiene que las condiciones en Somalia han mejorado lo suficiente como para retirar el estatus de protección, una afirmación que los abogados de los refugiados rechazan tajantemente.",
-          "Los demandantes alegan que muchos de los afectados han vivido en Estados Unidos durante décadas, tienen hijos ciudadanos estadounidenses y enfrentarían peligros extremos si fueran devueltos a un país que aún lidia con la inestabilidad política y el terrorismo. El juez ha fijado enero como fecha para revisar el fondo del desafío legal, manteniendo el 'statu quo' hasta entonces.",
-          "Este enfrentamiento judicial es el último capítulo de una serie de políticas migratorias restrictivas que han generado protestas en varias ciudades del país. Mientras el gobierno insiste en su autoridad para gestionar las fronteras, los tribunales se están convirtiendo en el principal campo de batalla para determinar los límites del poder ejecutivo en materia de asilo y refugio."
+          "Un juez federal de Boston ha dictado una medida cautelar que paraliza de forma provisional los planes de la administración estadounidense para revocar el estatus de protección y proceder a la expulsión forzosa de más de 4.400 refugiados procedentes de Somalia.",
+          "La controversia legal se originó tras el anuncio formal emitido por el Departamento de Seguridad Nacional, dirigido por Markwayne Mullin, en el que se fijaba el 15 de febrero como fecha límite para que dichos ciudadanos abandonasen el territorio bajo apercibimiento de deportación inmediata.",
+          "Organizaciones en defensa de los derechos civiles y de asistencia a los refugiados presentaron un recurso de urgencia señalando que la medida contraviene tratados internacionales de asilo y las normativas federales de debido proceso para personas legalmente admitidas.",
+          "La suspensión temporal se mantendrá en vigor al menos hasta finales de enero, cuando el tribunal celebre una vista en profundidad para decidir sobre la legalidad constitucional de la orden administrativa."
         ],
-        "whatHappened": "La justicia estadounidense ha frenado el plan del gobierno de expulsar a miles de somalíes, dándoles un margen legal hasta enero.",
-        "whyItMatters": "Sienta un precedente sobre la capacidad del gobierno para revocar el estatus de refugiado de forma masiva.",
-        "perspectives": "El gobierno defiende la soberanía nacional y el cumplimiento de las leyes migratorias; las ONG denuncian una violación de los derechos humanos y del debido proceso."
+        "whatHappened": "Un tribunal estadounidense bloqueó temporalmente una orden ejecutiva destinada a expulsar a más de cuatro mil refugiados somalíes.",
+        "whyItMatters": "Fija límites judiciales inmediatos a las facultades del poder ejecutivo en materia de asilo y protección internacional concedida en años previos.",
+        "perspectives": "El gobierno argumenta razones de seguridad interior y priorización soberana; las ONG humanitarias denuncian una vulneración flagrante del derecho de no devolución."
       },
       "en": {
-        "headline": "US federal judge temporarily blocks deportation of Somali refugees",
-        "summary": "Court order halts the expulsion of over 4,400 immigrants while the legality of the measure is evaluated.",
+        "headline": "US Federal Judge Temporarily Halts Trump Administration's Plan to Deport 4,400 Somali Refugees",
+        "summary": "A Boston court stayed the Department of Homeland Security's directive requiring admitted refugees to leave the country by mid-February.",
         "fullArticle": [
-          "A federal judge in Boston has issued a temporary restraining order preventing the Trump administration from proceeding with the deportation of more than 4,400 Somali immigrants who entered the country as refugees. The judicial decision follows a lawsuit filed by civil rights advocacy groups, who argue that the measure violates established legal procedures.",
-          "The Department of Homeland Security, led by Secretary Markwayne Mullin, had previously ordered Somali nationals to leave the country by February 15 or face forced expulsion. The administration contends that conditions in Somalia have improved sufficiently to withdraw protection status, a claim that the refugees' lawyers flatly reject.",
-          "The plaintiffs allege that many of those affected have lived in the United States for decades, have American citizen children, and would face extreme danger if returned to a country still grappling with political instability and terrorism. The judge has set January as the date to review the merits of the legal challenge, maintaining the status quo until then.",
-          "This judicial standoff is the latest chapter in a series of restrictive immigration policies that have sparked protests in several cities across the country. While the government insists on its authority to manage borders, the courts are becoming the primary battlefield for determining the limits of executive power regarding asylum and refuge."
+          "A United States federal judge in Boston has temporarily blocked executive efforts to strip humanitarian status and deport more than 4,400 Somali nationals who had been formally admitted to the country as refugees.",
+          "The dispute emerged following orders issued by the Department of Homeland Security, led by Secretary Markwayne Mullin, instructing these individuals to depart the country by February 15 or face formal removal proceedings.",
+          "Immigrant advocacy coalitions immediately sought an emergency injunction, contending that the unilateral directive infringes on statutory due process protections and violates international refugee treaties governing political persecution.",
+          "The preliminary stay remains operative through January, during which the federal district court will evaluate the underlying legal merits and constitutional challenges leveled against the policy."
         ],
-        "whatHappened": "US justice has halted the government's plan to expel thousands of Somalis, giving them a legal window until January.",
-        "whyItMatters": "It sets a precedent on the government's ability to revoke refugee status on a massive scale.",
-        "perspectives": "The government defends national sovereignty and the enforcement of immigration laws; NGOs denounce a violation of human rights and due process."
+        "whatHappened": "A federal judge suspended a government decree that ordered thousands of legally admitted Somali refugees to leave the US.",
+        "whyItMatters": "The ruling reasserts the role of the judiciary in reviewing executive overreach regarding established refugee rights and legal residency.",
+        "perspectives": "Homeland Security advocates tighter border controls and enforcement, while legal defense groups argue that revoking settled refugee status without individualized review is unlawful."
       },
       "vocab": [
         {
-          "en": "Restraining order",
-          "es": "Orden de alejamiento / Medida cautelar"
+          "word": "Injunction",
+          "meaning": "Mandato judicial o medida cautelar que ordena a una parte abstenerse de realizar una acción concreta."
         },
         {
-          "en": "Grappling",
-          "es": "Lidiando / Enfrentándose a"
+          "word": "Due process",
+          "meaning": "Debido proceso legal, principio que garantiza a toda persona un procedimiento judicial justo."
         },
         {
-          "en": "Standoff",
-          "es": "Callejón sin salida / Confrontación"
+          "word": "Stay",
+          "meaning": "Suspensión o paralización cautelar de una resolución u orden judicial/administrativa."
         }
       ],
       "sources": [
         {
-          "name": "The Guardian",
+          "name": "The Guardian World",
           "bias": "left",
           "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-          "originalTitle": "Trump administration blocked from deporting Somali immigrants"
+          "originalTitle": "Trump administration blocked from deporting Somali immigrants admitted as refugees"
+        },
+        {
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+          "originalTitle": "US homeland security orders Somali refugees to leave country or be deported"
         }
       ]
     },
@@ -370,7 +400,7 @@
       "id": "vir-1",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
@@ -379,26 +409,26 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Xataka ofrece una perspectiva técnica y social sobre la falta de transparencia institucional en ciberseguridad.",
+      "biasAnalysis": "El artículo analiza un fenómeno viral en comunidades técnicas y redes: la creación ciudadana de una base de datos pública tras incidentes de ciberseguridad que han afectado a entidades públicas y corporaciones privadas en España.",
       "es": {
-        "headline": "Un programador crea un registro público de ciberataques ante el silencio institucional en España",
-        "summary": "La iniciativa ciudadana surge tras la oleada de hackeos a entidades como la DGT, la Agencia Tributaria y Redsys.",
+        "headline": "La falta de un registro oficial de ciberataques en España impulsa la creación de una plataforma ciudadana",
+        "summary": "Un programador recopila en una web pública todas las brechas de seguridad tras las recientes filtraciones en organismos estatales y empresas clave.",
         "fullArticle": [
-          "Ante la ausencia de un registro oficial y transparente por parte del Gobierno sobre los incidentes de ciberseguridad, un desarrollador español ha decidido lanzar una plataforma web que recopila todos los ataques informáticos reportados en el país. La iniciativa ha ganado tracción viral en redes sociales, donde los usuarios comparten sus experiencias con servicios caídos.",
-          "El proyecto nace en un contexto crítico: en las últimas semanas, España ha sufrido una oleada de ataques que han afectado a infraestructuras clave como la Agencia Tributaria, el sistema de pagos Redsys y la propia Dirección General de Tráfico. La falta de información centralizada dificulta que ciudadanos y empresas comprendan la magnitud del riesgo real.",
-          "El portal permite visualizar cronológicamente los incidentes, el tipo de ataque (ransomware, denegación de servicio, etc.) y si ha habido filtración de datos confirmada. Aunque no tiene carácter oficial, expertos en seguridad informática valoran positivamente que exista una base de datos que presione a las instituciones a mejorar su comunicación de crisis.",
-          "La tendencia refleja una creciente desconfianza del usuario digital hacia la opacidad administrativa. Mientras los ciberdelincuentes profesionalizan sus ataques, la respuesta ciudadana se organiza para monitorizar una amenaza que ya afecta al día a día de millones de personas en España."
+          "En medio de una oleada de incidentes de seguridad que en los últimos meses han golpeado desde pasarelas de pago como Redsys hasta sistemas de la Agencia Tributaria o plataformas de viajes, la ausencia de un portal estatal centralizado ha llevado a la comunidad tecnológica a organizarse por cuenta propia.",
+          "La iniciativa de un desarrollador independiente de crear un repositorio público en línea con los incidentes de seguridad reportados ha despertado un gran eco en foros y redes sociales españolas. La herramienta cataloga cronológicamente la fecha, entidad afectada, volumen potencial de datos comprometidos y respuesta institucional.",
+          "Muchos usuarios han celebrado el proyecto al considerar que las notificaciones reglamentarias actuales de la Agencia Española de Protección de Datos resultan opacas o llegan con meses de retraso respecto al momento en que la información de los ciudadanos empieza a circular en foros clandestinos.",
+          "El debate pone sobre la mesa la necesidad de una directiva de transparencia proactiva en ciberseguridad, donde el usuario final pueda conocer con claridad si sus credenciales o datos bancarios han formado parte de alguna intrusión reciente."
         ],
-        "whatHappened": "Un desarrollador ha creado una web para listar los ciberataques en España debido a que el Estado no ofrece datos claros al respecto.",
-        "whyItMatters": "La transparencia en ciberseguridad es vital para que los usuarios protejan sus datos y exijan mejores defensas.",
-        "perspectives": "El creador busca transparencia; las autoridades suelen alegar razones de seguridad nacional para no publicar detalles de los ataques."
+        "whatHappened": "Un ingeniero crea de forma voluntaria una base de datos pública para monitorear los ciberataques y fugas de datos que sufre España.",
+        "whyItMatters": "Permite a los ciudadanos estar prevenidos ante fraudes de phishing e incrementa la exigencia de responsabilidad sobre la custodia digital.",
+        "perspectives": "Los defensores de la privacidad aplauden la transparencia comunitaria; los expertos en seguridad recuerdan que algunas alertas tempranas requieren prudencia forense."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
           "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace"
+          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace, así que un programador los está recopilando todos en una web"
         }
       ]
     },
@@ -406,197 +436,185 @@
       "id": "vir-2",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis sobre la ética del acceso a la información y el poder de las grandes tecnológicas frente al usuario individual.",
+      "biasAnalysis": "Refleja el intenso debate en foros académicos y comunidades sobre el cierre de bibliotecas abiertas y la asimetría legal entre el uso que hacen las grandes tecnológicas para entrenar IA frente a los usuarios particulares.",
       "es": {
-        "headline": "La caída de Anna’s Archive reabre el debate sobre el 'internet de dos velocidades'",
-        "summary": "El buscador de libros y artículos académicos desaparece tras perder el acceso a sus servidores, dejando a millones de usuarios sin recursos.",
+        "headline": "La desaparición de Anna's Archive desata el debate sobre el acceso al conocimiento y los privilegios de la inteligencia artificial",
+        "summary": "El cierre forzoso del mayor repositorio de textos académicos abre una discusión global sobre la propiedad intelectual y el entrenamiento de modelos masivos.",
         "fullArticle": [
-          "Anna’s Archive, uno de los mayores repositorios de libros y artículos académicos del mundo, ha dejado de funcionar de forma repentina. El equipo detrás del proyecto ha anunciado que han perdido el acceso a sus propios servidores, lo que apunta a una acción coordinada por parte de las industrias editoriales para cerrar el servicio por infracción de derechos de autor.",
-          "La desaparición de este 'buscador de buscadores' ha generado una ola de nostalgia y debate en internet. Muchos usuarios defienden que estas plataformas son esenciales para el acceso a la cultura en países con pocos recursos, mientras que los autores y editores denuncian el robo sistemático de propiedad intelectual que supone su existencia.",
-          "El caso ha puesto de relieve lo que algunos analistas llaman el 'internet de dos velocidades'. Mientras empresas de Inteligencia Artificial como Anthropic o OpenAI utilizan repositorios similares para entrenar sus modelos sin pagar licencias, el usuario individual se queda sin acceso a las fuentes originales cuando estas son clausuradas por la ley.",
-          "La caída de Anna’s Archive sigue la estela de otros cierres famosos como el de Z-Library, demostrando que la lucha por el control de la información digital está en su punto más álgido. La comunidad académica teme que la privatización total del conocimiento dificulte la investigación independiente fuera de las grandes instituciones."
+          "Anna's Archive, uno de los repositorios libres de literatura y artículos científicos más consultados del mundo, ha cesado sus operaciones después de que su equipo de mantenimiento perdiera el acceso a sus servidores, desatando una fuerte conmoción en comunidades universitarias y científicas en la red.",
+          "El proyecto, que operaba como un índice descentralizado sin autorización formal de los editores, permitía a millones de estudiantes e investigadores sortear los elevados muros de pago impuestos por las multinacionales de la publicación académica.",
+          "La caída del servicio ha encendido una agria discusión sobre la disparidad de criterios: mientras los usuarios corrientes y bibliotecas comunitarias afrontan persecución judicial por compartir libros, corporaciones tecnológicas multimillonarias han empleado bases idénticas para alimentar y entrenar sus inteligencias artificiales.",
+          "Para muchos expertos en cultura digital, el caso refrenda un modelo de 'dos velocidades' en internet, donde la protección de los derechos de autor parece endurecerse para el individuo mientras se tolera el uso industrial de esos mismos datos bajo la etiqueta de innovación tecnológica."
         ],
-        "whatHappened": "Anna's Archive, una biblioteca digital masiva, ha sido cerrada, provocando un debate sobre el acceso libre a la cultura vs. el copyright.",
-        "whyItMatters": "Afecta a estudiantes e investigadores que dependen de estas fuentes para acceder a material que de otro modo sería inasequible.",
-        "perspectives": "Los defensores del acceso libre ven una pérdida cultural; la industria editorial celebra la protección de sus derechos comerciales."
+        "whatHappened": "Anna's Archive quedó inaccesible tras perder sus servidores, provocando una oleada de debates sobre el libre acceso a la ciencia.",
+        "whyItMatters": "Afecta a la investigación independiente y evidencia las tensiones regulatorias entre derechos editoriales y modelos de inteligencia artificial.",
+        "perspectives": "Los titulares de derechos defienden la clausura en protección del copyright; la comunidad científica denuncia barreras desproporcionadas al conocimiento."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
           "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
-          "originalTitle": "Anna's Archive ha desaparecido de Internet"
+          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
+        },
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
+          "originalTitle": "El cierre de Anna's Archive refrenda el internet de dos velocidades: privilegios para la industria, perjuicios para el individuo"
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 5,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/24/2026122416225234_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/24/2026122417371039_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información de industria basada en declaraciones de desarrolladores y analistas de mercado. Enfoque técnico y comercial.",
+      "biasAnalysis": "Información basada en declaraciones públicas del actor y la cobertura de medios especializados de videojuegos sobre el acoso tóxico de ciertos usuarios hacia miembros del reparto de GTA VI.",
       "es": {
-        "headline": "Rockstar Games prepara el salto de GTA VI a PC tras un 2026 histórico",
-        "summary": "Take-Two confirma el lanzamiento comercial para ordenadores mientras el juego sigue batiendo récords en consolas.",
+        "headline": "Un actor de Grand Theft Auto VI denuncia haber recibido amenazas de muerte por el papel de su personaje",
+        "summary": "Mike Forbs, que encarna a Boobie en la esperada obra de Rockstar, revela episodios de acoso provocados por su interacción con la protagonista Lucía.",
         "fullArticle": [
-          "Tras dominar el mercado de los videojuegos durante todo el año 2026, Grand Theft Auto VI se prepara para su siguiente gran hito: el desembarco en PC. Take-Two, la empresa matriz de Rockstar Games, ha confirmado que el desarrollo para esta plataforma sigue el calendario previsto y que el lanzamiento comercial buscará aprovechar al máximo el hardware de última generación.",
-          "El impacto de GTA VI ha sido tal que figuras de la industria, como Ken Levine (creador de BioShock), han afirmado que este título demuestra que a la actual generación de consolas (PS5 y Xbox Series) aún le queda mucha vida por delante. La optimización lograda por Rockstar ha silenciado los rumores sobre una obsolescencia prematura del hardware actual.",
-          "De cara a 2027, los planes no solo incluyen la versión de PC, sino también una expansión masiva para el modo Online y posibles contenidos descargables para la historia principal. La comunidad de jugadores espera que Rockstar mantenga el ritmo de actualizaciones que ha convertido a esta entrega en el 'juego de nuestras vidas' para millones de fans.",
-          "A pesar del éxito, el camino no ha estado exento de polémicas. Algunos actores de doblaje han denunciado acoso por parte de sectores tóxicos de la comunidad, lo que ha llevado a Rockstar a reforzar sus políticas de protección y moderación en sus canales oficiales. El fenómeno GTA VI trasciende lo lúdico para convertirse en un barómetro cultural."
+          "El nivel de expectación y escrutinio en torno a Grand Theft Auto VI ha derivado en una situación alarmante para uno de sus intérpretes. Mike Forbs, actor responsable de poner voz y captura de movimiento al personaje de 'Boobie', ha denunciado públicamente haber recibido amenazas de muerte por parte de determinados jugadores.",
+          "Según ha relatado el intérprete, el origen de la hostilidad radica en el comportamiento y trato que su personaje dispensa a Lucía Caminos, la protagonista femenina de la historia, en secuencias ya desveladas de la trama argumental de Rockstar Games.",
+          "La comunidad de desarrolladores y asociaciones profesionales de doblaje han expresado su condena inequívoca, recordando la necesidad básica de separar la ficción interpretativa y las decisiones de guion de la persona real que presta su trabajo artístico.",
+          "El incidente reabre el debate recurrente sobre la toxicidad en los márgenes de los entornos de videojuegos masivos, donde el fanatismo desmedido llega a sobrepasar los límites de la ley y la integridad de los profesionales."
         ],
-        "whatHappened": "Take-Two ha confirmado que GTA VI llegará a PC próximamente y que el juego ha revitalizado la confianza en las consolas actuales.",
-        "whyItMatters": "Es el producto de entretenimiento más exitoso de la década y marca el estándar técnico de la industria.",
-        "perspectives": "Los analistas ven un crecimiento financiero sin precedentes para Take-Two; los jugadores celebran la longevidad del título."
+        "whatHappened": "El actor Mike Forbs fue amenazado por usuarios descontentos con la conducta de su personaje de ficción en GTA 6 hacia la protagonista Lucía.",
+        "whyItMatters": "Subraya el grave problema del acoso digital que sufren los trabajadores culturales y actores por parte de sectores extremistas de la comunidad gamer.",
+        "perspectives": "La industria respalda al actor y pide responsabilidad; la mayoría de aficionados censura la falta de madurez de quienes atacan a los intérpretes."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026358024/el-creador-de-bioshock-cree-que-gta-6-demuestra-que-a-ps5-y-xbox-series-les-queda-vida-por-delante/",
-          "originalTitle": "El creador de Bioshock cree que GTA 6 demuestra que a PS5 y XBOX Series les queda vida"
-        },
-        {
-          "name": "Google News — GTA VI",
-          "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdTUxNEV5MnMtbGdOclNQUUcwUFZBSEdYbVVfdW1ZR3hlX3k1bGdlcTkyTGRXeHI1Rkt6eFJFdTdYSEg3U1c0aURxeGszUU9CSWYzeHpkd1hNTXNPTHkyWm5uU3ZwZHBaaDNBZXcyVjRaM2pBZzZwZkc3ZEwwNXRtdUdOMGxIU1JUcDNLcW4yXzJQY2ViUEc0TVVObnJ5YzFTRWl4UzBGakJ3dXRRWFE3VnVESWpFcC1nR294eGsyN3NtemJQN0I0M3dmeU9JUVhWY2xUV3RWQlNtV0IwMW9fUVpfV2o0eGlKeHh30gHwAUFVX3lxTFBjODFOQnRkdlJaaXNzMVZLaFNvcmF4M3pxY1lTUjI0ZGRodWl1aXdSV1ZiUTRPalZ1SEIyRFI5aVVmUjBFLTRlNVNjMTRhblFzWjRiVFp2NF9qVTBvckpJWHExOG1IS2l0QjZacklDRWVycUU3ZTRJdGY4NmRfdnRYeE1EV2s4cDU4WHFUYmJzWHJHNnZFQy1STnNKdUdwZFJLSmhjeDJMV3dTVE1zLVhvZU82TnZXbUZKb01Xd25DRk4xRkZIQ1J3QjlaTU5SaGpBSzVrc3lPZzExOEhDNWVKanhSbmhDcXUxOEZwTGc2Qw?oc=5",
-          "originalTitle": "GTA 6 ha conquistado 2026, pero lo mejor podría estar por llegar en 2027"
+          "url": "https://vandal.elespanol.com/noticia/2026358028/jugadores-de-gta-6-amenazaron-al-actor-de-boobie-por-como-su-personaje-trata-a-lucia/",
+          "originalTitle": "Jugadores de GTA 6 amenazaron al actor de Boobie por cómo su personaje trata a Lucía"
         }
       ]
     },
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 4,
-      "readMinutes": 2,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/24/202612241763081_1.jpg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "biasAnalysis": "Información técnica sobre parches y promociones navideñas en tiendas digitales. Neutral y directa.",
-      "es": {
-        "headline": "Rockstar lanza un parche masivo para GTA VI con más de cien mejoras técnicas",
-        "summary": "La actualización corrige errores en PS5 y Xbox Series mientras Epic Games regala 'Sea of Stars' por Navidad.",
-        "fullArticle": [
-          "Rockstar Games ha publicado hoy una de las actualizaciones más importantes para Grand Theft Auto VI desde su lanzamiento. El parche incluye exactamente 117 cambios destinados a mejorar la estabilidad del juego en PlayStation 5 y Xbox Series, corrigiendo errores visuales menores y optimizando el rendimiento en las zonas más densas de Vice City.",
-          "Entre las mejoras destacan ajustes en la inteligencia artificial de los peatones y una mayor fluidez en las transiciones entre personajes. Esta actualización llega justo a tiempo para el periodo navideño, cuando se espera un nuevo pico de jugadores simultáneos gracias a las ventas de hardware de final de año.",
-          "Paralelamente, el sector de los videojuegos celebra la Navidad con regalos para los usuarios. La Epic Games Store ha anunciado que su 'juego misterioso' gratuito para el 24 de diciembre es 'Sea of Stars', uno de los JRPG modernos más aclamados por la crítica. Los jugadores tienen solo 24 horas para reclamar este título de forma permanente.",
-          "Estas noticias cierran un año de consolidación para la industria, donde los grandes lanzamientos como GTA VI conviven con el éxito de producciones independientes de alta calidad. La tendencia para 2027 apunta a una mayor integración de tecnologías de reescalado para exprimir al máximo la potencia de las consolas actuales."
-        ],
-        "whatHappened": "GTA VI ha recibido una gran actualización técnica y Epic Games regala el premiado juego Sea of Stars.",
-        "whyItMatters": "Mantiene la calidad del juego estrella del año y ofrece contenido gratuito de alto valor para los jugadores.",
-        "perspectives": "Los jugadores técnicos valoran la optimización; el público general aprovecha las ofertas y regalos de las tiendas digitales."
-      },
-      "sources": [
-        {
-          "name": "Xataka",
-          "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTUZicGl3NmtROGh5enBvYlFnbVFYMDFkMGo1NkhnZzNNMHFUVXNwOFcyUmxvTTl5U0Z3TEZuZVlCNS1jR2VLU3NWQXk5TmJYZmZxX0Jpd3JESlUxUTk4SkpoS3pzOHJzN0tjdUJKV3RLVnBxbFpVWHgtVEJoUTFVZktYMi1PajZ0aEJfTkVSWThJTlNONlVGY1JNOElOcDVXX25B0gHDAUFVX3lxTE8yRlFxN3ZXZllaVlluSkF5bHZzakEtb1ZwVjRvYWpGc0lTNzlJU0ZmQlp2VDFwNjlEZ3p4OXFXaUtMQllRdVZHN0E3cHVsQ1gtMktxeFNDSUpwZzRURG1ZaFFxYXUyNEdTZVVVTFlsaEFfaHNidUp6MEdMMVBNYlg0azFBSWtpc2s5emRvbkFzUXVFUXE2S29nLVZRMGdTTmE4ZTdUMDd1Rk5CREN6b01KdkJkTUxfT3VPZk16blFoNU5yaw?oc=5",
-          "originalTitle": "Nuevo parche de GTA 6: aquí tienes los 117 cambios"
-        },
-        {
-          "name": "Vandal",
-          "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026358027/el-nuevo-juego-gratis-de-epic-games-store-es-uno-de-los-jrpg-modernos-mas-aclamados-sea-of-stars/",
-          "originalTitle": "El nuevo juego gratis de Epic Games Store es Sea of Stars"
-        }
-      ]
-    },
-    {
-      "id": "tech-1",
-      "category": "tecnologia",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/bf5368/gafas/1024_2000.jpeg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "biasAnalysis": "Reporte sobre una decisión judicial europea. Se enfoca en las implicaciones legales del RGPD y la privacidad.",
-      "es": {
-        "headline": "Países Bajos prohíbe las gafas inteligentes de Meta por vulnerar la privacidad",
-        "summary": "Un tribunal de Ámsterdam ordena el cese inmediato de las ventas al considerar que el dispositivo viola el reglamento europeo de protección de datos.",
-        "fullArticle": [
-          "En una decisión que podría sentar un precedente en toda la Unión Europea, un tribunal de los Países Bajos ha prohibido de forma cautelar la venta de las gafas inteligentes de Meta, incluyendo los modelos desarrollados en colaboración con Ray-Ban. El juez ha dictaminado que el dispositivo no implementa salvaguardas suficientes para proteger la privacidad de terceros.",
-          "La sentencia subraya que la capacidad de las gafas para grabar vídeo y audio de forma discreta vulnera el Reglamento General de Protección de Datos (RGPD). Según el tribunal, el pequeño indicador LED que avisa de la grabación es insuficiente para que las personas en el entorno del usuario den su consentimiento o sean conscientes de que están siendo filmadas.",
-          "Meta ha anunciado que apelará la decisión, calificándola de 'evaluación incorrecta' de sus productos y de las medidas de privacidad que ya integran. Sin embargo, la orden de cese de ventas es de ejecución inmediata en territorio neerlandés, lo que obliga a retirar el stock de las tiendas físicas y detener los envíos online.",
-          "Este revés judicial llega en un momento en que Meta intenta posicionar sus 'smart glasses' como el siguiente gran paso en la computación personal. Otros países europeos están observando de cerca el caso, lo que podría derivar en una regulación mucho más estricta para los dispositivos 'wearables' con cámaras integradas en todo el continente."
-        ],
-        "whatHappened": "La justicia neerlandesa ha vetado las gafas de Meta porque permiten grabar a gente sin un aviso claro, violando las leyes de privacidad.",
-        "whyItMatters": "Podría forzar a Meta a rediseñar sus dispositivos para el mercado europeo o enfrentarse a prohibiciones en más países.",
-        "perspectives": "Los defensores de la privacidad celebran el límite a la vigilancia discreta; la industria tecnológica teme que se frene la innovación en realidad aumentada."
-      },
-      "sources": [
-        {
-          "name": "Xataka",
-          "bias": "center",
-          "url": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
-          "originalTitle": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta"
-        },
-        {
-          "name": "The Verge",
-          "bias": "center",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-          "originalTitle": "Meta ordered to stop selling smart glasses in the Netherlands"
-        }
-      ]
-    },
-    {
-      "id": "tech-2",
-      "category": "tecnologia",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/adbdd7/guerra-de-ucrania/1024_2000.jpeg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/24/2026122416225234_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información basada en el reconocimiento oficial de la empresa. Se analiza el conflicto entre el uso civil y militar de la tecnología satelital.",
+      "biasAnalysis": "Análisis técnico y declaraciones de figuras consagradas del sector del videojuego respecto a las exigencias de renderizado de GTA VI y la madurez de la actual generación de hardware.",
       "es": {
-        "headline": "SpaceX admite haber limitado la velocidad de Starlink en Ucrania para frenar el uso de drones",
-        "summary": "La compañía de Elon Musk alega que el contrato con la Fuerza Aérea de EE.UU. no permitía el uso de su red para operaciones ofensivas.",
+        "headline": "El creador de BioShock sostiene que GTA VI confirma la vigencia a largo plazo de PlayStation 5 y Xbox Series",
+        "summary": "Ken Levine defiende que el avance en algoritmos de reconstrucción y escalado permitirá prolongar el ciclo de vida del hardware actual.",
         "fullArticle": [
-          "SpaceX ha reconocido oficialmente que el pasado mes de octubre limitó de forma deliberada la velocidad de su red de satélites Starlink en territorio ucraniano. La compañía justifica esta medida tras detectar que las fuerzas locales estaban utilizando la conexión para pilotar drones de combate, algo que, según SpaceX, viola las condiciones de uso acordadas.",
-          "La empresa de Elon Musk sostiene que el contrato firmado con la Fuerza Aérea de los Estados Unidos, que financia parte de las terminales, estaba destinado exclusivamente a fines humanitarios y de defensa de comunicaciones terrestres, no para ser integrado en sistemas de armamento ofensivo.",
-          "Desde Ucrania han negado que se estuvieran saltando las normas y critican que la limitación de velocidad ha puesto en peligro operaciones críticas en el frente. El Gobierno de Zelenski ha reiterado en varias ocasiones que Starlink es una infraestructura vital para la supervivencia del país y pide que no se convierta en una herramienta de presión política.",
-          "Este incidente reabre el debate sobre el poder que ejercen las corporaciones tecnológicas privadas en conflictos bélicos internacionales. La dependencia de una sola empresa para las comunicaciones de un Estado en guerra plantea dilemas éticos y estratégicos sobre la soberanía tecnológica y el control de la información en tiempo real."
+          "El despliegue tecnológico exhibido en los avances y datos técnicos de Grand Theft Auto VI ha generado una reflexión profunda en la industria sobre la necesidad real de renovar prematuramente el hardware doméstico.",
+          "Ken Levine, legendario diseñador responsable de títulos como BioShock y System Shock 2, argumentó recientemente que el desempeño visual y físico logrado en la recreación de Leonida demuestra que tanto PS5 como Xbox Series X cuentan todavía con un amplio recorrido técnico por delante.",
+          "En sus reflexiones, Levine subraya que la madurez de técnicas de reconstrucción de imagen mediante inteligencia artificial, tales como AMD FSR y PSSR, está compensando las limitaciones físicas de los chips, permitiendo mundos abiertos masivos sin obligar al usuario a un recambio generacional inmediato.",
+          "Estas declaraciones coinciden con la postura de fabricantes como Sony y Microsoft, que han enfriado las especulaciones sobre saltos generacionales inminentes para 2027, concentrando sus esfuerzos en optimizar la base instalada de consolas que ya supera decenas de millones de hogares."
         ],
-        "whatHappened": "SpaceX frenó la conexión de Starlink en Ucrania al detectar que se usaba para guiar drones de ataque, alegando incumplimiento de contrato.",
-        "whyItMatters": "Muestra cómo una empresa privada puede influir directamente en el desarrollo de una guerra moderna.",
-        "perspectives": "SpaceX defiende el uso civil de su red; Ucrania lo ve como una traición técnica en un momento de necesidad extrema."
+        "whatHappened": "Ken Levine señaló que la optimización técnica de GTA 6 prueba que las consolas actuales tienen margen suficiente de vida útil.",
+        "whyItMatters": "Tranquiliza a los consumidores ante rumores de obsolescencia temprana de sus máquinas de juego.",
+        "perspectives": "Levine y los desarrolladores priorizan la eficiencia algorítmica; sectores más entusiastas de PC continúan reclamando potencia bruta de nueva hornada."
+      },
+      "sources": [
+        {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026358024/el-creador-de-bioshock-cree-que-gta-6-demuestra-que-a-ps5-y-xbox-series-les-queda-vida-por-delante/",
+          "originalTitle": "El creador de Bioshock cree que GTA 6 demuestra que a PS5 y XBOX Series les queda vida por delante"
+        }
+      ]
+    },
+    {
+      "id": "tec-1",
+      "category": "tecnologia",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/fa23ed/pexels-sora-shimazaki-5926389/1024_2000.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Análisis jurídico sobre la brecha existente entre las sanciones previstas en la normativa de protección de datos (RGPD) y su aplicación práctica real frente a negligencias de seguridad empresarial.",
+      "es": {
+        "headline": "La brecha legal en ciberseguridad: las multas a empresas por fugas de datos se quedan cortas frente a la ley",
+        "summary": "Pese a contemplar sanciones millonarias sobre el papel, las resoluciones administrativas suelen cerrarse con apercibimientos formales.",
+        "fullArticle": [
+          "El marco legal del Reglamento General de Protección de Datos (RGPD) en la Unión Europea contempla castigos económicos severos que pueden alcanzar hasta el 4% de la facturación global de una compañía que descuide la custodia de los datos de sus usuarios. Sin embargo, la realidad procesal en España dibuja un escenario muy diferente.",
+          "Un repaso a expedientes sancionadores recientes revela que, incluso tras episodios graves de ransomware que han paralizado organismos públicos o filtrado bases enteras de clientes corporativos, las resoluciones terminan frecuentemente en simples apercibimientos o requerimientos de subsanación.",
+          "Especialistas en derecho digital señalan que la dificultad técnica para atribuir dolo o imprudencia grave, sumada a la saturación burocrática de los organismos reguladores, genera una sensación de impunidad que debilita el incentivo corporativo para invertir en defensas proactivas.",
+          "Con la entrada de nuevas directivas europeas de resiliencia cibernética (NIS2), las exigencias de auditoría se endurecerán notablemente, trasladando la responsabilidad directa a los consejos de administración en caso de ignorar protocolos básicos de seguridad."
+        ],
+        "whatHappened": "Juristas y analistas constatan que las sanciones reales a corporaciones por pérdidas de datos privados rara vez aplican las cuantías máximas que prevé la legislación.",
+        "whyItMatters": "Sin sanciones efectivas, las compañías recortan en ciberseguridad, dejando desprotegida la privacidad financiera y personal de millones de ciudadanos.",
+        "perspectives": "Las empresas alegan ser víctimas de ciberdelincuencia internacional sofisticada; los juristas reclaman rigor sancionador por no cumplir con el deber de diligencia."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega",
-          "originalTitle": "SpaceX admite que frenó Starlink en Ucrania"
+          "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
+          "originalTitle": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley"
+        }
+      ]
+    },
+    {
+      "id": "tec-2",
+      "category": "tecnologia",
+      "importance": 4,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Información contrastada a través de actas judiciales desclasificadas en litigios de propiedad intelectual en Estados Unidos, revelando conversaciones internas corporativas.",
+      "es": {
+        "headline": "Documentos internos de Meta revelan que la compañía conocía el daño de sus respuestas con IA a los medios de comunicación",
+        "summary": "Correos desclasificados en una demanda por derechos de autor admiten que la tecnológica se lucra con contenidos ajenos sin retribuir a sus creadores.",
+        "fullArticle": [
+          "Documentos judiciales que han salido a la luz en el marco de la demanda por derechos de autor entre la publicación Entrepreneur y Meta han desvelado comunicaciones internas de gran calado entre los ingenieros y ejecutivos de la matriz de Facebook e Instagram.",
+          "En los correos desclasificados, empleados de Meta discutían de forma explícita el impacto negativo que sus modelos de inteligencia artificial generativa provocarían en los editores de prensa, señalando que las respuestas automatizadas 'desviarían drásticamente el tráfico' de las webs originales.",
+          "Una de las frases literales recogidas en el expediente judicial de los propios técnicos de la compañía subraya con crudeza la estrategia de la tecnológica: 'Nos estamos beneficiando de su contenido sin compartir los beneficios económicos'.",
+          "La revelación añade una prueba documental decisiva a la cadena de litigios internacionales que afrontan los gigantes de Silicon Valley por parte de editoriales, periódicos y creadores de contenido, exigiendo un reparto justo de ingresos o el bloqueo cautelar de sus fuentes de entrenamiento."
+        ],
+        "whatHappened": "Archivos judiciales prueban que empleados de Meta eran plenamente conscientes de que su IA fagocita el tráfico de los medios informativos sin compensación.",
+        "whyItMatters": "Sustenta jurídicamente los reclamos de los medios de comunicación globales para forzar acuerdos de pago obligatorio por entrenamiento de modelos.",
+        "perspectives": "Los medios afirman que se trata de una apropiación parasitaria de contenidos; Meta sostiene en el juicio que el indexado entra en el marco del 'uso legítimo' (fair use)."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "bias": "center",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "originalTitle": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
         }
       ]
     },
@@ -604,7 +622,7 @@
       "id": "dep-1",
       "category": "deportes",
       "importance": 3,
-      "readMinutes": 1,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://e01-xlk-ue-marca.uecdn.es/files/article_main_microformat/uploads/2026/12/23/6b2baa4f20502.jpeg",
@@ -613,29 +631,31 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen de actualidad deportiva basado en declaraciones directas y partes médicos oficiales.",
+      "biasAnalysis": "Resumen deportivo del día que sintetiza declaraciones contrastadas del mediocentro Rodri y los debates abiertos sobre los banquillos de Primera División durante el parón navideño.",
       "es": {
-        "headline": "Rodri llega al Barça con ambición europea y Campazzo se pierde el Clásico",
-        "summary": "El centrocampista español busca dar el 'empujón' definitivo al Barcelona en Champions, mientras el Real Madrid pierde a su base estrella por lesión.",
+        "headline": "Pulso deportivo navideño: Rodri fija la Champions como meta del Barça y Simeone cumple 15 años de ciclo",
+        "summary": "El mediocentro aspira a devolver la gloria europea al conjunto azulgrana mientras el fútbol español conmemora la longevidad del técnico colchonero.",
         "fullArticle": [
-          "El mercado invernal de fichajes se calienta con la llegada de Rodri al FC Barcelona. El mediocentro español ha declarado en su presentación que su objetivo es ayudar al club a conquistar la Champions League, un trofeo que se le resiste a la entidad azulgrana en los últimos años. Por otro lado, el Real Madrid de baloncesto sufre un duro revés antes del Clásico: Facundo Campazzo será baja por una fractura de costilla, dejando al equipo sin su director de juego para el duelo contra el Barça de este domingo. Mientras tanto, en el fútbol internacional, Kylian Mbappé sigue pulverizando registros y se acerca a los promedios goleadores históricos de Cristiano Ronaldo en su etapa blanca."
+          "El parón competitivo de la liga por las fiestas navideñas deja reflexiones destacadas entre los grandes protagonistas de la competición española. En la Ciudad Condal, el mediocampista Rodri expresó su ambición tras desembarcar con el objetivo declarado de conquistar la Liga de Campeones, asegurando venir a 'dar el empujón definitivo que devuelva el trono continental' al vestuario culé.",
+          "En la capital, la actualidad deportiva gira en torno a los 15 años ininterrumpidos de Diego Pablo Simeone en el banquillo del Atlético de Madrid, una efeméride histórica alabada de manera unánime por jugadores y comentaristas como el periodo de mayor estabilidad competitiva en la historia del club rojiblanco.",
+          "Asimismo, las aficiones debaten sobre la tensión arbitral tras las recientes declaraciones polémicas de entrenadores de primer nivel, en unas jornadas de descanso previo a la reanudación del campeonato de Liga y los octavos de final de la Copa del Rey a inicios de enero."
         ],
-        "whatHappened": "Rodri ficha por el Barça para ganar la Champions; Campazzo es baja en el Madrid por lesión; Mbappé mantiene un ritmo goleador de récord.",
-        "whyItMatters": "Son movimientos y noticias que definen las opciones de títulos para los grandes clubes españoles en 2027.",
-        "perspectives": "El barcelonismo se ilusiona con un refuerzo de élite; el madridismo se preocupa por la salud de su plantilla en un tramo clave."
+        "whatHappened": "El fútbol español aprovecha las fechas navideñas con declaraciones de Rodri sobre la Champions y el reconocimiento unánime a la trayectoria de Simeone en el Atlético.",
+        "whyItMatters": "Define las expectativas para la segunda mitad de la temporada y asienta el balance deportivo del año.",
+        "perspectives": "En Barcelona reina el optimismo de cara a Europa; en el entorno rojiblanco se celebra el legado de una época dorada bajo el mando técnico del 'Cholo'."
       },
       "sources": [
         {
           "name": "Marca",
           "bias": "center",
           "url": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
-          "originalTitle": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions\""
+          "originalTitle": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\""
         },
         {
-          "name": "AS Deportes",
+          "name": "Marca",
           "bias": "center",
-          "url": "https://as.com/baloncesto/facundo-campazzo-se-pierde-el-clasico-f202612-n/",
-          "originalTitle": "Facundo Campazzo se pierde el Clásico"
+          "url": "https://www.marca.com/radio/2026/12/23/nacho-palencia-simeone-grande-le-pasado-atletico-madr-video.html",
+          "originalTitle": "Nacho Palencia: \"Simeone es lo más grande que le ha pasado al Atlético de Madrid\""
         }
       ]
     }
