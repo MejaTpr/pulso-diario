@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T22:24:55.381Z",
-  "dailyDigest": "El tradicional mensaje navideño de Felipe VI marca el inicio de la nueva etapa política en España tras la apertura de las Cortes. En el ámbito internacional, destaca la tregua navideña en Ucrania y las tensiones comerciales entre EE. UU. y China por el sector de los semiconductores.",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T13:36:41.241Z",
+  "dailyDigest": "España inicia el cierre del año con el eco político del mensaje navideño del Rey y la renovación de las Mesas de las Cortes. En el plano internacional, la reactivación de conflictos en África y Ucrania marca una jornada de alta tensión geopolítica.",
   "articles": [
     {
       "id": "esp-1",
@@ -12,37 +12,25 @@
       "verdict": "contrastado",
       "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2e302b13fac8-04788323.jpeg",
       "biasDistribution": {
-        "left": 2,
+        "left": 1,
         "center": 1,
         "right": 1
       },
-      "biasAnalysis": "La cobertura refleja una disparidad de enfoques según el espectro mediático. La prensa progresista pone el acento en la equidistancia del monarca y sus referencias a los derechos de los migrantes, mientras que la conservadora destaca su llamada a la unidad institucional y la convivencia constitucional.",
+      "biasAnalysis": "Mientras los medios de centro y derecha enfatizan el llamado a la unidad y la defensa de la Constitución, los sectores de izquierda y soberanistas critican el discurso por considerarlo alineado con las tesis de la derecha antes de la investidura.",
       "es": {
-        "headline": "El Rey apeló a la concordia institucional y al sosiego en el debate migratorio en su mensaje de Nochebuena",
-        "summary": "Felipe VI pronunció su tradicional discurso de Navidad con un firme llamamiento a superar la polarización política y proteger los servicios públicos esenciales.",
+        "headline": "Felipe VI apela a la convivencia y la unidad frente a la división social",
+        "summary": "El monarca centra su mensaje de Navidad en la necesidad de evitar un país 'enfadado' y pide proteger los derechos básicos.",
         "fullArticle": [
-          "El Rey Felipe VI dirigió este 24 de diciembre su tradicional mensaje de Nochebuena a la nación, marcado por una apelación directa a la concordia, el respeto mutuo y la necesidad de rebajar el tono en el debate político al inicio de la nueva legislatura. En un escenario renovado de la Zarzuela, el monarca subrayó la importancia de evitar 'dejar a las futuras generaciones un país enfadado y dividido', situando la estabilidad institucional en el centro del discurso.",
-          "Durante su intervención, el jefe del Estado hizo especial hincapié en los principales retos socioeconómicos que afronta la ciudadanía española, haciendo alusión expresa a la crisis del acceso a la vivienda, la pérdida de poder adquisitivo y la urgencia de preservar la calidad de los servicios públicos como la sanidad y la educación. Asimismo, tuvo un recuerdo emotivo para las víctimas de los recientes accidentes ferroviarios de Adamuz y Urda.",
-          "Uno de los ejes más relevantes del discurso fue la gestión de la inmigración. Felipe VI reclamó abordar este fenómeno 'con profundidad, rigor y sosiego', enfatizando la necesidad innegociable de proteger los derechos fundamentales de las personas migrantes sin obviar las inquietudes y el sentir de la sociedad receptora, en un momento de intenso debate político sobre las políticas migratorias.",
-          "Las reacciones de los principales partidos no se hicieron esperar. Desde las filas del Partido Popular se ha calificado el mensaje de 'reconfortante' y muy oportuno de cara a la próxima ronda de consultas para la investidura. Por su parte, sectores del PSOE y formaciones a la izquierda del arco parlamentario señalaron que se echó en falta una alusión más explícita a las víctimas de la violencia machista, al tiempo que algunos partidos nacionalistas e independentistas criticaron la persistencia de un marco constitucionalista rígido."
+          "En su tradicional mensaje de Nochebuena, el Rey Felipe VI ha hecho un llamamiento firme a la sociedad española para preservar la convivencia y evitar la normalización del enfrentamiento. El monarca advirtió que dividir a la sociedad es 'fallar como país', especialmente ante las nuevas generaciones que heredarán el clima político actual. Su discurso se produce en un momento de máxima sensibilidad, a pocos días de las consultas para la formación de un nuevo Gobierno.",
+          "El jefe del Estado no eludió los problemas materiales que afectan a la ciudadanía, mencionando explícitamente la crisis de precios, las dificultades de acceso a la vivienda y la necesidad de conservar los servicios públicos. Además, tuvo un recuerdo especial para las víctimas de las recientes tragedias en Adamuz y Urda, vinculando la estabilidad institucional con el bienestar directo de los ciudadanos.",
+          "En el ámbito migratorio, el Rey abogó por la integración y la protección de los derechos de los inmigrantes, aunque subrayó la importancia de escuchar el 'sentir de la ciudadanía'. Esta mención ha sido interpretada de diversas formas por el arco parlamentario, en un contexto donde las políticas migratorias ocupan el centro del debate entre los bloques de izquierda y derecha.",
+          "Las reacciones políticas no se han hecho esperar. El Partido Popular ha calificado el mensaje de 'reconfortante' y alineado con el espíritu constitucional. Por el contrario, desde sectores de la izquierda y fuerzas soberanistas como Frente Amplio o EH Bildu, se ha criticado el tono del monarca, sugiriendo que el discurso busca facilitar una investidura conservadora."
         ],
-        "whatHappened": "Felipe VI pronunció su discurso de Nochebuena pidiendo superar la división política, reforzar la convivencia y abordar la inmigración y la vivienda con diálogo.",
-        "whyItMatters": "El mensaje sienta las bases institucionales previas a la ronda de consultas para la investidura en un momento de elevada crispación política.",
-        "perspectives": "La izquierda lamenta la omisión de la violencia machista y ve cierta equidistancia; la derecha celebra el foco en la unidad constitucional y el orden institucional."
+        "whatHappened": "El Rey Felipe VI pronunció su discurso de Navidad enfocándose en la unidad nacional y los retos económicos.",
+        "whyItMatters": "Es el marco institucional que define el tono de la legislatura que comienza y la posición de la Corona ante la polarización.",
+        "perspectives": "La derecha ve un respaldo a la Constitución; la izquierda critica una supuesta falta de neutralidad ante la formación de gobierno."
       },
       "sources": [
-        {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
-          "originalTitle": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política"
-        },
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
-          "originalTitle": "El PP celebra el mensaje del rey pero obvia lo referente a la inmigración y el PSOE lamenta que no hable de violencia machista"
-        },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
@@ -52,8 +40,14 @@
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
-          "originalTitle": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo"
+          "url": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html",
+          "originalTitle": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\""
+        },
+        {
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/contracorriente/discurso-rey_132_13759195.html",
+          "originalTitle": "El discurso del rey"
         }
       ]
     },
@@ -64,25 +58,25 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980533491243.jpg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2bccc11b65b2-61773474.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 1
       },
-      "biasAnalysis": "La información es objetiva en lo referente a la constitución del Congreso y el Senado. Los medios conservadores resaltan los planes de cambio de reglamento promovidos por la nueva presidencia del Congreso, mientras que los neutros se centran en la paridad y la composición técnica de la Mesa.",
+      "biasAnalysis": "La cobertura se centra en el cambio de perfil institucional de la Cámara Baja, destacando el papel de contrapeso que busca ejercer la nueva presidencia frente al Ejecutivo.",
       "es": {
-        "headline": "Las Cortes arrancan la legislatura con el reparto de la Mesa del Congreso y del Senado",
-        "summary": "La Cámara Baja y la Cámara Alta han constituido sus órganos de gobierno iniciando el plazo de diez días para configurar las comisiones parlamentarias.",
+        "headline": "Las Cortes inician la legislatura con la elección de las nuevas Mesas",
+        "summary": "Cayetana Álvarez de Toledo asume la presidencia del Congreso prometiendo un giro radical y la defensa del español como lengua común.",
         "fullArticle": [
-          "Esta semana ha echado a andar formalmente las Cortes Generales tras la sesión constitutiva en la que se han designado los integrantes de las Mesas del Congreso de los Diputados y del Senado. Cayetana Álvarez de Toledo asume la presidencia del Congreso con el compromiso expreso de ejercer un papel de estricto contrapeso legislativo frente al Poder Ejecutivo.",
-          "La nueva Mesa del Congreso estará integrada por representantes de distintas fuerzas políticas, destacando la presencia de tres mujeres en los puestos de mayor responsabilidad institucional. Entre las primeras medidas anunciadas por la presidencia se encuentra la propuesta de una reforma del reglamento de la cámara y la revisión de la cuantía de las subvenciones fijas a los grupos parlamentarios.",
-          "Por su parte, en la Cámara Alta se confirmó la reelección de Pedro Rollán al frente de la Presidencia del Senado, en un órgano donde el Partido Popular y Vox ostentan la mayoría en la Mesa. Rollán apeló durante su intervención inicial a garantizar el máximo respeto institucional y la imparcialidad en el desarrollo de los debates.",
-          "Con la constitución de las Mesas se abre ahora un periodo reglamentario de diez días hábiles para la creación y distribución de las comisiones permanentes, tanto legislativas como no legislativas. Estas comisiones resultan determinantes para el trabajo técnico de enmienda y tramitación de los proyectos de ley durante los próximos meses."
+          "La nueva legislatura ha arrancado oficialmente con la constitución de las Mesas del Congreso y el Senado. En la Cámara Baja, Cayetana Álvarez de Toledo ha sido elegida presidenta, marcando el inicio de una etapa que promete ser de 'regeneración' y contrapeso al poder ejecutivo. En su primer discurso, Álvarez de Toledo ha abogado por una reforma ambiciosa del reglamento y ha reafirmado el uso del español como lengua vehicular en los debates.",
+          "La composición de la Mesa del Congreso destaca por una presencia femenina mayoritaria en los puestos de mando, con Millán, Armengol, Simancas y Olano ocupando las vicepresidencias. Este nuevo equilibrio de fuerzas refleja la fragmentación del hemiciclo y la necesidad de acuerdos puntuales para la gestión del día a día parlamentario.",
+          "Por su parte, el Senado ha reelegido a Pedro Rollán como presidente. En la Cámara Alta, el Partido Popular y Vox mantienen una mayoría sólida que les permitirá controlar los tiempos legislativos y ejercer una labor de supervisión estricta sobre las iniciativas que provengan del Congreso o del Gobierno en funciones.",
+          "Este arranque institucional precede a la ronda de consultas que el Rey mantendrá con los líderes políticos. El objetivo es designar un candidato para la investidura, un proceso que se prevé complejo dada la paridad de bloques y las exigencias de las fuerzas minoritarias para otorgar sus apoyos."
         ],
-        "whatHappened": "Quedaron constituidas las Mesas del Congreso y el Senado, iniciándose el trabajo de ordenación legislativa y la preparación de las comisiones.",
-        "whyItMatters": "Determina el equilibrio de poder en el control del debate parlamentario y la capacidad de tramitación de leyes durante la legislatura.",
-        "perspectives": "Los grupos mayoritarios defienden la necesidad de mayor eficiencia administrativa; las minorías parlamentarias expresan reservas sobre posibles recortes a sus recursos."
+        "whatHappened": "Se han constituido las Mesas de ambas cámaras, con Álvarez de Toledo presidiendo el Congreso.",
+        "whyItMatters": "Define quién controla el calendario legislativo y el tono del debate parlamentario durante los próximos años.",
+        "perspectives": "El bloque conservador celebra el control de las instituciones; la izquierda teme un bloqueo sistemático de la actividad legislativa."
       },
       "sources": [
         {
@@ -96,12 +90,6 @@
           "bias": "right",
           "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d4721efa05c4b8b459a.html",
           "originalTitle": "Álvarez de Toledo promete un giro radical frente a la etapa de Armengol en la Presidencia del Congreso"
-        },
-        {
-          "name": "Newtral",
-          "bias": "center",
-          "url": "https://www.newtral.es/comisiones-congreso-camara-baja/20261224/",
-          "originalTitle": "Así funcionan las comisiones permanentes del Congreso: los grupos tienen 10 días para configurarlas"
         }
       ]
     },
@@ -111,69 +99,69 @@
       "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2b936c3198f7-30131568.jpeg",
+      "verdict": "opinativo",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/L3CRCO73XITURDRO23GP6P4DPU.jpg?auth=24b0324ea1ff37d6fb2a08e113498221797537541b7a3060697fae0224a5333e",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
+        "left": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Información puramente judicial basada en notas oficiales de la Fiscalía Europea y los juzgados de instrucción. No presenta sesgo de encuadre ni manipulaciones partidistas.",
+      "biasAnalysis": "Información centrada en la vertiente jurídica y de reinserción, con un enfoque favorable a la interpretación de la Audiencia Nacional sobre los beneficios penitenciarios.",
       "es": {
-        "headline": "La Fiscalía Europea solicita al Tribunal Supremo investigar al diputado Alfonso Carreto por presunto fraude",
-        "summary": "El órgano comunitario requiere la investigación de supuestas irregularidades en el uso de fondos destinados a la Eurocámara.",
+        "headline": "La Audiencia Nacional valida las cartas de perdón de presos de ETA",
+        "summary": "El tribunal considera que las misivas son prueba de reinserción y avala la libertad condicional de la etarra Ana Belén Egues.",
         "fullArticle": [
-          "La Fiscalía Europea ha remitido un oficio formal a la Sala de lo Penal del Tribunal Supremo en el que solicita asumir la investigación sobre el parlamentario de Vox Alfonso Carreto, por un presunto delito de fraude en el empleo de fondos públicos vinculados a las asignaciones de la Eurocámara.",
-          "Al gozar el investigado de la condición de aforado, el Tribunal Supremo deberá evaluar si existen indicios suficientes para solicitar la tramitación de un suplicatorio ante el Congreso de los Diputados, procedimiento imprescindible para poder actuar penalmente contra un miembro de la Cámara Baja.",
-          "Las pesquisas se centran en el rastreo de varias subvenciones europeas cuya justificación administrativa presentaba incongruencias contables según las auditorías preliminares realizadas por los organismos comunitarios de control presupuestario.",
-          "El expediente judicial se suma a una serie de actuaciones impulsadas por las autoridades de la Unión Europea para fiscalizar de forma rigurosa la asignación de recursos a las delegaciones nacionales de las formaciones parlamentarias."
+          "La Audiencia Nacional ha dictado una resolución de calado jurídico al avalar las cartas de perdón escritas por presos de la banda terrorista ETA como una prueba válida de reinserción. Esta decisión confirma la libertad condicional de Ana Belén Egues, tras descartar el tribunal que sus escritos tuvieran como único fin la obtención de beneficios penitenciarios.",
+          "El auto judicial sostiene que el arrepentimiento manifestado por escrito, cuando es valorado positivamente por las juntas de tratamiento, debe ser tenido en cuenta para la progresión de grado. Esta postura choca con las tesis de algunas asociaciones de víctimas que consideran estas cartas como una formalidad vacía de contenido real.",
+          "La resolución subraya que no se puede exigir un arrepentimiento 'heroico' o una colaboración activa que ponga en riesgo al preso, sino una desvinculación clara de la violencia y un reconocimiento del daño causado. Este criterio unifica la doctrina sobre cómo deben evaluarse los pasos hacia la libertad de los antiguos miembros de la banda.",
+          "El caso de Egues se suma a otros procesos similares donde la justicia debe equilibrar el cumplimiento íntegro de las penas con el derecho constitucional a la reinserción social. La decisión ha generado debate sobre los requisitos éticos y legales para el acceso a la semilibertad en delitos de terrorismo."
         ],
-        "whatHappened": "La Fiscalía Europea solicitó al Supremo tramitar la causa contra el diputado por presuntas irregularidades económicas con fondos comunitarios.",
-        "whyItMatters": "Afecta a la integridad y fiscalización de los fondos públicos europeos asignados a representantes políticos con aforamiento.",
-        "perspectives": "La fiscalía comunitaria sostiene la necesidad de esclarecer los hechos; el entorno parlamentario del diputado apela a la presunción de inocencia."
+        "whatHappened": "La Audiencia Nacional ha confirmado que las cartas de perdón son válidas para acreditar la reinserción de presos de ETA.",
+        "whyItMatters": "Establece un precedente judicial sobre los beneficios penitenciarios y el proceso de cierre de la etapa terrorista en España.",
+        "perspectives": "El tribunal prioriza la reinserción legal; las asociaciones de víctimas suelen cuestionar la sinceridad de estos procesos."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/fiscalia-europea-reclama-supremo-investigar-diputado-vox-alfonso-carreto-por-fraude-fondos-eurocamara_7077050_0.html",
-          "originalTitle": "La Fiscalía Europea reclama al Supremo investigar al diputado de Vox Alfonso Carreto por el fraude de fondos de la Eurocámara"
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html",
+          "originalTitle": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción"
         }
       ]
     },
     {
       "id": "esp-4",
       "category": "espana",
-      "importance": 3,
-      "readMinutes": 3,
+      "importance": 2,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b2d24acd8e9bportada-cuotas-autonomos-2027-webp.webp",
+      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/Diseno-sin-titulo-5-1024x576.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis técnico de fact-checking que desmiente afirmaciones alarmistas sobre las cuotas de trabajadores por cuenta propia. Explica detalladamente el alcance real de los borradores reglamentarios.",
+      "biasAnalysis": "Verificación de hechos basada en el rastreo de imágenes originales. Se identifica una manipulación de contexto para generar alarma sobre un conflicto inexistente.",
       "es": {
-        "headline": "Es falso que la cuota mínima de 474 euros vaya a aplicarse de forma generalizada a todos los autónomos en 2027",
-        "summary": "Los verificadores aclaran que los borradores de cotización circunscriben ese cálculo provisional a los autónomos societarios y familiares.",
+        "headline": "Desmentido: El vídeo de supuestos ataques de EE. UU. a Cuba es de un conflicto previo en Oriente Próximo",
+        "summary": "Circulan imágenes en redes sociales que afirman mostrar bombardeos actuales sobre la isla, pero corresponden a ataques en Israel en 2024.",
         "fullArticle": [
-          "En las últimas jornadas se ha extendido en redes sociales y foros digitales la afirmación de que el Gobierno impondrá una cuota mínima obligatoria de 474 euros mensuales a la totalidad del colectivo de trabajadores autónomos a partir del 1 de enero de 2027.",
-          "Sin embargo, el equipo de verificación de Maldita.es ha analizado el borrador de la orden ministerial de cotizaciones y confirma que esta cifra no afecta al régimen general de autónomos individuales. La medida contemplada atañe únicamente a los autónomos societarios y a los colaboradores familiares.",
-          "El origen del malentendido radica en una interpretación parcial del cálculo sobre la base mínima aplicable a administradores de sociedades y familiares colaboradores, un ajuste que habitualmente difiere de las tablas progresivas por ingresos reales fijadas para los profesionales por cuenta propia ordinarios.",
-          "Desde las organizaciones de verificación recuerdan la importancia de consultar las publicaciones del Boletín Oficial del Estado antes de dar por definitivas cifras provisionales extraídas de borradores en fase de alegaciones."
+          "En las últimas horas se ha viralizado un vídeo que supuestamente muestra una ofensiva aérea de Estados Unidos sobre territorio cubano. Las imágenes, de baja calidad y grabadas de noche, muestran explosiones y ráfagas de fuego antiaéreo, acompañadas de mensajes que alertan sobre una invasión inminente por parte de la administración estadounidense.",
+          "Sin embargo, tras un análisis de verificación realizado por Newtral, se ha confirmado que el vídeo no tiene ninguna relación con Cuba. Las imágenes corresponden en realidad a una ofensiva iraní sobre Israel ocurrida en el año 2024. El audio original ha sido manipulado o sustituido por comentarios en español para dar veracidad al bulo.",
+          "Este tipo de desinformación suele proliferar en momentos de tensión diplomática. Aunque es cierto que Estados Unidos ha aumentado su presencia militar en las proximidades de la Bahía de Guantánamo para realizar ejercicios rutinarios, no existe ninguna evidencia de ataques ni de movimientos de la Fuerza Delta en la isla, como también sugerían otros montajes.",
+          "Los verificadores recomiendan desconfiar de vídeos espectaculares sin fuente oficial y comprobar la fecha de publicación original de las imágenes antes de compartirlas, ya que el uso de conflictos pasados para ilustrar noticias falsas actuales es una técnica recurrente en la guerra de información."
         ],
-        "whatHappened": "Maldita.es verificó que la cuota mínima de 474 euros para 2027 no afectará a los 3,3 millones de autónomos, sino solo a societarios y familiares.",
-        "whyItMatters": "Evita la propagación de desinformación financiera y alarma infundada entre la masa de trabajadores independientes.",
-        "perspectives": "Los verificadores aportan el detalle legal frente a interpretaciones simplificadas o desinformadas que circularon en plataformas sociales."
+        "whatHappened": "Se ha desmentido un vídeo viral que pretendía mostrar ataques aéreos de EE. UU. contra Cuba.",
+        "whyItMatters": "Evita la propagación de pánico innecesario y clarifica la situación real de la presencia militar en el Caribe.",
+        "perspectives": "Los verificadores actúan de forma neutral para frenar la desinformación que busca polarizar la opinión pública internacional."
       },
       "sources": [
         {
-          "name": "Maldita.es (Verificación)",
+          "name": "Newtral (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261224/el-gobierno-en-funciones-obligara-a-los-autonomos-a-pagar-una-cuota-minima-de-474-euros-desde-el-1-de-enero/",
-          "originalTitle": "Qué sabemos sobre la subida de la cuota mínima a 474 euros desde el 1 de enero de 2027 a 1,3 millones de autónomos: sólo afectaría a los autónomos societarios y familiares"
+          "url": "https://www.newtral.es/ataque-estados-unidos-cuba-aviones/20261226/",
+          "originalTitle": "Este vídeo no muestra aviones de Estados Unidos atacando Cuba"
         }
       ]
     },
@@ -184,65 +172,65 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=0fb2ad7d0a50aaf72d82fbee5a52ef81",
       "biasDistribution": {
-        "left": 0,
-        "center": 2,
+        "left": 1,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "La cobertura de la BBC y DW aporta datos contrastados de observadores internacionales sobre el cumplimiento del alto el fuego temporal sin emitir juicios de valor sesgados.",
+      "biasAnalysis": "La noticia es reportada con rigor técnico por medios internacionales, coincidiendo en las cifras de bajas y el contexto de inestabilidad en la región del Lago Chad.",
       "es": {
-        "headline": "Concluye la tregua navideña entre Rusia y Ucrania sin registros de ataques a gran escala",
-        "summary": "El primer alto el fuego temporal negociado por Estados Unidos se ha desarrollado respetando en gran medida elcese de hostilidades en el frente.",
+        "headline": "Ataque de Boko Haram deja 56 soldados muertos en Chad",
+        "summary": "Un enfrentamiento masivo en la región del Lago Chad se salda con decenas de bajas militares y más de 200 yihadistas abatidos.",
         "fullArticle": [
-          "El breve alto el fuego pactado entre las fuerzas rusas y ucranianas con motivo de las festividades navideñas ha llegado a su fin sin que las autoridades militares de ambos bandos hayan reportado bombardeos de gran envergadura o grandes operaciones ofensivas durante el periodo acordado.",
-          "Este cese temporal de las acciones bélicas constituye el primero de una serie de tres compromisos diplomáticos promovidos a principios de mes por la mediación de Estados Unidos, que contemplan ventanas de tregua adicionales orientadas al Año Nuevo y a la celebración de la Navidad Ortodoxa a comienzos de enero.",
-          "Pese a la tranquilidad relativa vivida en la línea del frente, observadores internacionales han mantenido una vigilancia cautelosa sobre el terreno. Las delegaciones diplomáticas de los países involucrados esperan que el cumplimiento de esta tregua inicial allane el camino para futuras rondas de negociación de mayor alcance.",
-          "La población civil de las zonas afectadas por el conflicto ha podido vivir una jornada de calma sin precedentes recientes, si bien las autoridades de Kiev y Moscú coinciden en que los retos estratégicos fundamentales siguen pendientes de resolución política a largo plazo."
+          "El ejército de Chad ha confirmado la muerte de 56 de sus soldados tras un violento ataque perpetrado por militantes de Boko Haram en la región del Lago Chad. El enfrentamiento, uno de los más letales en los últimos meses, también dejó un saldo de 145 militares heridos, según el comunicado oficial emitido por las autoridades de Yamena.",
+          "La emboscada se produjo durante una patrulla rutinaria cerca de la frontera con Níger. A pesar de la sorpresa inicial, las fuerzas chadianas lograron repeler la agresión, abatiendo a más de 200 combatientes del grupo yihadista. La zona del Lago Chad se ha convertido en un foco crítico de violencia donde convergen las fronteras de Chad, Nigeria, Níger y Camerún.",
+          "Este repunte de la violencia yihadista preocupa a la comunidad internacional, ya que Chad es considerado uno de los pilares de la seguridad en el Sahel. El gobierno ha declarado que la operación de persecución continúa para desmantelar las células restantes que operan en las islas y zonas pantanosas de la región.",
+          "Boko Haram, que ha jurado lealtad al Estado Islámico en diversas facciones, sigue demostrando una capacidad de regeneración notable a pesar de las ofensivas regionales coordinadas. La inestabilidad en la zona sigue provocando desplazamientos masivos de población civil y una crisis humanitaria persistente."
         ],
-        "whatHappened": "Finalizó sin incidentes graves la tregua de Navidad entre Rusia y Ucrania mediada por Washington.",
-        "whyItMatters": "Representa un hito diplomático puntual en un conflicto estancado que busca abrir vías para futuros acuerdos de paz.",
-        "perspectives": "Los mediadores estadounidenses se muestran optimistas, mientras que los mandos militares en el terreno expresan cautela."
+        "whatHappened": "Boko Haram atacó una patrulla militar en Chad, matando a 56 soldados.",
+        "whyItMatters": "Chad es un aliado clave contra el terrorismo en África; su inestabilidad afecta a toda la región del Sahel.",
+        "perspectives": "Los informes militares destacan la victoria táctica al abatir a 200 yihadistas, pero los analistas advierten sobre la vulnerabilidad de las patrullas."
       },
       "en": {
-        "headline": "Christmas truce between Russia and Ukraine ends with no major strikes reported",
-        "summary": "The brief ceasefire brokered by the US held across the front lines, marking a rare moment of calm in the ongoing conflict.",
+        "headline": "Boko Haram attack leaves 56 Chadian soldiers dead",
+        "summary": "A massive clash in the Lake Chad region results in dozens of military casualties and over 200 jihadists killed.",
         "fullArticle": [
-          "The short-term Christmas ceasefire agreed between Russian and Ukrainian forces concluded with no reports of large-scale military engagements or heavy artillery strikes along the contested border regions.",
-          "This temporary truce represents the first step of a broader diplomatic framework negotiated earlier this month through United States mediation, which envisions further pauses in fighting for New Year and Orthodox Christmas.",
-          "While local residents along the front line experienced a temporary reprieve from bombardment, military analysts remain cautious regarding the long-term strategic impact of these temporary measures.",
-          "Diplomats from participating nations expressed hope that the successful implementation of this initial pause could foster the necessary conditions for more comprehensive negotiations in the coming year."
+          "The Chadian army has confirmed the death of 56 of its soldiers following a violent attack carried out by Boko Haram militants in the Lake Chad region. The clash, one of the deadliest in recent months, also left 145 military personnel wounded, according to the official statement released by authorities in N'Djamena.",
+          "The ambush occurred during a routine patrol near the border with Niger. Despite the initial surprise, Chadian forces managed to repel the aggression, killing more than 200 fighters from the jihadist group. The Lake Chad area has become a critical hotspot for violence where the borders of Chad, Nigeria, Niger, and Cameroon converge.",
+          "This surge in jihadist violence concerns the international community, as Chad is considered one of the pillars of security in the Sahel. The government has stated that the pursuit operation continues to dismantle the remaining cells operating in the islands and marshy areas of the region.",
+          "Boko Haram, which has pledged allegiance to the Islamic State in various factions, continues to demonstrate a remarkable capacity for regeneration despite coordinated regional offensives. Instability in the area continues to cause massive displacements of the civilian population and a persistent humanitarian crisis."
         ],
-        "whatHappened": "The temporary Christmas ceasefire between Russia and Ukraine ended smoothly with no major incidents reported.",
-        "whyItMatters": "It serves as a critical test for diplomatic negotiations aimed at establishing further operational pauses.",
-        "perspectives": "International observers view the compliance positively, though military commanders highlight that strategic objectives remain unresolved."
+        "whatHappened": "Boko Haram attacked a military patrol in Chad, killing 56 soldiers.",
+        "whyItMatters": "Chad is a key ally against terrorism in Africa; its instability affects the entire Sahel region.",
+        "perspectives": "Military reports highlight the tactical victory in killing 200 jihadists, but analysts warn about the vulnerability of patrols."
       },
       "vocab": [
         {
-          "word": "ceasefire",
-          "meaning": "alto el fuego / tregua"
+          "en": "Heavy toll",
+          "es": "Gran número de víctimas"
         },
         {
-          "word": "reprieve",
-          "meaning": "respiro / alivio temporal"
+          "en": "Ambush",
+          "es": "Emboscada"
         },
         {
-          "word": "brokered",
-          "meaning": "mediado / negociado"
+          "en": "Surge",
+          "es": "Repunte o aumento repentino"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Christmas truce between Russia and Ukraine ends with no reports of major strikes"
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+          "originalTitle": "Boko Haram kills 56 Chad soldiers near Niger border, army says"
         },
         {
-          "name": "DW World",
-          "bias": "center",
-          "url": "https://www.dw.com/en/storm-spark-us-holiday-travel-chaos/a-80293334",
-          "originalTitle": "Storms spark US holiday travel chaos"
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "originalTitle": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence"
         }
       ]
     },
@@ -250,7 +238,70 @@
       "id": "int-2",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 4,
+      "readMinutes": 3,
+      "bilingual": true,
+      "verdict": "contrastado",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Reporte directo de hechos bélicos tras la ruptura de un alto el fuego temporal. La información proviene de fuentes locales verificadas por agencias internacionales.",
+      "es": {
+        "headline": "Rusia reanuda los bombardeos sobre Ucrania tras el fin de la tregua",
+        "summary": "Ataques en Kiev, Zaporiyia y Odesa dejan al menos un muerto y trece heridos tras expirar el cese al fuego.",
+        "fullArticle": [
+          "Las fuerzas rusas han reiniciado sus ataques con misiles y drones sobre varios puntos estratégicos de Ucrania inmediatamente después de que expirara el alto el fuego temporal. En la capital, Kiev, las autoridades han confirmado la muerte de una persona y al menos trece heridos tras el impacto de un proyectil en una zona residencial.",
+          "Los bombardeos también han alcanzado las ciudades de Zaporiyia y Odesa, afectando infraestructuras energéticas críticas en pleno invierno. El mando militar ucraniano asegura haber interceptado una parte significativa de los proyectiles, aunque los daños en la red eléctrica han provocado nuevos cortes de suministro en el sur del país.",
+          "El fin de la tregua, que había sido recibida con escepticismo por la comunidad internacional, marca el retorno a la guerra de desgaste que caracteriza el conflicto. Moscú justifica la reanudación de las operaciones como una respuesta a supuestos movimientos de tropas ucranianas durante el periodo de calma.",
+          "Por su parte, el presidente Zelenski ha vuelto a solicitar a sus aliados occidentales un refuerzo urgente de los sistemas de defensa antiaérea. La situación en el frente oriental sigue siendo de estancamiento, con combates intensos pero pocos cambios territoriales significativos en las últimas semanas."
+        ],
+        "whatHappened": "Rusia volvió a atacar ciudades ucranianas tras finalizar un breve periodo de alto el fuego.",
+        "whyItMatters": "Confirma la fragilidad de los acuerdos diplomáticos y la persistencia de la crisis energética en Ucrania.",
+        "perspectives": "Ucrania denuncia ataques a civiles; Rusia sostiene que sus objetivos son militares y estratégicos."
+      },
+      "en": {
+        "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "summary": "Attacks in Kyiv, Zaporizhzhia, and Odessa leave at least one dead and thirteen injured as the ceasefire expires.",
+        "fullArticle": [
+          "Russian forces have resumed missile and drone strikes across several strategic points in Ukraine immediately after the temporary ceasefire expired. In the capital, Kyiv, authorities have confirmed the death of one person and at least thirteen injuries following a missile strike on a residential area.",
+          "The bombings also reached the cities of Zaporizhzhia and Odessa, affecting critical energy infrastructure in the middle of winter. The Ukrainian military command claims to have intercepted a significant portion of the missiles, although damage to the power grid has caused new supply outages in the south of the country.",
+          "The end of the truce, which had been met with skepticism by the international community, marks the return to the war of attrition that characterizes the conflict. Moscow justifies the resumption of operations as a response to alleged Ukrainian troop movements during the period of calm.",
+          "For his part, President Zelensky has once again requested an urgent reinforcement of air defense systems from his Western allies. The situation on the eastern front remains a stalemate, with intense fighting but few significant territorial changes in recent weeks."
+        ],
+        "whatHappened": "Russia resumed attacks on Ukrainian cities after a brief ceasefire period ended.",
+        "whyItMatters": "Confirms the fragility of diplomatic agreements and the persistence of the energy crisis in Ukraine.",
+        "perspectives": "Ukraine denounces attacks on civilians; Russia maintains its targets are military and strategic."
+      },
+      "vocab": [
+        {
+          "en": "Stalemate",
+          "es": "Callejón sin salida o estancamiento"
+        },
+        {
+          "en": "Attrition",
+          "es": "Desgaste"
+        },
+        {
+          "en": "Outages",
+          "es": "Cortes de suministro (eléctrico)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "originalTitle": "Russia resumes strikes across Ukraine after ceasefire ends"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "category": "internacional",
+      "importance": 3,
+      "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
       "imageUrl": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679",
@@ -259,45 +310,45 @@
         "center": 0,
         "right": 0
       },
-      "biasAnalysis": "El reportaje de The Guardian aborda la paralización judicial de la orden migratoria centrándose en el impacto legal y en la defensa de los derechos de los refugiados.",
+      "biasAnalysis": "La información destaca la intervención judicial frente a las políticas ejecutivas de la administración Trump, subrayando el conflicto de competencias en materia de inmigración.",
       "es": {
-        "headline": "Un juez federal de EE. UU. bloquea temporalmente la orden de deportación de refugiados somalíes",
-        "summary": "La justicia estadounidense paraliza cautelarmente la directiva del Departamento de Seguridad Nacional mientras analiza las alegaciones constitucionales.",
+        "headline": "Un juez bloquea las deportaciones de refugiados somalíes en EE. UU.",
+        "summary": "Una orden judicial temporal paraliza la expulsión de más de 4.400 inmigrantes admitidos como refugiados hasta enero.",
         "fullArticle": [
-          "Un magistrado federal con sede en Boston dictó este miércoles una medida cautelar que prohíbe de forma temporal al Departamento de Seguridad Nacional de Estados Unidos proceder con la deportación de más de 4.400 ciudadanos somalíes que habían ingresado en el país bajo el estatus formal de refugiados.",
-          "La decisión judicial detiene la aplicación de una directiva dictada por la administración del presidente Donald Trump, la cual fijaba como plazo límite el 15 de febrero para que dichos nacionales abandonaran voluntariamente el territorio estadounidense o enfrentaran procesos de expulsión inmediata.",
-          "El fallo atiende al recurso presentado por diversas organizaciones defensoras de los derechos humanos y del asilo, las cuales argumentan que revocar de manera fulminante la protección concedida vulnera las garantías constitucionales del debido proceso y expone a los afectados a graves peligros en sus países de origen.",
-          "El magistrado mantendrá la suspensión cautelar en vigor durante el mes de enero con el fin de evaluar detenidamente los argumentos jurídicos presentados por la acusación y las alegaciones del gobierno federal."
+          "Un juez federal de Boston ha bloqueado temporalmente los planes de la administración Trump para deportar a más de 4.400 inmigrantes somalíes que habían sido admitidos legalmente en el país como refugiados. La medida cautelar estará vigente al menos hasta enero, mientras el tribunal evalúa los desafíos legales presentados por grupos de defensa de los derechos civiles.",
+          "El Departamento de Seguridad Nacional, dirigido por Markwayne Mullin, había ordenado a estos ciudadanos abandonar el país antes del 15 de febrero o enfrentarse a la expulsión forzosa. La administración argumenta que las condiciones en Somalia han cambiado lo suficiente como para revocar su estatus de protección, una tesis que los abogados de los refugiados rechazan tajantemente.",
+          "Los demandantes sostienen que la deportación masiva violaría el debido proceso y pondría en peligro la vida de miles de personas que han huido de la violencia y la persecución en el Cuerno de África. El juez ha considerado que existe un riesgo de 'daño irreparable' si las deportaciones proceden antes de que se dicte una sentencia definitiva.",
+          "Este enfrentamiento judicial es el último capítulo de una serie de medidas migratorias restrictivas impulsadas por el nuevo gobierno estadounidense. La decisión final del tribunal en enero podría sentar un precedente importante para otros colectivos de refugiados que se encuentran en una situación legal similar bajo el actual mandato."
         ],
-        "whatHappened": "Un tribunal estadounidense congeló temporalmente las deportaciones de refugiados somalíes decretadas por el Ejecutivo.",
-        "whyItMatters": "Sienta un precedente de control judicial sobre las decisiones ejecutivas en materia de derecho de asilo y refugio.",
-        "perspectives": "Las organizaciones civiles celebran la protección cautelar; la administración defiende la soberanía de sus políticas de seguridad nacional."
+        "whatHappened": "Un juez de EE. UU. detuvo temporalmente la deportación de miles de refugiados somalíes.",
+        "whyItMatters": "Pone a prueba los límites del poder ejecutivo frente al poder judicial en políticas de asilo y refugio.",
+        "perspectives": "La administración alega seguridad nacional y cambio de estatus; los activistas denuncian una violación de derechos humanos."
       },
       "en": {
-        "headline": "US federal judge temporarily halts deportations of Somali refugees",
-        "summary": "A court order stops the Department of Homeland Security from expelling thousands of admitted refugees pending legal review.",
+        "headline": "US judge blocks Somali refugee deportations",
+        "summary": "A temporary court order halts the expulsion of over 4,400 immigrants admitted as refugees until January.",
         "fullArticle": [
-          "A federal judge in Boston has temporarily blocked the United States government from deporting over 4,400 Somali immigrants who were originally granted refugee status within the country.",
-          "The administrative stay suspends an enforcement directive issued by the Department of Homeland Security that instructed Somali nationals to leave the US by mid-February or face mandatory expulsion.",
-          "Advocacy groups brought the legal challenge, arguing that the sudden policy shift violates established constitutional protections and international standards regarding refugee status.",
-          "The temporary restraining order will remain active through January while the federal court carefully reviews the constitutional merits of the case."
+          "A federal judge in Boston has temporarily blocked the Trump administration's plans to deport more than 4,400 Somali immigrants who had been legally admitted to the country as refugees. The preliminary injunction will remain in effect at least until January, while the court evaluates legal challenges brought by civil rights advocacy groups.",
+          "The Department of Homeland Security, led by Markwayne Mullin, had ordered these citizens to leave the country by February 15 or face forced expulsion. The administration argues that conditions in Somalia have changed enough to revoke their protection status, a claim that the refugees' lawyers flatly reject.",
+          "The plaintiffs argue that mass deportation would violate due process and endanger the lives of thousands of people who have fled violence and persecution in the Horn of Africa. The judge ruled that there is a risk of 'irreparable harm' if the deportations proceed before a final judgment is issued.",
+          "This judicial standoff is the latest chapter in a series of restrictive immigration measures pushed by the new US government. The court's final decision in January could set an important precedent for other refugee groups in a similar legal situation under the current mandate."
         ],
-        "whatHappened": "A US federal court issued an injunction blocking the planned expulsion of thousands of Somali refugees.",
-        "whyItMatters": "Highlights the legal friction between executive immigration authority and judicial oversight of human rights standards.",
-        "perspectives": "Human rights advocates praise the ruling as a victory for due process; homeland security officials maintain the necessity of strict enforcement."
+        "whatHappened": "A US judge temporarily halted the deportation of thousands of Somali refugees.",
+        "whyItMatters": "It tests the limits of executive power versus judicial power in asylum and refugee policies.",
+        "perspectives": "The administration claims national security and status changes; activists denounce a violation of human rights."
       },
       "vocab": [
         {
-          "word": "admitted",
-          "meaning": "admitido / acogido legalmente"
+          "en": "Injunction",
+          "es": "Mandato judicial o medida cautelar"
         },
         {
-          "word": "injunction",
-          "meaning": "orden judicial / medida cautelar"
+          "en": "Due process",
+          "es": "Debido proceso"
         },
         {
-          "word": "advocacy",
-          "meaning": "defensa de derechos / representación legal"
+          "en": "Standoff",
+          "es": "Punto muerto o enfrentamiento"
         }
       ],
       "sources": [
@@ -310,109 +361,46 @@
       ]
     },
     {
-      "id": "int-3",
-      "category": "internacional",
-      "importance": 4,
-      "readMinutes": 4,
-      "bilingual": true,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
-      "biasDistribution": {
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "biasAnalysis": "Crónica periodística objetiva sobre el impacto devastador de fenómenos climáticos extremos en América Latina, sustentada en datos oficiales de emergencia de los países afectados.",
-      "es": {
-        "headline": "Inundaciones por el fenómeno de El Niño provocan emergencias climáticas en Bolivia y Paraguay",
-        "summary": "Rescatados 26 mineros atrapados tras dos días en una mina de oro en Bolivia mientras Paraguay decreta el estado de desastre.",
-        "fullArticle": [
-          "Las severas precipitaciones asociadas a una manifestación de extrema intensidad del fenómeno meteorológico El Niño están causando graves emergencias humanitarias e infraestructurales en varios países de América del Sur.",
-          "En Bolivia, buzos del ejército lograron evacuar con éxito a 26 mineros que permanecieron atrapados durante casi 48 horas en un yacimiento aurífero al norte de La Paz, tras la crecida repentina de un río cercano que anegó la entrada principal de la galería. Desafortunadamente, los equipos de rescate confirmaron el fallecimiento de uno de los operarios.",
-          "Por su parte, las autoridades de Paraguay han declarado oficialmente el estado de desastre climático debido al desbordamiento generalizado de cuencas hidrográficas, un evento que ha forzado el desplazamiento de miles de familias de sus hogares.",
-          "Los meteorólogos advierten que la magnitud de las variaciones térmicas oceánicas observadas este año sitúa a este episodio entre los más intensos del presente siglo, incrementando el riesgo de corrimientos de tierra y daños agrícolas prolongados en la región."
-        ],
-        "whatHappened": "Las fuertes lluvias torrenciales provocadas por El Niño dejaron atrapados a mineros en Bolivia y provocaron desplazamientos masivos en Paraguay.",
-        "whyItMatters": "Demuestra la vulnerabilidad climática de la infraestructura productiva y urbana sudamericana ante episodios meteorológicos desorbitados.",
-        "perspectives": "Los gobiernos locales solicitan asistencia internacional urgente mientras los organismos de socorro extienden sus labores de evacuación."
-      },
-      "en": {
-        "headline": "El Niño floods trigger severe climate disasters across Bolivia and Paraguay",
-        "summary": "Rescue teams save 26 trapped miners in Bolivia as torrential rain forces mass evacuations in neighboring Paraguay.",
-        "fullArticle": [
-          "Extreme weather events driven by an exceptionally strong El Niño pattern have triggered severe flooding and emergency conditions across multiple South American nations.",
-          "In northern Bolivia, military divers successfully rescued 26 gold miners who had been trapped underground for nearly two days after a surging river blocked their exit tunnel. Officials confirmed one fatality during the operation.",
-          "Concurrently, the government of Paraguay has formally declared a climate disaster as rising river levels forced tens of thousands of families to evacuate vulnerable floodplain communities.",
-          "Climatologists warn that current oceanic temperatures suggest this El Niño event could remain exceptionally severe, exacerbating risks of further landslips and infrastructure damage throughout the continent."
-        ],
-        "whatHappened": "Torrents linked to El Niño flooded mines and towns in Bolivia and Paraguay, necessitating emergency military rescues.",
-        "whyItMatters": "Underscores the devastating socioeconomic impact of intense climate anomalies on infrastructure and mining operations.",
-        "perspectives": "Local authorities emphasize the urgent need for infrastructure adaptation and immediate disaster aid."
-      },
-      "vocab": [
-        {
-          "word": "flash floods",
-          "meaning": "inundaciones relámpago / riadas repentinas"
-        },
-        {
-          "word": "trapped",
-          "meaning": "atrapado / atrapada"
-        },
-        {
-          "word": "surging",
-          "meaning": "creciente / desbordado"
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-          "originalTitle": "26 Bolivian miners trapped by El Niño floods rescued after two days underground"
-        }
-      ]
-    },
-    {
       "id": "vir-1",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El análisis de Xataka expone los aspectos legales, éticos y técnicos detrás del cierre de una de las mayores repositorios científicos sin licencia en la red.",
+      "biasAnalysis": "Análisis técnico sobre la falta de transparencia institucional en ciberseguridad, destacando la iniciativa ciudadana como respuesta a una carencia del Estado.",
       "es": {
-        "headline": "El cierre forzado de Anna's Archive reabre el debate sobre la propiedad intelectual y el acceso al conocimiento",
-        "summary": "El popular motor de búsqueda de literatura académica pierde el acceso a sus servidores tras las presiones de las grandes editoriales.",
+        "headline": "La oleada de ciberataques en España impulsa la creación de un registro ciudadano",
+        "summary": "Ante la falta de una base de datos oficial, un programador recopila todos los ataques a entidades públicas y empresas en una web abierta.",
         "fullArticle": [
-          "La plataforma Anna's Archive, considerada durante años el principal agregador voluntario de libros electrónicos y artículos académicos sin licencia, ha quedado fuera de servicio tras la pérdida de sus servidores principales y la intervención de proveedores de infraestructura web.",
-          "El repositorio albergaba millones de volúmenes científicos a los que daba acceso gratuito global. Sin embargo, su actividad venía siendo objeto de intensas demandas judiciales por parte de los mayores grupos editoriales del mundo por infracción masiva de derechos de autor.",
-          "El caso ha cobrado una dimensión singular al coincidir con el debate sobre el entrenamiento de modelos de inteligencia artificial. Diversos analistas señalan la paradoja de que corporaciones tecnológicas hayan utilizado repositorios de este tipo para alimentar sus modelos comerciales mientras el usuario individual pierde el acceso directo.",
-          "La desaparición del servicio abre una interrogante sobre la sostenibilidad del modelo de publicación académica y los mecanismos de acceso abierto a la investigación financiada con fondos públicos."
+          "España atraviesa una de las rachas más intensas de ciberataques de su historia reciente, afectando a instituciones como la Agencia Tributaria, Redsys y grandes empresas como Booking o Ikea. Sin embargo, el país carece de un registro público y centralizado que permita a los ciudadanos conocer el alcance real de estas brechas de seguridad en tiempo real.",
+          "Para paliar esta falta de información, un programador independiente ha lanzado una plataforma web que recopila y documenta cada incidente reportado. La iniciativa busca concienciar sobre la vulnerabilidad de nuestros datos y presionar a las autoridades para que mejoren los protocolos de transparencia tras un ataque.",
+          "Los expertos advierten que la Navidad es un periodo especialmente crítico, ya que el aumento de las transacciones online y el movimiento de maletas (con incidentes recientes en Iberia) son aprovechados por los hackers para realizar estafas de phishing y robo de identidad.",
+          "Mientras el CERT-EU alerta de que los ataques no cesarán en las próximas semanas, la comunidad tecnológica debate sobre la necesidad de una ley que obligue a reportar públicamente cualquier brecha que afecte a datos personales, siguiendo el modelo de otros países europeos más avanzados en cultura digital."
         ],
-        "whatHappened": "Anna's Archive cesó sus operaciones tras perder el control de sus servidores por reclamaciones de derechos de autor.",
-        "whyItMatters": "Impacta a la comunidad universitaria global y aviva el debate sobre el monopolio de las publicaciones científicas.",
-        "perspectives": "Las editoriales celebran el cumplimiento de la ley de propiedad intelectual; estudiantes e investigadores lamento el retroceso en el acceso libre a la información."
+        "whatHappened": "Un programador ha creado un registro público de ciberataques en España ante la ausencia de uno oficial.",
+        "whyItMatters": "Permite a los usuarios saber si sus datos han podido ser comprometidos en ataques recientes.",
+        "perspectives": "La comunidad tech pide transparencia; las instituciones suelen ser reticentes a publicar sus vulnerabilidades por seguridad."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
-          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
+          "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
+          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace, así que un programador los está recopilando todos en una web"
         }
       ]
     },
     {
       "id": "vir-2",
       "category": "viral",
-      "importance": 3,
-      "readMinutes": 3,
+      "importance": 2,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://i.blogs.es/81dd87/cable-submarino-medusa/1024_2000.jpeg",
@@ -421,19 +409,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Artículo divulgativo con datos técnicos rigurosos sobre las infraestructuras críticas de internet y la importancia estratégica del Mediterráneo.",
+      "biasAnalysis": "Información de divulgación tecnológica sobre infraestructura crítica. El enfoque es puramente informativo y basado en proyecciones técnicas de despliegue.",
       "es": {
-        "headline": "Avanza la instalación del cable submarino Medusa, la arteria digital de 8.700 kilómetros que unirá España",
-        "summary": "La infraestructura conectará cuatro puntos estratégicos de la península con el norte de África y el Mediterráneo oriental para 2027.",
+        "headline": "El cable submarino Medusa conectará España con el Mediterráneo en 2027",
+        "summary": "Con 8.700 kilómetros de longitud, esta infraestructura de fibra óptica amarrará en cuatro puntos estratégicos de la península.",
         "fullArticle": [
-          "Frente a la creencia extendida de que el tráfico de datos global circula principalmente a través de satélites, el 98% del flujo de internet discurre soterrado bajo los océanos. En este ámbito, el proyecto del cable submarino Medusa afronta sus fases clave de despliegue con la ambición de conectar el sur de Europa y el norte de África.",
-          "Con un trazado total previsto de 8.700 kilómetros, la infraestructura contará con cuatro puntos de amarre estratégicos en territorio español, distribuidos entre las costas de Andalucía y Cataluña, convirtiendo a la península en un nodo neurálgico de interconexión transcontinental.",
-          "El sistema aportará un incremento sustancial en la capacidad de transmisión de banda ancha y reducirá de forma considerable la latencia en las comunicaciones entre Europa y el norte del continente africano.",
-          "La puesta en marcha operativa del cable está programada para mediados de 2027, momento en el que reforzará la resiliencia de la red digital europea ante eventuales averías o cuellos de botella en otros tendidos submarinos."
+          "Internet no vuela, viaja bajo el mar. El 98% del tráfico mundial de datos depende de cables submarinos, y España está a punto de reforzar su posición como nodo estratégico con el proyecto Medusa. Este cable de 8.700 kilómetros unirá el sur de Europa con el norte de África y estará operativo en junio de 2027.",
+          "La infraestructura amarrará en cuatro puntos de España, concentrando la mayoría de las conexiones en Andalucía y Cataluña. Este despliegue es vital para reducir la latencia y aumentar la capacidad de banda ancha en toda la cuenca mediterránea, facilitando el desarrollo de la economía digital en la región.",
+          "El proyecto Medusa no solo es una proeza de ingeniería, sino también un movimiento geopolítico para mejorar la conectividad entre continentes sin depender exclusivamente de las rutas atlánticas tradicionales. La inversión millonaria asegura que España siga siendo la puerta de entrada de datos para el sur del continente.",
+          "A medida que la demanda de datos crece por el uso de la IA y el streaming, estas autopistas submarinas se vuelven infraestructuras críticas. El mantenimiento de estos cables, protegidos por capas de acero y polietileno a miles de metros de profundidad, es uno de los mayores retos tecnológicos actuales."
         ],
-        "whatHappened": "Sigue adelante el desarrollo del cable de fibra óptica Medusa con amarraderos en Cataluña y Andalucía.",
-        "whyItMatters": "Garantiza la soberanía digital y la velocidad de acceso a internet para los próximos decenios en el arco mediterráneo.",
-        "perspectives": "Los expertos en telecomunicaciones destacan la relevancia geopolítica de España como puente de datos entre continentes."
+        "whatHappened": "Se han revelado los detalles del cable submarino Medusa que mejorará la conexión a internet en España.",
+        "whyItMatters": "Garantiza la estabilidad y velocidad de internet para los próximos diez años en el país.",
+        "perspectives": "Los analistas ven en este proyecto una oportunidad para que España lidere el sector de los centros de datos en Europa."
       },
       "sources": [
         {
@@ -450,69 +438,75 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/24/2026122416225234_1.jpg",
+      "verdict": "viral_sin_confirmar",
+      "imageUrl": "https://media.vandal.net/m/12-2026/22/202612221422483_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia especializada sobre la industria del videojuego basada en declaraciones oficiales de los desarrolladores de Rockstar Games.",
+      "biasAnalysis": "La información se basa en declaraciones de actores de doblaje y filtraciones de la comunidad. Aunque no hay confirmación oficial de Rockstar, la fuente es interna al proyecto.",
       "es": {
-        "headline": "Rockstar Games profundiza en la estructura narrativa de Grand Theft Auto VI y sus referencias a entregas previas",
-        "summary": "Los creativos del estudio abordan las decisiones de diseño del tramo final del título y la influencia de mecánicas clásicas.",
+        "headline": "Rumores sobre posibles expansiones de historia para Grand Theft Auto VI",
+        "summary": "Un actor del juego sugiere que personajes secundarios clave podrían protagonizar contenidos adicionales (DLC) en el futuro.",
         "fullArticle": [
-          "En el marco de la cobertura continuada sobre el desarrollo del esperado Grand Theft Auto VI, directivos creativos de Rockstar Games han ofrecido nuevos detalles sobre la filosofía narrativa que vertebra la conclusión de la historia de sus protagonistas en el estado de Leonida.",
-          "Las declaraciones abordan la resolución de ciertas arcas argumentales que han suscitado vivo debate en la comunidad de jugadores, explicando que la intención del estudio ha sido priorizar el realismo dramático y las consecuencias orgánicas de las acciones de los personajes por encima de los finales convencionales.",
-          "Asimismo, el equipo confirmó que la construcción de la densidad urbana y los sistemas de interacción social han tomado como referencia directa aciertos de GTA IV, adaptándolos a la potencia de las consolas de última generación.",
-          "La recepción de estas explicaciones ha dividido parcialmente a los usuarios entre quienes aprecian la madurez temática y aquellos que preferían un enfoque más permisivo con el jugador."
+          "Apenas ha pasado un mes desde el lanzamiento de Grand Theft Auto VI, y la comunidad ya especula con el futuro del título. Un actor que interpreta a un personaje misterioso en una de las misiones principales ha dejado caer en una entrevista que su rol podría desarrollarse mucho más en contenidos adicionales, abriendo la puerta a los esperados DLC de historia.",
+          "Rockstar Games no ha lanzado expansiones para un solo jugador desde los tiempos de GTA IV, centrándose exclusivamente en el modo online en sus últimos éxitos. Sin embargo, el nivel de detalle y los cabos sueltos en la narrativa de Lucia y Jason en Vice City han alimentado la esperanza de que esta vez la estrategia sea distinta.",
+          "Entre los misterios que los jugadores aún no han resuelto se encuentran varias localizaciones bloqueadas y referencias a personajes que aparecen brevemente pero con un diseño muy elaborado. Los analistas del sector sugieren que Rockstar podría estar planeando un modelo híbrido para mantener el interés en el juego durante la próxima década.",
+          "Mientras tanto, los modders ya están trabajando en optimizaciones para la versión de PC, logrando reducir los tiempos de carga de forma drástica. Rockstar mantiene su habitual silencio sepulcral, pero las pistas dejadas por los actores de doblaje suelen ser el primer indicio real de los planes de la compañía."
         ],
-        "whatHappened": "Rockstar detalló en entrevistas la fundamentación del desenlace y las influencias técnicas de GTA VI.",
-        "whyItMatters": "Ofrece claves de diseño sobre el producto de entretenimiento más costoso e influyente de la industria actual.",
-        "perspectives": "Los analistas del sector alaban la valentía narrativa; sectores del público debaten el grado de control otorgado al jugador."
+        "whatHappened": "Actores de GTA VI han sugerido que habrá expansiones de historia para el juego.",
+        "whyItMatters": "Supondría un cambio de estrategia para Rockstar y años de contenido nuevo para los jugadores.",
+        "perspectives": "Los fans están entusiasmados; los inversores prefieren el modelo de micropagos del modo online."
       },
       "sources": [
         {
-          "name": "VidaExtra",
+          "name": "Vandal",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40SVJ3eGlQUGcwR1lYM19rdm03NjBOUktDX0hYclNqb0x4eUwyQWwxNktKV2R5djg3bFlQejNZbFJCa0doVVVmMFg1MlUxX2VaT193RDAyVzhydHc3OTBRVmpFaExxak9vdlJKd3F3S1hKZjl4YkE",
-          "originalTitle": "Rockstar Games explica el final de GTA 6"
+          "url": "https://vandal.elespanol.com/noticia/2026360001/un-actor-de-uno-de-los-personajes-mas-misteriosos-de-gta-6-deja-la-puerta-abierta-a-un-dlc/",
+          "originalTitle": "Un actor de uno de los personajes más misteriosos de GTA 6 deja la puerta abierta a un DLC"
+        },
+        {
+          "name": "Areajugones",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPemxqcm90Q012RlFQREN3NjVlZDJ4RHM3aXppVGJqVTBUdHRqekxWMWlSMG1xOHRFaDlkdkRWZ0t3Vy03U1d5djB6RUZBbWRMc0dINmx3WkQzNkZ4NmtQWGZaeC04Z2RkeXh6RmZIY1BheTMxUE45M3F0djU2LURqZ01tSWxLOF9HckJjLU9OcG42c3N1WjNacTJFUEwyakNscDlqLXpTcEhobmpxeUZ0UzdYSWczdXl1cHlXeENJMERIaEZiU21uZWVndU81WDlrYlcwM19FZnnSAd4BQVVfeXFMTUp2UHhjTGpfeHpjWnFWQTRINElhR0dkUEZkQTZHVUJJTVl5dmFXRW5OTzZXNWtqT1RNRy1LUG5fX1VtTmttS2pFMVJpNHI5YXRxWkRkSDI2dm1FSWEyb2habmM3NDBmbVo3TjlKQUZsUVk0OC1GMVZFVXd4dE4wU0dmUjhVbExwaWxxWXRxYXdqU0JUWGJWVUdsa08xSWVDLUZmMFY2MXZnWGNOV2NzY0J0MWJUdW8tNS1XZWRtejd2QVFUWDRBY3ZlUEItUTI2a0E5Y2JZOFQybzUwUFRn",
+          "originalTitle": "Ha pasado más de un mes desde el lanzamiento de GTA VI, pero estos 5 misterios siguen sin resolverse"
         }
       ]
     },
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 4,
-      "readMinutes": 3,
+      "importance": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/24/2026122417371039_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/22/2026122217293396_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reportaje de la revista Vandal sobre el impacto del acoso digital hacia los actores de doblaje y captura de movimiento por motivos argumentales.",
+      "biasAnalysis": "Noticia sobre preservación y modernización de software clásico. El enfoque es entusiasta y técnico, destacando el trabajo de la comunidad de desarrolladores.",
       "es": {
-        "headline": "El actor de Boobie en GTA VI denuncia haber recibido amenazas por el papel de su personaje en la historia",
-        "summary": "Mike Forbs alza la voz contra la confusión entre la interpretación de un personaje antagónico y la persona real tras la actuación.",
+        "headline": "El clásico Star Wars Jedi Academy renace con tecnología Unreal Engine 5",
+        "summary": "Un mod gratuito permite jugar a la mítica entrega de 2003 con gráficos de última generación sin alterar su jugabilidad original.",
         "fullArticle": [
-          "El intérprete Mike Forbs, responsable de dar vida al personaje de Boobie en el reparto de Grand Theft Auto VI, ha hecho público el acoso y las amenazas de muerte recibidas en redes sociales por parte de usuarios molestos con la conducta de su personaje respecto a Lucía, la coprotagonista.",
-          "El actor lamentó la incapacidad de ciertos sectores del público para disociar la labor profesional de actuación en una obra de ficción respecto a las acciones del personaje dentro del universo del videojuego.",
-          "Este tipo de incidentes no resulta inédito en la industria del entretenimiento interactivo, habiéndose dado situaciones análogas en producciones de gran calado como The Last of Us Part II o juegos de la franquicia Resident Evil.",
-          "La comunidad de desarrolladores y otros compañeros de reparto han volcado su apoyo a Forbs, haciendo un llamamiento al civismo y a la condena tajante del acoso hacia los profesionales de la interpretación."
+          "Más de 23 años después de su lanzamiento, Star Wars Jedi Knight: Jedi Academy sigue siendo considerado por muchos fans como el juego con el mejor sistema de combate con sables láser. Ahora, gracias al proyecto 'Jedi Knight Luminous', los jugadores pueden experimentar este clásico con la potencia visual de Unreal Engine 5.",
+          "El mod, que ya permite completar la primera misión en PC, no es un simple lavado de cara. Reconstruye los escenarios con iluminación global y texturas de alta resolución, manteniendo intactas las mecánicas y la física que hicieron famoso al título original de Raven Software.",
+          "Esta iniciativa se suma a una tendencia creciente de 'remakes' realizados por fans que buscan preservar la jugabilidad de títulos icónicos que las grandes compañías han dejado en el olvido. El uso de herramientas modernas permite que juegos de hace dos décadas luzcan como producciones actuales.",
+          "El equipo detrás del proyecto ha asegurado que el mod seguirá siendo gratuito para evitar conflictos legales con Disney y Lucasfilm, centrándose en la pasión por la saga galáctica. Los interesados ya pueden descargar una versión preliminar para probar las nuevas capacidades gráficas en sus equipos."
         ],
-        "whatHappened": "El actor Mike Forbs hizo denunció amenazas digitales motivadas por las acciones de su personaje en la trama de GTA VI.",
-        "whyItMatters": "Pone de relieve la toxicidad de determinados sectores de la cultura digital y la necesidad de proteger a los intérpretes.",
-        "perspectives": "La industria condena unánimemente el acoso mientras exige mayor moderación a las plataformas sociales."
+        "whatHappened": "Un grupo de fans ha recreado Star Wars Jedi Academy usando Unreal Engine 5.",
+        "whyItMatters": "Demuestra cómo la tecnología moderna puede dar una segunda vida a videojuegos clásicos muy queridos.",
+        "perspectives": "Los jugadores celebran la actualización; la industria observa cómo los fans superan a veces los esfuerzos oficiales de remasterización."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026358028/jugadores-de-gta-6-amenazaron-al-actor-de-boobie-por-como-su-personaje-trata-a-lucia/",
-          "originalTitle": "Jugadores de GTA 6 amenazaron al actor de Boobie por cómo su personaje trata a Lucía"
+          "url": "https://vandal.elespanol.com/noticia/2026360007/star-wars-jedi-knight-jedi-academy-vuelve-con-unreal-engine-5-y-ya-puedes-probarlo-con-este-mod-gratuito/",
+          "originalTitle": "Star Wars Jedi Knight: Jedi Academy vuelve con Unreal Engine 5 y ya puedes probarlo con este mod gratuito"
         }
       ]
     },
@@ -520,35 +514,35 @@
       "id": "tec-1",
       "category": "tecnologia",
       "importance": 4,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://i.blogs.es/47ee4e/photo-1655635643617-72e0b62b9278/1024_2000.jpeg",
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/3acf37/captura-de-pantalla-2026-12-22-a-las-8.23.00/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Entrevista de reflexión filosófica sobre el poder y la gobernanza global de la inteligencia artificial. Se trata de un marco conceptual y opinativo respaldado por expertos en ética científica.",
+      "biasAnalysis": "Análisis económico basado en el informe Draghi. Se presenta una visión crítica pero fundamentada sobre el estado de la innovación en la Unión Europea.",
       "es": {
-        "headline": "Antonio Diéguez, filósofo de la ciencia: 'Las decisiones críticas sobre el futuro de la IA están concentradas en muy pocas manos'",
-        "summary": "El catedrático advierte del riesgo democrático que supone dejar el ritmo de desarrollo tecnológico al arbitrio exclusivo de grandes directivos tecnológicos.",
+        "headline": "La paradoja europea: liderazgo en ciencia pero rezago en creación de empresas",
+        "summary": "Europa produce investigación de primer nivel, pero falla al convertir esos hallazgos en gigantes tecnológicos competitivos.",
         "fullArticle": [
-          "En una amplia entrevista concedida a Xataka, el filósofo especializado en ciencia y tecnología Antonio Diéguez analiza la encrucijada ética que plantea el avance acelerado de los modelos generativos de inteligencia artificial y su impacto en las instituciones democráticas.",
-          "Diéguez resalta la paradoja de que los propios directivos de las principales multinacionales del sector sean quienes pidan públicamente una desaceleración supervisada, al tiempo que compiten de manera feroz por liderar la carrera comercial y computacional.",
-          "A juicio del pensador, la concentración de las decisiones estratégicas sobre los límites de la IA en un reducido grupo de ejecutivos del Silicon Valley erosiona el principio de soberanía ciudadana y debilita la capacidad reguladora de los estados soberanos.",
-          "El filósofo aboga por la implantación urgente de marcos de gobernanza internacional independientes y transparentes que antepongan el bien común y la seguridad colectiva a las dinámicas de mercado."
+          "Un reciente análisis sobre el ecosistema de innovación en la Unión Europea ha puesto de manifiesto una contradicción preocupante: el continente posee algunas de las universidades más prestigiosas y produce ciencia de vanguardia, pero casi el 30% de sus 'unicornios' (empresas valoradas en más de 1.000 millones) acaban trasladando su sede a Estados Unidos.",
+          "El informe, que sigue la estela de las advertencias lanzadas por Mario Draghi, señala que la falta de un mercado de capitales unificado y la excesiva regulación impiden que las startups europeas escalen al ritmo de sus competidoras americanas o chinas. Europa tiene la idea, pero el beneficio económico se queda fuera.",
+          "Esta brecha es especialmente visible en sectores como la Inteligencia Artificial y la biotecnología, donde la inversión privada en la UE es apenas una fracción de la que se registra en Silicon Valley. La paradoja es que muchos de los algoritmos y descubrimientos base se gestaron en laboratorios europeos financiado con fondos públicos.",
+          "Para revertir esta situación, los expertos proponen una simplificación burocrática y mayores incentivos para que el talento científico se convierta en talento empresarial. Sin un cambio de rumbo, Europa corre el riesgo de convertirse en un 'museo de la ciencia' mientras otros países capitalizan sus hallazgos."
         ],
-        "whatHappened": "El filósofo Antonio Diéguez analizó en entrevista la peligrosa concentración de poder en los líderes de las multinacionales de IA.",
-        "whyItMatters": "Plantea un debate central sobre quién debe dictar las reglas de la tecnología disruptiva que moldeará la sociedad.",
-        "perspectives": "Los teóricos éticos exigen regulación pública estricta; las empresas argumentan la necesidad de autorregulación ágil."
+        "whatHappened": "Se ha publicado un mapa de la innovación que muestra cómo Europa pierde sus empresas tecnológicas frente a EE. UU.",
+        "whyItMatters": "Afecta a la soberanía tecnológica y al crecimiento económico a largo plazo de la Unión Europea.",
+        "perspectives": "Los economistas piden menos regulación; los gobiernos temen perder el control ético sobre la tecnología si ceden ante el mercado."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
-          "originalTitle": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\""
+          "url": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
+          "originalTitle": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas"
         }
       ]
     },
@@ -556,35 +550,35 @@
       "id": "tec-2",
       "category": "tecnologia",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/3c7bc9/rust/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/5bd5a4/nvme-drive/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de ingeniería de software objetiva que describe las mejoras de rendimiento derivadas de la adopción del lenguaje Rust por parte de grandes plataformas.",
+      "biasAnalysis": "Noticia técnica sobre software de sistema. El enfoque es utilitario y destaca la mejora de rendimiento para el usuario final de Windows.",
       "es": {
-        "headline": "Discord y Xbox reescriben sus aplicaciones en Rust para optimizar el consumo de memoria RAM",
-        "summary": "La migración técnica reduce sustancialmente los tiempos de carga y el uso de recursos en dispositivos de juego y escritorio.",
+        "headline": "Microsoft optimiza el rendimiento de los discos SSD en Windows 11",
+        "summary": "Un nuevo driver nativo para unidades NVMe promete aumentar la velocidad de lectura hasta un 65% y reducir el uso de la CPU.",
         "fullArticle": [
-          "Las plataformas digitales Discord y Xbox han iniciado un proceso simultáneo de rediseño de sus arquitecturas de software para escritorio y dispositivos portátiles, adoptando el lenguaje de programación Rust en sustitución de entornos más pesados.",
-          "La decisión responde a la necesidad de optimizar el consumo de memoria RAM en un momento de fuerte exigencia de rendimiento por parte de los videojuegos modernos. La nueva versión de la app de Xbox ha logrado reducir los tiempos de arranque inicial de 10,7 segundos a tan solo 1,7 segundos en pruebas estandarizadas.",
-          "Por su parte, Discord ha implementado esta reestructuración técnica para eliminar los tirones de rendimiento y los picos de memoria innecesarios durante la ejecución en segundo plano mientras los usuarios juegan.",
-          "Esta tendencia confirma a Rust como el estándar emergente preferido por la industria para la creación de software de alto rendimiento y eficiente en la gestión de recursos de hardware."
+          "Microsoft ha anunciado una actualización crítica para Windows 11 que introduce un driver nativo diseñado específicamente para optimizar el rendimiento de los discos SSD NVMe. Esta mejora llega tras años de estancamiento en los que el sistema operativo no aprovechaba al máximo las capacidades de las unidades de almacenamiento más modernas.",
+          "Según las pruebas preliminares, el nuevo controlador permite alcanzar velocidades de lectura aleatoria hasta un 65% superiores en tareas intensivas. Además, la optimización reduce el uso de la CPU en casi un 50% durante las operaciones de entrada y salida de datos, lo que se traduce en un sistema más ágil y eficiente.",
+          "Esta tecnología ya se había implementado con éxito en versiones de Windows Server, y su llegada al usuario doméstico supone un salto cualitativo para gamers y profesionales del vídeo. La mejora es especialmente notable en el tiempo de arranque de aplicaciones pesadas y en la gestión de grandes volúmenes de archivos.",
+          "La actualización se desplegará de forma automática en las próximas semanas. Microsoft recomienda a los usuarios asegurarse de tener instalados los últimos firmwares de sus fabricantes de discos para garantizar la total compatibilidad con el nuevo driver nativo de Windows 11."
         ],
-        "whatHappened": "Xbox y Discord actualizaron la arquitectura de sus apps a Rust, logrando mejoras drásticas en tiempos de respuesta y RAM.",
-        "whyItMatters": "Mejora la experiencia directa del usuario en PCs y consolas sin requerir actualizaciones de hardware.",
-        "perspectives": "Los desarrolladores elogian la eficiencia y seguridad de Rust frente a los marcos de trabajo tradicionales."
+        "whatHappened": "Windows 11 recibirá un nuevo controlador que acelera drásticamente los discos SSD NVMe.",
+        "whyItMatters": "Mejora la velocidad general del ordenador sin necesidad de cambiar el hardware.",
+        "perspectives": "Los usuarios técnicos celebran la medida; algunos critican que Microsoft haya tardado tanto en implementar una mejora tan evidente."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa",
-          "originalTitle": "Discord y Xbox están rehaciendo sus apps con el mismo lenguaje. En plena crisis de RAM, es una noticia fabulosa"
+          "url": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
+          "originalTitle": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad"
         }
       ]
     },
@@ -595,38 +589,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://e01-xlk-ue-marca.uecdn.es/files/article_main_microformat/uploads/2026/12/23/6b2baa4f20502.jpeg",
+      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261226/1253293_131018_video_1200.mp4",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo neutro que sintetiza la actualidad del fútbol europeo y las declaraciones de las figuras del momento sin valoraciones sensacionalistas.",
+      "biasAnalysis": "Resumen deportivo que combina resultados de la Premier League con rumores de fichajes en LaLiga, manteniendo un tono informativo y neutral.",
       "es": {
-        "headline": "Rodri reafirma sus objetivos con el Barça mientras el Manchester United afronta una crisis histórica",
-        "summary": "El centrocampista confía en impulsar al equipo azulgrana en Europa al tiempo que la Premier vive un mercado invernal decisivo.",
+        "headline": "Resumen deportivo: Boxing Day en la Premier y movimientos en el mercado",
+        "summary": "El Aston Villa protagoniza la jornada en Inglaterra mientras Rodri lanza un mensaje ambicioso sobre su llegada al Barça.",
         "fullArticle": [
-          "La actualidad deportiva navideña viene marcada por las contundentes declaraciones del centrocampista Rodri, quien ha reiterado su ambición de ser la pieza decisiva para conquistar la Liga de Campeones con el FC Barcelona, asegurando que la plantilla se encuentra en la senda adecuada para lograr grandes títulos.",
-          "En el panorama internacional, la atención se centra en la delicada situación del Manchester United, conjunto que despide el año en la zona baja de la clasificación británica tras noventa años sin registrar métricas tan desfavorables, lo que augura un mercado invernal convulso.",
-          "A su vez, la inminente apertura de la ventana de fichajes de enero mantiene en vilo a los principales clubes europeos, que sopesan incorporar a destacados futbolistas actualmente agentes libres para reforzar sus plantillas a coste cero.",
-          "En el plano técnico, destacan asimismo los reconocimientos otorgados por la prensa deportiva española a las figuras más relevantes de la temporada en las distintas disciplinas regionales y nacionales."
+          "La jornada del Boxing Day en la Premier League ha dejado imágenes para el recuerdo, destacando el enfrentamiento entre el Aston Villa y el Leeds. El partido estuvo marcado por un insólito gol en propia puerta del jugador del Leeds, Gruev, quien no se percató de la posición de su portero, regalando el segundo tanto a los de Birmingham en un error que ya es viral en las islas.",
+          "En España, el mercado de fichajes acapara los titulares. Rodri, en sus primeras declaraciones tras confirmarse su vinculación con el FC Barcelona, ha sido tajante: 'Vengo a dar un empujón que sirva para ganar la Champions'. El centrocampista internacional busca ser la pieza que devuelva la gloria europea al conjunto azulgrana tras años de sequía en la máxima competición continental.",
+          "Por otro lado, el Atlético de Madrid celebra los 15 años de la 'era Simeone'. El legado del técnico argentino sigue siendo objeto de análisis, destacando la estabilidad institucional y deportiva que ha aportado al club colchonero desde su llegada en 2011, convirtiéndose en la figura más influyente de su historia moderna.",
+          "Finalmente, el mercado internacional mira hacia Dubái, que está rompiendo los esquemas habituales con una estrategia de fichajes agresiva y plantillas sobredimensionadas para las próximas temporadas. El fútbol global sigue reconfigurándose con la entrada de nuevos capitales y modelos de gestión deportiva."
         ],
-        "whatHappened": "Rodri analizó las metas europeas del Barça y la Premier League afronta la apertura del mercado invernal con el United en crisis.",
-        "whyItMatters": "Sienta las claves de lo que deparará la competición de élite en el arranque del año 2027.",
-        "perspectives": "Los entrenadores priorizan los refuerzos invernales mientras los analistas examinan la estabilidad deportiva de los grandes clubes."
+        "whatHappened": "Se celebró el Boxing Day en Inglaterra y Rodri habló sobre sus objetivos en el Barça.",
+        "whyItMatters": "Son los temas que dominan la conversación deportiva en el parón navideño de la liga española.",
+        "perspectives": "En Inglaterra se debate sobre la calidad de los errores defensivos; en España, sobre la capacidad del Barça para volver a la élite europea."
       },
       "sources": [
+        {
+          "name": "AS Deportes",
+          "bias": "center",
+          "url": "https://as.com/futbol/videos/que-ha-pasado-el-gol-en-propia-del-boxing-day-con-el-que-en-inglaterra-no-dan-credito-f202612-v/",
+          "originalTitle": "¿Qué ha pasado? El gol en propia del Boxing Day con el que en Inglaterra no dan crédito"
+        },
         {
           "name": "Marca",
           "bias": "center",
           "url": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
           "originalTitle": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\""
-        },
-        {
-          "name": "AS Deportes",
-          "bias": "center",
-          "url": "https://as.com/futbol/internacional/manchester-united-retrato-de-una-crisis-anunciada-f202612-n/",
-          "originalTitle": "Manchester United: retrato de una crisis anunciada"
         }
       ]
     }
