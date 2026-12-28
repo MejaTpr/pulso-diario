@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T21:48:16.881Z",
-  "dailyDigest": "España afronta una compleja fase de negociaciones políticas tras el discurso navideño de la Corona, mientras la tensión geopolítica entre Estados Unidos y Cuba moviliza la diplomacia del Caribe.",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T17:08:17.985Z",
+  "dailyDigest": "La actualidad nacional queda marcada por la recta final de las consultas del Rey para la investidura tras el relevo político en España. En el plano internacional, destaca la conmoción por el ataque de Estados Unidos sobre instalaciones en Cuba y la aprobación de la ley de exportación de microchips de inteligencia artificial.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,27 +10,33 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/AEJVKLRTGZDJLJO7W5N7KESUZQ.jpg?auth=9e41bcdc7657bb231661857ab1cdd53acccec363bf8e9bf04e69fd67a14bff0a",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b325b12c82304-51792278.jpeg",
       "biasDistribution": {
-        "left": 2,
-        "center": 1,
-        "right": 1
+        "left": 1,
+        "center": 2,
+        "right": 0
       },
-      "biasAnalysis": "Los medios de izquierda destacan la dificultad del PP para amarrar el apoyo de Vox y las exigencias de este último, mientras que los de derecha enfatizan la responsabilidad institucional del primer partido de las Cortes y critican la falta de respaldo de los socios del Ejecutivo saliente al mensaje del Rey.",
+      "biasAnalysis": "Los medios abordan el inicio de la ronda de consultas desde distintas perspectivas sobre la estabilidad del acuerdo de investidura. La cobertura de izquierda resalta las tensiones y los frenos impuestos por Vox, mientras que los medios de centro enfatizan el estricto cumplimiento del calendario constitucional por parte de la Jefatura del Estado.",
       "es": {
-        "headline": "PP y Vox negocian la investidura con discrepancias sobre los plazos tras el mensaje navideño del Rey",
-        "summary": "Alberto Núñez Feijóo busca cerrar un acuerdo antes del primer Consejo Europeo de enero, pero Vox rechaza fijar fechas límite mientras los grupos analizan las palabras de Felipe VI.",
+        "headline": "El Rey inicia la ronda de consultas institucionales para la sesión de investidura",
+        "summary": "Felipe VI recibe a las distintas fuerzas parlamentarias en el Palacio de la Zarzuela mientras se ultiman las negociaciones entre PP y Vox.",
         "fullArticle": [
-          "La política española encara una semana decisiva marcada por los contactos informales entre el Partido Popular y Vox con vistas a la investidura de Alberto Núñez Feijóo. El líder de la formación conservadora ha manifestado su intención de acudir a las primeras citas de los órganos europeos de enero como presidente del Gobierno en pleno ejercicio, apremiando a acelerar las conversaciones parlamentarias.",
-          "Sin embargo, la directiva de Vox ha enfriado las expectativas de un acuerdo inminente. Fuentes del partido manifestaron que resulta inasumible fijar un calendario cerrado cuando aún restan por definir aspectos esenciales del programa de gobierno y la estructura del eventual gabinete, rechazando la presión de los plazos comunitarios.",
-          "El escenario político se cruza además con las reacciones al tradicional discurso de Nochebuena de Felipe VI. En su alocución, el monarca hizo un llamamiento a preservar la convivencia institucional y la cohesión social, pidiendo evitar la traslación del enfrentamiento político a la ciudadanía en un contexto de incertidumbre económica.",
-          "Mientras el PP calificó de reconfortante y oportuno el planteamiento de la Corona, diversos sectores parlamentarios mantuvieron posturas críticas o evitaron pronunciamientos valorativos. Las consultas formales del Rey con los representantes de las fuerzas políticas determinarán los siguientes pasos del proceso constitucional de investidura."
+          "El monarca Felipe VI ha abierto oficialmente este lunes la ronda de consultas constitucionales con los representantes designados por los grupos parlamentarios para proponer un candidato a la Presidencia del Gobierno. El proceso ha comenzado con las formaciones de menor representación en el Congreso y está previsto que concluya en la jornada del martes con el líder del Partido Popular, Alberto Núñez Feijóo.",
+          "La cita institucional se produce en un escenario político complejo tras los recientes comicios. Mientras el PP busca consolidar un horizonte de estabilidad que permita articular apoyos de cara a la votación parlamentaria y dar entrada al nuevo Ejecutivo antes de los compromisos comunitarios de enero, desde las filas de Vox se ha rebajado la premura por fijar fechas definitivas para la firma de un eventual acuerdo de coalición.",
+          "Por su parte, formaciones como EH Bildu, ERC, Junts, BNG y Adelante Andalucía han vuelto a rehusar acudir al Palacio de la Zarzuela en coherencia con su postura sobre la Jefatura del Estado. Asimismo, el PNV ha vuelto a dejar clara su distancia manifestando que no apoyará ninguna ecuación de gobierno que requiera el concurso activo o la presencia institucional de la formación liderada por Santiago Abascal.",
+          "El calendario parlamentario quedará activado formalmente en las próximas horas una vez que el Rey traslade su propuesta a la Presidencia del Congreso. Se abre así un margen decisivo para que las fuerzas políticas negocien el programa de gobierno y la estructura del futuro Consejo de Ministros."
         ],
-        "whatHappened": "PP y Vox negocian los términos de la investidura mientras surgen diferencias en el calendario de pactos tras el mensaje de Nochebuena de Felipe VI.",
-        "whyItMatters": "El resultado condicionará la formación del nuevo Gobierno central y el calendario de la nueva legislatura parlamentaria.",
-        "perspectives": "La izquierda analiza la tensión interna entre la derecha y la extrema derecha; la derecha critica la desafección de los partidos independentistas e izquierdistas ante la Jefatura del Estado."
+        "whatHappened": "Felipe VI ha comenzado la ronda de conversaciones formales con los partidos con representación parlamentaria previa al debate de investidura.",
+        "whyItMatters": "Define los tiempos para la formación del próximo Ejecutivo central y condiciona la estabilidad política e institucional del país.",
+        "perspectives": "Los medios progresistas destacan las dificultades negociadoras y las reticencias de Vox, mientras que los de centro centran la atención en el procedimiento formal que aboca a la candidatura de Núñez Feijóo."
       },
       "sources": [
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
+          "originalTitle": "El cambio de Gobierno entra hoy en su recta final con las consultas del Rey que darán paso a la investidura de Feijóo"
+        },
         {
           "name": "El País",
           "bias": "left",
@@ -38,22 +44,10 @@
           "originalTitle": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”"
         },
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
-          "originalTitle": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\""
-        },
-        {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/elogio-pp-critica-izquierda-las-reacciones-politicas-discurso-navidad-rey-felipe-vi_7077678_0.html",
-          "originalTitle": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Spielberg por la dirección\""
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
-          "originalTitle": "El PSOE elude su responsabilidad ante el diagnóstico de Felipe VI"
+          "url": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
+          "originalTitle": "El PNV confirma que no apoyará un Gobierno que dependa de Vox y los partidos canarios condicionan su apoyo a la política migratoria"
         }
       ]
     },
@@ -63,123 +57,111 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2bc87f0fc0b7-97919723.jpeg",
+      "verdict": "opinativo",
+      "imageUrl": "https://images.ecestaticos.com/4PXfbcxtpIk515H5WW27YZQnLhY=/0x0:2272x1517/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F718%2Fdf3%2F7c4%2F718df37c4b34a148d44f31cad4d3951f.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 2,
+        "left": 0,
+        "center": 1,
         "right": 1
       },
-      "biasAnalysis": "Tratamiento informativo centrado en el reglamento y la conformación institucional de las Cortes. La prensa progresista resalta las alianzas de los grupos soberanistas en el Senado, mientras la conservadora destaca el sesgo y la composición de la nueva Mesa del Congreso.",
+      "biasAnalysis": "El conflicto por las subvenciones parlamentarias genera lecturas encontradas. La prensa conservadora encuadra la medida como un ajuste técnico u organizativo adoptado por la Mesa del Congreso, mientras que los partidos minoritarios y la oposición denuncian un intento de asfixia económica.",
       "es": {
-        "headline": "Las Cortes inician la legislatura con la conformación de la Mesa del Congreso y nuevos grupos parlamentarios",
-        "summary": "La Cámara Baja arranca su actividad institucional mientras en el Senado las fuerzas soberanistas sellan alianzas estratégicas para articular su representación.",
+        "headline": "La reorganización de asignaciones económicas en el Congreso genera tensiones entre los partidos",
+        "summary": "Formaciones minoritarias como UPN protestan por el reajuste en los fondos fijos parlamentarios aprobado por la Mesa de la Cámara Baja.",
         "fullArticle": [
-          "Las Cortes Generales han echado a andar de forma oficial con la constitución de sus órganos de dirección. En el Congreso de los Diputados, la elección de la nueva Mesa ha certificado la paridad y presencia de distintas fuerzas en los puestos de gobierno parlamentario, encargados de ordenar los debates y la tramitación legislativa.",
-          "Paralelamente, la presidencia de la Cámara ha avanzado su intención de plantear reformas en el funcionamiento interno del pleno, incluyendo debates sobre el uso de las lenguas cooficiales y la simplificación de los procedimientos de ordenación del trabajo parlamentario.",
-          "Por su parte, el Senado ha echado a andar con la reelección de su presidencia en manos del grupo mayoritario, al tiempo que se confirmaba la reorganización de los grupos de la oposición. Las formaciones EH Bildu, ERC y BNG han formalizado una alianza para constituir un grupo parlamentario propio bajo la denominación 'Naciones por la Soberanía'.",
-          "Esta articulación parlamentaria busca garantizar mayor cuota de intervención y recursos técnicos en la Cámara Alta frente a la mayoría absoluta conservadora, configurando un mapa político atomizado que marcará la dinámica legislativa de los próximos meses."
+          "La decisión de la Presidencia de la Cámara Baja de revisar los criterios de reparto del presupuesto asignado a las agrupaciones parlamentarias ha desatado una agria marejada política en el Congreso de los Diputados. La medida afecta directamente a la cuantía fija que reciben las formaciones con menor número de escaños.",
+          "Desde Unió del Poble Català y otras fuerzas regionales integradas en los grupos minoritarios se han iniciado contactos al máximo nivel con la dirección del Partido Popular para solicitar una revisión formal de este acuerdo económico. A pesar de mantener su predisposición favorable en el plano legislativo, los representantes de UPN han manifestado abiertamente su contrariedad por lo que consideran un menoscabo indebido a sus recursos de funcionamiento ordinario.",
+          "Por otro lado, portavoces del Partido Socialista han criticado el ajuste financiero al considerar que penaliza la diversidad representativa y restringe la capacidad operativa de la oposición. Las críticas apuntan a que la reducción de las asignaciones de base debilita la infraestructura técnica y presupuestaria de los grupos minoritarios frente a las grandes estructuras de partido.",
+          "La Mesa del Congreso defenderá por su parte que el nuevo esquema responde a un criterio estricto de proporcionalidad representativa y de eficiencia en el gasto público de las Cortes Generales. Se prevé que el debate continúe en las próximas reuniones de la Junta de Portavoces."
         ],
-        "whatHappened": "Quedan constituidas las Mesas de ambas cámaras del Parlamento y se reestructuran los grupos parlamentarios para la nueva legislatura.",
-        "whyItMatters": "La composición de las Mesas decide el ritmo legislativo, el reparto de comisiones y la admisión a trámite de las iniciativas parlamentarias.",
-        "perspectives": "Los grupos soberanistas buscan visibilidad conjunta en el Senado; el bloque mayoritario enfatiza la neutralidad del órgano y el uso de las instituciones conforme al marco reglamentario."
+        "whatHappened": "El reajuste de subvenciones fijas a los grupos parlamentarios decidido por la Mesa del Congreso ha provocado la repulsa de los partidos pequeños y del PSOE.",
+        "whyItMatters": "Condiciona los recursos operativos de las fuerzas políticas en el Parlamento y pone a prueba la solidez de las alianzas de los bloques mayoritarios.",
+        "perspectives": "Los partidos minoritarios consideran que la medida debilita el pluralismo, mientras que la Mesa de la Cámara defiende la racionalización del gasto."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
-          "originalTitle": "EH Bildu, ERC y BNG forman un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\""
-        },
-        {
-          "name": "20Minutos Nacional",
+          "name": "El Confidencial",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/quien-es-quien-nueva-mesa-congreso-que-arranco-este-miercoles-tres-mujeres-los-tres-puestos-mayor-importancia_7077231_0.html",
-          "originalTitle": "Quién es quién en la nueva Mesa del Congreso que arrancó este miércoles: tres mujeres en los tres puestos de mayor importancia"
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/senado-abre-legislatura-con-reeleccion-rollan-que-reivindica-un-mandato-con-imparcialidad-maximo-respeto_7077301_0.html",
-          "originalTitle": "El Senado abre la legislatura con la reelección de Rollán, que reivindica un mandato con \"imparcialidad y máximo respeto\""
+          "url": "https://www.elconfidencial.com/espana/2026-12-28/upn-feijoo-tijeretazo-de-alvarez-de-toledo-asignacion-grupos_4494922/",
+          "originalTitle": "UPN llamará esta tarde a Feijóo para protestar por el tijeretazo de Álvarez de Toledo a la asignación de los grupos"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/22/6b2aaf5dfc6c8351068b458f.html",
-          "originalTitle": "Anatomía del nuevo Congreso: de la paridad milimétrica del PP a los dos oros olímpicos que ahora se sientan en la Cámara"
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/28/6b313bd7fdddff1c7e8b4575.html",
+          "originalTitle": "El PSOE anticipa ya la \"asfixia\" a todos los contrapoderes del futuro gobierno de Feijóo: de la oposición a los sindicatos y ONG"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b2d24acd8e9bportada-cuotas-autonomos-2027-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b326d536aa5cav-privado-2-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación técnica de datos basada en los borradores de cotización. Se desmonta una narrativa simplificada de redes sociales que omitía los condicionantes técnicos y el perfil exacto de los trabajadores afectados.",
+      "biasAnalysis": "Verificación basada en datos públicos procedentes del billete emitido por la aerolínea comercial Iberia. Se trata de una desinformación nacida en redes sociales para desgastar la imagen pública del Gobierno.",
       "es": {
-        "headline": "Desmentido: la subida proyectada de la cuota mínima de autónomos a 474 euros no afectará a todo el colectivo",
-        "summary": "Maldita.es aclara que el borrador de la orden de cotizaciones para 2027 limita ese importe exclusivo a autónomos societarios y familiares, no a los 1,3 millones del régimen general.",
+        "headline": "Desmentido el supuesto desplazamiento en jet privado del ministro Félix Bolaños a Tánger",
+        "summary": "Las comprobaciones de los registros de aviación confirman que el ministro voló en un enlace comercial regular de la compañía Iberia.",
         "fullArticle": [
-          "Durante las últimas semanas ha circulado masivamente en redes sociales y plataformas de mensajería la afirmación de que el Ejecutivo planea imponer una cuota mínima de cotización a la Seguridad Social de 474 euros mensuales a la totalidad de los trabajadores autónomos de cara al ejercicio 2027.",
-          "Sin embargo, el análisis del borrador de la orden ministerial de cotizaciones desmonta el titular generalizado. El documento provisional acota dicho umbral mínimo específicamente al subgrupo de autónomos societarios y colaboradores familiares, atendiendo a la base mínima diferenciada que rige para estos perfiles empresariales.",
-          "Los datos oficiales indican que la evolución del sistema de cotización por ingresos reales mantiene tramos escalonados para el resto de los trabajadores por cuenta propia, muchos de los cuales conservan cuotas inferiores según sus rendimientos netos declarados.",
-          "Los equipos de verificación subrayan la necesidad de consultar los textos regulatorios definitivos antes de dar por sentadas variaciones fiscales masivas que generan inquietud justificada entre las pequeñas empresas y profesionales independientes."
+          "Durante las últimas horas ha circulado con intensidad por redes sociales y plataformas de mensajería la afirmación de que el ministro de la Presidencia, Justicia y Relaciones con las Cortes, Félix Bolaños, habría utilizado un jet privado de titularidad estatal o charter para realizar un desplazamiento personal a la ciudad marroquí de Tánger.",
+          "Las comprobaciones y verificaciones efectuadas de forma independiente por las plataformas de fact-checking desmienten categóricamente dicho extremo. El propio representante público difundió la documentación del embarque del vuelo IB1361 de la aerolínea comercial Iberia, con trayecto programado entre Madrid y Tánger.",
+          "La verificación cruzada mediante las bases de datos públicas de navegación aérea confirma que el billete individual se corresponde rigurosamente con una plaza regular de pasajeros dentro del vuelo de línea convencional operado el pasado 26 de diciembre.",
+          "Este tipo de desinformaciones recurrentes sobre el uso de medios de transporte oficiales busca explotar el malestar ciudadano mediante acusaciones infundadas sobre el uso de recursos públicos durante periodos festivos o de descanso."
         ],
-        "whatHappened": "Un bulo viral afirmaba que todos los autónomos pagarían 474 euros al mes en 2027; la verificación confirma que solo afecta a societarios y familiares según el borrador oficial.",
-        "whyItMatters": "Evita la desinformación en materia fiscal y da tranquilidad al colectivo de trabajadores por cuenta propia sobre sus costes reales.",
-        "perspectives": "La verificación rigurosa combate la instrumentalización política de medidas económicas inconclusas o sacadas de contexto."
+        "whatHappened": "Se ha demostrado falso el rumor sobre un desplazamiento en vuelo privado del ministro Félix Bolaños tras comprobarse su pasaje comercial.",
+        "whyItMatters": "Refuerza la importancia de cotejar con datos objetivos los contenidos virales destinados a generar controversia política sin fundamento real.",
+        "perspectives": "Los verificadores independientes aportan pruebas documentales fehacientes frente a la propagación de rumores infundados en redes sociales."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261224/el-gobierno-en-funciones-obligara-a-los-autonomos-a-pagar-una-cuota-minima-de-474-euros-desde-el-1-de-enero/",
-          "originalTitle": "Qué sabemos sobre la subida de la cuota mínima a 474 euros desde el 1 de enero de 2027 a 1,3 millones de autónomos: sólo afectaría a los autónomos societarios y familiares"
+          "url": "https://maldita.es/desinfo/20261228/el-ministro-felix-bolanos-se-ha-ido-en-avion-privado-de-vacaciones-a-tanger/",
+          "originalTitle": "No, el ministro Félix Bolaños no ha viajado en avión privado a Tánger: lo ha hecho en un vuelo de Iberia"
         }
       ]
     },
     {
       "id": "esp-4",
       "category": "espana",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/23/6b2bbbb0020608-13886860.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2d04de9bce27-91932191.png",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia estrictamente jurídica que recoge una jurisprudencia fijada por el Tribunal Supremo con impacto procesal en la valoración de pruebas por parte de jueces y fiscales.",
+      "biasAnalysis": "Análisis económico objetivo apoyado en datos del índice de precios y de negociación colectiva. Refleja la tensión entre el aumento del coste de la vida y el poder adquisitivo de los empleados públicos.",
       "es": {
-        "headline": "El Tribunal Supremo consolida la 'perspectiva del trauma' en las investigaciones de violencia sexual",
-        "summary": "El alto tribunal exige a los juzgados evitar estereotipos procesales y ponderar que las reacciones emocionales de las víctimas tras una agresión pueden ser diversas e inconsistentes.",
+        "headline": "La inflación acumulada reduce el poder adquisitivo de los salarios negociados y de la función pública",
+        "summary": "Los incrementos salariales fijados por convenio sufren la presión de los precios, mientras las pensiones y el SMI mantienen sus cláusulas de actualización.",
         "fullArticle": [
-          "El Tribunal Supremo ha emitido una relevante resolución procesal por la que fija doctrina sobre la evaluación de los testimonios y actitudes de las víctimas de delitos contra la libertad sexual, instando a los operadores jurídicos a incorporar de manera sistemática la 'perspectiva del trauma'.",
-          "La Sala de lo Penal incide en que no existe un comportamiento patrón o una conducta 'estándar' posterior a un evento traumático. El tribunal advierte de que la ausencia de resistencia física violenta o las aparentes contradicciones iniciales en la narración no restan credibilidad automáticamente a las denunciantes.",
-          "Asimismo, la sentencia insta a jueces, fiscales, policías y peritos forenses a no prejuzgar la veracidad de un testimonio basándose en expectativas socioculturales sobre cómo debería actuar una persona agraviada tras sufrir una agresión.",
-          "Con este fallo, la jurisprudencia española se alinea con los estándares internacionales de protección judicial, asegurando que la prueba testifical se examine bajo criterios científicos de la psicología del testimonio y del impacto del trauma."
+          "El balance económico del ejercicio constata el impacto negativo que el repunte inflacionario ha tenido sobre la capacidad de compra de las rentas del trabajo. Las tensiones geopolíticas internacionales y la escalada energética vinculada a los conflictos en Oriente Medio han vuelto a presionar al alza el coste de la cesta de la compra y de los suministros básicos.",
+          "A pesar de los acuerdos marco firmados entre patronal y sindicatos, el ritmo de incremento de los sueldos pactados en convenio colectivo se ha situado por debajo del IPC general. Este desfase afecta de manera directa a los empleados del sector público y a los trabajadores de la empresa privada cuyos contratos no incluyen cláusulas de salvaguarda salarial.",
+          "En el lado opuesto, las pensiones públicas y el Salario Mínimo Interprofesional (SMI) se han mantenido blindados frente a la perdida de poder adquisitivo gracias a los mecanismos de revalorización automática vinculados a la inflación media, aprobados en las sucesivas reformas legislativas.",
+          "Los agentes sociales prevén reclamar en la mesa de diálogo social de cara al nuevo ejercicio medidas extraordinarias de compensación y una revisión de las tablas retributivas en los sectores más golpeados por el alza del coste de la vida."
         ],
-        "whatHappened": "El Supremo dicta pautas obligatorias para evitar prejuicios en los procesos penales sobre agresiones sexuales, reconociendo la diversidad de respuestas al trauma.",
-        "whyItMatters": "Evita la revictimización en los juzgados y unifica la práctica judicial en las causas penales de especial sensibilidad.",
-        "perspectives": "La resolución cuenta con amplia acogida técnica en el ámbito forense por otorgar mayor rigor científico al procedimiento probatorio."
+        "whatHappened": "Los salarios negociados y los sueldos de los funcionarios sufren pérdida de capacidad de compra frente a la tasa de inflación.",
+        "whyItMatters": "Afecta al consumo de las familias y a la negociación laboral de cara a los nuevos convenios colectivos.",
+        "perspectives": "Los sindicatos demandan subidas salariales vinculadas a la inflación, mientras el sector empresarial apela a la moderación para no comprometer la competitividad."
       },
       "sources": [
         {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/supremo-asienta-perspectiva-trauma-reconoce-que-no-todas-las-victimas-violencia-sexual-reaccionan-igual_7077209_0.html",
-          "originalTitle": "El Supremo asienta la \"perspectiva del trauma\": reconoce que no todas las víctimas de violencia sexual reaccionan igual"
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-doblega-las-subidas-salariales-los-funcionarios-pero-vuelve-dejar-indemnes-pensionistas-smi_7077394_0.html",
+          "originalTitle": "La inflación doblega a las subidas salariales y a los funcionarios, pero vuelve a dejar indemnes a pensionistas y al SMI"
         }
       ]
     },
@@ -190,74 +172,71 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/f6cd11c813188df8c86aac5f98d3276ec400e2b1/0_0_3573_2858/master/3573.jpg?width=140&quality=85&auto=format&fit=max&s=a37baf0ba073fc35abdb18e775c4c7a1",
+      "imageUrl": "https://static.eldiario.es/clip/58fba93d-35dc-4169-83dc-8ed3717073ec_16-9-discover-aspect-ratio_default_0_x1168y317.jpg",
       "biasDistribution": {
         "left": 2,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Fuentes anglosajonas e internacionales recogen la tensión de la diplomacia norteamericana ante la crisis política en La Habana, destacando la oferta de mediación de la Comunidad del Caribe (Caricom) para evitar una escalada militar en la región.",
+      "biasAnalysis": "Noticia de máxima relevancia internacional. La prensa de izquierda enfatiza la ilegalidad internacional de los ataques selectivos de EE. UU. e interroga la falta de aviso al Congreso, mientras analistas económicos de centro abordan las consecuencias sobre el desplome del sistema energético de la isla.",
       "es": {
-        "headline": "La Comunidad del Caribe se ofrece como mediadora tras aumentar las tensiones entre EE.UU. y Cuba",
-        "summary": "Los países del bloque Caricom proponen facilitar el diálogo diplomático ante los crecientes rumores de una posible intervención norteamericana en la isla.",
+        "headline": "Estados Unidos bombardea instalaciones estratégicas en Cuba y desencadena una grave crisis diplomática",
+        "summary": "La Casa Blanca justifica los ataques aéreos por presuntas amenazas de seguridad mientras la administración cubana rompe relaciones diplomáticas.",
         "fullArticle": [
-          "La Comunidad del Caribe (Caricom) ha formalizado una propuesta de mediación política entre las autoridades de La Habana y la Administración de los Estados Unidos, expresando su honda preocupación por el deterioro del clima diplomático en la región caribeña.",
-          "Las alarmas regionales saltaron tras una serie de declaraciones del embajador estadounidense ante la ONU, quien calificó la situación del gobierno cubano como frágil en medio de una intensificación de la actividad militar y presiones salariales en la isla.",
-          "Ante este escenario, más de un millar de académicos e instituciones multilaterales han firmado llamamientos públicos exigiendo moderación y el cumplimiento del derecho internacional para impedir acciones coercitivas unilaterales o intervenciones militares.",
-          "Por su parte, el Ejecutivo cubano ha reiterado su intención de salvaguardar la soberanía territorial, mientras que los gobiernos de México y China han instado formalmente a Washington a encauzar el contencioso por vías pacíficas e institucionales."
+          "El gobierno de los Estados Unidos ha llevado a cabo una serie de ataques aéreos con drones y misiles de precisión contra infraestructuras estratégicas y militares situadas en las inmediaciones del puerto de La Habana. La operación armada ha provocado una inmediata condena internacional y una escalada de tensión sin precedentes en la región del Caribe.",
+          "El presidente estadounidense Donald Trump compareció públicamente para defender la intervención alegando la existencia de presuntos planes para el desarrollo y despliegue de drones de combate por parte del régimen cubano. El mandatario advirtió de que Washington no dudará en ejecutar nuevas acciones militares de mayor envergadura si La Habana decide emprender represalias.",
+          "Por su parte, el presidente cubano Miguel Díaz-Canel calificó los bombardeos de agresión injustificada e ilegal, anunciando la ruptura formal de las relaciones diplomáticas con Estados Unidos. No obstante, las autoridades de la isla han pedido evitar caer en provocaciones directas que puedan desembocar en un conflicto bélico a gran escala.",
+          "En el plano interno estadounidense, destacados legisladores demócratas del Comité de Inteligencia denunciaron no haber sido informados previamente de la incursión armada, cuestionando la base legal constitucional empleada por el Ejecutivo para autorizar una acción ofensiva de estas características sin el aval del Congreso."
         ],
-        "whatHappened": "El bloque de países del Caribe ofrece sus servicios diplomáticos para mediar entre Washington y La Habana en pleno aumento de la retórica hostil.",
-        "whyItMatters": "Una desestabilización en Cuba alteraría el equilibrio geopolítico y los flujos migratorios de todo el ámbito del Caribe y el continente americano.",
-        "perspectives": "Sectores de la emigración en Miami reclaman una postura firme de EE.UU., mientras organismos multilaterales priorizan la solución negociada para evitar un conflicto armado."
+        "whatHappened": "Estados Unidos ha ejecutado ataques militares con misiles contra Cuba, desatando una profunda crisis geopolítica y la ruptura diplomática de La Habana.",
+        "whyItMatters": "Supone un punto de inflexión bélico en América Latina con implicaciones de seguridad global y una severa profundización del colapso económico insular.",
+        "perspectives": "Estados Unidos defiende los bombardeos como medida preventiva de seguridad nacional, mientras Cuba y la comunidad internacional cuestionan su legalidad internacional."
       },
       "en": {
-        "headline": "Caribbean Community Offers Mediation Amid Rising US-Cuba Tensions",
-        "summary": "Caricom member states propose facilitating diplomatic dialogue as speculation grows regarding potential US military actions targeting the island.",
+        "headline": "US Strikes Strategic Military Sites in Cuba, Sparking Major Diplomatic Crisis",
+        "summary": "The White House justifies precision airstrikes citing security threats, while Havana cuts diplomatic ties with Washington.",
         "fullArticle": [
-          "The Caribbean Community (Caricom) has officially extended an offer to mediate diplomatic talks between the Cuban leadership and the United States administration, voicing deep concern over the escalating geopolitical friction in the region.",
-          "Regional alerts were triggered following public statements from US diplomatic representatives describing the Cuban administration as unstable, alongside increased military posture and economic strain on the Caribbean nation.",
-          "In response, hundreds of international scholars and regional bodies have endorsed statements demanding adherence to international law and urging all parties to refrain from unilateral coercive measures.",
-          "Meanwhile, Cuban military authorities reaffirmed their commitment to defense, while nations including Mexico and China called on Washington to resolve disputes strictly through peaceful diplomatic channels."
+          "The United States military has executed a series of targeted airstrikes using precision missiles and drones against strategic installations near the port of Havana. The armed intervention has drawn immediate international condemnation and triggered an unprecedented escalation of geopolitical friction in the Caribbean.",
+          "US President Donald Trump delivered a public address defending the operation, alleging that the Cuban government was developing advanced military drones and missile hardware. The American leader warned that Washington stands ready to launch further, more devastating military actions if Havana attempts any form of retaliation.",
+          "In response, Cuban President Miguel Díaz-Canel condemned the strikes as an illegal and unprovoked violation of national sovereignty, officially severing diplomatic relations with the United States. However, Cuban leadership urged restraint to avoid provoking a full-scale military conflict.",
+          "Domestically, key Democratic members of the congressional intelligence committees expressed fierce outrage, stating they were not briefed prior to the launch of the strikes and questioning the constitutional authority of the administration to initiate military action without legislative approval."
         ],
-        "whatHappened": "Caricom states offer mediation services to cool down rising hostility and military rhetoric between Washington and Havana.",
-        "whyItMatters": "Regional instability in the Caribbean would severely impact diplomatic relations and migration across the Western Hemisphere.",
-        "perspectives": "Exile groups advocate for increased pressure on Havana, whereas international mediators emphasize dialogue to prevent open conflict."
+        "whatHappened": "The US military carried out targeted airstrikes in Cuba, prompting Havana to sever diplomatic ties and raising fears of a broader conflict.",
+        "whyItMatters": "It marks a dramatic military escalation in Latin America with severe regional stability and international law implications.",
+        "perspectives": "Washington frame the action as a necessary national defense measure, whereas international observers and Havana label it an illegal act of aggression."
       },
       "vocab": [
         {
-          "word": "unilateral coercive measures",
-          "translation": "medidas coercitivas unilaterales",
-          "context": "International bodies urge all parties to refrain from unilateral coercive measures."
+          "word": "airstrikes",
+          "meaning": "ataques aéreos / bombardeos"
         },
         {
-          "word": "escalating friction",
-          "translation": "fricción o tensión en aumento",
-          "context": "Caricom voiced deep concern over the escalating geopolitical friction."
+          "word": "severing",
+          "meaning": "ruptura / interrupción drástica de relaciones"
         },
         {
-          "word": "adherence to international law",
-          "translation": "cumplimiento del derecho internacional",
-          "context": "Scholars endorsed statements demanding strict adherence to international law."
+          "word": "retaliation",
+          "meaning": "represalia / respuesta militar"
         }
       ],
       "sources": [
         {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-          "originalTitle": "Caribbean countries offer to mediate talks between Cuba and the US"
-        },
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
-        },
-        {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/internacional/china-sudafrica-mexico-expresan-inquietud-rechazan-amenazas-eeuu-cuba_1_13760777.html",
-          "originalTitle": "China, Sudáfrica o México expresan inquietud y rechazan las amenazas de EEUU a Cuba"
+          "url": "https://www.eldiario.es/internacional/trump-amenaza-gobierno-cubano-ataque-fuerza-han-visto-si-responden-bombardeos-eeuu_1_13762425.html",
+          "originalTitle": "Trump amenaza con una ofensiva \"devastadora\" si Cuba responde al bombardeo ilegal y abre la puerta a más ataques \"si no cambia\""
+        },
+        {
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+          "originalTitle": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes"
+        },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Why Cuba's economy is collapsing"
         }
       ]
     },
@@ -274,48 +253,45 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Cobertura coincidente de medios públicos europeos (BBC y DW) que confirman el triunfo del candidato independiente apoyado por movimientos estudiantiles en los comicios presidenciales serbios.",
+      "biasAnalysis": "Información contrastada basada en los escrutinios y sondeos independientes de Serbia. Los análisis destacan un vuelco político sin precedentes impulsado por la juventud universitaria.",
       "es": {
-        "headline": "El movimiento estudiantil de Serbia logra la victoria en las elecciones presidenciales",
-        "summary": "El candidato independiente Radomir Saičić obtiene una amplia mayoría según los recuentos preliminares de los observadores electorales en Belgrado.",
+        "headline": "El movimiento estudiantil de Serbia logra una victoria histórica en las elecciones presidenciales",
+        "summary": "El candidato de la plataforma universitaria, Radomir Saičić, supera el 80% de los votos en los comicios presidenciales según los datos preliminares.",
         "fullArticle": [
-          "Un giro político de gran calado se ha producido en Serbia tras la celebración de los comicios presidenciales. Las proyecciones y recuentos preliminares otorgados por las entidades independientes de observación electoral otorgan la victoria a Radomir Saičić, profesor universitario respaldado por la plataforma 'Lista Estudiantil'.",
-          "Saičić habría superado con holgura el 80% de los sufragios, imponiéndose frente a dirigentes tradicionales del panorama político serbio en una jornada electoral marcada por una masiva participación ciudadana.",
-          "El candidato victorioso fundamentó su campaña en el combate contra la corrupción, la regeneración institucional y la consolidación de reformas democráticas con la vista puesta en la integración europea del país balcánico.",
-          "Las cancillerías europeas siguen de cerca el desenlace de los comicios a la espera de la proclamación oficial de resultados por parte de la Comisión Electoral Central de Serbia."
+          "Un movimiento político inédito encabezado por la juventud universitaria de Serbia ha proclamado la victoria en las elecciones presidenciales del país balcánico. Los primeros datos difundidos por los observadores independientes otorgan a la candidatura estudiantil un triunfo incontestable en la cita con las urnas.",
+          "El candidato apoyado por la iniciativa juvenil, el profesor de química Radomir Saičić, habría obtenido más del 83% de los sufragios emitidos, superando ampliamente a las figuras tradicionales de la política serbia que competían en la contienda electoral.",
+          "La jornada de votación transcurrió bajo una altísima participación popular tras meses de continuas movilizaciones ciudadanas contra la corrupción institucional y en favor de reformas en el sistema educativo y la independencia de la judicatura.",
+          "El resultado representa un giro radical en la arquitectura política de la región y abre una fase de incertidumbre institucional sobre la transición del poder y la formación de una nueva estructura gubernamental."
         ],
-        "whatHappened": "Radomir Saičić, representante del movimiento estudiantil e independiente, vence con un amplio margen en las elecciones presidenciales serbias.",
-        "whyItMatters": "Supone una transformación drástica del escenario político en los Balcanes Occidentales tras años de hegemonía de los partidos tradicionales.",
-        "perspectives": "Analistas internacionales atribuyen el resultado al hartazgo social por los escándalos de corrupción y la falta de avances en las reformas del Estado."
+        "whatHappened": "La lista estudiantil serbia liderada por el académico Radomir Saičić ha obtenido una contundente victoria en los comicios presidenciales.",
+        "whyItMatters": "Modifica el panorama político en los Balcanes y muestra el peso emergente de los movimientos juveniles frente a las élites tradicionales.",
+        "perspectives": "Los observadores electorales resaltan la legitimidad y la alta movilización ciudadana, mientras la oposición tradicional asimila el histórico vuelco político."
       },
       "en": {
-        "headline": "Student-Led Movement Secures Presidential Victory in Serbia",
-        "summary": "Independent candidate Radomir Saičić claims a decisive win according to preliminary data from election monitoring organizations.",
+        "headline": "Student-Led Movement Achieves Historic Victory in Serbian Presidential Election",
+        "summary": "Academic candidate Radomir Saičić secures over 83% of the vote according to preliminary election monitoring data.",
         "fullArticle": [
-          "A major political shift has unfolded in Serbia following the presidential election. Preliminary polling data from independent monitoring groups indicates a overwhelming victory for Radomir Saičić, a university professor backed by the student-led coalition.",
-          "Saičić secured over 80% of the cast ballots, outperforming seasoned political figures in a ballot characterized by high voter turnout across major urban centers.",
-          "The campaign focused heavily on anti-corruption measures, institutional transparency, and accelerating democratic reforms designed to align Serbia closer to European standards.",
-          "European observers and foreign ministries are closely tracking the transition as official electoral authorities process the final vote tallies."
+          "A youth-led political movement in Serbia has declared an unprecedented victory in the country's presidential election. Preliminary polling data from independent observers confirms a decisive outcome in favor of the student coalition.",
+          "The candidate endorsed by the university platform, chemistry professor Radomir Saičić, earned over 83% of the votes cast, comfortably defeating veteran political figures and established party leaders.",
+          "Voter turnout reached historical levels following months of nationwide student demonstrations demanding institutional transparency, anti-corruption reforms, and judicial independence.",
+          "The landmark election result disrupts Serbia's political establishment and paves the way for significant governance reforms across the Balkan nation."
         ],
-        "whatHappened": "Independent candidate Radomir Saičić wins the Serbian presidency backed by a wide civic and student coalition.",
-        "whyItMatters": "The election alters the political landscape in the Western Balkans and could impact regional integration dynamics.",
-        "perspectives": "Pundits view the landslide as a referendum against established party structures and political stagnancy."
+        "whatHappened": "Radomir Saičić, backed by Serbia's student movement, secured a landslide win in the presidential election.",
+        "whyItMatters": "It signals a monumental shift in Balkan politics driven by youth activism and democratic renewal.",
+        "perspectives": "Independent monitors hail the high voter participation, while legacy political figures face sweeping electoral displacement."
       },
       "vocab": [
         {
-          "word": "preliminary polling data",
-          "translation": "datos preliminares de votación",
-          "context": "Preliminary polling data indicates an overwhelming victory for the independent candidate."
+          "word": "landslide",
+          "meaning": "victoria arrolladora / contundente"
         },
         {
-          "word": "anti-corruption measures",
-          "translation": "medidas anticorrupción",
-          "context": "The campaign focused heavily on anti-corruption measures and transparency."
+          "word": "endorced",
+          "meaning": "respaldado / apoyado formalmente"
         },
         {
-          "word": "voter turnout",
-          "translation": "participación electoral",
-          "context": "The election was characterized by high voter turnout across major cities."
+          "word": "turnout",
+          "meaning": "participación electoral"
         }
       ],
       "sources": [
@@ -328,8 +304,8 @@
         {
           "name": "DW World",
           "bias": "center",
-          "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Serbia: Student List's Radomir Saicic set to win presidential election"
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Serbia's student movement declares victory in presidential election"
         }
       ]
     },
@@ -337,78 +313,81 @@
       "id": "int-3",
       "category": "internacional",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Información objetiva procedente de agencias e informativos europeos que reportan los ataques aéreos en el valle de la Beka y las protestas políticas internas en Tel Aviv.",
+      "biasAnalysis": "Noticia de vertiente tecnológica y geopolítica plenamente confirmada por fuentes del Congreso estadounidense y la Casa Blanca. Analiza la pugna entre la competitividad comercial de EE. UU. y el control militar de semiconductores.",
       "es": {
-        "headline": "Israel realiza bombardeos en el este del Líbano tras la muerte de un comandante de Hezbolá",
-        "summary": "Las fuerzas armadas israelíes atacaron posiciones en el valle de la Beka tras haber ordenado la evacuación de civiles, mientras en Tel Aviv se registran disturbios entre manifestantes y policía.",
+        "headline": "Aprobada en Estados Unidos la ley de restricción de chips de IA sin la firma explícita de Donald Trump",
+        "summary": "La legislación limita la exportación de microprocesadores de inteligencia artificial a China pero entra en vigor al no ser vetada por el presidente.",
         "fullArticle": [
-          "La tensión en Próximo Oriente se ha intensificado tras una nueva serie de ataques aéreos del ejército israelí dirigidos contra posiciones estratégicas de Hezbolá en el este del Líbano, concretamente en el valle de la Beka.",
-          "Las incursiones militares se produjeron pocas horas después de confirmarse el fallecimiento de un destacado comandante del grupo chií en una operación previa desarrollada cerca de Beirut, lo que desencadenó órdenes de evacuación preventiva a los residentes locales.",
-          "Simultáneamente, la situación política interna en Israel ha experimentado un repunte de tensión tras registrarse enfrentamientos violentos entre la policía y manifestantes antigubernamentales en las arterias principales de Tel Aviv.",
-          "Las fuerzas antidisturbios emplearon material de dispersión para frenar el avance de cientos de personas que rompieron los perímetros de seguridad exigiendo responsabilidad política en la gestión del conflicto."
+          "El Congreso de los Estados Unidos ha sacado adelante una norma que endurece severamente los controles a la exportación de componentes de microelectrónica y procesadores de inteligencia artificial con destino al mercado de China.",
+          "La propuesta legislativa ha entrado formalmente en vigor a pesar de la renuncia expresa del presidente Donald Trump a estampar su firma. El mandatario declaró públicamente que la medida resulta desacertada y puede perjudicar la posición comercial de los gigantes tecnológicos estadounidenses.",
+          "A pesar de sus objeciones públicas, la Casa Blanca no ejerció el derecho de veto presidencial, permitiendo que el texto redactado por el poder legislativo alcance rango de ley de forma automática tras cumplirse los plazos constitucionales establecidos.",
+          "Las grandes corporaciones del sector de los semiconductores observan con inquietud la puesta en marcha de estas restricciones, advirtiendo de su impacto negativo en las cadenas globales de suministro y en los ingresos por venta internacional."
         ],
-        "whatHappened": "Nuevos bombardeos en el Líbano suceden al abatimiento de un mando miliciano, en paralelo a protestas violentas contra el Gobierno en Tel Aviv.",
-        "whyItMatters": "Evidencia la inestabilidad de la tregua regional y la profunda fractura social e institucional dentro del Estado israelí.",
-        "perspectives": "Fuentes militares defienden la necesidad táctica de las operaciones defensivas; los analistas advierten sobre el riesgo de un nuevo ciclo incontrolable de represalias."
+        "whatHappened": "Entra en vigor en EE. UU. la nueva ley que frena el traspaso de tecnología de microchips avanzados a China sin la firma formal del presidente.",
+        "whyItMatters": "Reconfigura la guerra tecnológica global de la inteligencia artificial y condiciona la estrategia de fabricantes como Nvidia.",
+        "perspectives": "El Congreso aboga por la seguridad nacional tecnológica mientras la Casa Blanca teme perjuicios para las relaciones comerciales bilaterales."
       },
       "en": {
-        "headline": "Israel Strikes Eastern Lebanon Following Strike on Hezbollah Leader",
-        "summary": "Airstrikes hit targets in the Bekaa Valley following evacuation notices, as domestic protests spark clashes with police in Tel Aviv.",
+        "headline": "US AI Chip Export Restrictions Law Enacted Without Trump's Signature",
+        "summary": "New legislation tightening advanced artificial intelligence hardware exports to China takes effect after passing Congress.",
         "fullArticle": [
-          "Geopolitical friction has escalated across the Middle East following targeted airstrikes conducted by Israeli forces against Hezbollah installations in eastern Lebanon’s Bekaa Valley.",
-          "The military action follows the confirmed death of a senior Hezbollah commander in a prior surgical strike near Beirut, prompting localized evacuation warnings for residents in surrounding areas.",
-          "Concurrently, Israel's internal stability faces pressure as anti-government demonstrations in Tel Aviv spiraled into physical confrontations between riot police and crowds.",
-          "Law enforcement officers deployed stun devices to prevent protesters from breaching security barriers on main arterial highways during the unrest."
+          "The United States Congress has enacted strict legislation increasing controls over the export of advanced semiconductor hardware and artificial intelligence chips targeted at the Chinese market.",
+          "The bill formally entered into law despite President Donald Trump declining to sign the document. The US President publicly described the legislation as misguided, arguing it could inflict harm on domestic tech firms and trade relations.",
+          "Notwithstanding his vocal criticism, the White House chose not to exercise its presidential veto power, allowing the congressional bill to automatically take effect upon the expiration of the constitutional timeline.",
+          "Leading semiconductor manufacturers are monitoring the implementation of these export boundaries closely, warning of potential disruptions to global supply networks and international revenue streams."
         ],
-        "whatHappened": "Israel carries out airstrikes in Lebanon following the assassination of a Hezbollah commander, while street protests erupt domestically.",
-        "whyItMatters": "Highlights the volatile security situation on the northern front and growing domestic friction within Israel.",
-        "perspectives": "Defense officials cite military necessity for target containment, whereas humanitarian organizations warn of renewed regional spillover."
+        "whatHappened": "A law restricting advanced AI chip sales to China entered into force in the US without the explicit signature of President Trump.",
+        "whyItMatters": "It marks a key strategic turning point in the tech rivalry between Washington and Beijing.",
+        "perspectives": "Lawmakers prioritize national security and technological dominance, whereas executive officials raise concerns regarding commercial fallout."
       },
       "vocab": [
         {
-          "word": "surgical strike",
-          "translation": "ataque quirúrgico",
-          "context": "The action follows the death of a commander in a prior surgical strike."
+          "word": "enacted",
+          "meaning": "promulgada / convertida en ley"
         },
         {
-          "word": "localized evacuation warnings",
-          "translation": "avisos de evacuación localizados",
-          "context": "Military authorities issued localized evacuation warnings to civilians."
+          "word": "misguided",
+          "meaning": "desacertada / equivocada"
         },
         {
-          "word": "breaching security barriers",
-          "translation": "romper las barreras de seguridad",
-          "context": "Police prevented protesters from breaching security barriers on highways."
+          "word": "veto",
+          "meaning": "veto / rechazo presidencial"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Funeral held for Hezbollah commander killed in Israeli strike"
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Trump says he will not sign bill that puts tight limits on AI chip exports"
         },
         {
-          "name": "DW World",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Israel hits east Lebanon after strike kills Hezbollah leader"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "originalTitle": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+        },
+        {
+          "name": "Xataka",
+          "bias": "center",
+          "url": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump",
+          "originalTitle": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -418,19 +397,19 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis tecnológico y de cultura digital acerca de los límites de la propiedad intelectual y el acceso público al conocimiento académico frente al uso masivo de datos por parte de grandes corporaciones de IA.",
+      "biasAnalysis": "Artículo de análisis sobre cultura digital y propiedad intelectual. Aborda el cierre del repositorio académico de forma objetiva, explicando el conflicto entre la difusión de conocimiento abierto y la recolección masiva de datos por inteligencias artificiales.",
       "es": {
-        "headline": "El cierre forzado de Anna's Archive reabre el debate sobre la propiedad intelectual y la IA",
-        "summary": "La conocida biblioteca digital de referencias académicas queda fuera de servicio tras perder acceso a sus servidores, evidenciando las fricciones del modelo de derechos de autor.",
+        "headline": "El cierre forzoso de Anna's Archive desata el debate sobre los derechos de autor y el entrenamiento de las IA",
+        "summary": "El popular repositorio de libros y publicaciones científicas deja de funcionar tras perder el acceso a sus servidores.",
         "fullArticle": [
-          "La comunidad académica y universitaria de internet ha reaccionado con sorpresa ante la repentina interrupción del servicio de 'Anna's Archive', uno de los repositorios colaborativos más nutridos de publicaciones científicas y libros digitalizados.",
-          "Los administradores de la plataforma confirmaron la desconexión total de sus infraestructura de servidores tras una serie de acciones legales y bloqueos de dominios impulsados por entidades editoriales de alcance global.",
-          "El cierre ha desencadenado una agria controversia en foros especializados. Por un lado, autores y editoriales defienden la intervención al tratarse del uso no autorizado de obras protegidas sin retribución de derechos.",
-          "Por otro lado, tecnólogos y estudiantes señalan una paradoja estructural: mientras el usuario particular pierde el acceso abierto al conocimiento digital, grandes empresas tecnológicas han utilizado estas mismas bibliotecas para entrenar sus modelos de inteligencia artificial."
+          "El buscador libre de publicaciones académicas y obras literarias conocido como Anna's Archive ha anunciado el cese definitivo de sus operaciones en internet tras perder el control sobre sus servidores principales. La plataforma facilitaba el acceso gratuito a millones de textos protegidos por derechos de autor.",
+          "El cierre de esta biblioteca alternativa ha reavivado una fuerte controversia en la comunidad digital sobre el doble rasero en la gestión del conocimiento online. Diversos usuarios han señalado que mientras estas iniciativas sufren persecuciones judiciales inmediatas, grandes corporaciones tecnológicas recopilan sin trabas esos mismos volúmenes de datos para entrenar modelos de inteligencia artificial.",
+          "El equipo responsable de la plataforma ha confirmado que las presiones legales y el bloqueo de su infraestructura imposibilitan la continuidad del servicio en las condiciones en las que se venía prestando.",
+          "Este suceso refleja las crecientes tensiones en la red entre las reclamaciones de derechos de autor de la industria editorial tradicional y el movimiento en favor del libre acceso universal a la cultura científica."
         ],
-        "whatHappened": "Anna's Archive cesa sus operaciones tras perder sus servidores, generando discusión sobre las licencias de contenidos en la era del machine learning.",
-        "whyItMatters": "Pone de relieve la asimetría entre las restricciones al consumidor común y la explotación de datos masivos por empresas de IA.",
-        "perspectives": "La industria editorial celebra el cumplimiento del marco legal; colectivos digitales lamentan el repliegue del conocimiento abierto."
+        "whatHappened": "Anna's Archive deja de estar accesible tras la pérdida de sus servidores y el aumento de la presión legal contra el sitio.",
+        "whyItMatters": "Evidencia el choque entre las leyes de propiedad intelectual, el acceso digital a la cultura y el uso de datos por grandes empresas tecnológicas.",
+        "perspectives": "Defensores del conocimiento libre critican el sesgo favorable a las empresas de IA, mientras los editores celebran la protección de los derechos de autor."
       },
       "sources": [
         {
@@ -450,42 +429,36 @@
     {
       "id": "vir-2",
       "category": "viral",
-      "importance": 3,
-      "readMinutes": 3,
+      "importance": 2,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b3251b3c04958-85256810.png",
       "biasDistribution": {
-        "left": 1,
+        "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "La información aborda las deficiencias organizativas institucionales ante los recientes incidentes de ciberseguridad en organismos públicos y empresas españolas.",
+      "biasAnalysis": "Historia de curioso impacto social provocada por la obsolescencia técnica informática. El enfoque periodístico es neutro y explicativo sobre los fallos de software en la gestión del formato de fechas.",
       "es": {
-        "headline": "Iniciativas ciudadanas intentan rastrear la ola de ciberataques en España ante la falta de un registro oficial",
-        "summary": "Ante el incremento de brechas de seguridad en servicios y plataformas nacionales, la comunidad de desarrolladores promueve portales públicos para monitorizar los incidentes.",
+        "headline": "Un error informático en el cálculo de fechas asigna por sistema un año de nacimiento erróneo a un ciudadano de 103 años",
+        "summary": "Un fallo de programación en los registros administrativos interpreta que una persona nacida en 1923 vino al mundo en 2023.",
         "fullArticle": [
-          "España vive una sucesión sin precedentes de incidentes informáticos que han afectado en las últimas semanas a entidades financieras, pasarelas de pago y agencias públicas, generando incertidumbre en el entorno empresarial y ciudadano.",
-          "Analistas del sector denuncian que la administración pública adolece de una plataforma unificada y transparente donde la ciudadanía pueda comprobar en tiempo real qué servicios han sufrido una fuga de datos o interrupción técnica.",
-          "Ante este vacío de información centralizada, desarrolladores de la comunidad de ciberseguridad han puesto en marcha portales independientes dedicados a recopilar y verificar las brechas notificadas por los propios usuarios.",
-          "Los expertos coinciden en la urgencia de fortalecer la inversión en ciberdefensa y promulgar estándares legislativos que obliguen a una comunicación transparente sobre los riesgos digitales."
+          "Las complicaciones derivadas del diseño de bases de datos antiguas han provocado una singular paradoja administrativa a un ciudadano de 103 años de edad, al que los sistemas informáticos han impedido renovar sus documentos de identidad.",
+          "La causa del problema radica en una omisión de la casilla del siglo en los formularios digitales, lo que lleva a las aplicaciones del organismo oficial a procesar el año de nacimiento 1923 como si se tratara del año 2023.",
+          "Como consecuencia de esta distorsión en el sistema, los algoritmos de verificación rechazan automáticamente las solicitudes de renovación del carné de conducir y visados al determinar que el solicitante es formalmente un menor de tres años.",
+          "Los responsables del área de tecnología de la información han reconocido la incidencia y trabajan en una corrección de código para actualizar el formato de registro en sus servidores."
         ],
-        "whatHappened": "Programadores independientes crean un registro público para hacer seguimiento de los ataques cibernéticos en España ante la dispersión de datos oficiales.",
-        "whyItMatters": "Permite a los usuarios y pequeñas empresas tomar precauciones de seguridad oportunas ante robos de datos o suplantaciones.",
-        "perspectives": "Los desarrolladores reclaman mayor transparencia institucional; los organismos estatales aducen razones de prudencia e investigación al limitar la difusión de detalles."
+        "whatHappened": "Un ciudadano centenario no puede renovar sus trámites oficiales debido a un bug que interpreta su año de nacimiento como 2023.",
+        "whyItMatters": "Muestra la pervivencia de errores de programación antiguos y la falta de flexibilidad en los sistemas automatizados de tramitación pública.",
+        "perspectives": "La noticia se aborda como una anécdota que pone de manifiesto la necesidad de renovar los sistemas informáticos vetustos."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html",
-          "originalTitle": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno"
-        },
-        {
-          "name": "Xataka Magnet",
+          "name": "20Minutos Tendencias",
           "bias": "center",
-          "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace, así que un programador los está recopilando todos en una web"
+          "url": "https://www.20minutos.es/gonzoo/un-hombre-103-anos-vuelve-su-infancia-por-un-error-informatico-los-sistemas-asumen-que-nacio-2023_7078322_0.html",
+          "originalTitle": "Un hombre de 103 años vuelve a su infancia por un error informático: los sistemas asumen que nació en 2023"
         }
       ]
     },
@@ -496,146 +469,152 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/22/2026122217371629_1.jpg",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia especializada en la industria del videojuego basada en declaraciones directas de los directores del estudio desarrollador sobre decisiones de diseño de su nuevo título.",
+      "biasAnalysis": "Noticia contrastada sobre la controversia pública previa al lanzamiento de GTA VI. Se recogen las posturas formales del colectivo sanitario estadounidense y el contexto histórico de protestas contra Rockstar Games.",
       "es": {
-        "headline": "Rockstar revela cómo el cierre narrativo de GTA IV influyó en el diseño final de GTA VI",
-        "summary": "Los creativos del estudio explican que la sensación de desconexión tras completar la historia de Liberty City les llevó a replantear la estructura del mundo abierto en la nueva entrega.",
+        "headline": "Colectivos de urgencias médicas solicitan a Rockstar eliminar misiones violentas en centros sanitarios en GTA VI",
+        "summary": "El Colegio Americano de Médicos de Urgencias remite una petición formal al estudio para catalogar los hospitales del juego como zonas protegidas.",
         "fullArticle": [
-          "En el marco de la cobertura previa sobre el esperado lanzamiento de Grand Theft Auto VI, directivos creativos de Rockstar North han ofrecido detalles inéditos sobre los planteamientos de diseño que han guiado el desarrollo de esta entrega.",
-          "Según explicaron los desarrolladores, el desenlace amargo y la posterior sensación de 'vacío interactivo' al explorar Liberty City tras concluir la campaña de GTA IV sirvió como punto de inflexión crítico para el estudio.",
-          "En lugar de dejar un escenario estático una vez vistos los créditos finales, el nuevo título integra mecánicas dinámicas que reaccionan de manera continuada a las acciones del jugador, manteniendo viva la economía y las misiones secundarias.",
-          "La revelación aclara cómo la experiencia acumulada durante dos décadas ha remodelado las prioridades narrativas y jugables del proyecto más ambicioso del entretenimiento digital."
+          "El Colegio Americano de Médicos de Urgencias (ACEP) ha remitido una carta formal a los directivos de Rockstar Games solicitando modificaciones en el diseño narrativo y jugable de Grand Theft Auto VI de cara a su próximo lanzamiento comercial.",
+          "La asociación profesional requiere expresamente la retirada de cualquier misión ficticia que implique agresiones o uso de armas contra el personal sanitario, proponiendo que los recintos hospitalarios del mapa virtual de Vice City sean configurados como áreas exentas de violencia.",
+          "Esta iniciativa se suma a campañas iniciadas en plataformas de peticiones en las que miles de firmantes piden al estudio adaptar ciertos contenidos para evitar la banalización de situaciones de violencia en entornos de asistencia médica.",
+          "Por el momento, ni la desarrolladora ni la matriz Take-Two Interactive han emitido respuesta oficial, en la línea habitual de la compañía ante las continuas polémicas del sector del entretenimiento electrónico."
         ],
-        "whatHappened": "Rockstar explica cómo el aprendizaje de entregas pasadas moldeó la jugabilidad posterior al modo historia en GTA VI.",
-        "whyItMatters": "Establece nuevas pautas para el diseño de mundos abiertos interactivos en la industria de los videojuegos.",
-        "perspectives": "Los analistas del sector valoran positivamente la evolución hacia mundos más reactivos en lugar de mapas puramente decorativos."
+        "whatHappened": "Una asociación de médicos de urgencias ha solicitado por carta a Rockstar que modifique las misiones que afectan a hospitales en GTA VI.",
+        "whyItMatters": "Refleja el permanente escrutinio público e institucional sobre el nivel de violencia y la representación de servicios esenciales en videojuegos de gran impacto.",
+        "perspectives": "Los profesionales sanitarios abogan por proteger la imagen de los centros asistenciales mientras la comunidad de jugadores defiende la libertad creativa de la saga."
       },
       "sources": [
         {
-          "name": "Vandal",
+          "name": "IGN Games",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026361006/rockstar-explica-por-que-el-final-de-gta-4-le-hizo-cambiar-una-importante-decision-de-diseno-en-gta-6/",
-          "originalTitle": "Rockstar explica por qu el final de GTA 4 le hizo cambiar una importante decisin de diseo en GTA 6"
+          "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+          "originalTitle": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar"
         },
         {
           "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/ano-gta-6-tambien-ha-sido-uno-peores-para-industria-videojuegos",
-          "originalTitle": "El año de GTA 6 también ha sido uno de los peores para la industria de los videojuegos"
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/hay-38-000-personas-cabreadas-gta-6-exigen-a-rockstar-cambiar-mision-pedir-disculpas-trivializar-violencia",
+          "originalTitle": "Hay 38.000 personas enfadadas con GTA 6. Exigen a Rockstar cambiar una misión y pedir disculpas por \"trivializar la violencia\""
         }
       ]
     },
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 4,
-      "readMinutes": 3,
+      "importance": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/bb775c/fad20b74-de14-4bef-b3e2-6c32d2b58141/1024_2000.jpeg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/28/2026122817331052_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia económico-industrial que equilibra el récord de ventas de la franquicia con los problemas estructurales y despidos masivos que ha experimentado el sector durante 2026.",
+      "biasAnalysis": "Noticia destacada del sector de videojuegos al no haber una segunda novedad exclusiva de GTA VI. Es una promoción oficial verificable en la plataforma Epic Games Store.",
       "es": {
-        "headline": "GTA VI lidera el mercado global en un año marcado por la reestructuración de la industria comercial",
-        "summary": "El título comercializado por Take-Two supera marcas históricas mientras el sector de los videojuegos afronta un balance financiero complejo.",
+        "headline": "La plataforma Epic Games Store ofrece de forma gratuita el título 'Alien Isolation' para PC",
+        "summary": "El aclamado videojuego de terror y supervivencia se puede reclamar sin coste en la tienda digital dentro de la campaña navideña.",
         "fullArticle": [
-          "El balance comercial del ejercicio 2026 sitúa inequívocamente a Grand Theft Auto VI como el producto de entretenimiento más vendido y rentable del año, con decenas de millones de copias despachadas en sus primeras semanas.",
-          "Las cifras reportadas por la distribuidora Take-Two confirman un impacto comercial masivo que ha superado las previsiones de la propia editora, dinamizando las ventas de consolas y suscripciones de juego en la campaña navideña.",
-          "No obstante, los analistas de mercado señalan el enorme contraste entre el volumen de ingresos generado por este 'superventas' y la inestabilidad laboral generalizada que vive el tejido de desarrollo.",
-          "A lo largo del último año, la industria ha encadenado cierres de estudios independientes y ajustes de plantilla, dibujando un panorama polarizado donde los grandes títulos acaparan la cuota de mercado en perjuicio de producciones de mediano presupuesto."
+          "Dentro de su tradicional campaña de regalos diarios con motivo de las festividades de fin de año, la tienda digital Epic Games Store ha puesto a disposición de los usuarios de PC el título de culto 'Alien Isolation'.",
+          "El título desarrollado por Creative Assembly está considerado uno de los referentes del género de terror psicológico y supervivencia de la última década por su ambientación inmersiva y la compleja inteligencia artificial del antagonista.",
+          "Los jugadores podrán añadir el título a sus bibliotecas digitales de forma permanente sin desembolsar importe alguno hasta que expire la ventana temporal fijada por la plataforma de distribución.",
+          "La iniciativa forma parte de la estrategia promocional de la compañía para incrementar el tráfico de usuarios en su catálogo de juegos durante las semanas de mayor consumo navideño."
         ],
-        "whatHappened": "GTA VI rompe récords de ventas globales en contraste con un año difícil de despidos y ajustes para la industria del videojuego.",
-        "whyItMatters": "Muestra la concentración del consumo de ocio digital en unas pocas franquicias de gran envergadura.",
-        "perspectives": "Las grandes editoras celebran la solidez de sus sagas principales, mientras asociaciones de desarrolladores reclaman modelos de producción más sostenibles."
+        "whatHappened": "Epic Games regala el videojuego 'Alien Isolation' dentro de sus promociones de fin de año para PC.",
+        "whyItMatters": "Permite a los aficionados al videojuego conseguir uno de los títulos más aclamados del género de forma totalmente gratuita.",
+        "perspectives": "Información puramente promocional y de actualidad del entretenimiento digital."
       },
       "sources": [
         {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026362021/el-mejor-juego-de-alien-ya-puede-ser-tuyo-gratis-y-para-siempre-epic-games-store-regala-alien-isolation/",
+          "originalTitle": "El mejor juego de Alien ya puede ser tuyo gratis y para siempre: Epic Games Store regala Alien Isolation"
+        },
+        {
           "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.3djuegos.com/industria-gaming/noticias/estos-15-videojuegos-vendidos-2026",
-          "originalTitle": "Estos son los 15 videojuegos más vendidos de 2026"
+          "url": "https://www.3djuegos.com/juegos/alien-isolation/noticias/buen-regalo-para-pc-te-gusta-terror-date-prisa-reclama-nuevo-juego-gratis-epic-games-porque-pasaras-grande-alien-isolation",
+          "originalTitle": "¡Regalo para PC! Si te gusta el terror, date prisa y reclama el nuevo juego gratis de Epic Games porque lo pasarás en grande con Alien: Isolation"
         }
       ]
     },
     {
       "id": "tec-1",
       "category": "tecnologia",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/ee668b/dominik-vanyi-mk2ls9ubo2e-unsplash/1024_2000.jpeg",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre ingeniería e infraestructuras que examina con neutralidad los proyectos de eficiencia energética e instalación de centros de datos en climas extremos.",
+      "biasAnalysis": "Noticia tecnológica basada en comunicados de ciberseguridad. Relata de manera objetiva la interrupción de servicios informáticos en un gigante editorial académico tras un ciberataque.",
       "es": {
-        "headline": "Rusia promueve la reconversión de minas de carbón del Ártico en centros de datos masivos",
-        "summary": "El plan gubernamental busca aprovechar el frío ambiental y la infraestructura subterránea abandonada para reducir los costes de refrigeración de los servidores.",
+        "headline": "Un ciberataque masivo paraliza las plataformas digitales de la editorial científica Springer Nature",
+        "summary": "Revistas de prestigio mundial como 'Nature' llevan varios días fuera de servicio tras la suspensión preventiva de sus sistemas de red.",
         "fullArticle": [
-          "La demanda energética derivada del procesamiento de inteligencia artificial y la computación en la nube está impulsando soluciones de ingeniería insólitas. Rusia ha presentado formalmente una iniciativa para reutilizar antiguas galerías mineras del círculo polar ártico como ubicaciones para centros de datos masivos.",
-          "La propuesta técnica sostiene que la baja temperatura ambiente del Ártico permite reducir de manera drástica el consumo eléctrico dedicado a la climatización de los servidores, uno de los costes operativos más elevados del sector informático.",
-          "Además, el uso de túneles subterráneos de carbón ya desafectados ofrece una protección natural frente a inclemencias climáticas de superficie y disminuye la huella de construcción en suelo virgen.",
-          "Sin embargo, expertos independientes advierten de los considerables retos logísticos que implica garantizar el tendido de fibra óptica de alta velocidad y el mantenimiento técnico en zonas geográficas de extrema lejanía."
+          "El grupo editorial Springer Nature, una de las mayores corporaciones de difusión de literatura científica del mundo, ha sufrido un importante ciberataque que mantiene inaccesibles sus principales portales digitales desde el pasado 24 de diciembre.",
+          "Como consecuencia del incidente de seguridad informática, las plataformas de consulta académica de revistas referentes como 'Nature' y 'BioMed Central' se encuentran fuera de línea, impidiendo la descarga de artículos de investigación y el envío de manuscritos.",
+          "Los equipos técnicos de la firma informaron de que se procedió a la desconexión preventiva de parte de sus servidores como medida de contención para salvaguardar las bases de datos y la integridad del material científico almacenado.",
+          "La empresa no ha detallado por el momento si se ha producido una filtración no autorizada de datos de usuarios o investigadores, limitándose a comunicar que prosiguen las labores de restauración gradual de la infraestructura informatica."
         ],
-        "whatHappened": "Rusia proyecta ubicar supercomputadores en minas árticas para abaratar la refrigeración de datos.",
-        "whyItMatters": "La eficiencia energética de los centros de datos se ha convertido en un desafío global de primer orden.",
-        "perspectives": "Los promotores destacan el ahorro de costes energéticos; los ingenieros plantean dudas sobre la viabilidad de la conectividad de red."
+        "whatHappened": "Las webs del grupo científico Springer Nature quedan inaccesibles por un ataque informático sufrido en fechas navideñas.",
+        "whyItMatters": "Bloquea el trabajo de miles de investigadores y universidades en todo el mundo que requieren consultar publicaciones científicas.",
+        "perspectives": "Expertos en seguridad subrayan la vulnerabilidad de las plataformas de datos académicos frente al incremento de agresiones informáticas."
       },
       "sources": [
         {
-          "name": "Xataka",
+          "name": "The Verge",
           "bias": "center",
-          "url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
-          "originalTitle": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico"
+          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "originalTitle": "Springer Nature’s websites have been offline for days after a cyberattack"
         }
       ]
     },
     {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/4f70de/tahlia-doyle-r13rjx_v42a-unsplash/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/8b1122/ambar-/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis sobre la transformación de mercados de materiales sintéticos y su disrupción sobre industrias tradicionales de minería y joyería.",
+      "biasAnalysis": "Artículo de divulgación paleontológica basado en hallazgos científicos en la provincia de León. Presenta datos verificados sobre el origen geológico de la península ibérica.",
       "es": {
-        "headline": "La producción industrial masiva de diamantes sintéticos en China transforma la industria global",
-        "summary": "El escalado de la síntesis mediante alta presión y temperatura abarata el coste de este material tanto para la alta joyería como para aplicaciones tecnológicas e industriales.",
+        "headline": "Descubren en León el ámbar fósil más antiguo de la península ibérica con 300 millones de años de antigüedad",
+        "summary": "Investigadores hallan en tres municipios leoneses muestras de resina del Carbonífero con un desconcertante parecido químico con depósitos de Sumatra.",
         "fullArticle": [
-          "El mercado internacional del diamante experimenta un giro estructural provocado por el avance de la capacidad manufacturera china en la creación de gemas sintéticas de alta pureza mediante métodos de laboratorio.",
-          "Durante décadas, la valoración del diamante se basó en la escasez del producto extractivo tradicional. Sin embargo, el perfeccionamiento del proceso HPHT (alta presión y alta temperatura) ha permitido generar cristales sintéticos físicamente idénticos a los naturales a una fracción de su precio.",
-          "Esta disrupción no solo repercute en el sector joyero, sino que abre amplias vías de uso en la industria de semiconductores, el corte de precisión y la óptica avanzada, donde la dureza del diamante resultaba inaccesible por razones presupuestarias.",
-          "Las grandes firmas extractivas intentan adaptar sus estrategias diferenciando mediante certificación el origen natural, mientras la producción sintética continúa ganando cuota en los mercados occidentales."
+          "Un equipo de investigación geológica ha localizado en la provincia de León los yacimientos de ámbar más antiguos documentados hasta la fecha en la península ibérica, con una datación científica estimada en 300 millones de años de antigüedad.",
+          "Las muestras fueron obtenidas en las localidades de Vegacervera, Garaño y una tercera ubicación de la montaña leonesa. El hallazgo retrocede en casi 200 millones de años el registro de resinas fósiles que se conocía en la región, asociadas habitualmente al periodo Cretácico.",
+          "El análisis espectrométrico de las resinas del Carbonífero ha revelado una composición química inusualmente compleja que guarda similitudes analíticas con el ámbar que se extrae actualmente en la isla de Sumatra, lo que ofrece valiosos datos sobre la vegetación de la era paleozoica.",
+          "Este descubrimiento científico abre nuevas vías para comprender la evolución de las plantas resinosas antiguas y los procesos paleoambientales que tuvieron lugar antes de la formación definitiva de los continentes actuales."
         ],
-        "whatHappened": "La fabricación masiva de diamantes sintéticos por empresas chinas reduce precios e impulsa su uso en tecnología.",
-        "whyItMatters": "Democratiza el acceso a un material crucial para la electrónica avanzada y reconfigura el comercio de lujo.",
-        "perspectives": "La industria tradicional enfatiza el valor simbólico de la minería; el sector tecnológico celebra la disponibilidad de componentes de bajo coste."
+        "whatHappened": "Científicos hallan en la provincia de León restos de ámbar de hace 300 millones de años, los más antiguos registrados en España.",
+        "whyItMatters": "Permite reconstruir los ecosistemas y la flora prehistórica existentes en el suroeste de Europa mucho antes de la aparición de los dinosaurios.",
+        "perspectives": "La comunidad científica destaca el enorme valor paleontológico del yacimiento leonés para los estudios de paleobotánica global."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
-          "originalTitle": "El diamante era escaso hasta que China aprendió a fabricarlo en masa"
+          "url": "https://www.xataka.com/ecologia-y-naturaleza/hemos-encontrado-ambar-antiguo-peninsula-iberica-leon-tiene-300-millones-anos-parecido-quimico-desconcertante-sumatra",
+          "originalTitle": "Hemos encontrado el ámbar más antiguo de la península ibérica en León. Tiene 300 millones de años y un parecido químico desconcertante con el de Sumatra"
         }
       ]
     },
@@ -646,38 +625,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/UTVLW74FPBIYJFP57H7Z42AGHE.jpg?auth=90442ba98e1b829fd02fef540fdcf71139ecccc7cb86bb392afd18eeeca0e3b8",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/XD3SI5P7QBGDFNRVRQF5PO2QH4.jpg?auth=2cae20f7db3a25fa0e2ddb4e49ecbb64326746b78a016723aff05dcef3a7f546",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo neutral centrado en los eventos principales de la jornada baloncestística y el fútbol europeo.",
+      "biasAnalysis": "Resumen deportivo neutro centrado en los eventos internacionales del día en Dubái y los torneos de exhibición de tenis de fin de año.",
       "es": {
-        "headline": "El Clásico de baloncesto ACB entre el Barcelona y el Real Madrid centra la atención deportiva del fin de semana",
-        "summary": "El duelo de la jornada 14 de la Liga Endesa marca la actividad del domingo en paralelo al desarrollo de las ligas de fútbol europeas.",
+        "headline": "Dubái acoge la gala de los Globe Soccer Awards mientras el tenis de élite disputa el Six Kings Slam",
+        "summary": "Estrellas del fútbol mundial se reúnen en Emiratos Árabes mientras Carlos Alcaraz se mide a Lorenzo Musetti en las semifinales de la cita de exhibición.",
         "fullArticle": [
-          "El pabellón barcelonés acoge una nueva edición del Clásico de baloncesto de la Liga Endesa entre el FC Barcelona y el Real Madrid, correspondiente a la jornada 14 del campeonato nacional.",
-          "Ambos conjuntos llegan a la cita buscando consolidarse en la parte alta de la tabla clasificatoria antes de la disputa de la fase decisiva de la temporada continental.",
-          "En el fútbol internacional, la jornada en la Premier League británica ha dejado el empate del Arsenal frente al colista y la victoria del Manchester United para alejarse de los puestos bajos.",
-          "Los clubes de LaLiga española ultiman sus planes de entrenamiento para retomar la competición oficial tras el breve parón de las fiestas navideñas."
+          "La actualidad deportiva de este 28 de diciembre tiene su epicentro de atención en el golfo Pérsico, donde se celebran de forma simultánea grandes citas de relieve internacional aprovechando la pausa invernal de muchas competiciones europeas.",
+          "En Dubái se celebra la gala anual de entrega de los premios Globe Soccer Awards, con la presencia de figuras destacadas del panorama futbolístico global como Cristiano Ronaldo y Kylian Mbappé, quienes mantuvieron encuentros públicos durante la entrega de distinciones a los mejores deportistas de la temporada.",
+          "Por su parte, el tenis profesional centra las miradas en el choque de semifinales del Six Kings Slam, el torneo que enfrenta al español Carlos Alcaraz contra el italiano Lorenzo Musetti por un puesto en la final de la competición.",
+          "En el plano del baloncesto europeo, los clubes ultiman sus movimientos de plantilla ante el cierre inminente del mercado de fichajes de la Euroliga previo al inicio de la segunda vuelta de la fase regular."
         ],
-        "whatHappened": "El enfrentamiento entre Barcelona y Real Madrid en la ACB lidera una jornada dominical con actividad en el fútbol europeo.",
-        "whyItMatters": "El resultado del Clásico define los cabezas de serie para los próximos emparejamientos de la Copa del Rey.",
-        "perspectives": "Ambos cuerpos técnicos apuestan por rotaciones para dosificar el desgaste físico del calendario europeo."
+        "whatHappened": "Jornada deportiva marcada por los premios internacionales de fútbol en Dubái y el partido de exhibición entre Alcaraz y Musetti.",
+        "whyItMatters": "Reúne a las grandes figuras del deporte internacional durante las fechas navideñas previas a la reanudación de los campeonatos de liga.",
+        "perspectives": "Cobertura periodística estándar de eventos deportivos y galas internacionales."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/baloncesto/acb/barcelona-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/",
-          "originalTitle": "Barcelona - Real Madrid, en directo: el Clásico de la ACB, hoy en vivo"
+          "url": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d/",
+          "originalTitle": "Globe Soccer Awards, en directo: gala y premiados en vivo"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/internacional/tropezon-del-arsenal-f202612-n/",
-          "originalTitle": "Tropezón del Arsenal"
+          "url": "https://as.com/tenis/mas_tenis/alcaraz-musetti-en-directo-semifinales-del-six-kings-slam-hoy-en-vivo-online-f202612-d/",
+          "originalTitle": "Alcaraz - Musetti, en directo: semifinales del Six Kings Slam hoy en vivo online"
         }
       ]
     }
