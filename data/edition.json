@@ -1,53 +1,59 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T17:08:17.985Z",
-  "dailyDigest": "La actualidad nacional queda marcada por la recta final de las consultas del Rey para la investidura tras el relevo político en España. En el plano internacional, destaca la conmoción por el ataque de Estados Unidos sobre instalaciones en Cuba y la aprobación de la ley de exportación de microchips de inteligencia artificial.",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T01:24:30.418Z",
+  "dailyDigest": "España inicia la fase final de la formación de Gobierno con las consultas del Rey, mientras la tensión internacional escala tras la ofensiva de EE.UU. en Cuba. En el ámbito digital, el cierre de bibliotecas de acceso libre y las nuevas expresiones juveniles marcan el cierre de 2026.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b325b12c82304-51792278.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b30f2b2352552-83775727.png",
       "biasDistribution": {
         "left": 1,
-        "center": 2,
-        "right": 0
+        "center": 1,
+        "right": 2
       },
-      "biasAnalysis": "Los medios abordan el inicio de la ronda de consultas desde distintas perspectivas sobre la estabilidad del acuerdo de investidura. La cobertura de izquierda resalta las tensiones y los frenos impuestos por Vox, mientras que los medios de centro enfatizan el estricto cumplimiento del calendario constitucional por parte de la Jefatura del Estado.",
+      "biasAnalysis": "La noticia es sólida y factual. Los medios de izquierda subrayan el temor de los socios minoritarios a Vox, mientras que los de derecha se centran en la estabilidad institucional y los apoyos amarrados por el PP.",
       "es": {
-        "headline": "El Rey inicia la ronda de consultas institucionales para la sesión de investidura",
-        "summary": "Felipe VI recibe a las distintas fuerzas parlamentarias en el Palacio de la Zarzuela mientras se ultiman las negociaciones entre PP y Vox.",
+        "headline": "El Rey inicia la ronda de consultas para la investidura de Alberto Núñez Feijóo",
+        "summary": "Felipe VI recibe a los representantes políticos en Zarzuela para sondear los apoyos parlamentarios tras las elecciones.",
         "fullArticle": [
-          "El monarca Felipe VI ha abierto oficialmente este lunes la ronda de consultas constitucionales con los representantes designados por los grupos parlamentarios para proponer un candidato a la Presidencia del Gobierno. El proceso ha comenzado con las formaciones de menor representación en el Congreso y está previsto que concluya en la jornada del martes con el líder del Partido Popular, Alberto Núñez Feijóo.",
-          "La cita institucional se produce en un escenario político complejo tras los recientes comicios. Mientras el PP busca consolidar un horizonte de estabilidad que permita articular apoyos de cara a la votación parlamentaria y dar entrada al nuevo Ejecutivo antes de los compromisos comunitarios de enero, desde las filas de Vox se ha rebajado la premura por fijar fechas definitivas para la firma de un eventual acuerdo de coalición.",
-          "Por su parte, formaciones como EH Bildu, ERC, Junts, BNG y Adelante Andalucía han vuelto a rehusar acudir al Palacio de la Zarzuela en coherencia con su postura sobre la Jefatura del Estado. Asimismo, el PNV ha vuelto a dejar clara su distancia manifestando que no apoyará ninguna ecuación de gobierno que requiera el concurso activo o la presencia institucional de la formación liderada por Santiago Abascal.",
-          "El calendario parlamentario quedará activado formalmente en las próximas horas una vez que el Rey traslade su propuesta a la Presidencia del Congreso. Se abre así un margen decisivo para que las fuerzas políticas negocien el programa de gobierno y la estructura del futuro Consejo de Ministros."
+          "El Palacio de la Zarzuela ha abierto sus puertas este lunes para dar comienzo a la undécima ronda de consultas del reinado de Felipe VI. La jornada ha estado marcada por la comparecencia de los partidos minoritarios, con la presidenta de UPN, Cristina Ibarrola, abriendo el turno de reuniones. El objetivo de estos encuentros es determinar si el candidato del Partido Popular, Alberto Núñez Feijóo, cuenta con la mayoría necesaria para afrontar una sesión de investidura con garantías.",
+          "A pesar de la solemnidad del acto, la fragmentación parlamentaria sigue siendo el eje central del debate. Mientras que formaciones como UPN han confirmado su respaldo al líder popular, otros socios potenciales como Coalición Canaria mantienen sus condiciones en el aire. Por su parte, el PNV ha reiterado su negativa a participar en cualquier ecuación gubernamental que dependa directamente de los votos de Vox, lo que complica la aritmética para el bloque de la derecha.",
+          "Desde el espectro de la izquierda, las fuerzas que integran el Frente Amplio y el PSOE han trasladado al monarca su preocupación por la posible entrada de la formación de Santiago Abascal en el Ejecutivo. Argumentan que un gobierno de coalición entre PP y Vox supondría un retroceso en derechos sociales y una tensión innecesaria en la estructura autonómica del Estado. Esta postura contrasta con la de Vox, que exige respeto a sus votantes y una negociación clara para apoyar a Feijóo.",
+          "La ronda concluirá este martes con la visita del propio Feijóo. Se espera que, tras finalizar los encuentros, el Rey comunique su decisión a la presidenta del Congreso. La legislatura arranca así con un escenario de incertidumbre donde los partidos nacionalistas e independentistas, como ERC, Junts y EH Bildu, han optado por no acudir a la cita con el jefe del Estado, manteniendo su estrategia de distanciamiento con la Corona."
         ],
-        "whatHappened": "Felipe VI ha comenzado la ronda de conversaciones formales con los partidos con representación parlamentaria previa al debate de investidura.",
-        "whyItMatters": "Define los tiempos para la formación del próximo Ejecutivo central y condiciona la estabilidad política e institucional del país.",
-        "perspectives": "Los medios progresistas destacan las dificultades negociadoras y las reticencias de Vox, mientras que los de centro centran la atención en el procedimiento formal que aboca a la candidatura de Núñez Feijóo."
+        "whatHappened": "Felipe VI se reúne con los líderes políticos para proponer un candidato a la presidencia del Gobierno.",
+        "whyItMatters": "Define el rumbo político de España para los próximos cuatro años y la viabilidad de un gobierno de coalición.",
+        "perspectives": "La derecha busca consolidar un bloque de mayoría constitucionalista; la izquierda alerta sobre la influencia de la extrema derecha en las instituciones."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
+          "name": "20Minutos",
           "bias": "center",
           "url": "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
-          "originalTitle": "El cambio de Gobierno entra hoy en su recta final con las consultas del Rey que darán paso a la investidura de Feijóo"
+          "originalTitle": "El cambio de Gobierno entra hoy en su recta final con las consultas del Rey"
         },
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
-          "originalTitle": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”"
+          "url": "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html",
+          "originalTitle": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox"
         },
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/directo-ronda-consultas-rey-felipe-vi-ultima-hora-investidura-feijoo-negociaciones-pp-vox_7078164_6.html",
-          "originalTitle": "El PNV confirma que no apoyará un Gobierno que dependa de Vox y los partidos canarios condicionan su apoyo a la política migratoria"
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/28/6b324dfae85eceb02a8b458e.html",
+          "originalTitle": "Feijóo sólo amarra por ahora el voto de UPN"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/papel-vox-marca-primer-dia-consultas-rey-20261228205321-nt.html",
+          "originalTitle": "El papel de Vox marca el primer día de consultas con el Rey"
         }
       ]
     },
@@ -57,39 +63,33 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://images.ecestaticos.com/4PXfbcxtpIk515H5WW27YZQnLhY=/0x0:2272x1517/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F718%2Fdf3%2F7c4%2F718df37c4b34a148d44f31cad4d3951f.jpg",
+      "verdict": "contrastado",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/10/03/li_planta-solar-fotovoltaica.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
-        "right": 1
+        "right": 0
       },
-      "biasAnalysis": "El conflicto por las subvenciones parlamentarias genera lecturas encontradas. La prensa conservadora encuadra la medida como un ajuste técnico u organizativo adoptado por la Mesa del Congreso, mientras que los partidos minoritarios y la oposición denuncian un intento de asfixia económica.",
+      "biasAnalysis": "Información técnica y económica sobre litigios internacionales. El enfoque es neutral y se centra en el impacto fiscal para el nuevo Gobierno.",
       "es": {
-        "headline": "La reorganización de asignaciones económicas en el Congreso genera tensiones entre los partidos",
-        "summary": "Formaciones minoritarias como UPN protestan por el reajuste en los fondos fijos parlamentarios aprobado por la Mesa de la Cámara Baja.",
+        "headline": "El nuevo Ejecutivo afronta una deuda de 2.300 millones por los recortes a las renovables",
+        "summary": "El PP hereda el conflicto judicial derivado del 'hachazo' energético, con sentencias internacionales que obligan a indemnizar a inversores.",
         "fullArticle": [
-          "La decisión de la Presidencia de la Cámara Baja de revisar los criterios de reparto del presupuesto asignado a las agrupaciones parlamentarias ha desatado una agria marejada política en el Congreso de los Diputados. La medida afecta directamente a la cuantía fija que reciben las formaciones con menor número de escaños.",
-          "Desde Unió del Poble Català y otras fuerzas regionales integradas en los grupos minoritarios se han iniciado contactos al máximo nivel con la dirección del Partido Popular para solicitar una revisión formal de este acuerdo económico. A pesar de mantener su predisposición favorable en el plano legislativo, los representantes de UPN han manifestado abiertamente su contrariedad por lo que consideran un menoscabo indebido a sus recursos de funcionamiento ordinario.",
-          "Por otro lado, portavoces del Partido Socialista han criticado el ajuste financiero al considerar que penaliza la diversidad representativa y restringe la capacidad operativa de la oposición. Las críticas apuntan a que la reducción de las asignaciones de base debilita la infraestructura técnica y presupuestaria de los grupos minoritarios frente a las grandes estructuras de partido.",
-          "La Mesa del Congreso defenderá por su parte que el nuevo esquema responde a un criterio estricto de proporcionalidad representativa y de eficiencia en el gasto público de las Cortes Generales. Se prevé que el debate continúe en las próximas reuniones de la Junta de Portavoces."
+          "Uno de los desafíos económicos más urgentes para el próximo Gobierno de España será la gestión de la deuda acumulada por los litigios internacionales relacionados con las energías renovables. Se estima que la cifra reclamada asciende a 2.300 millones de euros, fruto de las denuncias presentadas por fondos de inversión extranjeros tras los cambios regulatorios y recortes de primas realizados en la década pasada.",
+          "Hasta la fecha, España ha acumulado numerosas condenas en tribunales de arbitraje internacional, como el CIADI. El Gobierno saliente mantuvo una estrategia de resistencia legal, negándose a pagar las indemnizaciones bajo el argumento de que podrían constituir ayudas de Estado ilegales según la normativa de la Unión Europea. Sin embargo, esta postura ha provocado el embargo preventivo de bienes del Estado español en el extranjero, incluyendo sedes del Instituto Cervantes.",
+          "El Partido Popular, que previsiblemente asumirá las riendas del Ministerio de Transición Ecológica, se encuentra ante la disyuntiva de continuar con la batalla judicial o proceder al pago para restaurar la confianza de los mercados internacionales. Los asesores legales de los acreedores señalan que 2026 ha sido un año de victorias judiciales sistemáticas contra el Reino de España, lo que aumenta la presión sobre el Tesoro Público.",
+          "El impacto de esta deuda no es solo financiero, sino también reputacional. En un momento en que España busca liderar la transición energética en Europa, la resolución de este conflicto se considera clave para atraer nuevas inversiones en hidrógeno verde y tecnología fotovoltaica, sectores estratégicos para el crecimiento económico en 2027."
         ],
-        "whatHappened": "El reajuste de subvenciones fijas a los grupos parlamentarios decidido por la Mesa del Congreso ha provocado la repulsa de los partidos pequeños y del PSOE.",
-        "whyItMatters": "Condiciona los recursos operativos de las fuerzas políticas en el Parlamento y pone a prueba la solidez de las alianzas de los bloques mayoritarios.",
-        "perspectives": "Los partidos minoritarios consideran que la medida debilita el pluralismo, mientras que la Mesa de la Cámara defiende la racionalización del gasto."
+        "whatHappened": "España debe decidir si paga 2.300 millones de euros en indemnizaciones a inversores de renovables tras perder varios arbitrajes.",
+        "whyItMatters": "Afecta a la seguridad jurídica del país y a la capacidad de atraer inversión extranjera en el sector energético.",
+        "perspectives": "Los inversores exigen el cumplimiento de los tratados internacionales; el Estado argumenta la primacía del derecho comunitario europeo para evitar los pagos."
       },
       "sources": [
         {
-          "name": "El Confidencial",
+          "name": "20Minutos",
           "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-28/upn-feijoo-tijeretazo-de-alvarez-de-toledo-asignacion-grupos_4494922/",
-          "originalTitle": "UPN llamará esta tarde a Feijóo para protestar por el tijeretazo de Álvarez de Toledo a la asignación de los grupos"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/28/6b313bd7fdddff1c7e8b4575.html",
-          "originalTitle": "El PSOE anticipa ya la \"asfixia\" a todos los contrapoderes del futuro gobierno de Feijóo: de la oposición a los sindicatos y ONG"
+          "url": "https://www.20minutos.es/nacional/pp-hereda-deuda-hachazo-renovable-disyuntiva-entre-seguir-litigando-pagar-los-2-300-millones-que-se-reclaman-espana_7074450_0.html",
+          "originalTitle": "El PP hereda la deuda del 'hachazo' renovable y la disyuntiva entre litigar o pagar"
         }
       ]
     },
@@ -97,71 +97,71 @@
       "id": "esp-3",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
-      "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b326d536aa5cav-privado-2-webp.webp",
+      "verdict": "contrastado",
+      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984883550693.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
-        "right": 0
+        "center": 0,
+        "right": 1
       },
-      "biasAnalysis": "Verificación basada en datos públicos procedentes del billete emitido por la aerolínea comercial Iberia. Se trata de una desinformación nacida en redes sociales para desgastar la imagen pública del Gobierno.",
+      "biasAnalysis": "Noticia de corte jurídico-administrativo. El medio resalta el fracaso de las estructuras paralelas del independentismo.",
       "es": {
-        "headline": "Desmentido el supuesto desplazamiento en jet privado del ministro Félix Bolaños a Tánger",
-        "summary": "Las comprobaciones de los registros de aviación confirman que el ministro voló en un enlace comercial regular de la compañía Iberia.",
+        "headline": "La Justicia anula la validez del 'DNI catalán' promovido por el Consell de la República",
+        "summary": "Los tribunales determinan que el documento carece de cualquier efecto legal para trámites administrativos frente al Estado.",
         "fullArticle": [
-          "Durante las últimas horas ha circulado con intensidad por redes sociales y plataformas de mensajería la afirmación de que el ministro de la Presidencia, Justicia y Relaciones con las Cortes, Félix Bolaños, habría utilizado un jet privado de titularidad estatal o charter para realizar un desplazamiento personal a la ciudad marroquí de Tánger.",
-          "Las comprobaciones y verificaciones efectuadas de forma independiente por las plataformas de fact-checking desmienten categóricamente dicho extremo. El propio representante público difundió la documentación del embarque del vuelo IB1361 de la aerolínea comercial Iberia, con trayecto programado entre Madrid y Tánger.",
-          "La verificación cruzada mediante las bases de datos públicas de navegación aérea confirma que el billete individual se corresponde rigurosamente con una plaza regular de pasajeros dentro del vuelo de línea convencional operado el pasado 26 de diciembre.",
-          "Este tipo de desinformaciones recurrentes sobre el uso de medios de transporte oficiales busca explotar el malestar ciudadano mediante acusaciones infundadas sobre el uso de recursos públicos durante periodos festivos o de descanso."
+          "La justicia española ha dictado sentencia definitiva contra el denominado 'DNI catalán', una de las iniciativas estrella del Consell de la República liderado por Carles Puigdemont desde Bélgica. El fallo judicial establece que este documento no posee validez jurídica alguna y prohíbe su uso como identificación oficial en cualquier instancia de la administración pública.",
+          "El Consell de la República había promocionado este carné como una 'estructura de Estado' que permitiría a los ciudadanos catalanes realizar gestiones al margen del control de las instituciones españolas. Sin embargo, la sentencia subraya que la expedición de documentos de identidad es una competencia exclusiva y excluyente del Estado central, y que cualquier intento de duplicar esta función carece de base constitucional.",
+          "Desde sectores independentistas se ha criticado la decisión como un nuevo ataque a la libertad de autoorganización civil. No obstante, la realidad administrativa muestra que el uso del documento ha sido residual y que su principal función ha sido simbólica y de recaudación de fondos para la entidad privada que lo gestiona.",
+          "Con este revés judicial, se cierra otro capítulo de las instituciones paralelas creadas tras los sucesos de 2017. La Generalitat de Cataluña, bajo el actual marco legal, se ha desmarcado de la validez de este carné, centrando sus esfuerzos en la digitalización de la administración autonómica dentro de los cauces normativos vigentes."
         ],
-        "whatHappened": "Se ha demostrado falso el rumor sobre un desplazamiento en vuelo privado del ministro Félix Bolaños tras comprobarse su pasaje comercial.",
-        "whyItMatters": "Refuerza la importancia de cotejar con datos objetivos los contenidos virales destinados a generar controversia política sin fundamento real.",
-        "perspectives": "Los verificadores independientes aportan pruebas documentales fehacientes frente a la propagación de rumores infundados en redes sociales."
+        "whatHappened": "Un tribunal tumba la legalidad del documento de identidad emitido por el organismo de Puigdemont.",
+        "whyItMatters": "Refuerza la competencia exclusiva del Estado en materia de identificación ciudadana y debilita las estructuras del 'procés'.",
+        "perspectives": "La justicia defiende la unidad administrativa; el independentismo lo ve como una limitación a su soberanía simbólica."
       },
       "sources": [
         {
-          "name": "Maldita.es (Verificación)",
-          "bias": "center",
-          "url": "https://maldita.es/desinfo/20261228/el-ministro-felix-bolanos-se-ha-ido-en-avion-privado-de-vacaciones-a-tanger/",
-          "originalTitle": "No, el ministro Félix Bolaños no ha viajado en avión privado a Tánger: lo ha hecho en un vuelo de Iberia"
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/cataluna/2026/12/29/6b32c100e85eceb37a8b4590.html",
+          "originalTitle": "La Justicia tumba el 'DNI catalán', la última \"estructura de Estado\" fallida del 'procés'"
         }
       ]
     },
     {
       "id": "esp-4",
       "category": "espana",
-      "importance": 4,
-      "readMinutes": 3,
+      "importance": 2,
+      "readMinutes": 1,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2d04de9bce27-91932191.png",
+      "verdict": "bulo_desmentido",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b327c5c527c7diseno-sin-titulo-2026-12-28t142016-770-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis económico objetivo apoyado en datos del índice de precios y de negociación colectiva. Refleja la tensión entre el aumento del coste de la vida y el poder adquisitivo de los empleados públicos.",
+      "biasAnalysis": "Verificación de contenido viral. Se identifica claramente como una broma del Día de los Inocentes.",
       "es": {
-        "headline": "La inflación acumulada reduce el poder adquisitivo de los salarios negociados y de la función pública",
-        "summary": "Los incrementos salariales fijados por convenio sufren la presión de los precios, mientras las pensiones y el SMI mantienen sus cláusulas de actualización.",
+        "headline": "Desmentido el supuesto organigrama del nuevo Gobierno que circula en redes",
+        "summary": "Una imagen con el reparto de ministerios entre PP y Vox se vuelve viral, pero se trata de una broma por el 28 de diciembre.",
         "fullArticle": [
-          "El balance económico del ejercicio constata el impacto negativo que el repunte inflacionario ha tenido sobre la capacidad de compra de las rentas del trabajo. Las tensiones geopolíticas internacionales y la escalada energética vinculada a los conflictos en Oriente Medio han vuelto a presionar al alza el coste de la cesta de la compra y de los suministros básicos.",
-          "A pesar de los acuerdos marco firmados entre patronal y sindicatos, el ritmo de incremento de los sueldos pactados en convenio colectivo se ha situado por debajo del IPC general. Este desfase afecta de manera directa a los empleados del sector público y a los trabajadores de la empresa privada cuyos contratos no incluyen cláusulas de salvaguarda salarial.",
-          "En el lado opuesto, las pensiones públicas y el Salario Mínimo Interprofesional (SMI) se han mantenido blindados frente a la perdida de poder adquisitivo gracias a los mecanismos de revalorización automática vinculados a la inflación media, aprobados en las sucesivas reformas legislativas.",
-          "Los agentes sociales prevén reclamar en la mesa de diálogo social de cara al nuevo ejercicio medidas extraordinarias de compensación y una revisión de las tablas retributivas en los sectores más golpeados por el alza del coste de la vida."
+          "Durante las últimas 24 horas, ha circulado con fuerza por WhatsApp y redes sociales una imagen que detallaba el supuesto organigrama del nuevo Gobierno de España. El gráfico asignaba carteras ministeriales específicas a figuras prominentes del Partido Popular y de Vox, generando un intenso debate y reacciones encontradas entre los usuarios.",
+          "Sin embargo, los verificadores de Maldita.es y Newtral han confirmado que se trata de una 'inocentada' publicada originalmente por el portal Electomanía con motivo del 28 de diciembre, Día de los Santos Inocentes. A pesar de la fecha, muchos ciudadanos dieron por válida la información debido al contexto real de negociaciones para la investidura.",
+          "El diseño de la imagen imitaba la estética de los comunicados oficiales de Presidencia del Gobierno, lo que contribuyó a la confusión. Entre los nombramientos ficticios más comentados figuraban ministerios de nueva creación que no han sido planteados en las mesas de negociación reales.",
+          "Se recuerda a los lectores la importancia de verificar la fuente original de este tipo de documentos, especialmente en fechas señaladas por la tradición de las bromas periodísticas en España, para evitar la propagación de desinformación en un clima político sensible."
         ],
-        "whatHappened": "Los salarios negociados y los sueldos de los funcionarios sufren pérdida de capacidad de compra frente a la tasa de inflación.",
-        "whyItMatters": "Afecta al consumo de las familias y a la negociación laboral de cara a los nuevos convenios colectivos.",
-        "perspectives": "Los sindicatos demandan subidas salariales vinculadas a la inflación, mientras el sector empresarial apela a la moderación para no comprometer la competitividad."
+        "whatHappened": "Una lista falsa de ministros se hace pasar por real tras ser publicada como broma.",
+        "whyItMatters": "Muestra la vulnerabilidad de la opinión pública ante noticias falsas que parecen verosímiles por el contexto político.",
+        "perspectives": "Los verificadores actúan para frenar la desinformación; los usuarios suelen compartir estos contenidos sin comprobar la fecha."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
+          "name": "Maldita.es",
           "bias": "center",
-          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/inflacion-doblega-las-subidas-salariales-los-funcionarios-pero-vuelve-dejar-indemnes-pensionistas-smi_7077394_0.html",
-          "originalTitle": "La inflación doblega a las subidas salariales y a los funcionarios, pero vuelve a dejar indemnes a pensionistas y al SMI"
+          "url": "https://maldita.es/desinfo/20261228/esta-imagen-muestra-el-organigrama-del-nuevo-gobierno/",
+          "originalTitle": "Este “organigrama del nuevo Gobierno” es falso: se trata de una inocentada"
         }
       ]
     },
@@ -178,45 +178,45 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de máxima relevancia internacional. La prensa de izquierda enfatiza la ilegalidad internacional de los ataques selectivos de EE. UU. e interroga la falta de aviso al Congreso, mientras analistas económicos de centro abordan las consecuencias sobre el desplome del sistema energético de la isla.",
+      "biasAnalysis": "La cobertura internacional es unánime sobre los hechos, aunque los medios de izquierda enfatizan la ilegalidad del ataque según el derecho internacional, mientras que agencias como la BBC mantienen un tono más descriptivo.",
       "es": {
-        "headline": "Estados Unidos bombardea instalaciones estratégicas en Cuba y desencadena una grave crisis diplomática",
-        "summary": "La Casa Blanca justifica los ataques aéreos por presuntas amenazas de seguridad mientras la administración cubana rompe relaciones diplomáticas.",
+        "headline": "Donald Trump lanza una ofensiva militar contra Cuba y advierte de nuevos ataques",
+        "summary": "Estados Unidos bombardea objetivos estratégicos en la isla alegando razones de seguridad nacional, provocando la condena internacional.",
         "fullArticle": [
-          "El gobierno de los Estados Unidos ha llevado a cabo una serie de ataques aéreos con drones y misiles de precisión contra infraestructuras estratégicas y militares situadas en las inmediaciones del puerto de La Habana. La operación armada ha provocado una inmediata condena internacional y una escalada de tensión sin precedentes en la región del Caribe.",
-          "El presidente estadounidense Donald Trump compareció públicamente para defender la intervención alegando la existencia de presuntos planes para el desarrollo y despliegue de drones de combate por parte del régimen cubano. El mandatario advirtió de que Washington no dudará en ejecutar nuevas acciones militares de mayor envergadura si La Habana decide emprender represalias.",
-          "Por su parte, el presidente cubano Miguel Díaz-Canel calificó los bombardeos de agresión injustificada e ilegal, anunciando la ruptura formal de las relaciones diplomáticas con Estados Unidos. No obstante, las autoridades de la isla han pedido evitar caer en provocaciones directas que puedan desembocar en un conflicto bélico a gran escala.",
-          "En el plano interno estadounidense, destacados legisladores demócratas del Comité de Inteligencia denunciaron no haber sido informados previamente de la incursión armada, cuestionando la base legal constitucional empleada por el Ejecutivo para autorizar una acción ofensiva de estas características sin el aval del Congreso."
+          "En una escalada bélica sin precedentes en la región, las fuerzas armadas de Estados Unidos han llevado a cabo una serie de ataques aéreos contra Cuba durante la madrugada del lunes. El presidente Donald Trump compareció públicamente para confirmar la operación, calificándola como una 'primera fase' necesaria para neutralizar supuestas amenazas de misiles y drones dirigidas contra territorio estadounidense. Trump advirtió que la ofensiva será 'devastadora' si el gobierno de La Habana decide responder militarmente.",
+          "El presidente cubano, Miguel Díaz-Canel, ha calificado la agresión de 'limitada e injustificada', instando a la población a mantener la calma para no dar pretextos que justifiquen una escalada mayor. Según fuentes locales, se han registrado explosiones en puntos estratégicos de la isla, incluyendo instalaciones portuarias y centros de comunicaciones. La comunidad internacional ha reaccionado con rapidez; líderes de la Unión Europea y de América Latina han condenado el uso de la fuerza y han pedido una resolución diplomática inmediata.",
+          "En España, la noticia ha generado una fuerte división política. Mientras que el PSOE y las fuerzas de izquierda exigen el respeto a la legalidad internacional y condenan el bombardeo, el líder de Vox, Santiago Abascal, ha mostrado su apoyo a la acción de Washington como una vía para terminar con la dictadura cubana. Alberto Núñez Feijóo, por su parte, ha mantenido una postura más cauta, pidiendo contención y respeto al derecho internacional para asegurar una transición pacífica en la isla.",
+          "Analistas internacionales sugieren que este ataque busca eliminar la influencia de potencias como Rusia y China en el Caribe, consolidando el control de Washington sobre el continente americano. La asfixia económica impuesta por la Casa Blanca durante todo 2026 ha culminado en esta intervención directa, que deja a la región en una situación de máxima inestabilidad y con el temor de que el conflicto se extienda a otros países aliados de Cuba."
         ],
-        "whatHappened": "Estados Unidos ha ejecutado ataques militares con misiles contra Cuba, desatando una profunda crisis geopolítica y la ruptura diplomática de La Habana.",
-        "whyItMatters": "Supone un punto de inflexión bélico en América Latina con implicaciones de seguridad global y una severa profundización del colapso económico insular.",
-        "perspectives": "Estados Unidos defiende los bombardeos como medida preventiva de seguridad nacional, mientras Cuba y la comunidad internacional cuestionan su legalidad internacional."
+        "whatHappened": "EE.UU. bombardea Cuba en una operación militar que Trump amenaza con ampliar.",
+        "whyItMatters": "Es la mayor crisis militar en el Caribe en décadas y pone a prueba la estabilidad geopolítica global.",
+        "perspectives": "EE.UU. defiende la seguridad nacional; Cuba denuncia una agresión imperialista; la comunidad internacional teme una guerra abierta."
       },
       "en": {
-        "headline": "US Strikes Strategic Military Sites in Cuba, Sparking Major Diplomatic Crisis",
-        "summary": "The White House justifies precision airstrikes citing security threats, while Havana cuts diplomatic ties with Washington.",
+        "headline": "Donald Trump launches military offensive against Cuba and warns of further strikes",
+        "summary": "The United States bombed strategic targets on the island citing national security reasons, sparking international condemnation.",
         "fullArticle": [
-          "The United States military has executed a series of targeted airstrikes using precision missiles and drones against strategic installations near the port of Havana. The armed intervention has drawn immediate international condemnation and triggered an unprecedented escalation of geopolitical friction in the Caribbean.",
-          "US President Donald Trump delivered a public address defending the operation, alleging that the Cuban government was developing advanced military drones and missile hardware. The American leader warned that Washington stands ready to launch further, more devastating military actions if Havana attempts any form of retaliation.",
-          "In response, Cuban President Miguel Díaz-Canel condemned the strikes as an illegal and unprovoked violation of national sovereignty, officially severing diplomatic relations with the United States. However, Cuban leadership urged restraint to avoid provoking a full-scale military conflict.",
-          "Domestically, key Democratic members of the congressional intelligence committees expressed fierce outrage, stating they were not briefed prior to the launch of the strikes and questioning the constitutional authority of the administration to initiate military action without legislative approval."
+          "In an unprecedented military escalation in the region, United States armed forces carried out a series of airstrikes against Cuba in the early hours of Monday. President Donald Trump appeared publicly to confirm the operation, describing it as a necessary 'first phase' to neutralize alleged missile and drone threats directed at U.S. territory. Trump warned that the offensive would be 'devastating' if the Havana government decided to respond militarily.",
+          "Cuban President Miguel Díaz-Canel has called the aggression 'limited and unjustified,' urging the population to remain calm to avoid providing pretexts for further escalation. According to local sources, explosions were recorded at strategic points on the island, including port facilities and communication centers. The international community reacted swiftly; leaders from the European Union and Latin America have condemned the use of force and called for an immediate diplomatic resolution.",
+          "In Spain, the news has generated a strong political divide. While the PSOE and left-wing forces demand respect for international law and condemn the bombing, Vox leader Santiago Abascal has shown support for Washington's action as a way to end the Cuban dictatorship. Alberto Núñez Feijóo, for his part, has maintained a more cautious stance, calling for restraint and respect for international law to ensure a peaceful transition on the island.",
+          "International analysts suggest that this attack seeks to eliminate the influence of powers such as Russia and China in the Caribbean, consolidating Washington's control over the American continent. The economic strangulation imposed by the White House throughout 2026 has culminated in this direct intervention, leaving the region in a state of maximum instability and with fears that the conflict could spread to other Cuban allies."
         ],
-        "whatHappened": "The US military carried out targeted airstrikes in Cuba, prompting Havana to sever diplomatic ties and raising fears of a broader conflict.",
-        "whyItMatters": "It marks a dramatic military escalation in Latin America with severe regional stability and international law implications.",
-        "perspectives": "Washington frame the action as a necessary national defense measure, whereas international observers and Havana label it an illegal act of aggression."
+        "whatHappened": "The U.S. has launched airstrikes on Cuba, with Trump threatening a larger offensive.",
+        "whyItMatters": "This is the most significant military crisis in the Caribbean in decades, threatening global geopolitical stability.",
+        "perspectives": "The U.S. claims national security; Cuba denounces imperialist aggression; the international community fears an all-out war."
       },
       "vocab": [
         {
-          "word": "airstrikes",
-          "meaning": "ataques aéreos / bombardeos"
+          "en": "Airstrikes",
+          "es": "Ataques aéreos"
         },
         {
-          "word": "severing",
-          "meaning": "ruptura / interrupción drástica de relaciones"
+          "en": "Topple",
+          "es": "Derrocar"
         },
         {
-          "word": "retaliation",
-          "meaning": "represalia / respuesta militar"
+          "en": "Restraint",
+          "es": "Contención / Moderación"
         }
       ],
       "sources": [
@@ -224,18 +224,18 @@
           "name": "elDiario.es",
           "bias": "left",
           "url": "https://www.eldiario.es/internacional/trump-amenaza-gobierno-cubano-ataque-fuerza-han-visto-si-responden-bombardeos-eeuu_1_13762425.html",
-          "originalTitle": "Trump amenaza con una ofensiva \"devastadora\" si Cuba responde al bombardeo ilegal y abre la puerta a más ataques \"si no cambia\""
+          "originalTitle": "Trump amenaza con una ofensiva \"devastadora\" si Cuba responde"
         },
         {
-          "name": "The Guardian World",
+          "name": "The Guardian",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
-          "originalTitle": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes"
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+          "originalTitle": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba"
         },
         {
-          "name": "DW World",
+          "name": "DW",
           "bias": "center",
-          "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
+          "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624",
           "originalTitle": "Why Cuba's economy is collapsing"
         }
       ]
@@ -253,58 +253,58 @@
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información contrastada basada en los escrutinios y sondeos independientes de Serbia. Los análisis destacan un vuelco político sin precedentes impulsado por la juventud universitaria.",
+      "biasAnalysis": "Información basada en datos electorales preliminares. El enfoque es neutral y destaca el cambio democrático impulsado por jóvenes.",
       "es": {
-        "headline": "El movimiento estudiantil de Serbia logra una victoria histórica en las elecciones presidenciales",
-        "summary": "El candidato de la plataforma universitaria, Radomir Saičić, supera el 80% de los votos en los comicios presidenciales según los datos preliminares.",
+        "headline": "El movimiento estudiantil de Serbia proclama la victoria en las elecciones presidenciales",
+        "summary": "Radomir Saičić, candidato de la 'Lista Estudiantil', obtiene más del 80% de los votos según datos preliminares.",
         "fullArticle": [
-          "Un movimiento político inédito encabezado por la juventud universitaria de Serbia ha proclamado la victoria en las elecciones presidenciales del país balcánico. Los primeros datos difundidos por los observadores independientes otorgan a la candidatura estudiantil un triunfo incontestable en la cita con las urnas.",
-          "El candidato apoyado por la iniciativa juvenil, el profesor de química Radomir Saičić, habría obtenido más del 83% de los sufragios emitidos, superando ampliamente a las figuras tradicionales de la política serbia que competían en la contienda electoral.",
-          "La jornada de votación transcurrió bajo una altísima participación popular tras meses de continuas movilizaciones ciudadanas contra la corrupción institucional y en favor de reformas en el sistema educativo y la independencia de la judicatura.",
-          "El resultado representa un giro radical en la arquitectura política de la región y abre una fase de incertidumbre institucional sobre la transición del poder y la formación de una nueva estructura gubernamental."
+          "Serbia ha vivido una jornada electoral histórica en la que el movimiento liderado por estudiantes ha logrado una victoria aplastante. Radomir Saičić, profesor de química y rostro visible de la 'Lista Estudiantil', se ha alzado con la presidencia tras obtener el 83,7% de los sufragios, según los datos proporcionados por la encuestadora CRTA. Este resultado supone el fin de la hegemonía de los partidos tradicionales en el país balcánico.",
+          "La campaña de Saičić se centró en la lucha contra la corrupción, la mejora de las condiciones económicas para los jóvenes y la defensa de la independencia judicial. El descontento social, acumulado tras años de crisis, cristalizó en una movilización masiva que llenó las urnas de votos a favor del cambio. Sus rivales, el ex primer ministro Ivica Dacic y el empresario Bogoljub Karic, han quedado muy lejos de disputar el liderazgo.",
+          "Las celebraciones se han extendido por las principales ciudades de Serbia, con miles de personas ondeando banderas y coreando consignas a favor de una nueva era democrática. Los observadores internacionales han destacado la limpieza del proceso, aunque advierten de los enormes retos que afrontará el nuevo presidente para cumplir con las altas expectativas de la población.",
+          "El triunfo de Saičić es visto como un fenómeno inspirador para otros movimientos civiles en Europa del Este. Su llegada al poder promete una reorientación de la política exterior serbia, con un posible acercamiento más decidido a las instituciones europeas y una reforma profunda de las estructuras estatales heredadas de la etapa anterior."
         ],
-        "whatHappened": "La lista estudiantil serbia liderada por el académico Radomir Saičić ha obtenido una contundente victoria en los comicios presidenciales.",
-        "whyItMatters": "Modifica el panorama político en los Balcanes y muestra el peso emergente de los movimientos juveniles frente a las élites tradicionales.",
-        "perspectives": "Los observadores electorales resaltan la legitimidad y la alta movilización ciudadana, mientras la oposición tradicional asimila el histórico vuelco político."
+        "whatHappened": "Un candidato estudiantil gana las elecciones en Serbia con una mayoría abrumadora.",
+        "whyItMatters": "Representa un cambio generacional y político profundo en una región clave de los Balcanes.",
+        "perspectives": "Los jóvenes celebran el fin de la vieja política; los analistas vigilan la estabilidad de la transición."
       },
       "en": {
-        "headline": "Student-Led Movement Achieves Historic Victory in Serbian Presidential Election",
-        "summary": "Academic candidate Radomir Saičić secures over 83% of the vote according to preliminary election monitoring data.",
+        "headline": "Serbia's student-led movement declares victory in presidential election",
+        "summary": "Radomir Saičić, candidate for the 'Student List', secures over 80% of the vote according to preliminary data.",
         "fullArticle": [
-          "A youth-led political movement in Serbia has declared an unprecedented victory in the country's presidential election. Preliminary polling data from independent observers confirms a decisive outcome in favor of the student coalition.",
-          "The candidate endorsed by the university platform, chemistry professor Radomir Saičić, earned over 83% of the votes cast, comfortably defeating veteran political figures and established party leaders.",
-          "Voter turnout reached historical levels following months of nationwide student demonstrations demanding institutional transparency, anti-corruption reforms, and judicial independence.",
-          "The landmark election result disrupts Serbia's political establishment and paves the way for significant governance reforms across the Balkan nation."
+          "Serbia has experienced a historic election day in which the student-led movement achieved a landslide victory. Radomir Saičić, a chemistry professor and the face of the 'Student List', has claimed the presidency after securing 83.7% of the vote, according to data provided by the pollster CRTA. This result marks the end of the traditional parties' hegemony in the Balkan country.",
+          "Saičić's campaign focused on fighting corruption, improving economic conditions for young people, and defending judicial independence. Social discontent, accumulated after years of crisis, crystallized into a massive mobilization that filled the ballot boxes with votes for change. His rivals, former PM Ivica Dacic and businessman Bogoljub Karic, were left far behind.",
+          "Celebrations have spread across Serbia's major cities, with thousands of people waving flags and chanting slogans in favor of a new democratic era. International observers have highlighted the fairness of the process, although they warn of the enormous challenges the new president will face in meeting the high expectations of the population.",
+          "Saičić's triumph is seen as an inspiring phenomenon for other civil movements in Eastern Europe. His arrival in power promises a reorientation of Serbian foreign policy, with a possible more decisive approach to European institutions and a profound reform of the state structures inherited from the previous era."
         ],
-        "whatHappened": "Radomir Saičić, backed by Serbia's student movement, secured a landslide win in the presidential election.",
-        "whyItMatters": "It signals a monumental shift in Balkan politics driven by youth activism and democratic renewal.",
-        "perspectives": "Independent monitors hail the high voter participation, while legacy political figures face sweeping electoral displacement."
+        "whatHappened": "A student candidate wins the Serbian elections with an overwhelming majority.",
+        "whyItMatters": "It represents a profound generational and political shift in a key region of the Balkans.",
+        "perspectives": "Young people celebrate the end of old politics; analysts monitor the stability of the transition."
       },
       "vocab": [
         {
-          "word": "landslide",
-          "meaning": "victoria arrolladora / contundente"
+          "en": "Landslide victory",
+          "es": "Victoria aplastante"
         },
         {
-          "word": "endorced",
-          "meaning": "respaldado / apoyado formalmente"
+          "en": "Social discontent",
+          "es": "Descontento social"
         },
         {
-          "word": "turnout",
-          "meaning": "participación electoral"
+          "en": "Pollster",
+          "es": "Encuestadora"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
+          "name": "BBC News",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
           "originalTitle": "Serbia's student-led movement declares victory in presidential election"
         },
         {
-          "name": "DW World",
+          "name": "DW",
           "bias": "center",
-          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723",
           "originalTitle": "Serbia's student movement declares victory in presidential election"
         }
       ]
@@ -312,75 +312,69 @@
     {
       "id": "int-3",
       "category": "internacional",
-      "importance": 4,
-      "readMinutes": 4,
+      "importance": 3,
+      "readMinutes": 2,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
       "biasDistribution": {
-        "left": 0,
-        "center": 3,
+        "left": 1,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de vertiente tecnológica y geopolítica plenamente confirmada por fuentes del Congreso estadounidense y la Casa Blanca. Analiza la pugna entre la competitividad comercial de EE. UU. y el control militar de semiconductores.",
+      "biasAnalysis": "Relato de sucesos trágicos. Las fuentes coinciden en las cifras y en la detención de los organizadores por negligencia.",
       "es": {
-        "headline": "Aprobada en Estados Unidos la ley de restricción de chips de IA sin la firma explícita de Donald Trump",
-        "summary": "La legislación limita la exportación de microprocesadores de inteligencia artificial a China pero entra en vigor al no ser vetada por el presidente.",
+        "headline": "Al menos 21 muertos en una estampida durante un concierto en Camerún",
+        "summary": "La tragedia ocurrió en el estadio militar de Yaundé antes de la actuación del rapero francés Tiakola.",
         "fullArticle": [
-          "El Congreso de los Estados Unidos ha sacado adelante una norma que endurece severamente los controles a la exportación de componentes de microelectrónica y procesadores de inteligencia artificial con destino al mercado de China.",
-          "La propuesta legislativa ha entrado formalmente en vigor a pesar de la renuncia expresa del presidente Donald Trump a estampar su firma. El mandatario declaró públicamente que la medida resulta desacertada y puede perjudicar la posición comercial de los gigantes tecnológicos estadounidenses.",
-          "A pesar de sus objeciones públicas, la Casa Blanca no ejerció el derecho de veto presidencial, permitiendo que el texto redactado por el poder legislativo alcance rango de ley de forma automática tras cumplirse los plazos constitucionales establecidos.",
-          "Las grandes corporaciones del sector de los semiconductores observan con inquietud la puesta en marcha de estas restricciones, advirtiendo de su impacto negativo en las cadenas globales de suministro y en los ingresos por venta internacional."
+          "Una noche de música y celebración se tornó en tragedia en Yaundé, la capital de Camerún, cuando una estampida humana provocó la muerte de al menos 21 personas. El incidente tuvo lugar en el estadio militar Ngoa-Ekelle, donde miles de seguidores esperaban la actuación del popular rapero franco-congoleño Tiakola. Según las autoridades, el recinto superó ampliamente su capacidad máxima.",
+          "Testigos presenciales relataron escenas de pánico cuando la multitud intentó acceder al estadio a través de entradas estrechas que se convirtieron en trampas mortales. Además de los fallecidos, se han reportado 31 heridos, algunos de ellos en estado crítico. El ministro del Gobierno camerunés ha confirmado que los organizadores del evento han sido detenidos para investigar posibles negligencias en las medidas de seguridad.",
+          "El rapero Tiakola, que goza de una gran popularidad en el mundo francófono, ha expresado su profunda tristeza por lo ocurrido a través de sus redes sociales. El concierto fue cancelado de inmediato mientras los servicios de emergencia trabajaban en la zona para identificar a las víctimas y trasladar a los heridos a los hospitales cercanos.",
+          "Este suceso ha reabierto el debate sobre la seguridad en los grandes eventos públicos en el continente africano. Las autoridades locales han prometido una revisión exhaustiva de los protocolos de gestión de multitudes para evitar que desastres de esta magnitud vuelvan a repetirse en el futuro."
         ],
-        "whatHappened": "Entra en vigor en EE. UU. la nueva ley que frena el traspaso de tecnología de microchips avanzados a China sin la firma formal del presidente.",
-        "whyItMatters": "Reconfigura la guerra tecnológica global de la inteligencia artificial y condiciona la estrategia de fabricantes como Nvidia.",
-        "perspectives": "El Congreso aboga por la seguridad nacional tecnológica mientras la Casa Blanca teme perjuicios para las relaciones comerciales bilaterales."
+        "whatHappened": "Una estampida en un estadio de Camerún deja 21 fallecidos por exceso de aforo.",
+        "whyItMatters": "Pone de relieve las graves carencias en la organización y seguridad de eventos masivos en la región.",
+        "perspectives": "El Gobierno busca responsables legales; los fans denuncian la falta de control en los accesos."
       },
       "en": {
-        "headline": "US AI Chip Export Restrictions Law Enacted Without Trump's Signature",
-        "summary": "New legislation tightening advanced artificial intelligence hardware exports to China takes effect after passing Congress.",
+        "headline": "At least 21 dead in stadium crush during concert in Cameroon",
+        "summary": "The tragedy occurred at the Ngoa-Ekelle military stadium in Yaoundé before a performance by French rapper Tiakola.",
         "fullArticle": [
-          "The United States Congress has enacted strict legislation increasing controls over the export of advanced semiconductor hardware and artificial intelligence chips targeted at the Chinese market.",
-          "The bill formally entered into law despite President Donald Trump declining to sign the document. The US President publicly described the legislation as misguided, arguing it could inflict harm on domestic tech firms and trade relations.",
-          "Notwithstanding his vocal criticism, the White House chose not to exercise its presidential veto power, allowing the congressional bill to automatically take effect upon the expiration of the constitutional timeline.",
-          "Leading semiconductor manufacturers are monitoring the implementation of these export boundaries closely, warning of potential disruptions to global supply networks and international revenue streams."
+          "A night of music and celebration turned into tragedy in Yaoundé, the capital of Cameroon, when a human crush caused the deaths of at least 21 people. The incident took place at the Ngoa-Ekelle military stadium, where thousands of fans were waiting for a performance by the popular French-Congolese rapper Tiakola. According to authorities, the venue far exceeded its maximum capacity.",
+          "Eyewitnesses described scenes of panic as the crowd attempted to enter the stadium through narrow entrances that became death traps. In addition to the deceased, 31 injuries have been reported, some of them in critical condition. A Cameroonian government minister has confirmed that the event organizers have been detained to investigate possible negligence in security measures.",
+          "Rapper Tiakola, who enjoys great popularity in the French-speaking world, expressed his deep sadness over the incident through his social media channels. The concert was immediately canceled as emergency services worked in the area to identify victims and transport the injured to nearby hospitals.",
+          "This event has reopened the debate on safety at large public events across the African continent. Local authorities have promised a thorough review of crowd management protocols to prevent disasters of this magnitude from happening again in the future."
         ],
-        "whatHappened": "A law restricting advanced AI chip sales to China entered into force in the US without the explicit signature of President Trump.",
-        "whyItMatters": "It marks a key strategic turning point in the tech rivalry between Washington and Beijing.",
-        "perspectives": "Lawmakers prioritize national security and technological dominance, whereas executive officials raise concerns regarding commercial fallout."
+        "whatHappened": "A crowd crush at a Cameroon stadium leaves 21 dead due to overcrowding.",
+        "whyItMatters": "It highlights serious deficiencies in the organization and safety of mass events in the region.",
+        "perspectives": "The government is seeking legal accountability; fans denounce the lack of access control."
       },
       "vocab": [
         {
-          "word": "enacted",
-          "meaning": "promulgada / convertida en ley"
+          "en": "Crush",
+          "es": "Estampida / Aplastamiento"
         },
         {
-          "word": "misguided",
-          "meaning": "desacertada / equivocada"
+          "en": "Venue",
+          "es": "Recinto / Lugar del evento"
         },
         {
-          "word": "veto",
-          "meaning": "veto / rechazo presidencial"
+          "en": "Overcrowding",
+          "es": "Hacinamiento / Exceso de aforo"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
+          "name": "BBC News",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Trump says he will not sign bill that puts tight limits on AI chip exports"
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+          "originalTitle": "Organisers detained after 21 die at Tiakola concert crush"
         },
         {
-          "name": "The Verge",
-          "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-          "originalTitle": "Trump refuses to sign tougher AI export control bill — but will let it become law"
-        },
-        {
-          "name": "Xataka",
-          "bias": "center",
-          "url": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump",
-          "originalTitle": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump"
+          "name": "The Guardian",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "originalTitle": "At least 21 die in Cameroon stadium crush"
         }
       ]
     },
@@ -388,77 +382,71 @@
       "id": "vir-1",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/08/28/6a91ea62796d42-39849959.r_d.704-863-13166.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Artículo de análisis sobre cultura digital y propiedad intelectual. Aborda el cierre del repositorio académico de forma objetiva, explicando el conflicto entre la difusión de conocimiento abierto y la recolección masiva de datos por inteligencias artificiales.",
+      "biasAnalysis": "Análisis cultural de tendencias lingüísticas. Es un resumen sociológico de cómo ha cambiado el habla joven en el último año.",
       "es": {
-        "headline": "El cierre forzoso de Anna's Archive desata el debate sobre los derechos de autor y el entrenamiento de las IA",
-        "summary": "El popular repositorio de libros y publicaciones científicas deja de funcionar tras perder el acceso a sus servidores.",
+        "headline": "De 'farmear aura' a 'NPC': las expresiones que han definido el lenguaje en 2026",
+        "summary": "Un repaso a los términos y memes que han saltado de las redes sociales a las conversaciones cotidianas de los jóvenes españoles.",
         "fullArticle": [
-          "El buscador libre de publicaciones académicas y obras literarias conocido como Anna's Archive ha anunciado el cese definitivo de sus operaciones en internet tras perder el control sobre sus servidores principales. La plataforma facilitaba el acceso gratuito a millones de textos protegidos por derechos de autor.",
-          "El cierre de esta biblioteca alternativa ha reavivado una fuerte controversia en la comunidad digital sobre el doble rasero en la gestión del conocimiento online. Diversos usuarios han señalado que mientras estas iniciativas sufren persecuciones judiciales inmediatas, grandes corporaciones tecnológicas recopilan sin trabas esos mismos volúmenes de datos para entrenar modelos de inteligencia artificial.",
-          "El equipo responsable de la plataforma ha confirmado que las presiones legales y el bloqueo de su infraestructura imposibilitan la continuidad del servicio en las condiciones en las que se venía prestando.",
-          "Este suceso refleja las crecientes tensiones en la red entre las reclamaciones de derechos de autor de la industria editorial tradicional y el movimiento en favor del libre acceso universal a la cultura científica."
+          "El año 2026 llega a su fin dejando tras de sí un léxico renovado por la cultura digital y la inteligencia artificial. Expresiones como 'farmear aura' o 'six seven' se han consolidado en el vocabulario de la Generación Z y Alpha, desplazando a términos de años anteriores. Este fenómeno refleja cómo las dinámicas de los videojuegos y las redes sociales moldean la forma en que nos comunicamos.",
+          "Llamar a alguien 'NPC' (personaje no jugable) se ha convertido en una forma común de describir a personas que parecen actuar de forma automática o sin criterio propio. Por otro lado, calificar algo como 'muy IA' ya no solo se refiere a la tecnología, sino a cualquier situación que resulte artificial, perfecta o sospechosamente irreal. El término 'delulu', derivado de 'delusional', sigue usándose para describir un optimismo ciego o fantasioso.",
+          "La rapidez con la que estos términos se propagan a través de plataformas como TikTok hace que el lenguaje evolucione a una velocidad sin precedentes. Lo que hoy es un 'facto' (una verdad absoluta e indiscutible), mañana puede quedar obsoleto. Además, el uso de 'barras' para referirse a frases ingeniosas o con mucho peso intelectual ha saltado del mundo del rap al debate público.",
+          "Este cambio lingüístico no está exento de críticas por parte de sectores más tradicionales, que ven en esta jerga una degradación del idioma. Sin embargo, lingüistas señalan que se trata de una adaptación natural a un entorno cada vez más digitalizado, donde la economía del lenguaje y la referencia constante a la cultura pop son fundamentales para la identidad grupal."
         ],
-        "whatHappened": "Anna's Archive deja de estar accesible tras la pérdida de sus servidores y el aumento de la presión legal contra el sitio.",
-        "whyItMatters": "Evidencia el choque entre las leyes de propiedad intelectual, el acceso digital a la cultura y el uso de datos por grandes empresas tecnológicas.",
-        "perspectives": "Defensores del conocimiento libre critican el sesgo favorable a las empresas de IA, mientras los editores celebran la protección de los derechos de autor."
+        "whatHappened": "Se analiza el glosario de términos virales que han marcado el año 2026 en España.",
+        "whyItMatters": "Ayuda a entender la brecha generacional y cómo internet influye en la evolución del castellano.",
+        "perspectives": "Los jóvenes lo ven como una forma de identidad; los académicos lo observan con curiosidad o escepticismo."
       },
       "sources": [
         {
-          "name": "Xataka Magnet",
+          "name": "20Minutos",
           "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
-          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
-        },
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
-          "originalTitle": "El cierre de Anna's Archive refrenda el internet de dos velocidades: privilegios para la industria, perjuicios para el individuo"
+          "url": "https://www.20minutos.es/cultura/farmear-aura-six-seven-las-palabras-memes-expresiones-que-han-marcado-lenguaje-2026_7075404_0.html",
+          "originalTitle": "De 'farmear aura' a 'six seven': las palabras que han marcado el lenguaje de 2026"
         }
       ]
     },
     {
       "id": "vir-2",
       "category": "viral",
-      "importance": 2,
+      "importance": 3,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b3251b3c04958-85256810.png",
+      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Historia de curioso impacto social provocada por la obsolescencia técnica informática. El enfoque periodístico es neutro y explicativo sobre los fallos de software en la gestión del formato de fechas.",
+      "biasAnalysis": "Noticia sobre derechos de autor y cultura libre. El medio analiza el conflicto entre la industria tecnológica y el acceso a la información.",
       "es": {
-        "headline": "Un error informático en el cálculo de fechas asigna por sistema un año de nacimiento erróneo a un ciudadano de 103 años",
-        "summary": "Un fallo de programación en los registros administrativos interpreta que una persona nacida en 1923 vino al mundo en 2023.",
+        "headline": "Desaparece 'Anna's Archive', la mayor biblioteca pirata de libros de internet",
+        "summary": "El buscador de artículos académicos y libros pierde el acceso a sus servidores, dejando a millones de usuarios sin servicio.",
         "fullArticle": [
-          "Las complicaciones derivadas del diseño de bases de datos antiguas han provocado una singular paradoja administrativa a un ciudadano de 103 años de edad, al que los sistemas informáticos han impedido renovar sus documentos de identidad.",
-          "La causa del problema radica en una omisión de la casilla del siglo en los formularios digitales, lo que lleva a las aplicaciones del organismo oficial a procesar el año de nacimiento 1923 como si se tratara del año 2023.",
-          "Como consecuencia de esta distorsión en el sistema, los algoritmos de verificación rechazan automáticamente las solicitudes de renovación del carné de conducir y visados al determinar que el solicitante es formalmente un menor de tres años.",
-          "Los responsables del área de tecnología de la información han reconocido la incidencia y trabajan en una corrección de código para actualizar el formato de registro en sus servidores."
+          "Anna's Archive, el repositorio que permitía el acceso gratuito a millones de libros y artículos científicos, ha dejado de funcionar de forma repentina. El equipo detrás del proyecto ha comunicado que han perdido el acceso a sus propios servidores, lo que apunta a una acción coordinada por parte de las autoridades o de las grandes editoriales para cerrar el servicio por infracción de derechos de autor.",
+          "Este cierre se produce en un contexto de creciente tensión entre los defensores del acceso libre a la cultura y la industria tecnológica. Curiosamente, mientras se persiguen estas bibliotecas piratas, grandes empresas de inteligencia artificial como Anthropic han sido acusadas de utilizar estos mismos repositorios para entrenar sus modelos de lenguaje, como Claude, sin compensar a los autores.",
+          "La desaparición de Anna's Archive supone un duro golpe para investigadores y estudiantes de todo el mundo que dependían de esta plataforma para acceder a material académico que, de otro modo, se encuentra tras muros de pago inasumibles. El proyecto se basaba en 'espejos' de otras bibliotecas famosas como Library Genesis y Sci-Hub.",
+          "Expertos en cultura digital advierten que este evento refuerza un 'internet de dos velocidades': uno donde las grandes corporaciones pueden utilizar la propiedad intelectual para lucrarse con la IA, y otro donde el individuo tiene cada vez más dificultades para acceder al conocimiento de forma abierta. Se espera que surjan nuevas alternativas en la 'dark web' en los próximos meses."
         ],
-        "whatHappened": "Un ciudadano centenario no puede renovar sus trámites oficiales debido a un bug que interpreta su año de nacimiento como 2023.",
-        "whyItMatters": "Muestra la pervivencia de errores de programación antiguos y la falta de flexibilidad en los sistemas automatizados de tramitación pública.",
-        "perspectives": "La noticia se aborda como una anécdota que pone de manifiesto la necesidad de renovar los sistemas informáticos vetustos."
+        "whatHappened": "El portal Anna's Archive cierra tras perder sus servidores, presumiblemente por presiones legales.",
+        "whyItMatters": "Afecta al acceso global a la literatura y la ciencia, y pone de relieve la hipocresía de la industria de la IA.",
+        "perspectives": "Las editoriales celebran la protección del copyright; los académicos lamentan la pérdida de una herramienta esencial."
       },
       "sources": [
         {
-          "name": "20Minutos Tendencias",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/un-hombre-103-anos-vuelve-su-infancia-por-un-error-informatico-los-sistemas-asumen-que-nacio-2023_7078322_0.html",
-          "originalTitle": "Un hombre de 103 años vuelve a su infancia por un error informático: los sistemas asumen que nació en 2023"
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
+          "originalTitle": "Anna's Archive ha desaparecido de Internet"
         }
       ]
     },
@@ -466,41 +454,41 @@
       "id": "gta-1",
       "category": "gtavi",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg",
+      "verdict": "opinativo",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/28/etnve4new6dncgqs4eohwt-1798481412703.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia contrastada sobre la controversia pública previa al lanzamiento de GTA VI. Se recogen las posturas formales del colectivo sanitario estadounidense y el contexto histórico de protestas contra Rockstar Games.",
+      "biasAnalysis": "Controversia viral en el mundo del gaming. Los medios recogen las declaraciones del actor y la reacción negativa de la comunidad de jugadores.",
       "es": {
-        "headline": "Colectivos de urgencias médicas solicitan a Rockstar eliminar misiones violentas en centros sanitarios en GTA VI",
-        "summary": "El Colegio Americano de Médicos de Urgencias remite una petición formal al estudio para catalogar los hospitales del juego como zonas protegidas.",
+        "headline": "Un actor de GTA VI califica los videojuegos como una 'pérdida de tiempo'",
+        "summary": "Michael Jai White, quien interpreta a Kordell en el juego de Rockstar, afirma que no tiene intención de jugarlo.",
         "fullArticle": [
-          "El Colegio Americano de Médicos de Urgencias (ACEP) ha remitido una carta formal a los directivos de Rockstar Games solicitando modificaciones en el diseño narrativo y jugable de Grand Theft Auto VI de cara a su próximo lanzamiento comercial.",
-          "La asociación profesional requiere expresamente la retirada de cualquier misión ficticia que implique agresiones o uso de armas contra el personal sanitario, proponiendo que los recintos hospitalarios del mapa virtual de Vice City sean configurados como áreas exentas de violencia.",
-          "Esta iniciativa se suma a campañas iniciadas en plataformas de peticiones en las que miles de firmantes piden al estudio adaptar ciertos contenidos para evitar la banalización de situaciones de violencia en entornos de asistencia médica.",
-          "Por el momento, ni la desarrolladora ni la matriz Take-Two Interactive han emitido respuesta oficial, en la línea habitual de la compañía ante las continuas polémicas del sector del entretenimiento electrónico."
+          "Michael Jai White, el veterano actor conocido por sus papeles en 'Spawn' y 'El Caballero Oscuro', ha generado una gran polémica en la comunidad de jugadores tras sus recientes declaraciones sobre Grand Theft Auto VI. White, que presta su voz y apariencia al personaje de Kordell en el esperadísimo título de Rockstar Games, ha afirmado que considera que jugar a videojuegos es 'la definición de tiempo perdido'.",
+          "En una entrevista, el actor explicó que, a pesar de haber trabajado durante años en el proyecto y de reconocer el beneficio económico que le reporta, no encuentra ningún valor personal en la actividad de jugar. 'No le veo el beneficio. Para mí, es tiempo que podría estar usando en algo productivo', señaló White, provocando una oleada de críticas en redes sociales por parte de fans que consideran sus palabras un desprecio al medio.",
+          "No es la primera vez que un actor de doblaje o captura de movimiento se distancia del producto final, pero la magnitud de GTA VI hace que cualquier comentario negativo cobre una relevancia inusitada. La comunidad ha recordado que la industria del videojuego es hoy más grande que la del cine y la música combinadas, y que su trabajo en el juego es precisamente lo que muchos consideran arte.",
+          "Rockstar Games no ha emitido ningún comunicado oficial al respecto. Mientras tanto, el debate sobre si el gaming es un entretenimiento legítimo o una pérdida de tiempo ha vuelto a la primera línea, justo cuando el juego se prepara para batir todos los récords de ventas en su lanzamiento."
         ],
-        "whatHappened": "Una asociación de médicos de urgencias ha solicitado por carta a Rockstar que modifique las misiones que afectan a hospitales en GTA VI.",
-        "whyItMatters": "Refleja el permanente escrutinio público e institucional sobre el nivel de violencia y la representación de servicios esenciales en videojuegos de gran impacto.",
-        "perspectives": "Los profesionales sanitarios abogan por proteger la imagen de los centros asistenciales mientras la comunidad de jugadores defiende la libertad creativa de la saga."
+        "whatHappened": "El actor Michael Jai White critica el hobby de los videojuegos a pesar de participar en GTA VI.",
+        "whyItMatters": "Muestra la desconexión que a veces existe entre los profesionales de la actuación y la cultura del gaming.",
+        "perspectives": "El actor defiende su visión personal del tiempo; los jugadores lo ven como una falta de respeto a su pasión y trabajo."
       },
       "sources": [
         {
-          "name": "IGN Games",
+          "name": "Vandal",
           "bias": "center",
-          "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
-          "originalTitle": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar"
+          "url": "https://vandal.elespanol.com/noticia/2026362023/para-mi-jugar-a-un-videojuego-es-la-definicion-de-perder-el-tiempo-un-actor-de-gta-6-se-niega-jugarlo/",
+          "originalTitle": "Un actor de GTA 6 se niega a jugarlo: 'Para mí, jugar a un videojuego es la definición de perder el tiempo'"
         },
         {
-          "name": "3DJuegos",
+          "name": "IGN",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/hay-38-000-personas-cabreadas-gta-6-exigen-a-rockstar-cambiar-mision-pedir-disculpas-trivializar-violencia",
-          "originalTitle": "Hay 38.000 personas enfadadas con GTA 6. Exigen a Rockstar cambiar una misión y pedir disculpas por \"trivializar la violencia\""
+          "url": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
+          "originalTitle": "GTA 6 Actor Calls Gaming 'Wasted Time'"
         }
       ]
     },
@@ -511,38 +499,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/28/2026122817331052_1.jpg",
+      "imageUrl": "https://i.blogs.es/efcbf4/gta-6/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia destacada del sector de videojuegos al no haber una segunda novedad exclusiva de GTA VI. Es una promoción oficial verificable en la plataforma Epic Games Store.",
+      "biasAnalysis": "Información sobre peticiones sociales y rumores técnicos. El enfoque es equilibrado, separando las demandas de grupos profesionales de los rumores de lanzamiento.",
       "es": {
-        "headline": "La plataforma Epic Games Store ofrece de forma gratuita el título 'Alien Isolation' para PC",
-        "summary": "El aclamado videojuego de terror y supervivencia se puede reclamar sin coste en la tienda digital dentro de la campaña navideña.",
+        "headline": "Médicos de urgencias piden a Rockstar eliminar misiones violentas en hospitales",
+        "summary": "El Colegio Americano de Médicos de Emergencias solicita que los centros sanitarios sean 'zonas protegidas' en GTA VI.",
         "fullArticle": [
-          "Dentro de su tradicional campaña de regalos diarios con motivo de las festividades de fin de año, la tienda digital Epic Games Store ha puesto a disposición de los usuarios de PC el título de culto 'Alien Isolation'.",
-          "El título desarrollado por Creative Assembly está considerado uno de los referentes del género de terror psicológico y supervivencia de la última década por su ambientación inmersiva y la compleja inteligencia artificial del antagonista.",
-          "Los jugadores podrán añadir el título a sus bibliotecas digitales de forma permanente sin desembolsar importe alguno hasta que expire la ventana temporal fijada por la plataforma de distribución.",
-          "La iniciativa forma parte de la estrategia promocional de la compañía para incrementar el tráfico de usuarios en su catálogo de juegos durante las semanas de mayor consumo navideño."
+          "La polémica siempre ha sido una compañera de viaje para la saga Grand Theft Auto, y la sexta entrega no es una excepción. En esta ocasión, el American College of Emergency Physicians (ACEP) ha enviado una carta formal a Rockstar Games solicitando la eliminación de misiones que impliquen violencia contra trabajadores sanitarios o dentro de entornos hospitalarios en la ciudad ficticia de Vice City.",
+          "Los médicos argumentan que, en un contexto de aumento real de las agresiones en los servicios de urgencias, el juego podría 'trivializar' esta violencia. Piden que los hospitales sean designados como 'entornos protegidos' donde el jugador no pueda ejercer acciones bélicas. Esta petición se suma a la de otros colectivos que ya han mostrado su malestar por el realismo extremo de ciertas escenas del tráiler.",
+          "Paralelamente, el mundo técnico bulle con rumores sobre la versión de PC. Según las últimas filtraciones, Rockstar podría permitir una primera toma de contacto con el juego en ordenadores durante el CES 2027, con un lanzamiento previsto para el 1 de enero de ese mismo año. Esto rompería la tradición de la compañía de retrasar un año la versión de compatibles respecto a las consolas.",
+          "Mientras Rockstar guarda silencio, la expectación por el juego sigue en niveles máximos. La mezcla de demandas sociales por la sensibilidad del contenido y el ansia de los usuarios por conocer detalles técnicos define el clima previo al lanzamiento más importante de la década en la industria del entretenimiento."
         ],
-        "whatHappened": "Epic Games regala el videojuego 'Alien Isolation' dentro de sus promociones de fin de año para PC.",
-        "whyItMatters": "Permite a los aficionados al videojuego conseguir uno de los títulos más aclamados del género de forma totalmente gratuita.",
-        "perspectives": "Información puramente promocional y de actualidad del entretenimiento digital."
+        "whatHappened": "Médicos piden menos violencia en hospitales dentro del juego mientras surgen rumores sobre la versión de PC.",
+        "whyItMatters": "Refleja el impacto social de los videojuegos y la presión sobre los desarrolladores para autorregularse.",
+        "perspectives": "Los médicos buscan concienciación social; los jugadores defienden la libertad creativa y la ficción."
       },
       "sources": [
         {
-          "name": "Vandal",
+          "name": "IGN",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026362021/el-mejor-juego-de-alien-ya-puede-ser-tuyo-gratis-y-para-siempre-epic-games-store-regala-alien-isolation/",
-          "originalTitle": "El mejor juego de Alien ya puede ser tuyo gratis y para siempre: Epic Games Store regala Alien Isolation"
+          "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+          "originalTitle": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6"
         },
         {
-          "name": "3DJuegos",
+          "name": "Geeknetic",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/alien-isolation/noticias/buen-regalo-para-pc-te-gusta-terror-date-prisa-reclama-nuevo-juego-gratis-epic-games-porque-pasaras-grande-alien-isolation",
-          "originalTitle": "¡Regalo para PC! Si te gusta el terror, date prisa y reclama el nuevo juego gratis de Epic Games porque lo pasarás en grande con Alien: Isolation"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDVOSHdUdlU2cHpleWoxX3czd0t0WmN6NzhIVEZPOUlOV1A0VXg4ZE44UDE2dEh1SzZYdEhMYmdsd1pSTXJ3N0llbUNGYXBmZ2FrQlRFTGZGdUNVSi03dEpmOEFoWm1ab2ZsWmYwZTZaQ0F4dzlsQlhGb1doUXROaGM0TWZPNkk3Rk5QVEEzMU1MbDBMODNEQ3gyNnZSY0RSZFpidmhkYmpQZHlsYmtZ?oc=5",
+          "originalTitle": "El GTA VI llegará a PC el 1 de enero"
         }
       ]
     },
@@ -552,69 +540,69 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "verdict": "opinativo",
+      "imageUrl": "https://i.blogs.es/5759a2/original/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia tecnológica basada en comunicados de ciberseguridad. Relata de manera objetiva la interrupción de servicios informáticos en un gigante editorial académico tras un ciberataque.",
+      "biasAnalysis": "Reflexión filosófica de un líder tecnológico. El medio analiza el cambio de discurso en Microsoft hacia una visión más humanista y cauta de la IA.",
       "es": {
-        "headline": "Un ciberataque masivo paraliza las plataformas digitales de la editorial científica Springer Nature",
-        "summary": "Revistas de prestigio mundial como 'Nature' llevan varios días fuera de servicio tras la suspensión preventiva de sus sistemas de red.",
+        "headline": "Satya Nadella cuestiona si la IA realmente mejorará la vida de las personas",
+        "summary": "El CEO de Microsoft reflexiona sobre el impacto social de la tecnología y advierte sobre la caída de barreras para los ciberataques.",
         "fullArticle": [
-          "El grupo editorial Springer Nature, una de las mayores corporaciones de difusión de literatura científica del mundo, ha sufrido un importante ciberataque que mantiene inaccesibles sus principales portales digitales desde el pasado 24 de diciembre.",
-          "Como consecuencia del incidente de seguridad informática, las plataformas de consulta académica de revistas referentes como 'Nature' y 'BioMed Central' se encuentran fuera de línea, impidiendo la descarga de artículos de investigación y el envío de manuscritos.",
-          "Los equipos técnicos de la firma informaron de que se procedió a la desconexión preventiva de parte de sus servidores como medida de contención para salvaguardar las bases de datos y la integridad del material científico almacenado.",
-          "La empresa no ha detallado por el momento si se ha producido una filtración no autorizada de datos de usuarios o investigadores, limitándose a comunicar que prosiguen las labores de restauración gradual de la infraestructura informatica."
+          "Satya Nadella, el hombre que ha liderado la transformación de Microsoft hacia la inteligencia artificial, ha sorprendido recientemente con una serie de reflexiones filosóficas en sus redes sociales. El directivo se ha preguntado abiertamente si 'todo esto hará realmente que la gente viva mejor', marcando un tono inusualmente cauteloso para un líder de Silicon Valley.",
+          "Nadella ha expresado su preocupación por cómo la IA está facilitando la proliferación de ciberataques. Según sus palabras, 'la barrera para lanzar ataques informáticos se ha desplomado', permitiendo que actores malintencionados utilicen herramientas generativas para comprometer sistemas con una facilidad nunca antes vista. Esta advertencia llega tras una oleada de incidentes que han afectado a instituciones como la Agencia Tributaria y Booking en España.",
+          "A pesar de estas dudas, Microsoft sigue apostando fuerte por la integración de Copilot en todos sus servicios. Nadella insiste en que el objetivo final debe ser el 'empoderamiento humano', pero reconoce que la industria debe ser más consciente de las consecuencias no deseadas de una automatización masiva. El debate sobre la ética y la utilidad real de la IA se traslada así de los foros académicos a los despachos de las grandes corporaciones.",
+          "Estas declaraciones coinciden con un momento de escrutinio global sobre el consumo energético de los centros de datos necesarios para la IA y el impacto en el mercado laboral. La visión de Nadella sugiere que 2027 será un año de reevaluación, donde la eficacia tecnológica deberá demostrar también un beneficio social tangible para mantener la confianza de los usuarios."
         ],
-        "whatHappened": "Las webs del grupo científico Springer Nature quedan inaccesibles por un ataque informático sufrido en fechas navideñas.",
-        "whyItMatters": "Bloquea el trabajo de miles de investigadores y universidades en todo el mundo que requieren consultar publicaciones científicas.",
-        "perspectives": "Expertos en seguridad subrayan la vulnerabilidad de las plataformas de datos académicos frente al incremento de agresiones informáticas."
+        "whatHappened": "El CEO de Microsoft muestra dudas sobre el beneficio real de la IA para la humanidad.",
+        "whyItMatters": "Es un cambio de narrativa significativo en una de las empresas que más impulsa esta tecnología.",
+        "perspectives": "Nadella busca un equilibrio entre innovación y ética; los críticos ven en esto una maniobra de relaciones públicas ante posibles regulaciones."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-          "originalTitle": "Springer Nature’s websites have been offline for days after a cyberattack"
+          "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+          "originalTitle": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\""
         }
       ]
     },
     {
       "id": "tec-2",
       "category": "tecnologia",
-      "importance": 4,
-      "readMinutes": 3,
+      "importance": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/8b1122/ambar-/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/b6e979/gusano-de-arena-dune/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Artículo de divulgación paleontológica basado en hallazgos científicos en la provincia de León. Presenta datos verificados sobre el origen geológico de la península ibérica.",
+      "biasAnalysis": "Noticia de divulgación científica. Se centra en la aplicación práctica de la robótica inspirada en la ciencia ficción.",
       "es": {
-        "headline": "Descubren en León el ámbar fósil más antiguo de la península ibérica con 300 millones de años de antigüedad",
-        "summary": "Investigadores hallan en tres municipios leoneses muestras de resina del Carbonífero con un desconcertante parecido químico con depósitos de Sumatra.",
+        "headline": "Científicos suizos crean un robot excavador inspirado en los gusanos de 'Dune'",
+        "summary": "Investigadores de la ETH Zúrich desarrollan una máquina capaz de explorar el subsuelo mientras analiza la composición del terreno.",
         "fullArticle": [
-          "Un equipo de investigación geológica ha localizado en la provincia de León los yacimientos de ámbar más antiguos documentados hasta la fecha en la península ibérica, con una datación científica estimada en 300 millones de años de antigüedad.",
-          "Las muestras fueron obtenidas en las localidades de Vegacervera, Garaño y una tercera ubicación de la montaña leonesa. El hallazgo retrocede en casi 200 millones de años el registro de resinas fósiles que se conocía en la región, asociadas habitualmente al periodo Cretácico.",
-          "El análisis espectrométrico de las resinas del Carbonífero ha revelado una composición química inusualmente compleja que guarda similitudes analíticas con el ámbar que se extrae actualmente en la isla de Sumatra, lo que ofrece valiosos datos sobre la vegetación de la era paleozoica.",
-          "Este descubrimiento científico abre nuevas vías para comprender la evolución de las plantas resinosas antiguas y los procesos paleoambientales que tuvieron lugar antes de la formación definitiva de los continentes actuales."
+          "La ciencia ficción ha vuelto a servir de inspiración para la ingeniería de vanguardia. Un equipo de investigadores de la prestigiosa universidad ETH Zúrich ha presentado un robot diseñado para desplazarse por el subsuelo imitando el movimiento de los icónicos gusanos de arena de la saga 'Dune'. Esta máquina es capaz de excavar de forma autónoma y realizar análisis químicos del suelo en tiempo real.",
+          "A diferencia de los métodos de excavación tradicionales, que suelen ser invasivos y lentos, este robot utiliza un sistema de propulsión segmentado que le permite avanzar a través de sedimentos densos con una resistencia mínima. Su principal aplicación será la exploración de entornos peligrosos o de difícil acceso, como zonas con contaminación industrial o incluso el subsuelo de otros planetas en futuras misiones espaciales.",
+          "El robot incorpora sensores avanzados que detectan minerales y niveles de humedad, enviando los datos de forma inalámbrica a la superficie. Los científicos destacan que este avance podría revolucionar la arqueología y la geología, permitiendo mapear estructuras enterradas sin necesidad de realizar grandes zanjas o perforaciones que dañen el entorno.",
+          "Este proyecto es un ejemplo de cómo la biomimética —la ciencia que imita los modelos de la naturaleza— combinada con la imaginación literaria puede dar lugar a soluciones tecnológicas disruptivas. El 'gusano de Zúrich' comenzará sus pruebas de campo en entornos desérticos a principios de 2027."
         ],
-        "whatHappened": "Científicos hallan en la provincia de León restos de ámbar de hace 300 millones de años, los más antiguos registrados en España.",
-        "whyItMatters": "Permite reconstruir los ecosistemas y la flora prehistórica existentes en el suroeste de Europa mucho antes de la aparición de los dinosaurios.",
-        "perspectives": "La comunidad científica destaca el enorme valor paleontológico del yacimiento leonés para los estudios de paleobotánica global."
+        "whatHappened": "Desarrollan un robot que imita a los gusanos de Dune para explorar el subsuelo.",
+        "whyItMatters": "Permite una exploración geológica y arqueológica mucho más eficiente y menos destructiva.",
+        "perspectives": "La comunidad científica celebra el avance en robótica blanda; los geólogos ven una herramienta revolucionaria para el análisis de suelos."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/ecologia-y-naturaleza/hemos-encontrado-ambar-antiguo-peninsula-iberica-leon-tiene-300-millones-anos-parecido-quimico-desconcertante-sumatra",
-          "originalTitle": "Hemos encontrado el ámbar más antiguo de la península ibérica en León. Tiene 300 millones de años y un parecido químico desconcertante con el de Sumatra"
+          "url": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
+          "originalTitle": "Los gusanos de arena de “Dune” ya tienen su versión real"
         }
       ]
     },
@@ -622,41 +610,38 @@
       "id": "dep-1",
       "category": "deportes",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 1,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/XD3SI5P7QBGDFNRVRQF5PO2QH4.jpg?auth=2cae20f7db3a25fa0e2ddb4e49ecbb64326746b78a016723aff05dcef3a7f546",
+      "imageUrl": "https://e01-xlk-ue-marca.uecdn.es/files/article_main_microformat/uploads/2026/12/23/6b2baa4f20502.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo neutro centrado en los eventos internacionales del día en Dubái y los torneos de exhibición de tenis de fin de año.",
+      "biasAnalysis": "Resumen de actualidad deportiva. Se centra en los movimientos de mercado y resultados de cantera con un tono neutral.",
       "es": {
-        "headline": "Dubái acoge la gala de los Globe Soccer Awards mientras el tenis de élite disputa el Six Kings Slam",
-        "summary": "Estrellas del fútbol mundial se reúnen en Emiratos Árabes mientras Carlos Alcaraz se mide a Lorenzo Musetti en las semifinales de la cita de exhibición.",
+        "headline": "Rodri apunta al Barça mientras la cantera del Real Madrid brilla en Europa",
+        "summary": "El centrocampista madrileño expresa su deseo de ganar la Champions con el club azulgrana; los gemelos Mateo lideran el triunfo blanco ante la Juve.",
         "fullArticle": [
-          "La actualidad deportiva de este 28 de diciembre tiene su epicentro de atención en el golfo Pérsico, donde se celebran de forma simultánea grandes citas de relieve internacional aprovechando la pausa invernal de muchas competiciones europeas.",
-          "En Dubái se celebra la gala anual de entrega de los premios Globe Soccer Awards, con la presencia de figuras destacadas del panorama futbolístico global como Cristiano Ronaldo y Kylian Mbappé, quienes mantuvieron encuentros públicos durante la entrega de distinciones a los mejores deportistas de la temporada.",
-          "Por su parte, el tenis profesional centra las miradas en el choque de semifinales del Six Kings Slam, el torneo que enfrenta al español Carlos Alcaraz contra el italiano Lorenzo Musetti por un puesto en la final de la competición.",
-          "En el plano del baloncesto europeo, los clubes ultiman sus movimientos de plantilla ante el cierre inminente del mercado de fichajes de la Euroliga previo al inicio de la segunda vuelta de la fase regular."
+          "El mercado de fichajes de invierno se calienta con las declaraciones de Rodri, quien ha dejado entrever su fichaje por el FC Barcelona con el objetivo de conquistar la Liga de Campeones. Por otro lado, en el ámbito de la cantera, el Real Madrid ha logrado una importante victoria en semifinales de un torneo internacional juvenil frente a la Juventus, con una actuación destacada de los gemelos Mateo. Mientras tanto, el Atlético de Madrid celebra los 15 años de la era Simeone, consolidando un legado de estabilidad y éxitos para el club rojiblanco."
         ],
-        "whatHappened": "Jornada deportiva marcada por los premios internacionales de fútbol en Dubái y el partido de exhibición entre Alcaraz y Musetti.",
-        "whyItMatters": "Reúne a las grandes figuras del deporte internacional durante las fechas navideñas previas a la reanudación de los campeonatos de liga.",
-        "perspectives": "Cobertura periodística estándar de eventos deportivos y galas internacionales."
+        "whatHappened": "Rodri suena para el Barça y el Real Madrid juvenil destaca en competición europea.",
+        "whyItMatters": "Marca las tendencias del mercado de fichajes y el futuro de las grandes estrellas del fútbol español.",
+        "perspectives": "El barcelonismo se ilusiona con un refuerzo de lujo; el madridismo presume de su prolífica cantera."
       },
       "sources": [
         {
-          "name": "AS Deportes",
+          "name": "Marca",
           "bias": "center",
-          "url": "https://as.com/futbol/globe-soccer-awards-en-directo-gala-y-premiados-en-vivo-f202612-d/",
-          "originalTitle": "Globe Soccer Awards, en directo: gala y premiados en vivo"
+          "url": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
+          "originalTitle": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\""
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/tenis/mas_tenis/alcaraz-musetti-en-directo-semifinales-del-six-kings-slam-hoy-en-vivo-online-f202612-d/",
-          "originalTitle": "Alcaraz - Musetti, en directo: semifinales del Six Kings Slam hoy en vivo online"
+          "url": "https://as.com/futbol/primera/la-juve-tratara-de-frenar-en-semis-a-un-madrid-que-golea-y-el-betis-a-un-psg-que-asusta-f202612-n/",
+          "originalTitle": "La Juve tratará de frenar en semis a un Madrid que golea"
         }
       ]
     }
