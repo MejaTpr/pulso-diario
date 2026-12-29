@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T15:24:32.271Z",
-  "dailyDigest": "El panorama político nacional está marcado por el encargo del Rey a Alberto Núñez Feijóo para formar Gobierno tras la ronda de consultas, mientras se intensifican las fricciones con Vox en materia exterior. En la escena internacional, el Congreso de Estados Unidos intenta limitar los poderes de guerra de la Administración Trump tras sus acciones militares en Cuba.",
+  "generatedAt": "2026-12-29T22:58:16.136Z",
+  "dailyDigest": "Felipe VI designa formalmente a Alberto Núñez Feijóo como candidato a la presidencia, fijando el debate de investidura para los días 12 y 13 de enero tras recabar una mayoría de 186 apoyos parlamentarios. En el ámbito internacional, el ataque militar de Estados Unidos sobre Cuba desata una intensa sesión de condena en la ONU y tensiona el debate exterior de los partidos españoles.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,50 +10,44 @@
       "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/AEJVKLRTGZDJLJO7W5N7KESUZQ.jpg?auth=9e41bcdc7657bb231661857ab1cdd53acccec363bf8e9bf04e69fd67a14bff0a",
+      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/29/reyfeijoo-k8YF-U401102595912hUE-1200x840@diario_abc.jpg",
       "biasDistribution": {
         "left": 2,
-        "center": 2,
+        "center": 1,
         "right": 2
       },
-      "biasAnalysis": "La designación institucional del candidato a la investidura es un hecho incontestable. Los medios de izquierda enfatizan el secretismo de los acuerdos con Vox y las presiones sobre el calendario, mientras la prensa de derecha recalca la legitimidad y la premura por constituir un Ejecutivo estable.",
+      "biasAnalysis": "La designación real es un hecho institucional plenamente contrastado. Mientras la prensa conservadora destaca la solidez aritmética de los 186 escaños comprometidos y la normalidad institucional, los medios progresistas enfatizan el hermetismo de las negociaciones y la total subordinación a las exigencias de Vox.",
       "es": {
-        "headline": "El Rey propone a Alberto Núñez Feijóo como candidato a la Presidencia del Gobierno",
-        "summary": "Felipe VI encomienda al líder del Partido Popular la formación de un nuevo Ejecutivo tras concluir la ronda de consultas institucionales en el Palacio de la Zarzuela.",
+        "headline": "El Rey designa a Feijóo candidato a la investidura con el pleno fijado para el 12 y 13 de enero",
+        "summary": "El líder del Partido Popular cuenta con el respaldo comprometido de 186 diputados tras sumar a Vox y UPN, superando el umbral de la mayoría absoluta.",
         "fullArticle": [
-          "El Rey Felipe VI ha designado formalmente este martes al presidente del Partido Popular, Alberto Núñez Feijóo, como candidato para someterse al debate de investidura y optar a la Presidencia del Gobierno. La decisión fue comunicada a la presidenta del Congreso de los Diputados, Cayetana Álvarez de Toledo, tras finalizar la habitual ronda de contactos institucionales con las distintas fuerzas políticas parlamentarias.",
-          "El candidato popular acude al trámite tras asegurar el respaldo de 186 diputados en la Cámara Baja, una cifra que supera en diez escaños la mayoría absoluta requerida. Este bloque de apoyos está integrado por los representantes de su propia formación, la totalidad del grupo parlamentario de Vox y el diputado de Unión del Pueblo Navarro (UPN).",
-          "Tras aceptar el encargo del monarca, Feijóo ha trasladado su intención de acortar los plazos institucionales y celebrar el debate de investidura durante la semana del 11 al 15 de enero. No obstante, las negociaciones de fondo entre el Partido Popular y Vox continúan su curso bajo un clima de hermetismo sobre la composición del futuro Gabinete.",
-          "Por su parte, los partidos de la oposición y las formaciones nacionalistas e independentistas han manifestado su rechazo tajante a la candidatura de Feijóo. Desde el PSOE se tachan de inestables y retrógrados los hipotéticos pactos de coalición, mientras algunas fuerzas minoritarias denunciaron los recientes ajustes de representación aprobados en la Cámara."
+          "El rey Felipe VI ha formalizado este martes el encargo a Alberto Núñez Feijóo para someterse a la sesión de investidura como presidente del Gobierno. La presidenta del Congreso de los Diputados, Cayetana Álvarez de Toledo, anunció de inmediato la convocatoria del debate parlamentario para los días 12 y 13 de enero, atendiendo a la solicitud formulada por el propio líder popular.",
+          "La designación se produce tras concluir la preceptiva ronda de consultas en el Palacio de la Zarzuela, en la que el monarca constató que Feijóo aglutina el respaldo explícito de 186 diputados de la Cámara Baja. Este bloque, integrado por los parlamentarios del Partido Popular, Vox y Unión del Pueblo Navarro, rebasa con diez sufragios el límite de la mayoría absoluta requerido para superar la votación en primera vuelta.",
+          "Desde las filas de Vox, Santiago Abascal ratificó públicamente su apoyo incondicional para desalojar al Ejecutivo precedente, si bien mantuvo la incógnita sobre si su formación entrará a formar parte de un gabinete de coalición. En paralelo, la portavoz de la gestora del PSOE, Francina Armengol, confirmó el voto frontalmente contrario de su grupo y criticó duramente la falta de transparencia del pacto de gobernabilidad en ciernes.",
+          "Con la fecha ya señalada en el calendario legislativo, los equipos negociadores de PP y Vox aceleran los contactos técnicos y programáticos para perfilar la estructura del futuro Ejecutivo y acordar los primeros decretos del nuevo ciclo político que arrancará a mediados del mes próximo."
         ],
-        "whatHappened": "Felipe VI designó a Alberto Núñez Feijóo candidato a presidir el Gobierno con el aval de 186 escaños (PP, Vox y UPN), fijando la investidura para mediados de enero.",
-        "whyItMatters": "Determina el inicio de la nueva legislatura y la formación de un Ejecutivo tras el acuerdo de gobernabilidad entre el bloque del centro-derecha y la derecha conservadora.",
-        "perspectives": "La izquierda alerta contra la influencia de Vox en la acción de gobierno, mientras que la derecha acusa al Ejecutivo saliente de entorpecer el traspaso de poderes."
+        "whatHappened": "Felipe VI encargó a Alberto Núñez Feijóo formar Gobierno tras constatar una mayoría de 186 diputados; el Congreso celebrará la investidura el 12 y 13 de enero.",
+        "whyItMatters": "El trámite despeja la gobernabilidad de España y asegura el relevo en el Palacio de la Moncloa con una mayoría absoluta asegurada.",
+        "perspectives": "El centro-derecha remarca la estabilidad aritmética del nuevo bloque de investidura, mientras la oposición socialista y los sectores progresistas alertan de un retroceso social y de la opacidad en el reparto de carteras."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
           "url": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
-          "originalTitle": "El Rey encarga la investidura a Alberto Núñez Feijóo"
+          "originalTitle": "El Rey designa a Feijóo como candidato a la investidura"
         },
         {
           "name": "elDiario.es",
           "bias": "left",
           "url": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
-          "originalTitle": "Feijóo presiona a Abascal y pide a Álvarez de Toledo ser investido en la semana del 11 de enero"
+          "originalTitle": "Cayetana Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero"
         },
         {
           "name": "20Minutos Nacional",
           "bias": "center",
           "url": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
-          "originalTitle": "El Rey designa como candidato a la Presidencia a Feijóo, que propone la semana del 11 al 15 de enero para la investidura"
-        },
-        {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-29/abascal-confirma-su-voto-a-favor-de-la-investidura-de-feijoo_4495519/",
-          "originalTitle": "Abascal confirma su voto a favor de la investidura de Feijóo y apuesta por un marco común en política exterior"
+          "originalTitle": "El Rey designa como candidato a la Presidencia a Feijóo y el debate de investidura será el 12 y 13 de enero"
         },
         {
           "name": "El Mundo",
@@ -65,7 +59,7 @@
           "name": "ABC",
           "bias": "right",
           "url": "https://www.abc.es/espana/feijoo-acepta-encargo-rey-pretende-someterse-investidura-20261229152320-nt.html",
-          "originalTitle": "Feijóo acepta el encargo del Rey y quiere someterse a la investidura la semana del 11 de enero"
+          "originalTitle": "Feijóo garantiza que la investidura «saldrá adelante» y asegura que la negociación con Vox «progresa adecuadamente»"
         }
       ]
     },
@@ -76,25 +70,25 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/14/6b201bd66b5702-29801048.r_d.669-395-15000.jpeg",
+      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984879911369.jpg",
       "biasDistribution": {
-        "left": 2,
-        "center": 2,
+        "left": 1,
+        "center": 1,
         "right": 1
       },
-      "biasAnalysis": "Las diferencias ideológicas en materia internacional entre PP y Vox son objetivas. Mientras la izquierda destaca estas discrepancias como muestra de inconsistencia programática, la derecha intenta restar dramatismo encuadrándolo en el debate interno de un futuro acuerdo de gobernabilidad.",
+      "biasAnalysis": "La disparidad doctrinaria en política exterior está documentada por las declaraciones públicas de ambos dirigentes. Los diarios de izquierda inciden en las contradicciones morales y la supuesta sumisión del PP, mientras los periódicos de derecha lo analizan como un escollo habitual de negociación programática entre dos familias ideológicas.",
       "es": {
-        "headline": "Las discrepancias en política exterior tensan el diálogo entre el PP y Vox",
-        "summary": "La intervención militar de Estados Unidos en Cuba expone las marcadas divergencias doctrinarias entre ambas fuerzas conservadoras en plena negociación de gobierno.",
+        "headline": "Las discrepancias sobre política exterior marcan las negociaciones de gobierno entre PP y Vox",
+        "summary": "El reciente ataque militar de Washington en Cuba expone visiones contrapuestas entre el llamamiento de Feijóo a la legalidad internacional y el respaldo explícito de Abascal a Donald Trump.",
         "fullArticle": [
-          "El recrudecimiento de la crisis internacional tras las recientes acciones de Estados Unidos contra Cuba ha sacado a la luz profundas discrepancias en materia diplomática entre Alberto Núñez Feijóo y Santiago Abascal, justo cuando ambas formaciones perfilan su hoja de ruta para la gobernabilidad.",
-          "El líder del Partido Popular apela a la cautela instituyendo como eje la moderación, la defensa explícita del Derecho Internacional y el estricto respeto multilateral, si bien insiste en la necesidad de que la isla avance de manera pacífica hacia una transición democrática plena.",
-          "En marcado contraste, la dirección de Vox respaldó abiertamente la actuación de la Administración estadounidense, fundamentando su postura en la urgencia de debilitar la capacidad operativa del régimen de La Habana y combatir las dictaduras continentales.",
-          "Estas visiones encontradas añaden fricción a la negociación del programa conjunto, extendiendo el desacuerdo a otros bloques de debate internacional como el alcance del compromiso europeo, las relaciones bilaterales con Marruecos o el modelo de alianzas trasatlánticas."
+          "La configuración del futuro Ejecutivo español ha tropezado con su primer desencuentro doctrinal a raíz de los recientes acontecimientos bélicos en el Caribe. Mientras Alberto Núñez Feijóo ha reclamado públicamente contención a la Administración estadounidense y pleno respeto al Derecho Internacional, Santiago Abascal ha celebrado sin reservas la intervención militar sobre instalaciones estratégicas en La Habana.",
+          "Esta discrepancia respecto a Cuba no representa un hecho aislado, sino que refleja fallas tectónicas más profundas entre ambas formaciones. Los negociadores admiten roces significativos en asuntos cardinales de política exterior, tales como el nivel de integración y acatamiento de directivas de la Unión Europea, el marco de relaciones bilaterales con Marruecos o el visto bueno al tratado comercial entre la UE y Mercosur.",
+          "El líder de Vox ha señalado abiertamente que la entrada de sus dirigentes en los ministerios dependerá en buena medida de la ambición transformadora que demuestre el Partido Popular, reconociendo distancias notables en temas geoestratégicos clave. Pese a ello, desde la sede popular de Génova se resta dramatismo al debate y se confía en que los consensos en política interior permitan encauzar el acuerdo.",
+          "Diplomáticos y analistas siguen con cautela la resolución de este pulso, dado que la posición exterior de España, especialmente en su vínculo transatlántico e iberoamericano, podría variar sustancialmente según qué partido asuma la titularidad del Ministerio de Asuntos Exteriores."
         ],
-        "whatHappened": "El ataque estadounidense a Cuba ha evidenciado posiciones contrapuestas entre el PP (que pide prudencia y respeto al derecho internacional) y Vox (que apoya la intervención).",
-        "whyItMatters": "Muestra las dificultades de definir un programa diplomático coherente en el hipotético Ejecutivo de coalición entre ambas fuerzas.",
-        "perspectives": "El PP busca mantener el perfil institucional del Estado, mientras que Vox aboga por un alineamiento ideológico sin matices con Washington."
+        "whatHappened": "Las posturas contrapuestas sobre el bombardeo de EE. UU. a Cuba han dejado al descubierto diferencias de calado diplomático entre el PP y Vox durante sus negociaciones.",
+        "whyItMatters": "Define el rumbo diplomático, comercial y de defensa de España frente a la Unión Europea, Estados Unidos e Iberoamérica en los próximos años.",
+        "perspectives": "Para la izquierda, Feijóo evidencia una falta de liderazgo ante el ala dura de Abascal; desde el centro y la derecha se observa como una negociación compleja pero orientada a preservar la estabilidad institucional."
       },
       "sources": [
         {
@@ -104,22 +98,10 @@
           "originalTitle": "El ataque de EEUU a Cuba evidencia las contradicciones de Feijóo y Abascal en política exterior"
         },
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/opinion/zona-critica/dilema-exterior-feijoo_129_13762210.html",
-          "originalTitle": "El dilema exterior de Feijóo"
-        },
-        {
           "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/feijoo-pide-trump-contencion-respeto-derecho-internacional-cuba-pero-tambien-una-transicion-hacia-democracia-plena_7078374_0.html",
-          "originalTitle": "Feijóo pide a Trump \"contención y respeto\" al Derecho internacional en Cuba, pero también una transición hacia la \"democracia plena\""
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/santiago-abascal-apoya-ataque-estados-unidos-cuba-defiende-cualquier-accion-que-limite-capacidad-ofensiva-regimen_7078342_0.html",
-          "originalTitle": "Santiago Abascal apoya el ataque de Estados Unidos a Cuba y defiende \"cualquier acción que limite la capacidad ofensiva del régimen\""
+          "url": "https://www.20minutos.es/internacional/abascal-apoyara-feijoo-pero-condiciona-su-presencia-gobierno-alcance-cambio-que-este-dispuesto-acometer-pp_7078711_0.html",
+          "originalTitle": "Abascal apoyará a Feijóo pero condiciona su presencia en el Gobierno al \"alcance del cambio\" que esté dispuesto a acometer el PP"
         },
         {
           "name": "El Mundo",
@@ -136,38 +118,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/e5ed5f88-835d-40c1-bb98-0ecbffd05e37_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/E7RPMLJGR5L5RL2GLYG4MW4R7E.jpg?auth=2ec29abc08e9630a1880cf019ce07606718c0844b7f316020e327ffbf0732335",
       "biasDistribution": {
-        "left": 2,
-        "center": 0,
+        "left": 1,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Decisión judicial firme transmitida de forma objetiva basada en la resolución de la Sala Tercera del Tribunal Supremo que desestima integramente las querellas de fraude procesal.",
+      "biasAnalysis": "La información proviene del informe anual emitido por la ONG Caminando Fronteras. Los datos reflejan una estimación meticulosa sobre tragedias en alta mar, ampliamente recogida por medios generalistas de centro e izquierda para alertar sobre la crisis humanitaria en las costas atlánticas.",
       "es": {
-        "headline": "El Tribunal Supremo desestima el recurso de Vox y confirma el resultado electoral en Melilla",
-        "summary": "La Sala de lo Contencioso del alto tribunal concluye que un resultado desfavorable no constituye indicio alguno de fraude o irregularidad en el escrutinio.",
+        "headline": "Más de 5.300 personas perdieron la vida intentando alcanzar las costas españolas durante 2026",
+        "summary": "El informe anual de Caminando Fronteras certifica que la ruta canaria concentra dos tercios de los naufragios, con una víctima mortal contabilizada cada hora y media.",
         "fullArticle": [
-          "La Sala de lo Contencioso-Administrativo del Tribunal Supremo ha desestimado de forma íntegra el recurso contencioso-electoral presentado por Vox contra el escrutinio de las pasadas elecciones generales en la Ciudad Autónoma de Melilla.",
-          "El órgano judicial ha dictaminado que la obtención de unos resultados electorales discrepantes con las expectativas de una candidatura no constituye en absoluto prueba ni indicio válido para sostener acusaciones de irregularidad o alteración del voto.",
-          "Con esta resolución, el Tribunal Supremo avala definitivamente la validez de los cómputos oficiales proclamados en la circunscripción, ratificando las actas de asignación de escaños tanto para el Congreso como para el Senado.",
-          "La resolución pone fin a la vía ordinaria de impugnación, consolidando la legalidad institucional del procedimiento electoral y cerrando el debate legal sobre la representatividad otorgada por los ciudadanos de la ciudad autónoma."
+          "El balance migratorio de 2026 arroja una de las cifras más luctuosas de la última década en las fronteras marítimas de España. De acuerdo con el informe detallado hecho público este martes por la organización no gubernamental Caminando Fronteras, al menos 5.375 personas han fallecido o desaparecido en su intento de alcanzar suelo europeo a través de las distintas rutas marítimas.",
+          "La ruta migratoria hacia el archipiélago canario se consolida de forma indiscutible como el corredor más mortífero del mundo occidental, acumulando 3.893 de las muertes contabilizadas. La mayoría de las embarcaciones precarias partieron desde puntos del litoral de Senegal, Mauritania y Gambia, enfrentándose a travesías de semanas en condiciones oceánicas extremas.",
+          "Asimismo, el informe alerta sobre el incremento de siniestros letales en el área del Estrecho de Gibraltar y las aproximaciones a nado o en lanchas neumáticas hacia Ceuta y Melilla, donde los dispositivos de rescate y seguridad se han visto frecuentemente desbordados ante el deterioro meteorológico.",
+          "Colectivos sociales y organizaciones humanitarias han reiterado su llamamiento a los gobiernos de la Unión Europea para habilitar vías migratorias seguras y reforzar los medios de salvamento marítimo, advirtiendo de que la militarización fronteriza solo desvía los flujos hacia trayectos cada vez más peligrosos."
         ],
-        "whatHappened": "El Tribunal Supremo desestimó el recurso presentado por Vox que cuestionaba los resultados electorales del 29-N en Melilla.",
-        "whyItMatters": "Cierra de manera definitiva la vía judicial sobre los resultados en Melilla y ratifica la validez institucional de los representantes electos.",
-        "perspectives": "El tribunal exige pruebas objetivas para impugnar comicios, desestimando las alegaciones del partido de Santiago Abascal."
+        "whatHappened": "Caminando Fronteras publicó su balance de 2026, cifrando en más de 5.300 las víctimas mortales en las rutas marítimas hacia España.",
+        "whyItMatters": "Muestra la crudeza de la crisis humanitaria en Canarias y el Mediterráneo occidental, condicionando el debate político sobre salvamento y control migratorio.",
+        "perspectives": "Las ONG denuncian la ineficacia y letalidad de las políticas de contención europeas; sectores institucionales recalcan la dificultad técnica de vigilar travesías de miles de millas náuticas."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-29/el-supremo-rechaza-el-recurso-de-vox-por-el-resultado-en-melilla-del-29-n.html",
-          "originalTitle": "El Supremo rechaza el recurso de Vox y valida la victoria del PSOE en Melilla el 29-N"
+          "url": "https://elpais.com/espana/2026-12-29/la-ong-caminando-fronteras-denuncia-que-en-2026-han-muerto-5375-personas-tratando-de-llegar-a-espana.html",
+          "originalTitle": "La ONG Caminando Fronteras denuncia que en 2026 han muerto 5.375 personas tratando de llegar a España"
         },
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/supremo-entierra-acusaciones-pucherazo-vox-melilla_1_13763748.html",
-          "originalTitle": "El Supremo entierra las acusaciones de pucherazo de Vox en Melilla"
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/una-persona-murio-cada-hora-media-intentando-llegar-espana-2026-5-735-victimas-casi-doble-que-ano-anterior_7078691_0.html",
+          "originalTitle": "Una persona murió cada hora y media intentando llegar a España en 2026: 5.735 víctimas, casi el doble que el año anterior"
         }
       ]
     },
@@ -178,38 +160,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b339bd714a79cubanos-piden-a-trump-que-los-libere-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b33f47b5bde2portada-fuerza-delta-falso-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Verificación basada en análisis forense digital y cotejo de fuentes primarias por verificadores independientes (Maldita.es y Newtral). Se desmonta un montaje generado mediante herramientas de IA generativa.",
+      "biasAnalysis": "Verificación técnica incontrovertible realizada por plataformas independientes de comprobación de hechos. Los contenidos analizados recurrieron a montajes de ejercicios antiguos en Texas y metraje sintético para alimentar narrativas polarizantes en redes sociales.",
       "es": {
-        "headline": "Desmentido: El vídeo viral de supuestas manifestaciones multitudinarias en La Habana fue creado con IA",
-        "summary": "Maldita.es y Newtral confirman que la secuencia que circula en redes sociales tras las tensiones internacionales con EE.UU. contiene anomalías visuales e imágenes sintéticas.",
+        "headline": "Desmentidos los vídeos manipulados y generados con IA sobre una invasión militar de Cuba",
+        "summary": "Plataformas de verificación neutralizan bulos virales que empleaban imágenes de maniobras en Texas de 2022 y montajes sintéticos para simular tropas estadounidenses en la isla.",
         "fullArticle": [
-          "Un vídeo ampliamente difundido en diversas plataformas digitales durante las últimas 48 horas, en el que presuntamente se mostraba a miles de ciudadanos marchando por las calles de La Habana para solicitar una intervención internacional, ha sido desmentido de forma tajante por los equipos de verificación de Maldita.es y Newtral.",
-          "El análisis técnico de la pieza audiovisual ha revelado múltiples inconsistencias morfológicas y plásticas típicas de los motores de generación de imagen por inteligencia artificial, tales como extremidades deformadas, rostros desdibujados y pancartas con textos tipográficamente ilegibles.",
-          "Asimismo, los verificadores señalan que otras secuencias reutilizadas de forma engañosa en el mismo contexto corresponden en realidad a protestas pasadas registradas en años anteriores o bien a maniobras de instrucción militar desarrolladas fuera del territorio cubano.",
-          "Las organizaciones de verificación recuerdan la importancia de extremar la cautela y acudir a fuentes fehacientes antes de compartir material gráfico de origen desconocido durante episodios de alta volatilidad geopolítica."
+          "La tensión internacional derivada del ataque militar estadounidense contra un astillero en Cuba ha provocado una inmediata oleada de desinformación en redes sociales. Diversos perfiles difundieron grabaciones en las que supuestamente se apreciaba a soldados de la Fuerza Delta norteamericana desplegándose en La Habana o lanzándose en paracaídas.",
+          "Las investigaciones llevadas a cabo por los equipos de Maldita.es y Newtral han desmontado por completo la veracidad de estos documentos audiovisuales. El vídeo de los paracaidistas corresponde en realidad a unas maniobras militares de entrenamiento efectuadas en Texas en el año 2022, sin relación alguna con el conflicto caribeño.",
+          "Del mismo modo, las piezas que pretendían exhibir supuestas manifestaciones multitudinarias pidiendo la intervención extranjera o explosiones en el centro de la capital cubana resultaron ser recreaciones generadas íntegramente mediante motores de inteligencia artificial, reconocibles por evidentes aberraciones en las extremidades de los transeúntes y cartelería deformada.",
+          "Los verificadores insisten en extremar la prudencia y acudir a canales oficiales contrastados antes de replicar material multimedia de procedencia anónima durante episodios de crisis geopolítica aguda, donde la manipulación informativa se intensifica de forma sistemática."
         ],
-        "whatHappened": "Plataformas de verificación desmintieron un vídeo viral que mostraba supuestas marchas masivas en Cuba a favor de EEUU, demostrando que fue fabricado con IA.",
-        "whyItMatters": "Alerta sobre el creciente uso de herramientas de IA generativa para desinformar a la opinión pública en momentos de crisis internacional.",
-        "perspectives": "Los verificadores insisten en verificar la trazabilidad técnica del contenido multimedia antes de darle difusión."
+        "whatHappened": "Equipos de verificación desmintieron grabaciones virales que atribuían una invasión terrestre en Cuba mediante vídeos antiguos de EE. UU. y recreaciones por inteligencia artificial.",
+        "whyItMatters": "Evita el pánico social y la distorsión del debate público en torno a un conflicto armado de repercusión directa sobre miles de españoles con lazos en Cuba.",
+        "perspectives": "Los verificadores señalan la facilidad con la que agentes de desinformación utilizan herramientas de IA generativa para fabricar relatos bélicos inexistentes durante momentos de incertidumbre internacional."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261229/este-video-muestra-a-miles-de-cubanos-que-salen-a-las-calles-de-la-habana-para-pedir-a-donald-trump-que-libere-el-pais-de-la-dictadura-comunista/",
-          "originalTitle": "No, este vídeo no muestra a miles de cubanos pidiéndole a Trump que libere a Cuba: ha sido generado con IA"
+          "url": "https://maldita.es/desinfo/20261229/este-video-muestra-a-la-fuerza-delta-de-estados-unidos-entrando-en-cuba/",
+          "originalTitle": "No, este vídeo no muestra a la Fuerza Delta de Estados Unidos entrando en Cuba: es un montaje de tres grabaciones que ya circulaban en otros contextos"
         },
         {
           "name": "Newtral (Verificación)",
           "bias": "center",
-          "url": "https://www.newtral.es/celebracion-cuba-estados-unidos/20261229/",
-          "originalTitle": "Este vídeo no muestra celebraciones en las calles de Cuba por el ataque de Estados Unidos"
+          "url": "https://www.newtral.es/explosiones-cuba-ataque-estados-unidos/20261229/",
+          "originalTitle": "Este vídeo de unas explosiones en Cuba y personas huyendo por la calle está hecho con IA"
         }
       ]
     },
@@ -220,128 +202,134 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
       "biasDistribution": {
         "left": 1,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "La tensión institucional entre la Casa Blanca y el Poder Legislativo sobre los límites del poder ejecutivo militar cuenta con amplio consenso fáctico. El sesgo mediático varía en el énfasis puesto en las violaciones del derecho internacional frente a los argumentos de seguridad nacional de Washington.",
+      "biasAnalysis": "Información contrastada a través de las actas de la sesión extraordinaria de las Naciones Unidas. Los despachos internacionales coinciden en reflejar el aislamiento diplomático de la delegación estadounidense ante el rechazo unánime de aliados occidentales y potencias emergentes.",
       "es": {
-        "headline": "El Congreso de EEUU busca restringir las facultades militares de Trump tras los ataques en Cuba",
-        "summary": "Los legisladores demócratas promueven iniciativas presupuestarias y legales para limitar las intervenciones unilaterales del Ejecutivo en el exterior.",
+        "headline": "Aislamiento diplomático de Estados Unidos en el Consejo de Seguridad de la ONU tras su ofensiva en Cuba",
+        "summary": "El secretario general António Guterres y una amplia mayoría de miembros denuncian la vulneración flagrante del Derecho Internacional, mientras Washington insiste en justificar la acción.",
         "fullArticle": [
-          "Líderes de la oposición demócrata en el Congreso de los Estados Unidos han comenzado a promover medidas legislativas acogiéndose a la Ley de Poderes de Guerra (War Powers Act) con el propósito de restringir la capacidad del presidente Donald Trump para ordenar operaciones militares en territorio extranjero sin autorización previa del Capitolio.",
-          "La controversia se ha intensificado tras los recientes ataques aéreos sobre objetivos en Cuba. Diversos parlamentarios denunciaron que las explicaciones ofrecidas por la Administración sobre la amenaza de la isla resultan insuficientes para justificar una acción bélica unilateral.",
-          "Entre las iniciativas planteadas figura la posible retención o congelación de determinadas partidas del presupuesto de defensa destinadas a operaciones ofensivas no autorizadas, así como la exigencia de una comparecencia urgente de los altos mandos del Pentágono.",
-          "Mientras tanto, los aliados internacionales del país muestran una postura fragmentada y prudente, apelando en la mayoría de los casos a la desescalada diplomática y al cumplimiento estricto del derecho internacional para evitar un conflicto de mayor escala en el Caribe."
+          "El Consejo de Seguridad de las Naciones Unidas celebró este martes una sesión de emergencia de alta tensión diplomática en su sede de Nueva York. El motivo central fue el bombardeo ordenado por el presidente Donald Trump contra un astillero en la bahía de La Habana, acción que ha dejado a Estados Unidos en una posición de notable soledad política en la arena internacional.",
+          "El secretario general de la ONU, António Guterres, abrió el debate con una advertencia contundente al manifestar que los ataques armados unilaterales contra territorio soberano constituyen una vulneración directa de la Carta fundacional de las Naciones Unidas. Representantes de potencias como China y Rusia condenaron la operación en términos enérgicos, postura a la que se sumaron con matices diversos aliados tradicionales de Washington.",
+          "En el frente interno estadounidense, la controversia se ha trasladado al Capitolio. La bancada demócrata anunció de inmediato el impulso de un mecanismo legislativo de poderes de guerra para frenar la escalada bélica y amenazó con congelar partidas del presupuesto militar ante la falta de justificaciones creíbles sobre una amenaza inminente.",
+          "Entre la población de la isla caribeña predomina la angustia ante eventuales represalias militares, mientras el gobierno cubano mantiene en estado de alerta a sus fuerzas de defensa y apela a la movilización de la comunidad internacional para frenar una ofensiva a gran escala."
         ],
-        "whatHappened": "Demócratas en el Congreso de EE.UU. promovieron acciones legales para frenar las incursiones militares de la Casa Blanca en Cuba sin la aprobación legislativa.",
-        "whyItMatters": "Reaviva el debate constitucional estadounidense sobre el equilibrio de poderes y el uso de las fuerzas armadas en el exterior.",
-        "perspectives": "La oposición considera ilegales los ataques unilaterales, mientras que defensores de la Administración justifican la intervención como respuesta de seguridad."
+        "whatHappened": "El Consejo de Seguridad de la ONU debatió de urgencia el ataque militar de Washington en Cuba; António Guterres y la comunidad internacional censuraron el bombardeo por violar el Derecho Internacional.",
+        "whyItMatters": "La escalada reabre el riesgo de conflicto directo en el Caribe y debilita el marco jurídico global de no agresión entre estados soberanos.",
+        "perspectives": "Washington argumenta defensa preventiva y contención de amenazas regionales; la diplomacia mundial y los demócratas denuncian una agresión unilateral ilícita."
       },
       "en": {
-        "headline": "US Democrats Push to Restrict Trump's War Powers Following Strikes on Cuba",
-        "summary": "Lawmakers introduce measures to curb military funding and mandate congressional approval after unilateral air strikes in the Caribbean.",
+        "headline": "United States Faces Growing Diplomatic Isolation at UN Over Cuba Airstrikes",
+        "summary": "UN Secretary General António Guterres and Security Council members condemned the strikes as a breach of international law, while Democrats move to curb executive war powers.",
         "fullArticle": [
-          "Senior Democratic lawmakers in the United States Congress have initiated legislative procedures under the War Powers Resolution to restrict President Donald Trump's authority to conduct unilateral military operations abroad.",
-          "The push comes in the wake of recent air strikes carried out against strategic targets in Cuba. Congressional leaders stated that the White House failed to provide a satisfactory legal or strategic justification for initiating military action without prior authorization from Capitol Hill.",
-          "Proposed countermeasures include introducing amendments to defense funding bills to block executive expenditure on unauthorized foreign military engagements and demanding high-level briefings from Defense Department officials.",
-          "Internationally, Washington's traditional allies have adopted a cautious posture, largely refraining from direct condemnation while emphasizing the necessity of upholding international law and pursuing diplomatic de-escalation."
+          "The United Nations Security Council convened an emergency session on Tuesday to address the unilateral military strike ordered by President Donald Trump against a shipyard in Havana. The diplomatic gathering highlighted the acute isolation of the United States, as historic partners joined global adversaries in censuring the offensive.",
+          "UN Secretary General António Guterres set a stern tone during his opening address, affirming that military operations launched without multilateral authorization constitute a serious violation of international law. The diplomatic representatives of China and Russia voiced sharp condemnations, while European allies expressed profound concern over the destabilization of the Caribbean basin.",
+          "Domestically, the Trump administration is facing fierce pushback on Capitol Hill. Leading Democrats announced legislation invoking the War Powers Resolution in an effort to circumscribe executive military authority, arguing that the White House has failed to demonstrate any credible evidence of an imminent national security threat.",
+          "Across Havana and neighboring provinces, residents have reported widespread anxiety over potential secondary strikes and severe infrastructural disruption. International humanitarian bodies have called on all parties to exercise maximum restraint to prevent broader regional conflict."
         ],
-        "whatHappened": "US Congressional Democrats introduced measures under the War Powers Resolution to limit President Trump's ability to authorize military strikes without approval.",
-        "whyItMatters": "It underscores a major constitutional clash between Congress and the Executive branch over military authority and foreign policy.",
-        "perspectives": "Critics argue the strikes breached international law, whereas administration officials maintain that executive action was warranted for national defense."
+        "whatHappened": "The UN Security Council convened an emergency meeting where world powers and UN leadership condemned US airstrikes in Cuba as unlawful.",
+        "whyItMatters": "The confrontation threatens Caribbean stability and tests the durability of the multilateral international order.",
+        "perspectives": "The White House defends the strike as an assertive national security measure, whereas international partners and congressional critics view it as an unlawful escalation."
       },
       "vocab": [
         {
-          "word": "curb",
-          "meaning": "frenar, limitar o reprimir"
+          "term": "breach",
+          "translation": "infracción o vulneración de una ley o norma"
         },
         {
-          "word": "justification",
-          "meaning": "justificación o motivación legal"
+          "term": "unilateral",
+          "translation": "adoptado por una sola de las partes sin consenso mutuo"
         },
         {
-          "word": "expenditure",
-          "meaning": "gasto o desembolso económico"
+          "term": "restraint",
+          "translation": "contención o moderación en el uso de la fuerza"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Democrats push war powers measure after Trump's strikes on Cuba"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting"
         },
         {
           "name": "The Guardian World",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-          "originalTitle": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again"
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "originalTitle": "US isolated as UN security council members condemn attack on Cuba"
+        },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "By attacking Cuba, what is Trump trying to achieve?"
         }
       ]
     },
     {
       "id": "int-2",
       "category": "internacional",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/1b93b3eea4238d2af601bf8931fd074deea796c1/457_0_1782_1426/master/1782.jpg?width=140&quality=85&auto=format&fit=max&s=28518a5e1146f37a2c5cb96c8ac1d8f5",
       "biasDistribution": {
-        "left": 0,
-        "center": 1,
+        "left": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Información oficial basada en declaraciones directas tras contacto telefónico al máximo nivel entre los líderes de Rusia y Finlandia.",
+      "biasAnalysis": "Comunicación científica oficial validada por los centros de control de vuelo de la NASA y la Agencia Espacial Canadiense. El relato periodístico detalla con precisión las maniobras técnicas sin elementos opinativos.",
       "es": {
-        "headline": "Putin admite la incursión de un misil de crucero ruso en el espacio aéreo finlandés",
-        "summary": "El presidente ruso atribuyó el incidente a un fallo técnico durante una conversación telefónica con su homólogo Alexander Stubb.",
+        "headline": "Los astronautas de la Estación Espacial Internacional completan la reparación de su sistema de refrigeración",
+        "summary": "Una caminata espacial de seis horas y media permitió a los tripulantes Anil Menon y Joshua Kutryk devolver la operatividad plena a los circuitos térmicos del complejo orbital.",
         "fullArticle": [
-          "El presidente de la Federación Rusa, Vladímir Putin, reconoció públicamente que un misil de crucero ruso penetró de forma indebida en el espacio aéreo soberano de Finlandia durante el desarrollo de unas maniobras militares.",
-          "La admisión tuvo lugar durante una comunicación telefónica de urgencia mantenida con el presidente finlandés, Alexander Stubb, convocada tras la detección del proyectil por los sistemas de radar nórdicos.",
-          "Según la explicación ofrecida por el Kremlin, la brecha territorial fue causada por una avería técnica en el sistema de navegación del misil y no respondió a ninguna acción deliberada ni a una provocación premeditada.",
-          "El Gobierno finlandés tomó nota de las explicaciones recibidas, reiterando no obstante que velará con la máxima firmeza por la integridad de sus fronteras terrestres y aéreas en coordinación con sus socios de la OTAN."
+          "La Administración Nacional de Aeronáutica y el Espacio (NASA) y la Agencia Espacial Canadiense (CSA) concluyeron con éxito este martes la tercera y definitiva salida extravehicular destinada a reparar el circuito exterior de control térmico de la Estación Espacial Internacional.",
+          "El astronauta estadounidense Anil Menon y su homólogo canadiense Joshua Kutryk permanecieron en el exterior de la estación durante seis horas y media. A lo largo de la compleja intervención, los especialistas lograron sustituir los conductos dañados y restaurar los niveles de presión hidráulica del sistema de amoníaco que disipa el calor de los módulos habitables.",
+          "Esta reparación era de vital importancia para garantizar la operatividad de los laboratorios científicos situados en el complejo, cuya capacidad de computación y experimentación se encontraba parcialmente restringida de forma preventiva para evitar sobrecalentamientos.",
+          "Con la misión completada satisfactoriamente, los ingenieros de vuelo en Houston y Montreal han confirmado que todos los parámetros del subsistema térmico han regresado a sus niveles nominales de seguridad y rendimiento."
         ],
-        "whatHappened": "Vladímir Putin admitió ante el mandatario finlandés que un misil ruso violó el espacio aéreo de Finlandia por un error técnico.",
-        "whyItMatters": "Resalta la elevada tensión de seguridad en las fronteras de Europa del Norte y el riesgo de incidentes de alcance diplomático.",
-        "perspectives": "Rusia alega un fallo instrumental aleatorio, mientras Finlandia enfatiza la necesidad de salvaguardar su integridad territorial."
+        "whatHappened": "Dos astronautas de la NASA y la CSA completaron una caminata espacial de 6,5 horas para reparar el circuito térmico de la Estación Espacial Internacional.",
+        "whyItMatters": "Restaura la seguridad técnica y la capacidad de albergar experimentos científicos de alta precisión en la plataforma orbital.",
+        "perspectives": "Las agencias espaciales destacan la cooperación técnica bilateral como ejemplo de rigor y resiliencia en misiones complejas fuera de la atmósfera."
       },
       "en": {
-        "headline": "Putin Admits Russian Cruise Missile Entered Finnish Airspace Due to Technical Error",
-        "summary": "The Russian President attributed the airspace violation to a technical glitch during a phone call with Finnish President Alexander Stubb.",
+        "headline": "Astronauts Restore ISS Cooling System Functionality Following Third Spacewalk",
+        "summary": "American Anil Menon and Canadian Joshua Kutryk spent over six hours outside the station to finalize vital thermal repairs.",
         "fullArticle": [
-          "Russian President Vladimir Putin has acknowledged that a Russian cruise missile crossed into Finnish airspace during military operations in the region.",
-          "The admission came following a direct telephone conversation with Finnish President Alexander Stubb, who sought immediate clarification after defense radar systems tracked the incursion.",
-          "According to statements from the Kremlin, the incident was caused by a technical malfunction within the projectile's guidance systems and did not represent a deliberate act of hostility.",
-          "Finnish authorities confirmed receiving the explanation while reiterating their commitment to maintaining rigorous surveillance along their borders in full coordination with NATO allies."
+          "NASA and the Canadian Space Agency successfully conducted a critical third extravehicular excursion outside the International Space Station, bringing weeks of technical concerns regarding the complex's thermal equilibrium to a close.",
+          "Astronauts Anil Menon and Joshua Kutryk spent six and a half hours working in open orbit. The operation involved replacing compromised fluid loops and recalibrating the ammonia pump infrastructure responsible for regulating internal cabin temperatures across the scientific modules.",
+          "Mission managers had previously limited certain non-essential computing workloads to avoid thermal throttling. With this final intervention, operational reserves have been fully reestablished, ensuring seamless research activity.",
+          "Flight controllers at Johnson Space Center confirmed that thermal telemetry has stabilized within expected operational thresholds, certifying the total recovery of the station's primary cooling apparatus."
         ],
-        "whatHappened": "Vladimir Putin confirmed to Finland's president that a Russian cruise missile breached Finnish airspace because of a technical malfunction.",
-        "whyItMatters": "Highlights ongoing military friction along NATO's eastern flank and the potential for accidental escalation.",
-        "perspectives": "Moscow insists the breach was unintended, whereas Helsinki maintains strict border monitoring protocols."
+        "whatHappened": "Astronauts completed a six-and-a-half-hour spacewalk to fix the external cooling system on the ISS.",
+        "whyItMatters": "Guarantees orbital habitat safety and operational integrity for ongoing scientific experiments.",
+        "perspectives": "Space agency engineers underscored that rigorous international coordination was decisive in resolving this critical hardware failure."
       },
       "vocab": [
         {
-          "word": "incursion",
-          "meaning": "incursión o penetración no autorizada"
+          "term": "spacewalk",
+          "translation": "caminata espacial o actividad extravehicular"
         },
         {
-          "word": "malfunction",
-          "meaning": "fallo técnico o avería"
+          "term": "compromised",
+          "translation": "dañado, afectado o expuesto a un fallo funcional"
         },
         {
-          "word": "surveillance",
-          "meaning": "vigilancia o supervisión militar"
+          "term": "telemetry",
+          "translation": "telemetría o medición remota de datos técnicos"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Putin admits Russian cruise missile entered Finnish airspace"
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+          "originalTitle": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system"
         }
       ]
     },
@@ -352,65 +340,59 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
       "biasDistribution": {
-        "left": 0,
-        "center": 2,
+        "left": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Análisis geopolítico imparcial de las complejas relaciones diplomáticas en el sur de Asia entre India y Bangladesh a raíz del desplazamiento de la ex primera ministra.",
+      "biasAnalysis": "Hechos contrastados mediante testimonios de testigos sobre el terreno y balances hospitalarios de emergencias. El tratamiento es estrictamente informativo y fáctico respecto a las consecuencias del siniestro.",
       "es": {
-        "headline": "El frustrado regreso de Sheikh Hasina tensiona la estrategia diplomática de India en Bangladesh",
-        "summary": "El fallido intento de retorno de la ex mandataria pone a prueba los equilibrios de Nueva Delhi en la región.",
+        "headline": "Al menos 21 personas mueren en una aglomeración humana durante un concierto en Camerún",
+        "summary": "La tragedia se produjo a las puertas de un estadio de Yaundé cuando miles de seguidores intentaban acceder a la actuación del rapero Tiakola.",
         "fullArticle": [
-          "El frustrado retorno a Bangladesh de la depuesta primera ministra Sheikh Hasina ha generado un considerable contratiempo estratégico para la diplomacia de India en el sur de Asia.",
-          "Hasina, quien permanece refugiada en suelo indio desde su salida del poder, intentó articular su reaparición política en medio de un clima de marcada inestabilidad institucional en Daca.",
-          "Analistas internacionales destacan que este movimiento fallido compromete los cálculos de Nueva Delhi, que durante años apostó firmemente por la Liga Awami como garante del entendimiento bilateral.",
-          "El episodio ha complicado las relaciones diplomáticas entre ambos vecinos, obligando a las autoridades indias a reevaluar su postura mientras el nuevo Gobierno provisional de Bangladesh exige claridad."
+          "Una catástrofe multitudinaria empañó las celebraciones de fin de año en la capital de Camerún. Al menos 21 personas perdieron la vida y más de una treintena resultaron con heridas de diversa consideración a consecuencia de una estampida humana a las puertas de un recinto deportivo en Yaundé.",
+          "El suceso ocurrió cuando miles de jóvenes se agolparon en accesos de reducidas dimensiones para presenciar el concierto del conocido rapero franco-congoleño Tiakola. La aglomeración provocó un embudo insostenible que derivó en escenas de asfixia y aplastamiento.",
+          "Los servicios de emergencia y los equipos médicos de los hospitales cercanos quedaron colapsados en los primeros instantes del operativo de evacuación. Varios heridos permanecen en estado crítico bajo observación intensiva.",
+          "Las autoridades camerunesas han ordenado la apertura inmediata de una investigación judicial para esclarecer el fallo en los dispositivos de seguridad privada, el control de aforos y la demora en la apertura de accesos de emergencia."
         ],
-        "whatHappened": "El fallido intento de regreso de Sheikh Hasina a Bangladesh expuso la vulnerabilidad de las alianzas diplomáticas de India en Daca.",
-        "whyItMatters": "Redefine la correlación de fuerzas y la influencia geopolítica regional entre las potencias del sur de Asia.",
-        "perspectives": "Nueva Delhi busca equilibrar sus lazos tradicionales sin perjudicar el contacto con las nuevas autoridades bangladesíes."
+        "whatHappened": "Al menos 21 fallecidos y 31 heridos tras una estampida en los accesos de un estadio en Yaundé durante un festival musical.",
+        "whyItMatters": "Evidencia graves negligencias en la gestión de aforos multitudinarios y en los protocolos de evacuación en grandes eventos públicos.",
+        "perspectives": "Asistentes y familiares denuncian imprevisión total en los controles de entrada; los promotores y autoridades locales han anunciado pesquisas sobre las responsabilidades organizativas."
       },
       "en": {
-        "headline": "Hasina's Failed Homecoming Tests India's Diplomatic Strategy in Bangladesh",
-        "summary": "The ousted Prime Minister's attempt to return home puts New Delhi's regional calculations under intense scrutiny.",
+        "headline": "At Least 21 Dead in Stadium Crush Ahead of Concert in Cameroon",
+        "summary": "Overcrowding at venue entrances in Yaoundé led to fatal stampede as thousands gathered to watch rapper Tiakola.",
         "fullArticle": [
-          "The unsuccessful attempt by deposed Prime Minister Sheikh Hasina to return to Bangladesh has placed India's regional diplomatic posture under severe strain.",
-          "Hasina, who has resided in India since fleeing popular unrest, sought to re-enter the political arena amid ongoing institutional transition in Dhaka.",
-          "Geopolitical experts observe that the situation complicates calculations for New Delhi, which had long backed her Awami League party as a reliable partner.",
-          "The episode has heightened diplomatic friction between the neighboring nations, prompting Indian officials to recalibrate their policy toward the interim administration in Bangladesh."
+          "A deadly stadium crush in Cameroon's capital city of Yaoundé has claimed the lives of at least 21 people and left more than 30 others injured, according to official hospital records and local emergency services.",
+          "The fatal incident occurred as an overwhelming crowd surged through narrow access gates to attend a musical performance by French-Congolese artist Tiakola. Eyewitnesses described chaotic scenes as entry doors remained partially locked while pressure mounted from behind.",
+          "Local healthcare facilities were placed on high alert as paramedic teams rushed victims from the scene, with medical authorities confirming several individuals remain hospitalized in critical condition.",
+          "Cameroonian authorities have launched an immediate inquiry into the incident to assess potential regulatory failures concerning crowd dynamics, ticketing numbers, and overall venue safety management."
         ],
-        "whatHappened": "Former Bangladeshi leader Sheikh Hasina's unsuccessful attempt to return from India strained diplomatic relations between New Delhi and Dhaka.",
-        "whyItMatters": "It illustrates the challenges facing Indian foreign policy in navigating political transitions across neighboring states.",
-        "perspectives": "Indian policymakers are striving to protect historical strategic interests while establishing ties with Bangladesh's transitional authorities."
+        "whatHappened": "At least 21 individuals died in a crowd crush at a stadium entrance in Yaoundé, Cameroon, prior to a live music performance.",
+        "whyItMatters": "Raises urgent questions surrounding safety standards and gate control protocols at mass public gatherings.",
+        "perspectives": "Concertgoers allege catastrophic organizational neglect at the perimeter, while authorities vow comprehensive accountability for event planners."
       },
       "vocab": [
         {
-          "word": "ousted",
-          "meaning": "depuesto o destituido"
+          "term": "crush",
+          "translation": "aglomeración o aplastamiento por presión multitudinaria"
         },
         {
-          "word": "posture",
-          "meaning": "postura o posición diplomática"
+          "term": "surge",
+          "translation": "empuje o avalancha repentina de personas"
         },
         {
-          "word": "recalibrate",
-          "meaning": "reajustar o reevaluar"
+          "term": "inquiry",
+          "translation": "investigación formal o indagación judicial"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Hasina's foiled homecoming tests India's gamble on Bangladesh"
-        },
-        {
-          "name": "DW World",
-          "bias": "center",
-          "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "Hasina's failed return poses a dilemma for India"
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "originalTitle": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola"
         }
       ]
     },
@@ -427,19 +409,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura especializada sobre cultura digital e infraestructura informática. Trata con rigor la falta de registros públicos unificados frente a ciberincidentes.",
+      "biasAnalysis": "Crónica divulgativa de tecnología que documenta un proyecto ciudadano surgido ante una carencia de datos públicos. Mantiene un enfoque descriptivo y neutral sobre la ciberseguridad.",
       "es": {
-        "headline": "Un programador crea un registro público para auditar los ciberataques en España",
-        "summary": "Ante la falta de una plataforma oficial abierta a la ciudadanía, la iniciativa comunitaria recopila brechas de seguridad sufridas por organismos e instituciones.",
+        "headline": "Un programador crea un registro independiente ante la falta de datos oficiales sobre ciberataques en España",
+        "summary": "La iniciativa ciudadana centraliza incidentes de seguridad que han afectado a entidades públicas y privadas en un año marcado por filtraciones masivas.",
         "fullArticle": [
-          "Tras una sucesión de incidentes de ciberseguridad que han afectado a entidades públicas y corporaciones privadas como la Agencia Tributaria o plataformas de reservas, un desarrollador independiente ha puesto en marcha un sitio web voluntario para rastrear estos ataques.",
-          "En España no existe en la actualidad un repositorio unificado y de libre acceso donde la ciudadanía pueda consultar en tiempo real las brechas de datos confirmadas o las interrupciones de servicio provocadas por ciberdelincuentes.",
-          "El proyecto, que ha recibido una gran acogida en redes sociales e interacciones del sector tecnológico, recopila partes oficiales, alertas informáticas y reportes de incidentes validados para ofrecer transparencia.",
-          "Expertos en seguridad digital coinciden en la conveniencia de contar con datos centralizados que permitan evaluar el impacto de los ataques informática y fomenten una mayor cultura defensiva en el ecosistema nacional."
+          "El término «ciberataque» se ha consolidado en las últimas semanas como una de las búsquedas con mayor crecimiento en España. Incidentes recientes que han comprometido infraestructuras financieras y bases de datos tributarias han alimentado la preocupación de miles de usuarios por la custodia de sus datos personales.",
+          "Ante este panorama, la ausencia de un portal público y unificado donde la ciudadanía pueda comprobar qué servicios han sufrido brechas ha motivado el lanzamiento de una iniciativa independiente. Un desarrollador de software ha puesto en marcha un repositorio abierto que documenta cronológicamente cada intrusión contrastada.",
+          "El proyecto recopila información pública sobre el vector de ataque utilizado, el volumen estimado de registros filtrados y las advertencias oficiales cursadas por la Agencia Española de Protección de Datos, ofreciendo una visión integral del estado de la ciberseguridad corporativa e institucional.",
+          "Especialistas en seguridad informática han elogiado el valor divulgativo de la plataforma, si bien recuerdan que la respuesta de fondo requiere inversiones sostenidas en sistemas de autenticación robustos y en cultura digital preventiva."
         ],
-        "whatHappened": "Un desarrollador web creó un registro abierto para monitorizar los ciberataques registrados en España debido a la ausencia de una web pública oficial.",
-        "whyItMatters": "Permite visualizar el volumen de brechas de seguridad digital y promueve la exigencia de transparencia informativa.",
-        "perspectives": "Los defensores de la iniciativa reclaman mayor apertura institucional, mientras expertos recuerdan los límites de la divulgación de vulnerabilidades."
+        "whatHappened": "Un ingeniero informático desarrolló una plataforma web abierta para rastrear y divulgar las brechas de datos que sufren las entidades españolas.",
+        "whyItMatters": "Permite a los usuarios conocer de forma transparente si su información bancaria o personal ha quedado expuesta a filtraciones de seguridad.",
+        "perspectives": "La comunidad técnica valora la transparencia comunitaria frente a la opacidad corporativa habitual de las empresas afectadas."
       },
       "sources": [
         {
@@ -456,34 +438,28 @@
       "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
+      "verdict": "opinativo",
+      "imageUrl": "https://i.blogs.es/6af5d2/dat-nguyen-kny30o_gvyo-unsplash/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Artículo de análisis tecnológico que aborda el conflicto sobre derechos de autor, el entrenamiento de modelos de inteligencia artificial y el acceso al conocimiento abierto.",
+      "biasAnalysis": "Ensayo tecnológico con componente analítico sobre los desequilibrios regulatorios en internet. Plantea el debate ético entre los derechos del usuario medio y las excepciones de las grandes tecnológicas.",
       "es": {
-        "headline": "El cierre forzado de Anna's Archive aviva la polémica sobre la IA y la propiedad intelectual",
-        "summary": "La desaparición del conocido buscador de referencias reabre el debate sobre la asimetría de acceso entre la industria tecnológica y los usuarios particulares.",
+        "headline": "El cierre forzoso de Anna's Archive reabre el debate sobre la propiedad intelectual y el entrenamiento de la IA",
+        "summary": "La desaparición del mayor repositorio académico en abierto contrasta con la ingesta masiva de volúmenes bibliográficos por parte de gigantes de la inteligencia artificial.",
         "fullArticle": [
-          "El repositorio digital Anna's Archive, una de las mayores bibliotecas electrónicas de consulta académica mantenidas por voluntarios en la red, ha anunciado el cese definitivo de sus operaciones tras perder el acceso a sus servidores.",
-          "El cierre ha desencadenado una intensa discusión en comunidades virtuales sobre el doble rasero en la gestión del conocimiento en internet.",
-          "Diversos analistas destacan que, mientras iniciativas de acceso libre son clausuradas por vulnerar derechos de autor, grandes corporaciones del sector de la inteligencia artificial utilizan conjuntos masivos de datos para entrenar sus modelos comerciales.",
-          "La desaparición del portal deja a miles de investigadores sin una valiosa herramienta de consulta, consolidando una red a dos velocidades donde la recopilación de datos difiere según la escala del actor tecnológico."
+          "La desconexión repentina de Anna’s Archive, uno de los mayores buscadores de literatura académica y textos digitalizados de la red, ha desatado una profunda conversación en comunidades académicas y foros digitales sobre el futuro de la información libre en internet.",
+          "El equipo administrador del sitio confirmó la pérdida de control de sus servidores tras presiones legales y bloqueos coordinados por titulares de derechos de autor, poniendo fin de manera abrupta a un servicio que daba cobertura a millones de investigadores y estudiantes.",
+          "El acontecimiento ha encendido una intensa polémica acerca del doble rasero en el ciberespacio. Diversos análisis señalan la paradoja de que corporaciones multimillonarias hayan utilizado estos mismos almacenes de datos para entrenar sus modelos lingüísticos de IA sin consecuencias inmediatas, mientras que el acceso directo para el público queda criminalizado.",
+          "El fenómeno subraya la transición hacia una internet hiperregulada para el usuario común, al tiempo que las grandes tecnológicas continúan monopolizando la explotación del conocimiento colectivo generado en las últimas décadas."
         ],
-        "whatHappened": "El portal de referencias académicas Anna's Archive dejó de funcionar, desencadenando una controversia sobre derechos de autor e IA.",
-        "whyItMatters": "Pone de manifiesto las tensiones existentes entre los derechos de propiedad intelectual y la democratización del acceso al conocimiento.",
-        "perspectives": "Comunidades académicas lamentan la pérdida de la herramienta, mientras las editoriales defienden la protección legal de los derechos de autor."
+        "whatHappened": "El repositorio documental Anna's Archive cerró tras perder sus servidores, generando críticas sobre la asimetría legal entre usuarios de a pie y desarrolladores de IA.",
+        "whyItMatters": "Afecta el acceso a artículos científicos y obras de investigación, y debate quién tiene derecho a explotar el patrimonio cultural digital.",
+        "perspectives": "Defensores del acceso abierto protestan por el privilegio corporativo en el entrenamiento de IA; las editoriales reivindican la protección legítima del copyright contra la piratería masiva."
       },
       "sources": [
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
-          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
-        },
         {
           "name": "Xataka Magnet",
           "bias": "center",
@@ -499,44 +475,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/29/202612291484892_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/29/202612298582548_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 3,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de la industria del videojuego basada en registros comerciales oficiales de ventas del mercado británico y declaraciones de actores del reparto.",
+      "biasAnalysis": "Información técnica verificada en el código y notas preliminares de actualización de Rockstar Games. Describe con fidelidad las respuestas técnicas del estudio a la retroalimentación de los jugadores.",
       "es": {
-        "headline": "GTA VI lidera las ventas navideñas en Reino Unido mientras Rockstar ajusta sus parches post-lanzamiento",
-        "summary": "El esperado título de Rockstar Games encabeza las listas de mercado y prepara una actualización técnica para pulir la experiencia gráfica.",
+        "headline": "Rockstar Games prepara ajustes en los efectos visuales de GTA 6 en su próximo parche",
+        "summary": "La desarrolladora planea introducir selectores de configuración para el oscurecimiento periférico de pantalla tras las peticiones de los usuarios.",
         "fullArticle": [
-          "Grand Theft Auto VI continúa consolidando su éxito comercial tras encabezar las listas de ventas de videojuegos en formato físico en el Reino Unido durante la semana de Navidad, superando a títulos de gran calado como EA Sports FC.",
-          "En el plano técnico, Rockstar Games ha confirmado la preparación de un nuevo parche de actualización destinado a ajustar opciones visuales solicitadas por los usuarios, como el sombreado periférico o viñeteado.",
-          "Asimismo, han salido a la luz anécdotas sobre los estrictos acuerdos de confidencialidad que rodearon la producción de la obra, incluyendo requerimientos directos a miembros del reparto para retirar publicaciones en redes sociales.",
-          "El desempeño de esta superproducción ratifica el impacto económico histórico del videojuego en la industria del entretenimiento global."
+          "Tras el esperado lanzamiento comercial de Grand Theft Auto VI, la comunidad de jugadores continúa examinando al milímetro cada apartado técnico y visual del título ambientado en el estado ficticio de Leonida.",
+          "Una de las críticas más recurrentes durante las primeras semanas de juego apuntaba al agresivo efecto de viñeteado y desenfoque perimetral en pantalla, concebido por los directores de arte para aportar un matiz cinematográfico pero criticado por algunos usuarios por su impacto en la visibilidad.",
+          "De acuerdo con datos extraídos de las recientes revisiones de código de Rockstar Games, el estudio prepara un parche que incluirá una opción de menú para graduar o desactivar por completo dicho efecto estético, atendiendo a la retroalimentación directa de los aficionados.",
+          "La actualización forma parte del soporte continuo prometido por la editora para afinar la estabilidad y el rendimiento en consolas de última generación, mientras se prepara el futuro despliegue en ordenadores personales."
         ],
-        "whatHappened": "GTA VI dominó las ventas físicas navideñas en el Reino Unido mientras Rockstar prepara parches de optimización técnica.",
-        "whyItMatters": "Demuestra la enorme tracción comercial de la franquicia y el nivel de exigencia de la comunidad sobre su acabado gráfico.",
-        "perspectives": "Analistas destacan el récord de ingresos, mientras los desarrolladores se enfocan en corregir pequeños ajustes de post-lanzamiento."
+        "whatHappened": "Rockstar Games incluirá opciones de personalización del viñeteado visual en la próxima actualización de Grand Theft Auto VI tras escuchar a la comunidad.",
+        "whyItMatters": "Demuestra la disposición de la desarrolladora para calibrar los parámetros visuales del juego más importante de la industria.",
+        "perspectives": "Parte de los jugadores aplaude la libertad de configuración estética; puristas del diseño visual defienden la visión cinematográfica original del estudio."
       },
       "sources": [
         {
-          "name": "Vandal",
+          "name": "Google News — GTA VI",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026363019/gta-6-domina-las-ventas-britanicas-en-la-semana-de-navidad-junto-a-ea-sports-fc-y-switch-sports-resort/",
-          "originalTitle": "GTA 6 domina las ventas britnicas en la semana de Navidad junto a EA Sports FC y Switch Sports Resort"
-        },
-        {
-          "name": "Vandal",
-          "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026363015/el-actor-de-cal-hampton-en-gta-6-fue-increpado-por-rockstar-poco-despues-del-lanzamiento/",
-          "originalTitle": "El actor de Cal Hampton en GTA 6 fue increpado por Rockstar poco despus del lanzamiento"
-        },
-        {
-          "name": "IGN Games",
-          "bias": "center",
-          "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
-          "originalTitle": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie"
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM3pPdjVHaGFTdUkzUVZPUmJaeHFXUEwwUy1HQWoySTNNQmJEQ3lNYTZPS1hrYlZ5bkJYYm9kbU5obVRqR2xIN0ZTQzBSQi1LOHFBT1BLbWFMYnAtWnAwbjNVSjdQM25qb3Z3MlFCblJGU3d6RG9yWXpWeFBXQnUwSEZzVFNPTlg3TUJ3MjltTWtqMURCeDFKbmFVZzFSMUQtbUJPVGFXT1ppTi1OeFpMalZnODRJTXFMYXhwNGE4SEJ0c3hTcWw2NERtY0VlSnlHZFFoMzdlTG9NRlNCcmZaYTBJdlI1c3FFVlVVOHI3WXNDUdIB9wFBVV95cUxNMW5Sd01rcVBYemk3UFF5RTNDQ05OOWxrU1J3LTk0UHNyVG5uNWRPbkVtV2V2eTgtZHNTcVBtUHRsbGdBQVJGc09GU2p6Zy1rRmZkT2k2NkRlNTZaNGszYjFSVW1nbXRlNW5fR21SX2F1NjJ5bVdjQm1TTzRqdVlreGRVR2s3NVB1NW53Q0xmVGVWd1hLeUZ2SDVfN3JEWnhCR2NzYTBTVEpKRUFxQXNDWFBmd1RKWDN4YldCTEI4NEJrbS1XNDBuczF6NkR2U19FaTVvWEx5M3dkbl8wQnUtUVNMcGlCSXZGX2V0dFlPeWFaUTVRVklF?oc=5",
+          "originalTitle": "Rockstar habría arreglado sin avisar una gran queja de GTA 6: el viñeteado podría ajustarse en el próximo parche - Vandal"
         }
       ]
     },
@@ -547,38 +511,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/29/202612291348399_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/20/204925/warhammer-40000-dark-heresy-20251291751017_5.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre desarrollo independiente y protección de propiedad intelectual frente a la proliferación de herramientas automatizadas de clonación.",
+      "biasAnalysis": "Comunicado oficial emitido por el estudio de desarrollo Owlcat Games confirmado en prensa especializada de videojuegos. No existe sesgo, tratándose de una modificación rutinaria del calendario de producción.",
       "es": {
-        "headline": "Un estudio independiente publica su juego en Roblox para protegerlo de clones generados por IA",
-        "summary": "Bluespy Studios lanza de forma anticipada una versión oficial de 'Draw a Lie' ante el temor a que modelos generativos repliquen sus mecánicas antes del estreno en Steam.",
+        "headline": "Warhammer 40.000: Dark Heresy pospone su lanzamiento al 25 de febrero",
+        "summary": "El esperado juego de rol para PC y consolas retrasa su estreno un mes para pulir el rendimiento y solventar errores de última hora.",
         "fullArticle": [
-          "La desarrolladora independiente Bluespy Studios ha adoptado una estrategia insólita dentro de la industria de los videojuegos al publicar anticipadamente su obra 'Draw a Lie' dentro de la plataforma Roblox.",
-          "La medida busca disuadir a programadores que emplean herramientas de inteligencia artificial generativa capaces de clonar mecánicas de juego y diseños conceptuales a partir de avances en redes sociales.",
-          "Al registrar públicamente el título y sus sistemas en un entorno multijugador masivo antes de su distribución en Steam, el estudio establece una prueba fehaciente de su autoría intelectual.",
-          "Esta iniciativa pone de relieve la desprotección que sienten los creadores independientes ante la velocidad con la que los nuevos modelos informáticos pueden replicar proyectos sin autorización."
+          "El calendario de lanzamientos de comienzos de 2027 ha sufrido un ajuste de última hora. La compañía desarrolladora Owlcat Games, célebre por sus complejas adaptaciones en el género de rol por turnos, ha anunciado una breve reprogramación para Warhammer 40.000: Dark Heresy.",
+          "El título, cuya llegada a las tiendas físicas y plataformas digitales estaba prevista para el próximo 28 de enero, debutará finalmente el 25 de febrero de 2027 en ordenadores y consolas de sobremesa.",
+          "Los responsables de la producción explicaron que este aplazamiento de cuatro semanas obedece a la necesidad de implementar correcciones técnicas adicionales, optimizar la tasa de imágenes por segundo y pulir las mecánicas de investigación y combate.",
+          "La decisión ha sido recibida con comprensión por los seguidores del universo de Games Workshop, que prefieren un producto depurado de salida a afrontar problemas de rendimiento en una obra de gran envergadura."
         ],
-        "whatHappened": "Un estudio independiente lanzó su proyecto en Roblox antes que en Steam como medida preventiva contra la clonación rápida por IA.",
-        "whyItMatters": "Refleja los retos inéditos de propiedad intelectual a los que se enfrentan los desarrolladores ante la IA generativa.",
-        "perspectives": "Los creadores pequeños buscan fórmulas creativas de protección jurídica ante la falta de cobertura de las tiendas digitales tradicionales."
+        "whatHappened": "Owlcat Games anunció el retraso de Warhammer 40.000: Dark Heresy, fijando su nueva fecha de estreno para el 25 de febrero.",
+        "whyItMatters": "Modifica el calendario de grandes lanzamientos del género RPG para el inicio del nuevo año en todas las plataformas.",
+        "perspectives": "Los desarrolladores apelan a la calidad final de la experiencia jugable frente a las exigencias de plazos comerciales."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026363017/un-estudio-indie-publica-su-juego-en-roblox-antes-del-estreno-en-steam-para-evitar-los-clones-con-ia/",
-          "originalTitle": "Un estudio indie publica su juego en Roblox antes del estreno en Steam para evitar los clones con IA"
+          "url": "https://vandal.elespanol.com/noticia/2026363026/warhammer-40000-dark-heresy-sufre-un-pequeno-retraso-y-fija-su-nueva-fecha-de-lanzamiento-en-febrero/",
+          "originalTitle": "Warhammer 40,000: Dark Heresy sufre un pequeo retraso y fija su nueva fecha de lanzamiento en febrero"
         },
         {
           "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.3djuegos.com/pc/noticias/siquiera-ha-salido-steam-tiene-copia-roblox-curioso-que-copia-oficial-gratis-ia",
-          "originalTitle": "Ni siquiera ha salido en Steam y ya tiene una copia en Roblox. Lo curioso es que es una 'copia oficial' y gratis creada por miedo a la IA"
+          "url": "https://www.3djuegos.com/juegos/warhammer-40000-dark-heresy/noticias/retraso-sorpresa-para-uno-primeros-rpg-2027-proximo-juego-warhammer-40-000-cae-uno-periodos-complicados-ano",
+          "originalTitle": "Retraso sorpresa para uno de los primeros RPG de 2027. El próximo juego de Warhammer 40.000 cae en uno de los periodos más complicados del año"
         }
       ]
     },
@@ -589,38 +553,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/f66655/playstation-privacidad/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/731187/original/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reportaje fáctico sobre cambios en las condiciones de servicio de una plataforma digital. Constata la falta de opción de exclusión explícita para el entrenamiento de IA.",
+      "biasAnalysis": "Noticia contrastada a partir del hecho relevante presentado formalmente por Alphabet ante la Comisión de Bolsa y Valores de EE. UU. (SEC). El tratamiento informativo se atiene a la documentación pública regulatoria.",
       "es": {
-        "headline": "PlayStation actualiza su política de privacidad para entrenar modelos de IA con datos de usuarios",
-        "summary": "La modificación de los términos de uso introducida por Sony no incluye una casilla opcional para rechazar la recopilación de información personal.",
+        "headline": "Google confirma la sustracción de código fuente de sus modelos de inteligencia artificial Gemini 4",
+        "summary": "La intrusión informática afectó a los prototipos de prueba Hydrogen y Carbon, según la notificación oficial enviada por la multinacional a los reguladores de Estados Unidos.",
         "fullArticle": [
-          "Sony ha actualizado las políticas de privacidad globales de la red PlayStation Network, incorporando cláusulas que habilitan el uso de datos de actividad de los usuarios para la instrucción y entrenamiento de sistemas de inteligencia artificial.",
-          "La medida ha levantado malestar entre la comunidad de jugadores debido a que la notificación oficial se remitió con escaso margen de antelación y sin ofrecer un botón de exclusión directa (opt-out).",
-          "Según la documentación publicada, la recopilación abarca interacciones en la plataforma, datos de uso y patrones del servicio con el fin de optimizar herramientas automáticas de asistencia y recomendaciones.",
-          "Diversas organizaciones de protección de datos evalúan si la ausencia de mecanismos sencillos para denegar el consentimiento se adecua a las normativas de privacidad vigentes en la Unión Europea."
+          "Alphabet ha reconocido públicamente un incidente de ciberseguridad que afecta a las entrañas de sus desarrollos más avanzados. A través de un informe cursado ante la Comisión de Bolsa y Valores estadounidense (SEC), la compañía admitió que un atacante no identificado logró vulnerar sus sistemas en la nube y sustraer código de su próxima generación de inteligencia artificial.",
+          "La intrusión tuvo lugar durante las jornadas del 24 y 25 de diciembre y afectó a dos modelos clave en desarrollo: Gemini 4 Hydrogen y Gemini 4 Carbon. Estos sistemas representan los proyectos con los que la compañía tecnológica proyectaba competir en la vanguardia de la computación sintética durante 2027.",
+          "Pese a reconocer la brecha, la corporación de Mountain View ha evitado cuantificar la magnitud exacta del código copiado ni ha especificado si se vieron comprometidos pesos sinápticos o datos de entrenamiento propietarios.",
+          "Analistas del sector alertan de que la exfiltración de propiedad intelectual sobre arquitecturas de vanguardia podría permitir a competidores o actores estatales acelerar sus propios desarrollos o identificar vulnerabilidades estructurales en la tecnología de Google."
         ],
-        "whatHappened": "PlayStation modificó su política de términos para usar datos personales en el entrenamiento de IA sin opción de renuncia voluntaria.",
-        "whyItMatters": "Plantea interrogantes sobre los derechos de privacidad digital y el consentimiento informado de los usuarios en consolas de videojuegos.",
-        "perspectives": "Los usuarios exigen mayor control sobre sus datos, mientras la empresa argumenta la necesidad de perfeccionar el ecosistema del servicio."
+        "whatHappened": "Google notificó al regulador bursátil estadounidense una brecha de seguridad en la que un atacante robó código de sus modelos Gemini 4.",
+        "whyItMatters": "Compromete el secreto industrial y las ventajas competitivas de uno de los principales motores de inteligencia artificial del mundo.",
+        "perspectives": "Google minimiza el impacto operativo en sus servicios comerciales; expertos en ciberdefensa advierten sobre el riesgo de ingeniería inversa y espionaje tecnológico."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
-          "originalTitle": "La nueva letra pequeña de PlayStation permite entrenar IA con tus datos. Y no incluye un botón para decir que no"
-        },
-        {
-          "name": "The Verge",
-          "bias": "center",
-          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-          "originalTitle": "PlayStation has been training AI on your personal data for months"
+          "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+          "originalTitle": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado"
         }
       ]
     },
@@ -631,32 +589,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/6f078c/openai/1024_2000.png",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Nota técnica que describe las nuevas funcionalidades de programación integrada en la plataforma móvil de OpenAI.",
+      "biasAnalysis": "El cambio en las condiciones del servicio de PlayStation está corroborado mediante avisos oficiales enviados por Sony a sus usuarios y analizados por la prensa tecnológica internacional.",
       "es": {
-        "headline": "ChatGPT integra la previsualización interactiva de aplicaciones iOS en dispositivos móviles",
-        "summary": "La función Codex Cloud de OpenAI permite diseñar, programar y testear prototipos de aplicaciones para iPhone directamente desde el navegador del smartphone.",
+        "headline": "Sony actualiza la política de PlayStation para entrenar sistemas de IA con datos de los usuarios",
+        "summary": "La modificación contractual permite a la multinacional procesar patrones de juego e información de cuentas para el desarrollo de algoritmos de inteligencia artificial.",
         "fullArticle": [
-          "OpenAI ha desplegado una actualización clave en su entorno de programación en la nube, Codex Cloud, que permite a los usuarios de ChatGPT crear y probar aplicaciones orientadas a iOS sin salir del dispositivo móvil.",
-          "La nueva vista previa interactiva procesa descripciones en lenguaje natural y genera el código correspondiente, desplegando un prototipo funcional ejecutable en el propio navegador del smartphone o tablet.",
-          "Esta herramienta simplifica sustancialmente la fase de prototipado al permitir solicitar ajustes de diseño o corrección de errores mediante comandos de voz o texto en tiempo real.",
-          "El avance representa un paso importante hacia la democratización del desarrollo de software, reduciendo las barreras técnicas necesarias para materializar ideas de aplicaciones móviles."
+          "Sony Interactive Entertainment ha provocado malestar entre su comunidad de usuarios tras formalizar una actualización sustancial en su Política de Privacidad Global para el ecosistema PlayStation, autorizando el uso de datos personales en el entrenamiento de tecnologías de inteligencia artificial.",
+          "Según la notificación remitida a los propietarios de consolas PS5 y cuentas activas de PlayStation Network, la compañía se reserva el derecho de recopilar y tratar patrones de interacción, registros de voz y actividad en línea con el fin de optimizar herramientas algorítmicas y desarrollar nuevas experiencias de software.",
+          "La controversia se ha intensificado al revelarse indicios de que estas prácticas de recolección automatizada podrían haber estado operando internamente durante varios meses previos a la notificación formal a los usuarios.",
+          "Organizaciones en defensa de la privacidad digital y usuarios en redes sociales han criticado la falta de opciones claras de exclusión voluntaria directa, instando a las agencias europeas de protección de datos a revisar si el consentimiento solicitado cumple las directivas de la Unión Europea."
         ],
-        "whatHappened": "OpenAI añadió a ChatGPT una vista previa que permite crear y probar aplicaciones de iOS en el navegador del propio móvil.",
-        "whyItMatters": "Facilita el diseño rápido de software sin requerir entornos de desarrollo complejos o de escritorio.",
-        "perspectives": "Desarrolladores ven con entusiasmo la velocidad de prototipado, aunque recuerdan la importancia de la revisión humana en el código final."
+        "whatHappened": "PlayStation modificó su política de privacidad para alimentar y entrenar sus sistemas de IA con los datos de actividad y voz de los jugadores.",
+        "whyItMatters": "Plantea serias dudas sobre la privacidad de millones de usuarios de consolas domésticas y la explotación de sus datos sin una alternativa clara de rechazo.",
+        "perspectives": "Sony justifica la medida como un paso esencial para la optimización técnica de sus servicios; los defensores de los derechos del consumidor censuran la cesión forzosa de datos privados."
       },
       "sources": [
         {
-          "name": "Xataka",
+          "name": "3DJuegos",
           "bias": "center",
-          "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
-          "originalTitle": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil"
+          "url": "https://www.3djuegos.com/ps5/noticias/playstation-vuelve-a-enfadar-a-miles-jugadores-ahora-polemica-esta-tus-datos-ia",
+          "originalTitle": "PlayStation vuelve a enfadar a miles de jugadores. Ahora la polémica está en tus datos y la IA"
+        },
+        {
+          "name": "The Verge",
+          "bias": "center",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "originalTitle": "PlayStation has been training AI on your personal data for months"
         }
       ]
     },
@@ -667,38 +631,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://vdmedia.as.com/mcv/diarioas/multimedia/20261227/1253477_222455_video_1200.mp4",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/NFCPPT2RVZH4HPZ22LLDM4QCSM.jpg?auth=d5b20ab62610d508e4bc355222e98b128bdec26ba56088b8b468af4a836e090a",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Síntesis deportiva que agrupa los principales titulares de la jornada baloncestística y futbolística de fuentes especializadas.",
+      "biasAnalysis": "Resumen factual de marcadores deportivos oficiales procedentes de las ligas europeas y de la máxima competición continental de baloncesto.",
       "es": {
-        "headline": "Resumen deportivo: Marejada institucional en el Barça de baloncesto y el Real Madrid juvenil alcanza la final",
-        "summary": "La abultada derrota en el Clásico desencadena tensiones en la sección azulgrana mientras la cantera blanca brilla en el torneo de Reyes.",
+        "headline": "El Manchester City cierra el año con un empate ante el Everton y el Dubái asalta el feudo blanco en la Euroliga",
+        "summary": "Jornada marcada por el tropiezo del equipo de Pep Guardiola en la Premier League y la décima derrota europea del Real Madrid de baloncesto.",
         "fullArticle": [
-          "La sección de baloncesto del FC Barcelona atraviesa un momento delicado tras la abultada derrota sufrida en el Clásico ante el Real Madrid, un resultado que ha desatado discusiones internas en la directiva azulgrana en medio de los actos de su centenario.",
-          "La tensión en el Palau Blaugrana ha llevado al club a evaluar la reestructuración de la plantilla y la posible rescisión de algunos contratos incorporados durante el transcurso de la presente campaña.",
-          "Por su parte, en el fútbol base, el Real Madrid se ha clasificado para la final del torneo juvenil tras imponerse con brillantez en semifinales gracias a una sobresaliente actuación individual de Pavlin y un doblete de Ethan Balboa, citándose con el Real Betis por el título.",
-          "En el ámbito de la Euroliga, el escolta Dzanan Musa ofreció explicaciones sobre su salida del conjunto blanco antes de su reencuentro deportivo, agradeciendo el cariño recibido por la afición madridista durante su etapa en el club."
+          "La actualidad deportiva de este martes 29 de diciembre deja dos notas destacadas en el panorama internacional y continental. En la Premier League británica, el Manchester City despidió el año 2026 con un discreto empate sin goles frente al Everton en Goodison Park. El choque sirvió de escenario para el estreno del guardameta argentino Gerónimo Rulli en el fútbol inglés tras la decisión técnica de dejar en el banquillo a Gianluigi Donnarumma.",
+          "Por su parte, en el ámbito de la Euroliga de baloncesto, el Real Madrid sufrió un severo revés en el Movistar Arena al caer derrotado con claridad ante el conjunto de Dubái dirigido por Xavi Pascual. Este traspié representa la décima derrota de los blancos en veinte jornadas, comprometiendo notablemente sus aspiraciones de clasificación directa.",
+          "En el fútbol base nacional, el Real Betis certificó la conquista de la denominada triple corona juvenil al superar al Real Madrid por 0-2 en Las Palmas de Gran Canaria, consolidando su hegemonía en los torneos formativos de invierno.",
+          "Con la mayoría de las ligas en periodo de pausa por las fiestas navideñas, la actividad de alta competición se reanudará en los primeros compases de enero con la Copa del Rey y las jornadas definitorias de los torneos continentales."
         ],
-        "whatHappened": "El Barça Basket afronta una marejada interna tras caer en el Clásico, al tiempo que la cantera del Real Madrid avanzó a la final futbolística de la jornada.",
-        "whyItMatters": "Refleja el impacto directo de las grandes citas de la temporada en la planificación de las secciones de baloncesto y en el fútbol de formación.",
-        "perspectives": "En Barcelona se exige una reacción inmediata de la plantilla, mientras en la casa blanca se celebra el rendimiento de la cantera."
+        "whatHappened": "El Manchester City no pasó del empate 0-0 ante el Everton en la Premier League y el Real Madrid sumó su décima derrota en Euroliga ante el Dubái.",
+        "whyItMatters": "El resultado frena el pulso por el liderato inglés del City y agrava las dudas competitivas del Real Madrid de baloncesto en Europa.",
+        "perspectives": "La prensa deportiva analiza la falta de efectividad de los favoritos y la creciente solidez de proyectos emergentes en ambas disciplinas."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/",
-          "originalTitle": "Implosión en el Barça Basket"
+          "url": "https://as.com/futbol/internacional/el-city-se-olvida-de-cerrar-el-ano-f202612-n/",
+          "originalTitle": "El City se olvida de cerrar el año"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/pavlin-se-viste-de-zidane-para-dar-la-final-al-madrid-f202612-n/",
-          "originalTitle": "Pavlin se viste de Zidane para meter en la final al Madrid, donde se mide a un Betis al alza"
+          "url": "https://as.com/baloncesto/euroliga/dubai-asalta-madrid-f202612-n/",
+          "originalTitle": "Dubái asalta Madrid"
         }
       ]
     }
