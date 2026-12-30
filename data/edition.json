@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T22:58:16.136Z",
-  "dailyDigest": "Felipe VI designa formalmente a Alberto Núñez Feijóo como candidato a la presidencia, fijando el debate de investidura para los días 12 y 13 de enero tras recabar una mayoría de 186 apoyos parlamentarios. En el ámbito internacional, el ataque militar de Estados Unidos sobre Cuba desata una intensa sesión de condena en la ONU y tensiona el debate exterior de los partidos españoles.",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T14:46:28.003Z",
+  "dailyDigest": "España inicia el camino hacia la investidura de Feijóo mientras el ciberataque a la DGT se salda con el ingreso en prisión de un joven. En el plano internacional, la tensión entre EE. UU. y Cuba marca la agenda diplomática de fin de año.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/29/reyfeijoo-k8YF-U401102595912hUE-1200x840@diario_abc.jpg",
+      "imageUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261229/1253987_144218_video_1800.mp4",
       "biasDistribution": {
         "left": 2,
         "center": 1,
-        "right": 2
+        "right": 1
       },
-      "biasAnalysis": "La designación real es un hecho institucional plenamente contrastado. Mientras la prensa conservadora destaca la solidez aritmética de los 186 escaños comprometidos y la normalidad institucional, los medios progresistas enfatizan el hermetismo de las negociaciones y la total subordinación a las exigencias de Vox.",
+      "biasAnalysis": "La noticia es un hecho institucional sólido. Los medios de izquierda subrayan la incertidumbre del pacto con Vox, mientras que la derecha pone el foco en la mayoría de 186 votos y la estabilidad del bloque conservador.",
       "es": {
-        "headline": "El Rey designa a Feijóo candidato a la investidura con el pleno fijado para el 12 y 13 de enero",
-        "summary": "El líder del Partido Popular cuenta con el respaldo comprometido de 186 diputados tras sumar a Vox y UPN, superando el umbral de la mayoría absoluta.",
+        "headline": "El Rey designa a Alberto Núñez Feijóo para la investidura los días 12 y 13 de enero",
+        "summary": "Tras la ronda de consultas, el líder del PP cuenta con el apoyo confirmado de Vox y UPN para intentar formar gobierno.",
         "fullArticle": [
-          "El rey Felipe VI ha formalizado este martes el encargo a Alberto Núñez Feijóo para someterse a la sesión de investidura como presidente del Gobierno. La presidenta del Congreso de los Diputados, Cayetana Álvarez de Toledo, anunció de inmediato la convocatoria del debate parlamentario para los días 12 y 13 de enero, atendiendo a la solicitud formulada por el propio líder popular.",
-          "La designación se produce tras concluir la preceptiva ronda de consultas en el Palacio de la Zarzuela, en la que el monarca constató que Feijóo aglutina el respaldo explícito de 186 diputados de la Cámara Baja. Este bloque, integrado por los parlamentarios del Partido Popular, Vox y Unión del Pueblo Navarro, rebasa con diez sufragios el límite de la mayoría absoluta requerido para superar la votación en primera vuelta.",
-          "Desde las filas de Vox, Santiago Abascal ratificó públicamente su apoyo incondicional para desalojar al Ejecutivo precedente, si bien mantuvo la incógnita sobre si su formación entrará a formar parte de un gabinete de coalición. En paralelo, la portavoz de la gestora del PSOE, Francina Armengol, confirmó el voto frontalmente contrario de su grupo y criticó duramente la falta de transparencia del pacto de gobernabilidad en ciernes.",
-          "Con la fecha ya señalada en el calendario legislativo, los equipos negociadores de PP y Vox aceleran los contactos técnicos y programáticos para perfilar la estructura del futuro Ejecutivo y acordar los primeros decretos del nuevo ciclo político que arrancará a mediados del mes próximo."
+          "El Rey Felipe VI ha propuesto formalmente a Alberto Núñez Feijóo como candidato a la Presidencia del Gobierno tras concluir la ronda de consultas con los grupos parlamentarios. La presidenta del Congreso, Cayetana Álvarez de Toledo, ha anunciado que el debate de investidura se celebrará los próximos días 12 y 13 de enero, marcando el inicio del calendario político de 2027.",
+          "Feijóo acude a la cita con un respaldo garantizado de 186 escaños, sumando los votos del Partido Popular, Vox y UPN. Esta cifra supera la mayoría absoluta necesaria en primera votación, lo que en teoría asegura su elección como presidente. Sin embargo, el camino hacia el Palacio de la Moncloa no está exento de tensiones internas en el bloque de la derecha.",
+          "Desde Vox, Santiago Abascal ha enfriado las expectativas de un acuerdo de coalición inminente, sugiriendo que su apoyo podría limitarse a una investidura para luego negociar 'ley a ley'. Por su parte, el entorno de Feijóo presiona para cerrar un programa de gobierno conjunto que dote de estabilidad a la legislatura desde el primer minuto.",
+          "El PSOE, que ahora encara su transición hacia la oposición, ha criticado lo que denomina 'negociaciones clandestinas' entre PP y Vox. Los socialistas se preparan para un proceso de primarias tras el liderazgo de Pedro Sánchez, mientras observan con escepticismo el recorte de fondos a grupos minoritarios propuesto en la Mesa del Congreso."
         ],
-        "whatHappened": "Felipe VI encargó a Alberto Núñez Feijóo formar Gobierno tras constatar una mayoría de 186 diputados; el Congreso celebrará la investidura el 12 y 13 de enero.",
-        "whyItMatters": "El trámite despeja la gobernabilidad de España y asegura el relevo en el Palacio de la Moncloa con una mayoría absoluta asegurada.",
-        "perspectives": "El centro-derecha remarca la estabilidad aritmética del nuevo bloque de investidura, mientras la oposición socialista y los sectores progresistas alertan de un retroceso social y de la opacidad en el reparto de carteras."
+        "whatHappened": "El Rey ha designado a Feijóo como candidato y la investidura será el 12 y 13 de enero.",
+        "whyItMatters": "Determina quién gobernará España los próximos cuatro años y bajo qué condiciones de pacto.",
+        "perspectives": "La izquierda resalta la dependencia de Vox; la derecha celebra la mayoría sólida para el cambio."
       },
       "sources": [
         {
@@ -40,8 +40,8 @@
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
-          "originalTitle": "Cayetana Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero"
+          "url": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html",
+          "originalTitle": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente"
         },
         {
           "name": "20Minutos Nacional",
@@ -52,14 +52,8 @@
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/29/6b33b713fdddff34458b458c.html",
-          "originalTitle": "Armengol ve a Feijóo \"entregado a Vox\" y le exige salir de la \"oscuridad\" y explicar qué están pactando"
-        },
-        {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/feijoo-acepta-encargo-rey-pretende-someterse-investidura-20261229152320-nt.html",
-          "originalTitle": "Feijóo garantiza que la investidura «saldrá adelante» y asegura que la negociación con Vox «progresa adecuadamente»"
+          "url": "https://www.elmundo.es/andalucia/2026/12/30/6b33cc2afdddff333d8b457d.html",
+          "originalTitle": "PP y Vox, al borde de la ruptura en Sevilla mientras Feijóo y Abascal negocian el futuro gobierno de las derechas"
         }
       ]
     },
@@ -70,44 +64,44 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/28/17984879911369.jpg",
+      "imageUrl": "https://images.ecestaticos.com/yk14GHGDct469IxpV3630y5HszM=/0x172:2272x1450/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F87c%2F826%2F394%2F87c826394bf5b8c0585931e35ee4adf6.jpg",
       "biasDistribution": {
-        "left": 1,
+        "left": 2,
         "center": 1,
-        "right": 1
+        "right": 0
       },
-      "biasAnalysis": "La disparidad doctrinaria en política exterior está documentada por las declaraciones públicas de ambos dirigentes. Los diarios de izquierda inciden en las contradicciones morales y la supuesta sumisión del PP, mientras los periódicos de derecha lo analizan como un escollo habitual de negociación programática entre dos familias ideológicas.",
+      "biasAnalysis": "Información de carácter simbólico y político. Los medios de izquierda enfatizan el valor de la memoria democrática, mientras que los de centro lo encuadran como un acto de despedida personal del presidente en funciones.",
       "es": {
-        "headline": "Las discrepancias sobre política exterior marcan las negociaciones de gobierno entre PP y Vox",
-        "summary": "El reciente ataque militar de Washington en Cuba expone visiones contrapuestas entre el llamamiento de Feijóo a la legalidad internacional y el respaldo explícito de Abascal a Donald Trump.",
+        "headline": "Pedro Sánchez rinde homenaje a Manuel Azaña en Francia antes de su salida de la Moncloa",
+        "summary": "El presidente en funciones visita la tumba del último presidente de la Segunda República en Montauban.",
         "fullArticle": [
-          "La configuración del futuro Ejecutivo español ha tropezado con su primer desencuentro doctrinal a raíz de los recientes acontecimientos bélicos en el Caribe. Mientras Alberto Núñez Feijóo ha reclamado públicamente contención a la Administración estadounidense y pleno respeto al Derecho Internacional, Santiago Abascal ha celebrado sin reservas la intervención militar sobre instalaciones estratégicas en La Habana.",
-          "Esta discrepancia respecto a Cuba no representa un hecho aislado, sino que refleja fallas tectónicas más profundas entre ambas formaciones. Los negociadores admiten roces significativos en asuntos cardinales de política exterior, tales como el nivel de integración y acatamiento de directivas de la Unión Europea, el marco de relaciones bilaterales con Marruecos o el visto bueno al tratado comercial entre la UE y Mercosur.",
-          "El líder de Vox ha señalado abiertamente que la entrada de sus dirigentes en los ministerios dependerá en buena medida de la ambición transformadora que demuestre el Partido Popular, reconociendo distancias notables en temas geoestratégicos clave. Pese a ello, desde la sede popular de Génova se resta dramatismo al debate y se confía en que los consensos en política interior permitan encauzar el acuerdo.",
-          "Diplomáticos y analistas siguen con cautela la resolución de este pulso, dado que la posición exterior de España, especialmente en su vínculo transatlántico e iberoamericano, podría variar sustancialmente según qué partido asuma la titularidad del Ministerio de Asuntos Exteriores."
+          "En uno de sus últimos actos oficiales antes de abandonar la presidencia del Gobierno, Pedro Sánchez se ha desplazado a la localidad francesa de Montauban. El objetivo del viaje ha sido rendir homenaje a Manuel Azaña, quien fuera el último presidente de la Segunda República española, enterrado en el exilio tras la Guerra Civil.",
+          "La visita, calificada como privada pero coordinada por el Ministerio de Memoria Democrática, tiene una fuerte carga simbólica. Sánchez ya había visitado este cementerio en 2019 y 2021, consolidando una agenda centrada en la reparación histórica y el reconocimiento de las figuras del exilio republicano.",
+          "Acompañado por el ministro Ángel Víctor Torres, el presidente en funciones ha depositado flores en la tumba de Azaña en un momento de transición política en España. Este gesto se produce apenas 24 horas después de que se fijara la fecha para la investidura de su sucesor, Alberto Núñez Feijóo.",
+          "Desde el entorno del PSOE se subraya que este acto reafirma el compromiso del partido con los valores democráticos y la historia de España. No obstante, la familia de Azaña ha mantenido en el pasado su negativa a repatriar los restos del expresidente, prefiriendo que descansen en la tierra que le acogió durante su exilio."
         ],
-        "whatHappened": "Las posturas contrapuestas sobre el bombardeo de EE. UU. a Cuba han dejado al descubierto diferencias de calado diplomático entre el PP y Vox durante sus negociaciones.",
-        "whyItMatters": "Define el rumbo diplomático, comercial y de defensa de España frente a la Unión Europea, Estados Unidos e Iberoamérica en los próximos años.",
-        "perspectives": "Para la izquierda, Feijóo evidencia una falta de liderazgo ante el ala dura de Abascal; desde el centro y la derecha se observa como una negociación compleja pero orientada a preservar la estabilidad institucional."
+        "whatHappened": "Sánchez visitó la tumba de Manuel Azaña en Francia como acto de memoria democrática.",
+        "whyItMatters": "Es un gesto simbólico de despedida que refuerza el legado ideológico de su mandato.",
+        "perspectives": "La izquierda lo ve como un acto de dignidad histórica; sectores críticos lo consideran un uso político de la memoria en su salida."
       },
       "sources": [
         {
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html",
+          "originalTitle": "Sánchez retoma su agenda pública para rendir homenaje a Azaña"
+        },
+        {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/ataque-eeuu-cuba-evidencia-contradicciones-feijoo-abascal-politica-exterior_1_13762487.html",
-          "originalTitle": "El ataque de EEUU a Cuba evidencia las contradicciones de Feijóo y Abascal en política exterior"
+          "url": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
+          "originalTitle": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa"
         },
         {
-          "name": "20Minutos Nacional",
+          "name": "El Confidencial",
           "bias": "center",
-          "url": "https://www.20minutos.es/internacional/abascal-apoyara-feijoo-pero-condiciona-su-presencia-gobierno-alcance-cambio-que-este-dispuesto-acometer-pp_7078711_0.html",
-          "originalTitle": "Abascal apoyará a Feijóo pero condiciona su presencia en el Gobierno al \"alcance del cambio\" que esté dispuesto a acometer el PP"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/29/6b32bc3afdddff63118b457b.html",
-          "originalTitle": "Las diferencias de PP y Vox en política exterior quedan al descubierto mientras negocian un pacto de gobierno"
+          "url": "https://www.elconfidencial.com/espana/2026-12-30/pedro-sanchez-montauban-tumba-azana_4496297/",
+          "originalTitle": "Sánchez recupera su agenda internacional con la visita a la tumba de Azaña"
         }
       ]
     },
@@ -115,41 +109,41 @@
       "id": "esp-3",
       "category": "espana",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/E7RPMLJGR5L5RL2GLYG4MW4R7E.jpg?auth=2ec29abc08e9630a1880cf019ce07606718c0844b7f316020e327ffbf0732335",
+      "imageUrl": "https://images.ecestaticos.com/Z-GH6xpIbL91IWkBw2WTY4IZHZE=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff4d%2F007%2Fc6a%2Ff4d007c6aaec0706aa1887d88ca576c8.jpg",
       "biasDistribution": {
         "left": 1,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "La información proviene del informe anual emitido por la ONG Caminando Fronteras. Los datos reflejan una estimación meticulosa sobre tragedias en alta mar, ampliamente recogida por medios generalistas de centro e izquierda para alertar sobre la crisis humanitaria en las costas atlánticas.",
+      "biasAnalysis": "Hecho judicial y policial confirmado. La cobertura se centra en la novedad técnica: el uso de inteligencia artificial para automatizar ataques contra infraestructuras críticas del Estado.",
       "es": {
-        "headline": "Más de 5.300 personas perdieron la vida intentando alcanzar las costas españolas durante 2026",
-        "summary": "El informe anual de Caminando Fronteras certifica que la ruta canaria concentra dos tercios de los naufragios, con una víctima mortal contabilizada cada hora y media.",
+        "headline": "Prisión provisional para el joven acusado del ciberataque con IA contra la DGT",
+        "summary": "Un estudiante de 21 años utilizó herramientas de inteligencia artificial para burlar la seguridad de Tráfico.",
         "fullArticle": [
-          "El balance migratorio de 2026 arroja una de las cifras más luctuosas de la última década en las fronteras marítimas de España. De acuerdo con el informe detallado hecho público este martes por la organización no gubernamental Caminando Fronteras, al menos 5.375 personas han fallecido o desaparecido en su intento de alcanzar suelo europeo a través de las distintas rutas marítimas.",
-          "La ruta migratoria hacia el archipiélago canario se consolida de forma indiscutible como el corredor más mortífero del mundo occidental, acumulando 3.893 de las muertes contabilizadas. La mayoría de las embarcaciones precarias partieron desde puntos del litoral de Senegal, Mauritania y Gambia, enfrentándose a travesías de semanas en condiciones oceánicas extremas.",
-          "Asimismo, el informe alerta sobre el incremento de siniestros letales en el área del Estrecho de Gibraltar y las aproximaciones a nado o en lanchas neumáticas hacia Ceuta y Melilla, donde los dispositivos de rescate y seguridad se han visto frecuentemente desbordados ante el deterioro meteorológico.",
-          "Colectivos sociales y organizaciones humanitarias han reiterado su llamamiento a los gobiernos de la Unión Europea para habilitar vías migratorias seguras y reforzar los medios de salvamento marítimo, advirtiendo de que la militarización fronteriza solo desvía los flujos hacia trayectos cada vez más peligrosos."
+          "Un juzgado de Barcelona ha decretado prisión provisional para un joven de 21 años detenido como presunto autor del ciberataque que ha paralizado servicios clave de la Dirección General de Tráfico (DGT) durante los últimos días. El sospechoso, un estudiante con avanzados conocimientos informáticos, habría utilizado una IA ofensiva para automatizar el ataque.",
+          "Según la investigación policial, el uso de inteligencia artificial permitió al detenido lanzar miles de intentos de acceso por segundo, una velocidad inalcanzable para un operador humano. Esto provocó la caída de sistemas críticos, afectando especialmente a la matriculación de vehículos y la gestión de bajas en los desguaces.",
+          "La DGT ha informado de que ya está recuperando la normalidad en algunos de sus servicios, aunque todavía existe un atasco de aproximadamente 2.700 trámites diarios. Pere Navarro, director de la DGT, ha firmado una prórroga de plazos para evitar que los ciudadanos se vean perjudicados por el retraso administrativo.",
+          "Este incidente ha reabierto el debate sobre la vulnerabilidad de las administraciones públicas frente a las nuevas amenazas tecnológicas. Expertos en ciberseguridad advierten que este caso es solo la punta del iceberg de una nueva ola de ataques potenciados por algoritmos de aprendizaje profundo."
         ],
-        "whatHappened": "Caminando Fronteras publicó su balance de 2026, cifrando en más de 5.300 las víctimas mortales en las rutas marítimas hacia España.",
-        "whyItMatters": "Muestra la crudeza de la crisis humanitaria en Canarias y el Mediterráneo occidental, condicionando el debate político sobre salvamento y control migratorio.",
-        "perspectives": "Las ONG denuncian la ineficacia y letalidad de las políticas de contención europeas; sectores institucionales recalcan la dificultad técnica de vigilar travesías de miles de millas náuticas."
+        "whatHappened": "Detenido y enviado a prisión un joven por hackear la DGT usando inteligencia artificial.",
+        "whyItMatters": "Muestra la peligrosidad de la IA en manos de ciberdelincuentes y la fragilidad de los sistemas estatales.",
+        "perspectives": "Consenso técnico sobre la necesidad de reforzar la ciberseguridad pública ante la IA."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-29/la-ong-caminando-fronteras-denuncia-que-en-2026-han-muerto-5375-personas-tratando-de-llegar-a-espana.html",
-          "originalTitle": "La ONG Caminando Fronteras denuncia que en 2026 han muerto 5.375 personas tratando de llegar a España"
+          "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+          "originalTitle": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT"
         },
         {
-          "name": "20Minutos Nacional",
+          "name": "El Confidencial",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/una-persona-murio-cada-hora-media-intentando-llegar-espana-2026-5-735-victimas-casi-doble-que-ano-anterior_7078691_0.html",
-          "originalTitle": "Una persona murió cada hora y media intentando llegar a España en 2026: 5.735 víctimas, casi el doble que el año anterior"
+          "url": "https://www.elconfidencial.com/espana/2026-12-30/detenido-ciberataque-dgt-inteligencia-artificial-1tna-1tps_4496010/",
+          "originalTitle": "Prisión provisional para el estudiante de 21 años detenido por el ciberataque a la DGT"
         }
       ]
     },
@@ -157,41 +151,35 @@
       "id": "esp-4",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b33f47b5bde2portada-fuerza-delta-falso-webp.webp",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b34db20496a9dgt-phishing-webp.webp",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación técnica incontrovertible realizada por plataformas independientes de comprobación de hechos. Los contenidos analizados recurrieron a montajes de ejercicios antiguos en Texas y metraje sintético para alimentar narrativas polarizantes en redes sociales.",
+      "biasAnalysis": "Verificación de hechos pura. Se identifica una campaña de phishing que aprovecha la confusión generada por el ciberataque real a la DGT.",
       "es": {
-        "headline": "Desmentidos los vídeos manipulados y generados con IA sobre una invasión militar de Cuba",
-        "summary": "Plataformas de verificación neutralizan bulos virales que empleaban imágenes de maniobras en Texas de 2022 y montajes sintéticos para simular tropas estadounidenses en la isla.",
+        "headline": "Desmentido: La DGT no está enviando correos electrónicos para el cobro de multas",
+        "summary": "Cuidado con los correos que prometen un 50% de bonificación por pago rápido; se trata de un fraude.",
         "fullArticle": [
-          "La tensión internacional derivada del ataque militar estadounidense contra un astillero en Cuba ha provocado una inmediata oleada de desinformación en redes sociales. Diversos perfiles difundieron grabaciones en las que supuestamente se apreciaba a soldados de la Fuerza Delta norteamericana desplegándose en La Habana o lanzándose en paracaídas.",
-          "Las investigaciones llevadas a cabo por los equipos de Maldita.es y Newtral han desmontado por completo la veracidad de estos documentos audiovisuales. El vídeo de los paracaidistas corresponde en realidad a unas maniobras militares de entrenamiento efectuadas en Texas en el año 2022, sin relación alguna con el conflicto caribeño.",
-          "Del mismo modo, las piezas que pretendían exhibir supuestas manifestaciones multitudinarias pidiendo la intervención extranjera o explosiones en el centro de la capital cubana resultaron ser recreaciones generadas íntegramente mediante motores de inteligencia artificial, reconocibles por evidentes aberraciones en las extremidades de los transeúntes y cartelería deformada.",
-          "Los verificadores insisten en extremar la prudencia y acudir a canales oficiales contrastados antes de replicar material multimedia de procedencia anónima durante episodios de crisis geopolítica aguda, donde la manipulación informativa se intensifica de forma sistemática."
+          "En medio de la confusión generada por el reciente ciberataque a la Dirección General de Tráfico, ha proliferado una campaña de correos electrónicos fraudulentos. Estos mensajes aseguran al usuario que tiene una multa pendiente y le instan a pagarla en un plazo de 20 días para obtener una bonificación del 50%.",
+          "La plataforma de verificación Maldita.es ha confirmado que se trata de un caso de 'phishing'. La DGT nunca notifica sanciones a través de correo electrónico; las notificaciones oficiales se realizan siempre por correo certificado o a través de la Dirección Electrónica Vial (DEV) si el usuario está dado de alta.",
+          "El objetivo de los estafadores es redirigir a las víctimas a una página web falsa que imita la estética de la administración pública para robar sus datos bancarios y personales. Los expertos recomiendan no hacer clic en ningún enlace y eliminar el mensaje de inmediato.",
+          "Este tipo de estafas suelen repuntar durante periodos de alta movilidad, como las vacaciones de Navidad, y aprovechan noticias reales sobre problemas técnicos en los organismos oficiales para ganar credibilidad ante el ciudadano desprevenido."
         ],
-        "whatHappened": "Equipos de verificación desmintieron grabaciones virales que atribuían una invasión terrestre en Cuba mediante vídeos antiguos de EE. UU. y recreaciones por inteligencia artificial.",
-        "whyItMatters": "Evita el pánico social y la distorsión del debate público en torno a un conflicto armado de repercusión directa sobre miles de españoles con lazos en Cuba.",
-        "perspectives": "Los verificadores señalan la facilidad con la que agentes de desinformación utilizan herramientas de IA generativa para fabricar relatos bélicos inexistentes durante momentos de incertidumbre internacional."
+        "whatHappened": "Se ha detectado un envío masivo de correos falsos suplantando a la DGT para robar datos.",
+        "whyItMatters": "Previene pérdidas económicas y robo de identidad a los ciudadanos.",
+        "perspectives": "Información técnica y de seguridad ciudadana sin sesgo político."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261229/este-video-muestra-a-la-fuerza-delta-de-estados-unidos-entrando-en-cuba/",
-          "originalTitle": "No, este vídeo no muestra a la Fuerza Delta de Estados Unidos entrando en Cuba: es un montaje de tres grabaciones que ya circulaban en otros contextos"
-        },
-        {
-          "name": "Newtral (Verificación)",
-          "bias": "center",
-          "url": "https://www.newtral.es/explosiones-cuba-ataque-estados-unidos/20261229/",
-          "originalTitle": "Este vídeo de unas explosiones en Cuba y personas huyendo por la calle está hecho con IA"
+          "url": "https://maldita.es/desinfo/20261230/la-dgt-esta-notificando-por-mail-a-los-usuarios-que-se-les-ha-impuesto-una-multa-y-tienen-20-dias-naturales-para-abonarla-con-una-bonificacion-del-50/",
+          "originalTitle": "No, la DGT no está notificando por correo electrónico a los usuarios de una multa"
         }
       ]
     },
@@ -202,197 +190,203 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+      "imageUrl": "https://i.guim.co.uk/img/media/b703bd283363c0bf288d0303abcde12da598c49f/486_0_3716_2973/master/3716.jpg?width=140&quality=85&auto=format&fit=max&s=4d822d4742f7794a222a6dc36b41c30a",
       "biasDistribution": {
         "left": 1,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información contrastada a través de las actas de la sesión extraordinaria de las Naciones Unidas. Los despachos internacionales coinciden en reflejar el aislamiento diplomático de la delegación estadounidense ante el rechazo unánime de aliados occidentales y potencias emergentes.",
+      "biasAnalysis": "La noticia refleja una crisis diplomática grave. El Guardian (izquierda) destaca el aislamiento de EE. UU. y la condena de la ONU, mientras que la BBC y DW (centro) mantienen un enfoque analítico sobre los objetivos de Trump y la reacción africana.",
       "es": {
-        "headline": "Aislamiento diplomático de Estados Unidos en el Consejo de Seguridad de la ONU tras su ofensiva en Cuba",
-        "summary": "El secretario general António Guterres y una amplia mayoría de miembros denuncian la vulneración flagrante del Derecho Internacional, mientras Washington insiste en justificar la acción.",
+        "headline": "La comunidad internacional critica los ataques de EE. UU. a Cuba mientras Trump defiende el diálogo",
+        "summary": "El presidente estadounidense afirma mantener contactos diarios con la isla tras los bombardeos que la ONU califica de ilegales.",
         "fullArticle": [
-          "El Consejo de Seguridad de las Naciones Unidas celebró este martes una sesión de emergencia de alta tensión diplomática en su sede de Nueva York. El motivo central fue el bombardeo ordenado por el presidente Donald Trump contra un astillero en la bahía de La Habana, acción que ha dejado a Estados Unidos en una posición de notable soledad política en la arena internacional.",
-          "El secretario general de la ONU, António Guterres, abrió el debate con una advertencia contundente al manifestar que los ataques armados unilaterales contra territorio soberano constituyen una vulneración directa de la Carta fundacional de las Naciones Unidas. Representantes de potencias como China y Rusia condenaron la operación en términos enérgicos, postura a la que se sumaron con matices diversos aliados tradicionales de Washington.",
-          "En el frente interno estadounidense, la controversia se ha trasladado al Capitolio. La bancada demócrata anunció de inmediato el impulso de un mecanismo legislativo de poderes de guerra para frenar la escalada bélica y amenazó con congelar partidas del presupuesto militar ante la falta de justificaciones creíbles sobre una amenaza inminente.",
-          "Entre la población de la isla caribeña predomina la angustia ante eventuales represalias militares, mientras el gobierno cubano mantiene en estado de alerta a sus fuerzas de defensa y apela a la movilización de la comunidad internacional para frenar una ofensiva a gran escala."
+          "La tensión internacional ha escalado tras los recientes ataques aéreos de Estados Unidos contra instalaciones militares y astilleros en La Habana. El secretario general de la ONU, António Guterres, ha liderado las críticas internacionales calificando la acción como una 'violación flagrante del derecho internacional', mientras que varios gobiernos africanos han pedido una desescalada inmediata.",
+          "A pesar de la ofensiva, el presidente Donald Trump ha asegurado que su administración mantiene conversaciones con las autoridades cubanas 'diariamente'. Según Trump, el objetivo de los ataques no es iniciar una guerra, sino forzar un cambio de régimen y eliminar lo que Washington considera una amenaza de drones cubanos cerca de las costas de Florida.",
+          "El presidente cubano, Miguel Díaz-Canel, ha negado rotundamente que su país suponga una amenaza militar para Estados Unidos. Díaz-Canel ha denunciado que las imágenes de drones presentadas por la Casa Blanca corresponden a modelos comerciales básicos y ha acusado a Trump de buscar una distracción política mediante la agresión externa.",
+          "En el Vaticano, el Papa León ha expresado su profunda preocupación por el bienestar del pueblo cubano y ha instado a ambas naciones a abrir un 'diálogo sincero'. Mientras tanto, expertos en energía advierten que la inestabilidad en el Golfo podría poner en riesgo rutas clave de transporte de gas natural licuado, afectando a los precios globales."
         ],
-        "whatHappened": "El Consejo de Seguridad de la ONU debatió de urgencia el ataque militar de Washington en Cuba; António Guterres y la comunidad internacional censuraron el bombardeo por violar el Derecho Internacional.",
-        "whyItMatters": "La escalada reabre el riesgo de conflicto directo en el Caribe y debilita el marco jurídico global de no agresión entre estados soberanos.",
-        "perspectives": "Washington argumenta defensa preventiva y contención de amenazas regionales; la diplomacia mundial y los demócratas denuncian una agresión unilateral ilícita."
+        "whatHappened": "EE. UU. atacó Cuba; la ONU lo condena y Trump dice que sigue negociando.",
+        "whyItMatters": "Afecta a la estabilidad geopolítica del Caribe y podría encarecer la energía global.",
+        "perspectives": "EE. UU. alega defensa propia; Cuba y la ONU denuncian una agresión ilegal."
       },
       "en": {
-        "headline": "United States Faces Growing Diplomatic Isolation at UN Over Cuba Airstrikes",
-        "summary": "UN Secretary General António Guterres and Security Council members condemned the strikes as a breach of international law, while Democrats move to curb executive war powers.",
+        "headline": "International community condemns US strikes on Cuba as Trump claims daily dialogue",
+        "summary": "The US President asserts ongoing contact with the island following airstrikes that the UN has labeled as illegal.",
         "fullArticle": [
-          "The United Nations Security Council convened an emergency session on Tuesday to address the unilateral military strike ordered by President Donald Trump against a shipyard in Havana. The diplomatic gathering highlighted the acute isolation of the United States, as historic partners joined global adversaries in censuring the offensive.",
-          "UN Secretary General António Guterres set a stern tone during his opening address, affirming that military operations launched without multilateral authorization constitute a serious violation of international law. The diplomatic representatives of China and Russia voiced sharp condemnations, while European allies expressed profound concern over the destabilization of the Caribbean basin.",
-          "Domestically, the Trump administration is facing fierce pushback on Capitol Hill. Leading Democrats announced legislation invoking the War Powers Resolution in an effort to circumscribe executive military authority, arguing that the White House has failed to demonstrate any credible evidence of an imminent national security threat.",
-          "Across Havana and neighboring provinces, residents have reported widespread anxiety over potential secondary strikes and severe infrastructural disruption. International humanitarian bodies have called on all parties to exercise maximum restraint to prevent broader regional conflict."
+          "International tensions have surged following recent US airstrikes against military facilities and shipyards in Havana. UN Secretary-General António Guterres has spearheaded global criticism, describing the action as a 'flagrant violation of international law,' while several African governments have called for an immediate de-escalation of the conflict.",
+          "Despite the military offensive, President Donald Trump has claimed that his administration is engaging in talks with Cuban authorities 'on a daily basis.' According to Trump, the strikes are not intended to spark a full-scale war but rather to force a regime change and neutralize what Washington perceives as a threat from Cuban drones near the Florida coast.",
+          "Cuban President Miguel Díaz-Canel has categorically denied that his nation poses any military threat to the United States. Díaz-Canel denounced the drone imagery presented by the White House as basic commercial models and accused Trump of seeking a political distraction through external aggression.",
+          "At the Vatican, Pope Leo expressed profound concern for the welfare of the Cuban people and urged both nations to enter into a 'sincere dialogue.' Meanwhile, energy experts warn that instability in the Gulf could jeopardize key shipping routes for liquefied natural gas, potentially impacting global energy prices."
         ],
-        "whatHappened": "The UN Security Council convened an emergency meeting where world powers and UN leadership condemned US airstrikes in Cuba as unlawful.",
-        "whyItMatters": "The confrontation threatens Caribbean stability and tests the durability of the multilateral international order.",
-        "perspectives": "The White House defends the strike as an assertive national security measure, whereas international partners and congressional critics view it as an unlawful escalation."
+        "whatHappened": "The US attacked Cuba; the UN condemned it, while Trump claimed negotiations continue.",
+        "whyItMatters": "It impacts Caribbean geopolitical stability and could drive up global energy costs.",
+        "perspectives": "The US claims self-defense; Cuba and the UN denounce it as an illegal act of aggression."
       },
       "vocab": [
         {
-          "term": "breach",
-          "translation": "infracción o vulneración de una ley o norma"
+          "en": "flagrant violation",
+          "es": "violación flagrante"
         },
         {
-          "term": "unilateral",
-          "translation": "adoptado por una sola de las partes sin consenso mutuo"
+          "en": "regime change",
+          "es": "cambio de régimen"
         },
         {
-          "term": "restraint",
-          "translation": "contención o moderación en el uso de la fuerza"
+          "en": "shipping routes",
+          "es": "rutas de navegación/transporte"
         }
       ],
       "sources": [
         {
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+          "originalTitle": "Cuba’s drones never posed threat to US, says Cuban president – live updates"
+        },
+        {
           "name": "BBC News World",
           "bias": "center",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting"
-        },
-        {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "originalTitle": "US isolated as UN security council members condemn attack on Cuba"
+          "originalTitle": "Trump says US talking to Cuba 'on daily basis' after strikes"
         },
         {
           "name": "DW World",
           "bias": "center",
-          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "By attacking Cuba, what is Trump trying to achieve?"
+          "url": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "US strikes on Cuba draw African criticism"
         }
       ]
     },
     {
       "id": "int-2",
       "category": "internacional",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/1b93b3eea4238d2af601bf8931fd074deea796c1/457_0_1782_1426/master/1782.jpg?width=140&quality=85&auto=format&fit=max&s=28518a5e1146f37a2c5cb96c8ac1d8f5",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
       "biasDistribution": {
-        "left": 1,
-        "center": 0,
+        "left": 0,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Comunicación científica oficial validada por los centros de control de vuelo de la NASA y la Agencia Espacial Canadiense. El relato periodístico detalla con precisión las maniobras técnicas sin elementos opinativos.",
+      "biasAnalysis": "Reporte directo de hostilidades militares. La fuente es neutral y se limita a describir los hechos en el contexto de un intercambio de prisioneros fallido o complicado por los ataques.",
       "es": {
-        "headline": "Los astronautas de la Estación Espacial Internacional completan la reparación de su sistema de refrigeración",
-        "summary": "Una caminata espacial de seis horas y media permitió a los tripulantes Anil Menon y Joshua Kutryk devolver la operatividad plena a los circuitos térmicos del complejo orbital.",
+        "headline": "Rusia y Ucrania intercambian ataques antes de la tregua de Año Nuevo",
+        "summary": "Ambos bandos lanzan ofensivas letales mientras se prepara un gran intercambio de prisioneros.",
         "fullArticle": [
-          "La Administración Nacional de Aeronáutica y el Espacio (NASA) y la Agencia Espacial Canadiense (CSA) concluyeron con éxito este martes la tercera y definitiva salida extravehicular destinada a reparar el circuito exterior de control térmico de la Estación Espacial Internacional.",
-          "El astronauta estadounidense Anil Menon y su homólogo canadiense Joshua Kutryk permanecieron en el exterior de la estación durante seis horas y media. A lo largo de la compleja intervención, los especialistas lograron sustituir los conductos dañados y restaurar los niveles de presión hidráulica del sistema de amoníaco que disipa el calor de los módulos habitables.",
-          "Esta reparación era de vital importancia para garantizar la operatividad de los laboratorios científicos situados en el complejo, cuya capacidad de computación y experimentación se encontraba parcialmente restringida de forma preventiva para evitar sobrecalentamientos.",
-          "Con la misión completada satisfactoriamente, los ingenieros de vuelo en Houston y Montreal han confirmado que todos los parámetros del subsistema térmico han regresado a sus niveles nominales de seguridad y rendimiento."
+          "A escasas horas de que entre en vigor el alto el fuego pactado para las festividades de Año Nuevo, Rusia y Ucrania han protagonizado una nueva oleada de ataques con misiles y drones. Las autoridades de ambos países han reportado víctimas mortales en zonas residenciales, lo que empaña las esperanzas de una pausa humanitaria duradera.",
+          "Estos ataques coinciden con los preparativos para un intercambio masivo de prisioneros de guerra, uno de los más grandes desde el inicio del conflicto. A pesar de la violencia en el frente, las delegaciones diplomáticas aseguran que el proceso de canje sigue en marcha bajo la supervisión de mediadores internacionales.",
+          "En Ucrania, los sistemas de defensa antiaérea han trabajado a pleno rendimiento para interceptar proyectiles dirigidos hacia infraestructuras energéticas en Kiev y Járkov. Por su parte, Moscú ha denunciado incursiones ucranianas en regiones fronterizas que han causado daños en instalaciones logísticas.",
+          "La comunidad internacional observa con cautela este repunte de la violencia, que parece ser un intento de ambos ejércitos por mejorar sus posiciones tácticas antes de que las armas callen temporalmente. La tregua, aunque breve, es vista como un paso necesario para aliviar el sufrimiento de la población civil."
         ],
-        "whatHappened": "Dos astronautas de la NASA y la CSA completaron una caminata espacial de 6,5 horas para reparar el circuito térmico de la Estación Espacial Internacional.",
-        "whyItMatters": "Restaura la seguridad técnica y la capacidad de albergar experimentos científicos de alta precisión en la plataforma orbital.",
-        "perspectives": "Las agencias espaciales destacan la cooperación técnica bilateral como ejemplo de rigor y resiliencia en misiones complejas fuera de la atmósfera."
+        "whatHappened": "Ataques mutuos entre Rusia y Ucrania justo antes de un alto el fuego navideño.",
+        "whyItMatters": "Pone en riesgo el intercambio de prisioneros y la seguridad de los civiles en fechas señaladas.",
+        "perspectives": "Ambos bandos se acusan de intentar sabotear la tregua con agresiones de última hora."
       },
       "en": {
-        "headline": "Astronauts Restore ISS Cooling System Functionality Following Third Spacewalk",
-        "summary": "American Anil Menon and Canadian Joshua Kutryk spent over six hours outside the station to finalize vital thermal repairs.",
+        "headline": "Russia and Ukraine exchange deadly strikes ahead of New Year ceasefire",
+        "summary": "Both sides launch lethal offensives as a major prisoner swap is being prepared.",
         "fullArticle": [
-          "NASA and the Canadian Space Agency successfully conducted a critical third extravehicular excursion outside the International Space Station, bringing weeks of technical concerns regarding the complex's thermal equilibrium to a close.",
-          "Astronauts Anil Menon and Joshua Kutryk spent six and a half hours working in open orbit. The operation involved replacing compromised fluid loops and recalibrating the ammonia pump infrastructure responsible for regulating internal cabin temperatures across the scientific modules.",
-          "Mission managers had previously limited certain non-essential computing workloads to avoid thermal throttling. With this final intervention, operational reserves have been fully reestablished, ensuring seamless research activity.",
-          "Flight controllers at Johnson Space Center confirmed that thermal telemetry has stabilized within expected operational thresholds, certifying the total recovery of the station's primary cooling apparatus."
+          "Just hours before the agreed New Year's ceasefire is set to take effect, Russia and Ukraine have engaged in a new wave of missile and drone strikes. Authorities from both nations have reported fatalities in residential areas, dampening hopes for a lasting humanitarian pause.",
+          "These attacks coincide with preparations for a massive exchange of prisoners of war, one of the largest since the conflict began. Despite the violence on the front lines, diplomatic delegations insist that the swap process remains on track under the supervision of international mediators.",
+          "In Ukraine, air defense systems have been working at full capacity to intercept projectiles aimed at energy infrastructure in Kyiv and Kharkiv. Meanwhile, Moscow has denounced Ukrainian incursions into border regions that have caused damage to logistical facilities.",
+          "The international community is cautiously observing this spike in violence, which appears to be an attempt by both militaries to improve their tactical positions before the guns fall silent temporarily. The truce, though brief, is seen as a necessary step to alleviate the suffering of the civilian population."
         ],
-        "whatHappened": "Astronauts completed a six-and-a-half-hour spacewalk to fix the external cooling system on the ISS.",
-        "whyItMatters": "Guarantees orbital habitat safety and operational integrity for ongoing scientific experiments.",
-        "perspectives": "Space agency engineers underscored that rigorous international coordination was decisive in resolving this critical hardware failure."
+        "whatHappened": "Mutual strikes between Russia and Ukraine occurred right before a holiday ceasefire.",
+        "whyItMatters": "It jeopardizes the prisoner exchange and the safety of civilians during the holidays.",
+        "perspectives": "Both sides accuse each other of trying to sabotage the truce with last-minute aggression."
       },
       "vocab": [
         {
-          "term": "spacewalk",
-          "translation": "caminata espacial o actividad extravehicular"
+          "en": "ceasefire",
+          "es": "alto el fuego / tregua"
         },
         {
-          "term": "compromised",
-          "translation": "dañado, afectado o expuesto a un fallo funcional"
+          "en": "prisoner swap",
+          "es": "intercambio de prisioneros"
         },
         {
-          "term": "telemetry",
-          "translation": "telemetría o medición remota de datos técnicos"
+          "en": "air defense",
+          "es": "defensa antiaérea"
         }
       ],
       "sources": [
         {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
-          "originalTitle": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system"
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
         }
       ]
     },
     {
       "id": "int-3",
       "category": "internacional",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
-        "left": 1,
-        "center": 0,
+        "left": 0,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Hechos contrastados mediante testimonios de testigos sobre el terreno y balances hospitalarios de emergencias. El tratamiento es estrictamente informativo y fáctico respecto a las consecuencias del siniestro.",
+      "biasAnalysis": "Noticia de ciberseguridad corporativa. Se enfoca en la implicación del FBI y el valor estratégico del código robado, reflejando la creciente guerra fría tecnológica por la IA.",
       "es": {
-        "headline": "Al menos 21 personas mueren en una aglomeración humana durante un concierto en Camerún",
-        "summary": "La tragedia se produjo a las puertas de un estadio de Yaundé cuando miles de seguidores intentaban acceder a la actuación del rapero Tiakola.",
+        "headline": "El FBI investiga el robo de código de la IA Gemini de Google tras un ciberataque",
+        "summary": "Hackers habrían sustraído información crítica de los modelos Hydrogen y Carbon durante las Navidades.",
         "fullArticle": [
-          "Una catástrofe multitudinaria empañó las celebraciones de fin de año en la capital de Camerún. Al menos 21 personas perdieron la vida y más de una treintena resultaron con heridas de diversa consideración a consecuencia de una estampida humana a las puertas de un recinto deportivo en Yaundé.",
-          "El suceso ocurrió cuando miles de jóvenes se agolparon en accesos de reducidas dimensiones para presenciar el concierto del conocido rapero franco-congoleño Tiakola. La aglomeración provocó un embudo insostenible que derivó en escenas de asfixia y aplastamiento.",
-          "Los servicios de emergencia y los equipos médicos de los hospitales cercanos quedaron colapsados en los primeros instantes del operativo de evacuación. Varios heridos permanecen en estado crítico bajo observación intensiva.",
-          "Las autoridades camerunesas han ordenado la apertura inmediata de una investigación judicial para esclarecer el fallo en los dispositivos de seguridad privada, el control de aforos y la demora en la apertura de accesos de emergencia."
+          "El FBI ha iniciado una investigación formal sobre un grave ciberataque contra Google que resultó en el robo de código fuente de sus modelos de inteligencia artificial más avanzados, Gemini Hydrogen y Carbon. El incidente, ocurrido durante el periodo navideño, ha puesto en alerta a la industria tecnológica global.",
+          "Según informes de Financial Times, los atacantes lograron vulnerar los sistemas de seguridad de Google y acceder a repositorios de datos altamente sensibles. Aunque la compañía ha minimizado el impacto inicial, expertos sugieren que el código robado podría permitir a competidores o actores estatales replicar o sabotear sus capacidades de IA.",
+          "Google está colaborando estrechamente con las agencias federales para determinar el alcance total de la filtración. Este ataque se suma a una preocupante tendencia de 'espionaje de IA' que ha marcado el año 2026, donde la propiedad intelectual de los algoritmos se ha convertido en el activo más codiciado del mundo.",
+          "La noticia ha generado nerviosismo en los mercados, ya que Gemini es la piedra angular de la estrategia de futuro de Google. La seguridad de los modelos de lenguaje de gran escala (LLM) es ahora una prioridad de seguridad nacional para Estados Unidos, dada su aplicación en sectores que van desde la defensa hasta la medicina."
         ],
-        "whatHappened": "Al menos 21 fallecidos y 31 heridos tras una estampida en los accesos de un estadio en Yaundé durante un festival musical.",
-        "whyItMatters": "Evidencia graves negligencias en la gestión de aforos multitudinarios y en los protocolos de evacuación en grandes eventos públicos.",
-        "perspectives": "Asistentes y familiares denuncian imprevisión total en los controles de entrada; los promotores y autoridades locales han anunciado pesquisas sobre las responsabilidades organizativas."
+        "whatHappened": "Robaron código de la IA de Google y el FBI está investigando el caso.",
+        "whyItMatters": "La IA es la tecnología más estratégica del momento; su robo afecta a la soberanía tecnológica.",
+        "perspectives": "Google intenta calmar a los inversores mientras el FBI trata el caso como una amenaza grave."
       },
       "en": {
-        "headline": "At Least 21 Dead in Stadium Crush Ahead of Concert in Cameroon",
-        "summary": "Overcrowding at venue entrances in Yaoundé led to fatal stampede as thousands gathered to watch rapper Tiakola.",
+        "headline": "FBI investigates theft of Google's Gemini AI code following Christmas hack",
+        "summary": "Hackers reportedly stole critical information from Hydrogen and Carbon models during the holidays.",
         "fullArticle": [
-          "A deadly stadium crush in Cameroon's capital city of Yaoundé has claimed the lives of at least 21 people and left more than 30 others injured, according to official hospital records and local emergency services.",
-          "The fatal incident occurred as an overwhelming crowd surged through narrow access gates to attend a musical performance by French-Congolese artist Tiakola. Eyewitnesses described chaotic scenes as entry doors remained partially locked while pressure mounted from behind.",
-          "Local healthcare facilities were placed on high alert as paramedic teams rushed victims from the scene, with medical authorities confirming several individuals remain hospitalized in critical condition.",
-          "Cameroonian authorities have launched an immediate inquiry into the incident to assess potential regulatory failures concerning crowd dynamics, ticketing numbers, and overall venue safety management."
+          "The FBI has launched a formal investigation into a major cyberattack against Google that resulted in the theft of source code from its most advanced AI models, Gemini Hydrogen and Carbon. The incident, which occurred during the Christmas period, has put the global tech industry on high alert.",
+          "According to reports from the Financial Times, the attackers managed to breach Google's security systems and access highly sensitive data repositories. While the company has downplayed the initial impact, experts suggest that the stolen code could allow competitors or state actors to replicate or sabotage its AI capabilities.",
+          "Google is working closely with federal agencies to determine the full extent of the leak. This attack adds to a worrying trend of 'AI espionage' that has defined 2026, where the intellectual property of algorithms has become the world's most coveted asset.",
+          "The news has sparked jitters in the markets, as Gemini is the cornerstone of Google's future strategy. The security of Large Language Models (LLMs) is now a national security priority for the United States, given their applications in sectors ranging from defense to medicine."
         ],
-        "whatHappened": "At least 21 individuals died in a crowd crush at a stadium entrance in Yaoundé, Cameroon, prior to a live music performance.",
-        "whyItMatters": "Raises urgent questions surrounding safety standards and gate control protocols at mass public gatherings.",
-        "perspectives": "Concertgoers allege catastrophic organizational neglect at the perimeter, while authorities vow comprehensive accountability for event planners."
+        "whatHappened": "Google's AI code was stolen, and the FBI is currently investigating the breach.",
+        "whyItMatters": "AI is the most strategic technology today; its theft impacts technological sovereignty.",
+        "perspectives": "Google is trying to reassure investors while the FBI treats the case as a serious threat."
       },
       "vocab": [
         {
-          "term": "crush",
-          "translation": "aglomeración o aplastamiento por presión multitudinaria"
+          "en": "source code",
+          "es": "código fuente"
         },
         {
-          "term": "surge",
-          "translation": "empuje o avalancha repentina de personas"
+          "en": "breach",
+          "es": "brecha / vulneración"
         },
         {
-          "term": "inquiry",
-          "translation": "investigación formal o indagación judicial"
+          "en": "cornerstone",
+          "es": "piedra angular"
         }
       ],
       "sources": [
         {
-          "name": "The Guardian World",
-          "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-          "originalTitle": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola"
+          "name": "The Verge",
+          "bias": "center",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "originalTitle": "Google’s Gemini AI code breach is being investigated by the FBI"
+        },
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Google says cutting-edge AI code stolen in Christmas hack"
         }
       ]
     },
@@ -400,35 +394,35 @@
       "id": "vir-1",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/81dd87/cable-submarino-medusa/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Crónica divulgativa de tecnología que documenta un proyecto ciudadano surgido ante una carencia de datos públicos. Mantiene un enfoque descriptivo y neutral sobre la ciberseguridad.",
+      "biasAnalysis": "Información tecnológica de interés general. Explica la infraestructura invisible que sostiene internet, alejándose del sensacionalismo.",
       "es": {
-        "headline": "Un programador crea un registro independiente ante la falta de datos oficiales sobre ciberataques en España",
-        "summary": "La iniciativa ciudadana centraliza incidentes de seguridad que han afectado a entidades públicas y privadas en un año marcado por filtraciones masivas.",
+        "headline": "El cable submarino Medusa conectará España con una red de 8.700 kilómetros en 2027",
+        "summary": "Andalucía y Cataluña serán puntos clave para este despliegue de fibra óptica que cruzará el Mediterráneo.",
         "fullArticle": [
-          "El término «ciberataque» se ha consolidado en las últimas semanas como una de las búsquedas con mayor crecimiento en España. Incidentes recientes que han comprometido infraestructuras financieras y bases de datos tributarias han alimentado la preocupación de miles de usuarios por la custodia de sus datos personales.",
-          "Ante este panorama, la ausencia de un portal público y unificado donde la ciudadanía pueda comprobar qué servicios han sufrido brechas ha motivado el lanzamiento de una iniciativa independiente. Un desarrollador de software ha puesto en marcha un repositorio abierto que documenta cronológicamente cada intrusión contrastada.",
-          "El proyecto recopila información pública sobre el vector de ataque utilizado, el volumen estimado de registros filtrados y las advertencias oficiales cursadas por la Agencia Española de Protección de Datos, ofreciendo una visión integral del estado de la ciberseguridad corporativa e institucional.",
-          "Especialistas en seguridad informática han elogiado el valor divulgativo de la plataforma, si bien recuerdan que la respuesta de fondo requiere inversiones sostenidas en sistemas de autenticación robustos y en cultura digital preventiva."
+          "Aunque tendemos a pensar en internet como algo inalámbrico o satelital, el 98% del tráfico mundial de datos viaja por el fondo del océano. En este contexto, el proyecto Medusa se presenta como una de las infraestructuras más ambiciosas para el sur de Europa, con un cable de 8.700 kilómetros que estará operativo en junio de 2027.",
+          "El cable tendrá cuatro puntos de amarre en España, consolidando a Andalucía y Cataluña como nodos estratégicos de comunicación entre Europa, el norte de África y Oriente Medio. Esta infraestructura permitirá una velocidad de transmisión de datos sin precedentes, reduciendo la latencia y mejorando la conectividad regional.",
+          "El despliegue de Medusa es una respuesta a la creciente demanda de ancho de banda impulsada por el streaming, el teletrabajo y la inteligencia artificial. España se posiciona así como un 'hub' digital fundamental, atrayendo inversiones de grandes tecnológicas que buscan centros de datos con conexiones robustas.",
+          "A diferencia de otros cables propiedad de gigantes como Google o Meta, Medusa es un proyecto de acceso abierto, lo que fomenta la competencia entre operadores y garantiza una mayor resiliencia de la red mediterránea frente a posibles cortes o sabotajes."
         ],
-        "whatHappened": "Un ingeniero informático desarrolló una plataforma web abierta para rastrear y divulgar las brechas de datos que sufren las entidades españolas.",
-        "whyItMatters": "Permite a los usuarios conocer de forma transparente si su información bancaria o personal ha quedado expuesta a filtraciones de seguridad.",
-        "perspectives": "La comunidad técnica valora la transparencia comunitaria frente a la opacidad corporativa habitual de las empresas afectadas."
+        "whatHappened": "Se está instalando un cable submarino gigante que mejorará el internet en España.",
+        "whyItMatters": "Garantiza que nuestra conexión a internet sea más rápida y estable en el futuro.",
+        "perspectives": "Enfoque técnico positivo sobre el desarrollo de infraestructuras en España."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace, así que un programador los está recopilando todos en una web"
+          "url": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
+          "originalTitle": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa"
         }
       ]
     },
@@ -436,35 +430,35 @@
       "id": "vir-2",
       "category": "viral",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://i.blogs.es/6af5d2/dat-nguyen-kny30o_gvyo-unsplash/1024_2000.jpeg",
+      "verdict": "contrastado",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/30/6b34f25688e988-22325350.webp",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Ensayo tecnológico con componente analítico sobre los desequilibrios regulatorios en internet. Plantea el debate ético entre los derechos del usuario medio y las excepciones de las grandes tecnológicas.",
+      "biasAnalysis": "Noticia curiosa de tendencias. Se basa en la confirmación de un récord oficial, aportando un ángulo humano y local (Valencia).",
       "es": {
-        "headline": "El cierre forzoso de Anna's Archive reabre el debate sobre la propiedad intelectual y el entrenamiento de la IA",
-        "summary": "La desaparición del mayor repositorio académico en abierto contrasta con la ingesta masiva de volúmenes bibliográficos por parte de gigantes de la inteligencia artificial.",
+        "headline": "Dos valencianos baten el récord Guinness tras asistir a 140 conciertos en un año",
+        "summary": "Superan la marca anterior a principios de diciembre y planean seguir hasta finales de enero.",
         "fullArticle": [
-          "La desconexión repentina de Anna’s Archive, uno de los mayores buscadores de literatura académica y textos digitalizados de la red, ha desatado una profunda conversación en comunidades académicas y foros digitales sobre el futuro de la información libre en internet.",
-          "El equipo administrador del sitio confirmó la pérdida de control de sus servidores tras presiones legales y bloqueos coordinados por titulares de derechos de autor, poniendo fin de manera abrupta a un servicio que daba cobertura a millones de investigadores y estudiantes.",
-          "El acontecimiento ha encendido una intensa polémica acerca del doble rasero en el ciberespacio. Diversos análisis señalan la paradoja de que corporaciones multimillonarias hayan utilizado estos mismos almacenes de datos para entrenar sus modelos lingüísticos de IA sin consecuencias inmediatas, mientras que el acceso directo para el público queda criminalizado.",
-          "El fenómeno subraya la transición hacia una internet hiperregulada para el usuario común, al tiempo que las grandes tecnológicas continúan monopolizando la explotación del conocimiento colectivo generado en las últimas décadas."
+          "Dos amigos de Valencia han logrado inscribir sus nombres en el libro Guinness de los Récords tras una hazaña musical sin precedentes: asistir a 140 conciertos en un solo año. La pareja superó la marca anterior a principios de diciembre, pero su pasión por la música en directo les llevará a seguir sumando eventos hasta finales de enero.",
+          "El reto no solo ha supuesto un esfuerzo económico y logístico considerable, sino también físico. 'Estamos muy contentos, pero muy cansados', han declarado a los medios. Su periplo les ha llevado por salas de toda España, festivales multitudinarios y pequeños recitales acústicos, cubriendo una amplia variedad de géneros.",
+          "Para que el récord sea validado, han tenido que recopilar pruebas exhaustivas de cada asistencia, incluyendo entradas, fotografías en el recinto y testimonios de los organizadores. Este nivel de documentación es requisito indispensable para la organización Guinness.",
+          "La noticia se ha hecho viral en redes sociales, donde muchos usuarios bromean sobre el estado de sus oídos y su cuenta bancaria. Sin embargo, para estos dos valencianos, la experiencia ha sido una forma única de celebrar la cultura tras los años de restricciones en el sector del ocio nocturno."
         ],
-        "whatHappened": "El repositorio documental Anna's Archive cerró tras perder sus servidores, generando críticas sobre la asimetría legal entre usuarios de a pie y desarrolladores de IA.",
-        "whyItMatters": "Afecta el acceso a artículos científicos y obras de investigación, y debate quién tiene derecho a explotar el patrimonio cultural digital.",
-        "perspectives": "Defensores del acceso abierto protestan por el privilegio corporativo en el entrenamiento de IA; las editoriales reivindican la protección legítima del copyright contra la piratería masiva."
+        "whatHappened": "Dos amigos de Valencia asistieron a 140 conciertos en un año para batir un récord mundial.",
+        "whyItMatters": "Es una historia de superación personal y pasión por la cultura que resuena en redes sociales.",
+        "perspectives": "Relato optimista y curioso sobre la cultura del ocio en España."
       },
       "sources": [
         {
-          "name": "Xataka Magnet",
+          "name": "20Minutos Tendencias",
           "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
-          "originalTitle": "El cierre de Anna's Archive refrenda el internet de dos velocidades: privilegios para la industria, perjuicios para el individuo"
+          "url": "https://www.20minutos.es/gonzoo/dos-amigos-baten-un-record-guinness-tras-acudir-140-conciertos-un-ano-estamos-muy-contentos-pero-muy-cansados_7079114_0.html",
+          "originalTitle": "Dos amigos baten un récord Guinness tras acudir a 140 conciertos en un año"
         }
       ]
     },
@@ -475,32 +469,44 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/29/202612298582548_1.jpg",
+      "imageUrl": "https://i.blogs.es/c20a88/gta-6-2-/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Información técnica verificada en el código y notas preliminares de actualización de Rockstar Games. Describe con fidelidad las respuestas técnicas del estudio a la retroalimentación de los jugadores.",
+      "biasAnalysis": "Noticia legal en el ámbito del entretenimiento. Los medios especializados analizan los documentos judiciales y la postura de Rockstar, manteniendo la neutralidad sobre el posible desenlace del juicio.",
       "es": {
-        "headline": "Rockstar Games prepara ajustes en los efectos visuales de GTA 6 en su próximo parche",
-        "summary": "La desarrolladora planea introducir selectores de configuración para el oscurecimiento periférico de pantalla tras las peticiones de los usuarios.",
+        "headline": "Rockstar Games se defiende ante la demanda de un actor por el uso de su imagen en GTA VI",
+        "summary": "George Anthony Richardson asegura que el personaje 'Boobie Ike' utiliza su rostro sin consentimiento.",
         "fullArticle": [
-          "Tras el esperado lanzamiento comercial de Grand Theft Auto VI, la comunidad de jugadores continúa examinando al milímetro cada apartado técnico y visual del título ambientado en el estado ficticio de Leonida.",
-          "Una de las críticas más recurrentes durante las primeras semanas de juego apuntaba al agresivo efecto de viñeteado y desenfoque perimetral en pantalla, concebido por los directores de arte para aportar un matiz cinematográfico pero criticado por algunos usuarios por su impacto en la visibilidad.",
-          "De acuerdo con datos extraídos de las recientes revisiones de código de Rockstar Games, el estudio prepara un parche que incluirá una opción de menú para graduar o desactivar por completo dicho efecto estético, atendiendo a la retroalimentación directa de los aficionados.",
-          "La actualización forma parte del soporte continuo prometido por la editora para afinar la estabilidad y el rendimiento en consolas de última generación, mientras se prepara el futuro despliegue en ordenadores personales."
+          "Rockstar Games se enfrenta a un nuevo desafío legal apenas un mes después del lanzamiento de Grand Theft Auto VI. El actor George Anthony Richardson ha presentado una demanda alegando que la desarrolladora utilizó su apariencia física para el personaje 'Boobie Ike' sin haber obtenido los permisos correspondientes ni ofrecer una compensación justa.",
+          "Según los documentos judiciales que han salido a la luz, Richardson fue contratado originalmente como extra para sesiones de captura de movimiento. Sin embargo, el actor sostiene que su rostro fue escaneado y utilizado para un personaje con mayor peso en la trama de lo acordado inicialmente, lo que constituiría una violación de su contrato.",
+          "Por su parte, Rockstar Games ha defendido que la voz y los rasgos del personaje en cuestión son una amalgama de diferentes fuentes y que la participación de Richardson se limitó a personajes no jugables (NPC). La compañía ha presentado correos electrónicos internos para demostrar que el proceso creativo siguió los cauces legales habituales.",
+          "Este caso recuerda a disputas anteriores sufridas por la saga GTA, como la famosa demanda de Lindsay Lohan contra GTA V, que finalmente fue desestimada. Los expertos legales sugieren que Richardson tendrá que demostrar una similitud inequívoca y un uso comercial no autorizado para que la demanda prospere en los tribunales."
         ],
-        "whatHappened": "Rockstar Games incluirá opciones de personalización del viñeteado visual en la próxima actualización de Grand Theft Auto VI tras escuchar a la comunidad.",
-        "whyItMatters": "Demuestra la disposición de la desarrolladora para calibrar los parámetros visuales del juego más importante de la industria.",
-        "perspectives": "Parte de los jugadores aplaude la libertad de configuración estética; puristas del diseño visual defienden la visión cinematográfica original del estudio."
+        "whatHappened": "Un actor demanda a Rockstar alegando que usaron su cara para un personaje de GTA VI sin permiso.",
+        "whyItMatters": "Podría sentar un precedente sobre los derechos de imagen de los actores en la era del escaneo digital.",
+        "perspectives": "El actor reclama derechos de imagen; Rockstar asegura que cumplió el contrato de 'extra'."
       },
       "sources": [
         {
-          "name": "Google News — GTA VI",
+          "name": "3DJuegos",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM3pPdjVHaGFTdUkzUVZPUmJaeHFXUEwwUy1HQWoySTNNQmJEQ3lNYTZPS1hrYlZ5bkJYYm9kbU5obVRqR2xIN0ZTQzBSQi1LOHFBT1BLbWFMYnAtWnAwbjNVSjdQM25qb3Z3MlFCblJGU3d6RG9yWXpWeFBXQnUwSEZzVFNPTlg3TUJ3MjltTWtqMURCeDFKbmFVZzFSMUQtbUJPVGFXT1ppTi1OeFpMalZnODRJTXFMYXhwNGE4SEJ0c3hTcWw2NERtY0VlSnlHZFFoMzdlTG9NRlNCcmZaYTBJdlI1c3FFVlVVOHI3WXNDUdIB9wFBVV95cUxNMW5Sd01rcVBYemk3UFF5RTNDQ05OOWxrU1J3LTk0UHNyVG5uNWRPbkVtV2V2eTgtZHNTcVBtUHRsbGdBQVJGc09GU2p6Zy1rRmZkT2k2NkRlNTZaNGszYjFSVW1nbXRlNW5fR21SX2F1NjJ5bVdjQm1TTzRqdVlreGRVR2s3NVB1NW53Q0xmVGVWd1hLeUZ2SDVfN3JEWnhCR2NzYTBTVEpKRUFxQXNDWFBmd1RKWDN4YldCTEI4NEJrbS1XNDBuczF6NkR2U19FaTVvWEx5M3dkbl8wQnUtUVNMcGlCSXZGX2V0dFlPeWFaUTVRVklF?oc=5",
-          "originalTitle": "Rockstar habría arreglado sin avisar una gran queja de GTA 6: el viñeteado podría ajustarse en el próximo parche - Vandal"
+          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/actor-gta-6-demanda-a-rockstar-contrataron-para-ser-extra-asegura-haber-visto-su-cara-donde-no-debia",
+          "originalTitle": "Un actor de GTA 6 demanda a Rockstar"
+        },
+        {
+          "name": "Vandal",
+          "bias": "center",
+          "url": "https://vandal.elespanol.com/noticia/2026364016/los-creadores-de-gta-6-defienden-que-la-voz-del-actor-que-demanda-a-rockstar-solo-se-ha-usado-en-npc/",
+          "originalTitle": "Los creadores de GTA 6 defienden que la voz del actor que demanda a Rockstar solo se ha usado en NPC"
+        },
+        {
+          "name": "IGN Games",
+          "bias": "center",
+          "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+          "originalTitle": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness"
         }
       ]
     },
@@ -508,41 +514,41 @@
       "id": "gta-2",
       "category": "gtavi",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/20/204925/warhammer-40000-dark-heresy-20251291751017_5.jpg",
+      "verdict": "viral_sin_confirmar",
+      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/30/gtavi-16-1798633158366.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Comunicado oficial emitido por el estudio de desarrollo Owlcat Games confirmado en prensa especializada de videojuegos. No existe sesgo, tratándose de una modificación rutinaria del calendario de producción.",
+      "biasAnalysis": "Análisis de metadatos y especulación de la comunidad. Aunque basado en cambios reales del código, las conclusiones sobre futuros DLC son interpretativas.",
       "es": {
-        "headline": "Warhammer 40.000: Dark Heresy pospone su lanzamiento al 25 de febrero",
-        "summary": "El esperado juego de rol para PC y consolas retrasa su estreno un mes para pulir el rendimiento y solventar errores de última hora.",
+        "headline": "Los jugadores de GTA VI detectan cambios en las mecánicas de relación tras el último parche",
+        "summary": "La comunidad especula con futuros contenidos adicionales tras analizar el código y las zonas recortadas del mapa.",
         "fullArticle": [
-          "El calendario de lanzamientos de comienzos de 2027 ha sufrido un ajuste de última hora. La compañía desarrolladora Owlcat Games, célebre por sus complejas adaptaciones en el género de rol por turnos, ha anunciado una breve reprogramación para Warhammer 40.000: Dark Heresy.",
-          "El título, cuya llegada a las tiendas físicas y plataformas digitales estaba prevista para el próximo 28 de enero, debutará finalmente el 25 de febrero de 2027 en ordenadores y consolas de sobremesa.",
-          "Los responsables de la producción explicaron que este aplazamiento de cuatro semanas obedece a la necesidad de implementar correcciones técnicas adicionales, optimizar la tasa de imágenes por segundo y pulir las mecánicas de investigación y combate.",
-          "La decisión ha sido recibida con comprensión por los seguidores del universo de Games Workshop, que prefieren un producto depurado de salida a afrontar problemas de rendimiento en una obra de gran envergadura."
+          "La comunidad de jugadores de Grand Theft Auto VI ha detectado cambios sutiles pero significativos tras la instalación del parche 01.003.000. Según análisis de metadatos realizados por cuentas especializadas, Rockstar habría ajustado la dificultad para mantener el nivel de relación entre los protagonistas, Jason y Lucía.",
+          "Este ajuste, que no fue mencionado en las notas oficiales del parche, ha generado debate entre los fans. Algunos sugieren que Rockstar busca incentivar una mayor interacción con las actividades secundarias del juego, mientras que otros lo ven como un equilibrio necesario para la progresión a largo plazo.",
+          "Paralelamente, un grupo de usuarios ha comenzado a cartografiar zonas del mapa que parecen contener 'contenido recortado'. Estas áreas, que incluyen pueblos y mecánicas a medio terminar, han disparado las teorías sobre futuros DLC (contenidos descargables) para un solo jugador, algo que Rockstar no ofreció en su anterior entrega.",
+          "Aunque Rockstar Games admitió en noviembre que algunas zonas del mapa quedaron sin utilizar para optimizar el lanzamiento, la precisión de los nuevos mapas creados por fans sugiere que el estudio podría estar guardando expansiones territoriales para 2027 o 2028, siguiendo el modelo de éxito de sus juegos anteriores."
         ],
-        "whatHappened": "Owlcat Games anunció el retraso de Warhammer 40.000: Dark Heresy, fijando su nueva fecha de estreno para el 25 de febrero.",
-        "whyItMatters": "Modifica el calendario de grandes lanzamientos del género RPG para el inicio del nuevo año en todas las plataformas.",
-        "perspectives": "Los desarrolladores apelan a la calidad final de la experiencia jugable frente a las exigencias de plazos comerciales."
+        "whatHappened": "Un nuevo parche de GTA VI ha cambiado mecánicas de juego y los fans creen haber encontrado pistas de futuros DLC.",
+        "whyItMatters": "Mantiene el interés activo en el juego más importante de la década y anticipa su evolución.",
+        "perspectives": "Los fans están entusiasmados con posibles expansiones; Rockstar guarda silencio oficial."
       },
       "sources": [
         {
-          "name": "Vandal",
+          "name": "IGN Games",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026363026/warhammer-40000-dark-heresy-sufre-un-pequeno-retraso-y-fija-su-nueva-fecha-de-lanzamiento-en-febrero/",
-          "originalTitle": "Warhammer 40,000: Dark Heresy sufre un pequeo retraso y fija su nueva fecha de lanzamiento en febrero"
+          "url": "https://www.ign.com/articles/relationship-level-patch-gta-6",
+          "originalTitle": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level"
         },
         {
-          "name": "3DJuegos",
+          "name": "Vandal",
           "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/warhammer-40000-dark-heresy/noticias/retraso-sorpresa-para-uno-primeros-rpg-2027-proximo-juego-warhammer-40-000-cae-uno-periodos-complicados-ano",
-          "originalTitle": "Retraso sorpresa para uno de los primeros RPG de 2027. El próximo juego de Warhammer 40.000 cae en uno de los periodos más complicados del año"
+          "url": "https://vandal.elespanol.com/noticia/2026364020/los-fans-de-gta-6-especulan-con-proximos-dlc-para-un-jugador-a-partir-del-contenido-recortado-por-rockstar/",
+          "originalTitle": "Los fans de GTA 6 especulan con próximos DLC para un jugador"
         }
       ]
     },
@@ -550,35 +556,35 @@
       "id": "tec-1",
       "category": "tecnologia",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/731187/original/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/cb444f/john-cameron-2f0x4cdjseo-unsplash/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia contrastada a partir del hecho relevante presentado formalmente por Alphabet ante la Comisión de Bolsa y Valores de EE. UU. (SEC). El tratamiento informativo se atiene a la documentación pública regulatoria.",
+      "biasAnalysis": "Noticia económica y tecnológica basada en datos macroeconómicos oficiales. Refleja el éxito de un sector industrial específico en España.",
       "es": {
-        "headline": "Google confirma la sustracción de código fuente de sus modelos de inteligencia artificial Gemini 4",
-        "summary": "La intrusión informática afectó a los prototipos de prueba Hydrogen y Carbon, según la notificación oficial enviada por la multinacional a los reguladores de Estados Unidos.",
+        "headline": "España se consolida como el cuarto exportador mundial de aerogeneradores",
+        "summary": "La industria nacional ya compite directamente con potencias como China, Alemania y Dinamarca.",
         "fullArticle": [
-          "Alphabet ha reconocido públicamente un incidente de ciberseguridad que afecta a las entrañas de sus desarrollos más avanzados. A través de un informe cursado ante la Comisión de Bolsa y Valores estadounidense (SEC), la compañía admitió que un atacante no identificado logró vulnerar sus sistemas en la nube y sustraer código de su próxima generación de inteligencia artificial.",
-          "La intrusión tuvo lugar durante las jornadas del 24 y 25 de diciembre y afectó a dos modelos clave en desarrollo: Gemini 4 Hydrogen y Gemini 4 Carbon. Estos sistemas representan los proyectos con los que la compañía tecnológica proyectaba competir en la vanguardia de la computación sintética durante 2027.",
-          "Pese a reconocer la brecha, la corporación de Mountain View ha evitado cuantificar la magnitud exacta del código copiado ni ha especificado si se vieron comprometidos pesos sinápticos o datos de entrenamiento propietarios.",
-          "Analistas del sector alertan de que la exfiltración de propiedad intelectual sobre arquitecturas de vanguardia podría permitir a competidores o actores estatales acelerar sus propios desarrollos o identificar vulnerabilidades estructurales en la tecnología de Google."
+          "España ha logrado un hito histórico en su sector industrial al convertirse en el cuarto mayor exportador de aerogeneradores del mundo. Según el último Estudio Macroeconómico del Impacto del Sector Eólico, nuestro país solo es superado en este ámbito por gigantes como China, Alemania y Dinamarca.",
+          "Este éxito se debe a una cadena de suministro robusta y a la capacidad de fabricar tecnología puntera que es demandada en mercados internacionales. La exportación de estos equipos no solo genera miles de empleos cualificados, sino que también posiciona a España como un actor clave en la transición energética global.",
+          "El informe destaca que la industria eólica española ha sabido adaptarse a los retos logísticos y de costes, manteniendo una competitividad alta frente a los subsidios masivos de otros mercados. Las fábricas españolas están produciendo componentes críticos, desde palas de gran tamaño hasta sistemas de control inteligente.",
+          "Este posicionamiento estratégico es fundamental para los objetivos de descarbonización de la Unión Europea. Con la mirada puesta en 2030, el sector eólico español espera seguir creciendo, apoyado en la innovación tecnológica y en la apertura de nuevos mercados en América Latina y el sudeste asiático."
         ],
-        "whatHappened": "Google notificó al regulador bursátil estadounidense una brecha de seguridad en la que un atacante robó código de sus modelos Gemini 4.",
-        "whyItMatters": "Compromete el secreto industrial y las ventajas competitivas de uno de los principales motores de inteligencia artificial del mundo.",
-        "perspectives": "Google minimiza el impacto operativo en sus servicios comerciales; expertos en ciberdefensa advierten sobre el riesgo de ingeniería inversa y espionaje tecnológico."
+        "whatHappened": "España es ahora el cuarto país que más tecnología eólica exporta en todo el mundo.",
+        "whyItMatters": "Demuestra que España puede ser una potencia tecnológica e industrial, no solo turística.",
+        "perspectives": "Orgullo industrial y optimismo económico en el sector de las renovables."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
-          "originalTitle": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado"
+          "url": "https://www.xataka.com/energia/espana-compite-china-alemania-cuarto-mayor-exportador-aerogeneradores-mundo",
+          "originalTitle": "España ya compite con China y Alemania: es el cuarto mayor exportador de aerogeneradores del mundo"
         }
       ]
     },
@@ -586,41 +592,35 @@
       "id": "tec-2",
       "category": "tecnologia",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://i.blogs.es/bd3cae/caminata-espacial-anil-menon/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "El cambio en las condiciones del servicio de PlayStation está corroborado mediante avisos oficiales enviados por Sony a sus usuarios y analizados por la prensa tecnológica internacional.",
+      "biasAnalysis": "Crónica de actualidad científica y espacial. Se basa en comunicados oficiales de la NASA sobre operaciones críticas en la EEI.",
       "es": {
-        "headline": "Sony actualiza la política de PlayStation para entrenar sistemas de IA con datos de los usuarios",
-        "summary": "La modificación contractual permite a la multinacional procesar patrones de juego e información de cuentas para el desarrollo de algoritmos de inteligencia artificial.",
+        "headline": "La NASA completa con éxito tres caminatas espaciales para reparar la refrigeración de la EEI",
+        "summary": "Los astronautas trabajaron durante las Navidades para solucionar un fallo que obligó a apagar equipos científicos.",
         "fullArticle": [
-          "Sony Interactive Entertainment ha provocado malestar entre su comunidad de usuarios tras formalizar una actualización sustancial en su Política de Privacidad Global para el ecosistema PlayStation, autorizando el uso de datos personales en el entrenamiento de tecnologías de inteligencia artificial.",
-          "Según la notificación remitida a los propietarios de consolas PS5 y cuentas activas de PlayStation Network, la compañía se reserva el derecho de recopilar y tratar patrones de interacción, registros de voz y actividad en línea con el fin de optimizar herramientas algorítmicas y desarrollar nuevas experiencias de software.",
-          "La controversia se ha intensificado al revelarse indicios de que estas prácticas de recolección automatizada podrían haber estado operando internamente durante varios meses previos a la notificación formal a los usuarios.",
-          "Organizaciones en defensa de la privacidad digital y usuarios en redes sociales han criticado la falta de opciones claras de exclusión voluntaria directa, instando a las agencias europeas de protección de datos a revisar si el consentimiento solicitado cumple las directivas de la Unión Europea."
+          "La Estación Espacial Internacional (EEI) vuelve a operar a pleno rendimiento tras una serie de reparaciones críticas realizadas en plena Navidad. La NASA tuvo que programar tres caminatas espaciales de emergencia para solucionar un problema persistente en el sistema de refrigeración externa.",
+          "El fallo había obligado a los astronautas a apagar varios instrumentos científicos y sistemas no esenciales para evitar el sobrecalentamiento de la estación. Dos astronautas realizaron las salidas al exterior, enfrentándose a las dificultades técnicas de manipular conductos de amoníaco en condiciones de microgravedad.",
+          "Finalmente, la tercera caminata espacial completada ayer confirmó que todas las fugas han sido selladas y que el flujo de refrigerante es estable. La NASA ha elogiado la rapidez y precisión de la tripulación, que tuvo que sacrificar sus días de descanso festivo para garantizar la seguridad de la plataforma orbital.",
+          "Con la refrigeración restaurada, la EEI se prepara ahora para recibir una nueva cápsula de suministros en enero. Este incidente subraya la complejidad de mantener una infraestructura que lleva más de dos décadas en el espacio y que requiere un mantenimiento constante frente al desgaste y los impactos de micrometeoritos."
         ],
-        "whatHappened": "PlayStation modificó su política de privacidad para alimentar y entrenar sus sistemas de IA con los datos de actividad y voz de los jugadores.",
-        "whyItMatters": "Plantea serias dudas sobre la privacidad de millones de usuarios de consolas domésticas y la explotación de sus datos sin una alternativa clara de rechazo.",
-        "perspectives": "Sony justifica la medida como un paso esencial para la optimización técnica de sus servicios; los defensores de los derechos del consumidor censuran la cesión forzosa de datos privados."
+        "whatHappened": "Astronautas de la NASA repararon el sistema de refrigeración de la EEI tras tres salidas al espacio.",
+        "whyItMatters": "Garantiza la continuidad de la investigación científica y la seguridad de los astronautas en el espacio.",
+        "perspectives": "Reconocimiento al esfuerzo técnico y humano en condiciones extremas."
       },
       "sources": [
         {
-          "name": "3DJuegos",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.3djuegos.com/ps5/noticias/playstation-vuelve-a-enfadar-a-miles-jugadores-ahora-polemica-esta-tus-datos-ia",
-          "originalTitle": "PlayStation vuelve a enfadar a miles de jugadores. Ahora la polémica está en tus datos y la IA"
-        },
-        {
-          "name": "The Verge",
-          "bias": "center",
-          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-          "originalTitle": "PlayStation has been training AI on your personal data for months"
+          "url": "https://www.xataka.com/espacio/nasa-ha-tenido-que-salir-al-espacio-tres-veces-plena-navidad-para-arreglar-refrigeracion-eei-suerte-todo-se-ha-solucionado-completo",
+          "originalTitle": "La NASA ha tenido que salir al espacio tres veces en plena Navidad para arreglar la refrigeración de la EEI"
         }
       ]
     },
@@ -628,41 +628,46 @@
       "id": "dep-1",
       "category": "deportes",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 1,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/NFCPPT2RVZH4HPZ22LLDM4QCSM.jpg?auth=d5b20ab62610d508e4bc355222e98b128bdec26ba56088b8b468af4a836e090a",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/TQQSUKGF4NBT3PBCXWW6I5VACQ.jpg?auth=235cf367b121cfa6c7d6f830d80ce78796fa5ded8dba8232edc6d76282b54576",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 3,
         "right": 0
       },
-      "biasAnalysis": "Resumen factual de marcadores deportivos oficiales procedentes de las ligas europeas y de la máxima competición continental de baloncesto.",
+      "biasAnalysis": "Resumen deportivo del día. Combina resultados de baloncesto con una noticia trágica del fútbol internacional, manteniendo un tono informativo y respetuoso.",
       "es": {
-        "headline": "El Manchester City cierra el año con un empate ante el Everton y el Dubái asalta el feudo blanco en la Euroliga",
-        "summary": "Jornada marcada por el tropiezo del equipo de Pep Guardiola en la Premier League y la décima derrota europea del Real Madrid de baloncesto.",
+        "headline": "Crisis en el Real Madrid de baloncesto y luto en Brasil por la muerte del portero del Santos",
+        "summary": "El equipo blanco sufre una dura derrota en Euroliga mientras el fútbol brasileño llora la pérdida de Diógenes Vinicius.",
         "fullArticle": [
-          "La actualidad deportiva de este martes 29 de diciembre deja dos notas destacadas en el panorama internacional y continental. En la Premier League británica, el Manchester City despidió el año 2026 con un discreto empate sin goles frente al Everton en Goodison Park. El choque sirvió de escenario para el estreno del guardameta argentino Gerónimo Rulli en el fútbol inglés tras la decisión técnica de dejar en el banquillo a Gianluigi Donnarumma.",
-          "Por su parte, en el ámbito de la Euroliga de baloncesto, el Real Madrid sufrió un severo revés en el Movistar Arena al caer derrotado con claridad ante el conjunto de Dubái dirigido por Xavi Pascual. Este traspié representa la décima derrota de los blancos en veinte jornadas, comprometiendo notablemente sus aspiraciones de clasificación directa.",
-          "En el fútbol base nacional, el Real Betis certificó la conquista de la denominada triple corona juvenil al superar al Real Madrid por 0-2 en Las Palmas de Gran Canaria, consolidando su hegemonía en los torneos formativos de invierno.",
-          "Con la mayoría de las ligas en periodo de pausa por las fiestas navideñas, la actividad de alta competición se reanudará en los primeros compases de enero con la Copa del Rey y las jornadas definitorias de los torneos continentales."
+          "El Real Madrid de baloncesto atraviesa uno de sus momentos más complicados de la temporada tras caer derrotado ante el Dubai BC en la Euroliga. El equipo dirigido por Pedro Martínez mostró una imagen de impotencia que aleja sus posibilidades de conseguir el factor cancha en los cuartos de final, marcando su peor ritmo en una fase regular en años. Sergio Llull fue muy crítico al término del encuentro, señalando la falta de preparación mental del grupo.",
+          "Por otro lado, el mundo del fútbol está conmocionado por la tragedia ocurrida en Brasil. Diógenes Vinicius, portero del Santos y compañero de Neymar, ha sido hallado sin vida tras un accidente marítimo. En el percance también fallecieron su madre, su hijo y la niñera de la familia, provocando una ola de mensajes de condolencia desde todos los rincones del deporte internacional.",
+          "En el mercado de fichajes de fútbol, el centrocampista Rodri ha generado expectación con sus declaraciones sobre su llegada al FC Barcelona, asegurando que viene a dar el 'empujón definitivo' para conquistar la Champions League. Mientras tanto, en el Atlético de Madrid, se celebran los 15 años de Diego Simeone al frente del banquillo, destacando la estabilidad histórica que el técnico argentino ha aportado al club colchonero."
         ],
-        "whatHappened": "El Manchester City no pasó del empate 0-0 ante el Everton en la Premier League y el Real Madrid sumó su décima derrota en Euroliga ante el Dubái.",
-        "whyItMatters": "El resultado frena el pulso por el liderato inglés del City y agrava las dudas competitivas del Real Madrid de baloncesto en Europa.",
-        "perspectives": "La prensa deportiva analiza la falta de efectividad de los favoritos y la creciente solidez de proyectos emergentes en ambas disciplinas."
+        "whatHappened": "Derrota crítica del Madrid en basket y fallecimiento trágico de un portero en Brasil.",
+        "whyItMatters": "Refleja la actualidad competitiva y el impacto humano en el deporte de élite.",
+        "perspectives": "Preocupación por el rendimiento del Madrid y solidaridad global con el Santos."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/internacional/el-city-se-olvida-de-cerrar-el-ano-f202612-n/",
-          "originalTitle": "El City se olvida de cerrar el año"
+          "url": "https://as.com/baloncesto/euroliga/un-real-madrid-en-horas-muy-bajas-f202612-n/",
+          "originalTitle": "Un Real Madrid en horas muy bajas"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/baloncesto/euroliga/dubai-asalta-madrid-f202612-n/",
-          "originalTitle": "Dubái asalta Madrid"
+          "url": "https://as.com/futbol/internacional/drama-en-brasil-el-portero-de-santos-desaparece-en-el-mar-f202612-n/",
+          "originalTitle": "Drama en Brasil: encuentran sin vida al portero de Santos"
+        },
+        {
+          "name": "Marca",
+          "bias": "center",
+          "url": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
+          "originalTitle": "Rodri: 'Vengo a dar un empujón que sirva para ganar la Champions'"
         }
       ]
     }
