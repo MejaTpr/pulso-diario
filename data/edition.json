@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T14:59:00.650Z",
-  "dailyDigest": "España despide el año 2026 inmersa en intensas negociaciones políticas previas a la investidura de enero y atenta a las proyecciones económicas de 2027. En la escena internacional, la escalada de tensión entre Estados Unidos y Cuba marca el pulso global en la última jornada del año.",
+  "generatedAt": "2026-12-31T22:59:13.877Z",
+  "dailyDigest": "España despide el año 2026 inmersa en las negociaciones para la investidura de Alberto Núñez Feijóo y con la mirada puesta en los retos económicos e inflacionarios de 2027. En el ámbito internacional, la tensión militar en Cuba e Irán marca una jornada de Fin de Año en la que la desinformación en redes vuelve a ser fiscalizada por los verificadores.",
   "articles": [
     {
       "id": "esp-1",
@@ -14,21 +14,21 @@
       "biasDistribution": {
         "left": 2,
         "center": 2,
-        "right": 0
+        "right": 2
       },
-      "biasAnalysis": "La cobertura sobre el proceso de investidura muestra un marcado enfoque institucional en medios de centro, mientras que las cabeceras de izquierda enfatizan el hermetismo de las conversaciones entre PP y Vox y la distancia con los partidos independentistas.",
+      "biasAnalysis": "La cobertura de la investidura refleja visiones contrapuestas: los medios de izquierda destacan la división entre socios parlamentarios y las críticas al ritmo de las conversaciones, mientras que las fuentes conservadoras priorizan el respaldo del Rey y la legitimidad del proceso negociador.",
       "es": {
-        "headline": "Alberto Núñez Feijóo perfila la ronda de contactos parlamentarios previa al pleno de investidura de enero",
-        "summary": "El candidato designado por el Rey prevé iniciar sus reuniones con las fuerzas parlamentarias a partir del 7 de enero de cara a la sesión fijada para los días 12 y 13.",
+        "headline": "Feijóo programará su ronda de contactos con las fuerzas parlamentarias a partir del 7 de enero",
+        "summary": "El candidato designado por el Rey fija el calendario de reuniones previas al debate de investidura convocado para los días 12 y 13 de enero, excluyendo formalmente a EH Bildu.",
         "fullArticle": [
-          "El panorama político español enfoca los últimos compases del año con la vista puesta en el debate de investidura de Alberto Núñez Feijóo, convocado por la Presidencia del Congreso de los Diputados para los días 12 y 13 de enero. Tras recibir la encomienda del jefe del Estado, el líder del Partido Popular encara un calendario ajustado para asegurar los respaldos necesarios en la Cámara Baja.",
-          "Las negociaciones se desarrollan en un contexto de discreción política. El equipo del candidato prevé iniciar la ronda formal de contactos el 7 de enero con la mayoría de las formaciones con representación parlamentaria, exceptuando a EH Bildu. El PSOE ha confirmado que asistirá al encuentro programado por el candidato popular, aunque ha reclamado transparencia sobre el alcance de las conversaciones que el PP mantiene de forma paralela con Vox.",
-          "Por su parte, diversas fuerzas soberanistas e independentistas como el BNG y ERC se han desmarcado del proceso de diálogo al considerarlo un mero formalismo previo a la votación. Mientras el PP busca consolidar una mayoría suficiente, la bancada socialista ultima los preparativos para su propio proceso orgánico tras la investidura.",
-          "El pleno de enero marcará el inicio del nuevo curso político y determinará la gobernabilidad del país en un horizonte legislativo condicionado por trascendentales debates económicos y presupuestarios en el ámbito de la Unión Europea."
+          "El líder del Partido Popular, Alberto Núñez Feijóo, iniciará el próximo 7 de enero una ronda de conversaciones formales con los grupos parlamentarios del Congreso de los Diputados de cara a la sesión de investidura programada para los días 12 y 13 de enero. La propuesta formally formalizada por la Presidencia del Congreso tras las consultas con el rey Felipe VI situa al candidato en el centro del escenario político de final de año.",
+          "El candidato popular acude al trámite parlamentario con un bloque inicial de 186 apoyos confirmados en la Cámara Alta y Baja, tras sumar los votos de Vox y Unión del Pueblo Navarro. La estrategia de los populares busca formalizar un acuerdo marco que garantice estabilidad institucional de cara a la formación del nuevo Ejecutivo antes del cierre del mes de enero.",
+          "Sin embargo, la convocatoria ha generado reacciones encontradas en el arco parlamentario. Formaciones como ERC, el BNG y Compromís han declinado acudir a las citas tras la decisión de la candidatura popular de no convocar a EH Bildu a las reuniones bilaterales. Por su parte, la dirección del PSOE ha confirmado su asistencia en el marco de la cortesía institucional.",
+          "Las negociaciones paralelas abordan la estructura de los ministerios y los compromisos normativos prioritarios para el primer trimestre del curso político. El resultado de las votaciones determinará la configuración del Gobierno de la nación en un contexto marcado por compromisos presupuestarios e internacionales inmediatos."
         ],
-        "whatHappened": "Feijóo programa las reuniones parlamentarias previas al pleno de investidura fijado para el 12 y 13 de enero.",
-        "whyItMatters": "El resultado determinará la composición del nuevo Gobierno y las alianzas políticas del próximo ciclo presupuestario.",
-        "perspectives": "El PP destaca la búsqueda de estabilidad institucional, el PSOE exige conocer los detalles de las negociaciones con Vox, y varios partidos periféricos rehúsan participar."
+        "whatHappened": "Feijóo ha convocado a las fuerzas políticas del Congreso tras recibir el encargo del Rey para someterse al debate de investidura en enero.",
+        "whyItMatters": "El resultado del pleno definirá la composición del nuevo Gobierno de España y el equilibrio de pactos en la XV Legislatura.",
+        "perspectives": "La izquierda parlamentaria recrimina las exclusiones en la ronda de contactos y las conversaciones cruzadas, mientras la derecha reivindica la solidez de la mayoría sumada con Vox."
       },
       "sources": [
         {
@@ -44,16 +44,28 @@
           "originalTitle": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan"
         },
         {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
-          "originalTitle": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox"
-        },
-        {
           "name": "El Confidencial",
           "bias": "center",
           "url": "https://www.elconfidencial.com/espana/2026-12-31/feijoo-ronda-contactos-investidura-pp-1hms_4496783/",
           "originalTitle": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero"
+        },
+        {
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/elma-saiz-acusa-pp-vox-negociar-forma-clandestina-evita-decir-si-se-presentara-las-primarias-psoe_7079130_0.html",
+          "originalTitle": "Elma Saiz acusa al PP y Vox de negociar de forma \"clandestina\""
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html",
+          "originalTitle": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/madrid/ayuso-reivindica-papel-madrid-cambio-llega-espana-20261231210437-nt.html",
+          "originalTitle": "Ayuso reivindica el papel de Madrid en el cambio que llega a España"
         }
       ]
     },
@@ -68,21 +80,21 @@
       "biasDistribution": {
         "left": 1,
         "center": 0,
-        "right": 2
+        "right": 1
       },
-      "biasAnalysis": "Los análisis varían sustancialmente según la línea editorial: la prensa conservadora pone el acento en el control de fronteras y las relaciones con Rabat, mientras que los diarios progresistas prestan atención al debate ético y doctrinal abierto por la Conferencia Episcopal ante las propuestas migratorias más restrictivas.",
+      "biasAnalysis": "El debate migratorio evidencia profundos sesgos ideológicos: los medios progresistas ponen el acento en la doctrina de la Conferencia Episcopal sobre los derechos humanos, mientras que la prensa conservadora destaca el papel geopolítico de los países norteafricanos en el control fronterizo.",
       "es": {
-        "headline": "El debate sobre la gestión migratoria y la frontera sur marca el final de la legislatura",
-        "summary": "Las posturas contrapuestas sobre el control de las fronteras en Ceuta y la posición de las autoridades eclesiásticas centran la discusión política.",
+        "headline": "El debate migratorio y las posturas éticas ante el nuevo ciclo político en España",
+        "summary": "La retórica sobre el control de fronteras tensiona la interlocución social con las instituciones eclesiásticas en la antesala de la nueva legislatura.",
         "fullArticle": [
-          "La política de control de fronteras y la gestión migratoria en las ciudades autónomas continúan en el centro del debate público al término de 2026. Tras episodios complejos vividos a lo largo del año en la frontera sur, los análisis institucionales coinciden en la relevancia de mantener la cooperación de seguridad con los países vecinos.",
-          "En el plano doctrinal y ético, la Conferencia Episcopal ha recordado en sus intervenciones públicas la prioridad defensora de la dignidad humana y la atención social. Esta postura pone de manifiesto ciertos desacuerdos con los discursos más duros planteados por formaciones situadas a la derecha del arco parlamentario.",
-          "Por su parte, análisis procedentes de ámbitos policiales e instructivos subrayan la complejidad geopolítica del paso migratorio, incidiendo en que la estabilidad de los pasos fronterizos en Ceuta y Melilla depende en gran medida de los acuerdos bilaterales de contención.",
-          "El cruce de reproches entre partidos presagia que las políticas de extranjería y la atención humanitaria seguirán siendo piezas clave del debate de control gubernamental durante los primeros meses del próximo año."
+          "La evolución del debate migratorio en España ha abierto un nuevo frente conceptual entre las formaciones parlamentarias y estamentos como la Conferencia Episcopal Española. Las apelaciones eclesiásticas en favor de los procesos de regularización y el respeto a la dignidad humana han chocado con posicionamientos de corte restrictivo enunciados por formaciones como Vox.",
+          "La revisión de los acontecimientos vividos en enclaves como Ceuta pone de relieve la complejidad organizativa del control de las fronteras exteriores comunitarias. Informes y reconstrucciones institucionales constatan el esfuerzo continuado de las Fuerzas y Cuerpos de Seguridad del Estado frente a la presión migratoria en la zona fronteriza.",
+          "Por su parte, los análisis en materia de seguridad e inteligencia señalan la influencia decisiva de los acuerdos bilaterales con Marruecos en la gestión de los flujos migratorios. La cooperación transfronteriza sigue siendo un elemento estratégico determinante para la estabilidad del Mediterráneo occidental.",
+          "Ante el cambio de Gobierno previsto para el inicio del año, los distintos actores sociales y políticos reclaman una aproximación equilibrada que garantice el cumplimiento del marco legal europeo sin menoscabar la atención a las situaciones de vulnerabilidad."
         ],
-        "whatHappened": "Aumenta la controversia política sobre la seguridad fronteriza en Ceuta y el posicionamiento eclesiástico ante los discursos migratorios.",
-        "whyItMatters": "Define las prioridades internacionales y los compromisos éticos del país en materia de seguridad regional y derechos humanos.",
-        "perspectives": "Sectores de derecha priorizan la firmeza fronteriza y la seguridad, mientras corrientes de izquierda y la Iglesia subrayan el respeto a los convenios humanitarios."
+        "whatHappened": "La Conferencia Episcopal ha ratificado su posición favorable al trato humanitario de los migrantes frente a los discursos más duros de la derecha política.",
+        "whyItMatters": "El enfoque del nuevo Ejecutivo sobre la migración condicionará la política exterior con el Magreb y la cohesión social interna.",
+        "perspectives": "La izquierda enfatiza las advertencias de la Iglesia sobre los derechos humanos, mientras la derecha prioriza la soberanía de la gestión de fronteras."
       },
       "sources": [
         {
@@ -94,21 +106,15 @@
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/31/6b3554dce9cf4a787b8b459b.html",
-          "originalTitle": "Marruecos, bajo la lupa de la instrucción judicial cinco meses después del salto masivo"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
           "url": "https://www.elmundo.es/espana/2026/12/31/6b3551f2fc6c83d4158b45bd.html",
-          "originalTitle": "Ni los millones de la UE ni la buena sintonía de Moncloa: Marruecos sigue teniendo la llave de la frontera sur"
+          "originalTitle": "Marruecos sigue teniendo la llave de la frontera sur"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
@@ -116,21 +122,21 @@
       "biasDistribution": {
         "left": 0,
         "center": 1,
-        "right": 2
+        "right": 1
       },
-      "biasAnalysis": "Información económica sólida basada en proyecciones tarifarias y balances de final de año. Los diarios de centro analizan el impacto general en el consumo, mientras que la información de ámbito autonómico enfatiza el reclamo presupuestario de las regiones.",
+      "biasAnalysis": "Artículo fundamentalmente económico de carácter neutro y descriptivo sobre las tarifas de servicios esenciales a partir del 1 de enero de 2027.",
       "es": {
-        "headline": "Las previsiones de precios para 2027 y la demanda de financiación regional centran los discursos de Fin de Año",
-        "summary": "El incremento en el coste de los suministros básicos y los peajes de transporte convive con la reivindicación de un reparto fiscal autonómico renovado.",
+        "headline": "Previsiones económicas para 2027: revisión de tarifas de suministros y servicios básicos",
+        "summary": "El cambio de año traerá reajustes de precios en el recibo de la luz, el gas, los carburantes y los peajes debido a la volatilidad de los mercados energéticos globales.",
         "fullArticle": [
-          "El inicio de 2027 vendrá acompañado de una actualización tarifaria que afectará a servicios fundamentales como la electricidad, el agua, el gas y los transportes públicos. Los analistas económicos achacan estos repuntes al impacto continuado de las tensiones energéticas internacionales en la cadena de suministros a lo largo del último año.",
-          "Junto a los ajustes en la cesta del consumo familiar, los discursos institucionales de los presidentes autonómicos con motivo del Fin de Año han vuelto a colocar en la primera línea el debate sobre el sistema de financiación regional.",
-          "Líderes territoriales de diversas comunidades han expresado la necesidad de que la nueva legislatura traiga consigo una reforma equitativa del modelo de transferencias estatales, garantizando la cobertura de los servicios públicos y el agua.",
-          "El panorama macroeconómico obligará al futuro Ejecutivo nacional a equilibrar las exigencias de prudencia fiscal de la Unión Europea con el sostenimiento del poder adquisitivo de los ciudadanos."
+          "El ejercicio 2027 arrancará con una actualización generalizada en los precios de los servicios de consumo básico en España. La inestabilidad internacional registradada en las zonas de producción de hidrocarburos durante 2026 continuará repercutiendo directamente sobre el coste de los suministros domésticos.",
+          "Las estimaciones de los reguladores señalan que la electricidad, el agua y el gas natural experimentarán incrementos moderados adaptados a la inflación de los insumos primarios. Asimismo, los sectores del transporte y los servicios postales aplicarán sus cuadros tarifarios anuales aprobados por las autoridades competentes.",
+          "En el ámbito autonómico, las administraciones autonómicas alistan proyectos normativos en materia de accesibilidad e inversión en infraestructuras públicas con el fin de amortiguar el impacto del encarecimiento del coste de la vida en las economías familiares.",
+          "Los expertos recomiendan a los consumidores vigilar las modalidades contractuales de sus suministros energéticos ante la prevista volatilidad de los índices de precios al consumo durante los primeros meses del año entrante."
         ],
-        "whatHappened": "Se confirman alzas tarifarias en los servicios básicos para 2027 y los líderes autonómicos exigen un nuevo modelo de financiación.",
-        "whyItMatters": "Afecta directamente al presupuesto de los hogares y a la liquidez financiera de los gobiernos regionales.",
-        "perspectives": "Analistas del consumo advierten del riesgo de pérdida de poder adquisitivo, mientras los ejecutivos regionales urgen una reforma distributiva equitativa."
+        "whatHappened": "Las tarifas energéticas y de peajes registrarán incrementos normativos al comenzar el año 2027.",
+        "whyItMatters": "Las subidas afectarán directamente al presupuesto disponible de los hogares españoles a partir del mes de enero.",
+        "perspectives": "Las organizaciones de consumidores demandan medidas protectoras adicionales, mientras las empresas suministradoras justifican la adaptación de precios al coste global del combustible."
       },
       "sources": [
         {
@@ -142,56 +148,50 @@
         {
           "name": "ABC",
           "bias": "right",
-          "url": "https://www.abc.es/espana/aragon/azcon-elige-dos-simbolos-aragon-pedir-feijoo-20261231140028-nt.html",
-          "originalTitle": "Azcón elige dos símbolos de Aragón para pedir a Feijóo una financiación autonómica más justa"
-        },
-        {
-          "name": "ABC",
-          "bias": "right",
-          "url": "https://www.abc.es/espana/comunidad-valenciana/llorca-anuncia-discurso-fin-ano-reclamara-feijoo-20261231141141-nt.html",
-          "originalTitle": "Llorca anuncia en su discurso de fin de año que reclamará a Feijóo «agua y financiación»"
+          "url": "https://www.abc.es/espana/castilla-la-mancha/castillala-mancha-aprobara-2027-ley-accesibilidad-universal-20261231190928-nt.html",
+          "originalTitle": "Castilla-La Mancha aprobará en 2027 su Ley de Accesibilidad Universal"
         }
       ]
     },
     {
       "id": "esp-4",
       "category": "espana",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b3655da1198020261231-iglesia-mahamud-burgos-mezquita-png.png",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b36591c0e070mejorar-fondo-de-foto-2-webp.webp",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Verificación técnica de desinformación basada en análisis forense digital y marcas de agua de modelos sintéticos. Se confirma la falsidad de los contenidos virales analizados.",
+      "biasAnalysis": "Verificación estricta de desinformaciones virulentas en plataformas digitales. Los verificadores desacreditan de forma fehaciente vídeos fuera de contexto e imágenes manipuladas mediante inteligencia artificial.",
       "es": {
-        "headline": "Desmentida la falsa portada periodística generada con IA sobre un templo religioso en Burgos",
-        "summary": "Verificadores señalan que la imagen manipulada mediante inteligencia artificial forma parte de las tendencias de desinformación detectadas a finales de año.",
+        "headline": "Los verificadores desmienten el uso de vídeos descontextualizados sobre las protestas en Cuba",
+        "summary": "Maldita.es y Newtral señalan que imágenes virales atribuidas a Santiago de Cuba corresponden en realidad a manifestaciones estudiantiles en Serbia registradas en octubre.",
         "fullArticle": [
-          "Las plataformas de verificación digital han desmontado la difusión viral de una portada falsa atribuida al Diario de Burgos en la que se afirmaba engañosamente la conversión de una iglesia del municipio de Mahamud en una mezquita. El análisis técnico confirmó el uso de herramientas sintéticas.",
-          "Los expertos de Maldita.es y Newtral han advertido del incremento en el uso de herramientas generativas para simular maquetaciones de medios de comunicación acreditados con el objetivo de infundir desconfianza social.",
-          "Asimismo, los equipos de fact-checking han rastreado en las últimas semanas otros intentos de manipulación informativa vinculados a acontecimientos internacionales e incidentes locales, utilizando vídeos descontextualizados.",
-          "Las entidades de alfabetización mediática recomiendan a la ciudadanía acudir a canales oficiales y corroborar la autenticidad de las imágenes antes de compartirlas en redes sociales."
+          "Las plataformas de verificación de desinformación Maldita.es y Newtral han desmentido la autenticidad de diversos contenidos audiovisuales que se han difundido masivamente en redes sociales a raíz de la intervención militar estadounidense en el ámbito del Caribe.",
+          "Uno de los metrajes con mayor repercusión, presentado erróneamente como una multitudinaria manifestación ciudadana en Santiago de Cuba contra el régimen local, corresponde a grabaciones nocturnas efectuadas en Belgrado (Serbia) durante los comicios legislativos serbios de octubre de 2026.",
+          "Asimismo, los equipos de análisis forense digital identificaron el uso de herramientas avanzadas de generación de imagen por inteligencia artificial para difundir portadas falsas de periódicos de tirada regional e imitar comunicados institucionales ficticios.",
+          "Las organizaciones de verificación recomiendan acudir a medios contrastados y comprobar la trazabilidad de los elementos multimedia antes de compartir contenidos procedentes de perfiles anónimos en redes sociales."
         ],
-        "whatHappened": "Herramientas de verificación demuestran que la portada sobre la iglesia de Mahamud fue creada mediante inteligencia artificial.",
-        "whyItMatters": "Alerta sobre el impacto del contenido sintético en la distorsión de la conversación pública y la reputación mediática.",
-        "perspectives": "Los verificadores independientes recuerdan la necesidad de contrastar las fuentes frente al crecimiento del fenómeno denominado 'slopaganda'."
+        "whatHappened": "Se ha desmentido un vídeo viral asignado a Cuba que en realidad pertenecía a unas protestas estudiantiles en Serbia.",
+        "whyItMatters": "La proliferación de bulos en situaciones de crisis internacional distorsiona el debate público y manipula la percepción de los hechos.",
+        "perspectives": "Los organismos de verificación subrayan la urgencia de aplicar el pensamiento crítico y la tecnología forense frente al uso destructivo de la IA y el 'clickbait'."
       },
       "sources": [
         {
           "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261231/la-iglesia-de-mahamud-burgos-sera-la-nueva-mezquita-de-la-zona-sur-de-la-region/",
-          "originalTitle": "No, esta portada del Diario de Burgos sobre que la iglesia del municipio de Mahamud será una mezquita no es real: es IA"
+          "url": "https://maldita.es/desinfo/20261231/este-video-muestra-una-protesta-en-santiago-de-cuba-contra-el-regimen-comunista/",
+          "originalTitle": "No, este vídeo no muestra “una protesta en Santiago de Cuba”: es Belgrado (Serbia) en octubre de 2026"
         },
         {
           "name": "Newtral (Verificación)",
           "bias": "center",
           "url": "https://www.newtral.es/ia-crisis-mundo-2026/20261231/",
-          "originalTitle": "De la captura de Maduro al accidente de Adamuz: el papel de la IA en la desinformación durante las crisis de 2026"
+          "originalTitle": "De la captura de Maduro al accidente de Adamuz: el papel de la IA en la desinformación"
         }
       ]
     },
@@ -202,71 +202,71 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
       "biasDistribution": {
         "left": 1,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "La cobertura internacional combina testimonios de ciudadanos sobre el terreno en La Habana con pronunciamientos diplomáticos de terceras naciones que solicitan la desescalada en la región.",
+      "biasAnalysis": "La cobertura periodística internacional mantiene una tónica rigurosa, reportando la situación de extrema prudencia en las calles de La Habana tras los ataques estadounidenses y la consiguiente evacuación de ciudadanos extranjeros.",
       "es": {
-        "headline": "Crece la preocupación en La Habana tras las acciones militares de Estados Unidos y las advertencias diplomáticas",
-        "summary": "La población civil cubana observa con incertidumbre las repercusiones de los recientes ataques aéreos mientras los gobiernos regionales piden contención.",
+        "headline": "Tensión contenida en La Habana mientras Estados Unidos coordina el retorno de sus ciudadanos",
+        "summary": "Las calles de la capital cubana intentan recobrar la normalidad tras las incursiones aéreas de Washington sobre instalaciones navales, mientras la diplomacia busca evitar una escalada.",
         "fullArticle": [
-          "Los recientes ataques aéreos llevados a cabo por las fuerzas armadas estadounidenses sobre puntos estratégicos en territorio cubano han abierto un periodo de alta volatilidad diplomática en el área del Caribe. En las calles de La Habana, la población local manifiesta inquietud ante la posibilidad de que estas medidas agraven la situación económica y los suministros cotidianos.",
-          "El presidente cubano, Miguel Díaz-Canel, ha rechazado tajantemente las pretensiones de Washington, afirmando que el país defenderá su soberanía. Al mismo tiempo, representaciones diplomáticas internacionales han aconsejado a sus nacionales extremar las precauciones o valorar la salida de la isla.",
-          "Diversos países africanos y organizaciones regionales han emitido comunicados de condena a las acciones militares, apelando al estricto respeto del derecho internacional y al inicio de vías de diálogo diplomático.",
-          "Analistas en política exterior destacan la dificultad de extrapolar escenarios bélicos o modelos de cambio político entre naciones del ámbito latinoamericano debido a las profundas diferencias en sus estructuras institucionales internas."
+          "Un ambiente de tensa calma reina en las calles de La Habana tras los recientes ataques aéreos llevados a cabo por las fuerzas armadas de Estados Unidos contra infraestructura militar en la isla. Pese al restablecimiento de las actividades comerciales básicas, el temor a nuevas acciones de represalia o bombardeos persiste entre la población civil.",
+          "El Gobierno estadounidense confirmó la activación de operaciones especiales para coordinar el retorno seguro de cientos de ciudadanos norteamericanos cuyos vuelos comerciales quedaron cancelados. La interrupción del tráfico aéreo sobre el Caribe ha obligado a reorganizar las rutas comerciales internacionales.",
+          "En el terreno político, las autoridades cubanas procedieron a la puesta en libertad condicional bajo arresto domiciliario del destacado opositor Manuel Cuesta Morúa, cuya detención previa había encendido las alarmas de las organizaciones defensoras de derechos humanos.",
+          "Los cancilleres de la región han iniciado una ronda de contactos diplomáticos informales para promover una resolución pacífica que garantice la seguridad del espacio aéreo internacional y la estabilidad geopolítica del hemisferio."
         ],
-        "whatHappened": "Crece la incertidumbre diplomática y social tras las acciones militares unilaterales de EE. UU. en Cuba.",
-        "whyItMatters": "Modifica el equilibrio geopolítico regional y amenaza con endurecer la crisis de abastecimiento para la población civil.",
-        "perspectives": "Washington argumenta razones de seguridad estratégica, las autoridades cubanas rechazan la injerencia exterior y aliados internacionales piden la vía diplomática."
+        "whatHappened": "La capital cubana vive jornadas de relativa calma tras los ataques de EE. UU. a instalaciones navales.",
+        "whyItMatters": "El conflicto amenaza con desestabilizar las rutas comerciales en el Caribe e intensificar la crisis económica en la isla.",
+        "perspectives": "Washington argumenta la necesidad de proteger intereses de seguridad nacional, mientras la comunidad internacional insta al cese de las hostilidades y al diálogo diplomático."
       },
       "en": {
-        "headline": "Concerns Escalate in Havana Following US Airstrikes and Diplomatic Warnings",
-        "summary": "Cuban civilians face uncertainty regarding the aftermath of recent military strikes while international leaders call for de-escalation.",
+        "headline": "Uneasy Calm in Havana as US Coordinates Evacuation of Stranded Citizens",
+        "summary": "Street activity gradually resumes in the Cuban capital following US military strikes on naval facilities, as diplomatic channels seek to prevent further escalation.",
         "fullArticle": [
-          "Recent military airstrikes conducted by United States forces against targets in Cuba have introduced a wave of heightened diplomatic volatility across the Caribbean region. On the streets of Havana, local residents express deep concern that these security operations may further deteriorate daily living conditions and supply chains.",
-          "Cuban President Miguel Díaz-Canel strongly condemned the military actions, asserting that the nation will maintain its sovereignty. Concurrently, foreign embassies have issued travel advisories encouraging their citizens to exercise extreme caution or consider departing the island.",
-          "Several international governments and regional blocs, particularly across Africa, have released formal statements urging immediate de-escalation and strict adherence to international legal frameworks.",
-          "Foreign policy experts emphasize that attempting to apply external regime-change strategies to the island overlooks unique domestic institutional dynamics and historic socio-political structures."
+          "An atmosphere of cautious calm has settled over Havana following recent targeted US airstrikes against military assets on the island nation. Although local markets and basic public services continue to operate, fears of potential military escalation remain widespread among residents.",
+          "The US administration stated that official efforts are underway to safely evacuate American citizens who became stranded after commercial flights were abruptly suspended across the regional airspace.",
+          "Meanwhile, Cuban authorities released prominent political dissident Manuel Cuesta Morúa under house arrest, mitigating immediate concerns raised by international human rights monitors regarding potential crackdowns on activists.",
+          "Regional diplomats are actively engaging in informal discussions aiming to diffuse hostilities, secure international maritime routes, and restore diplomatic stability across the Caribbean basin."
         ],
-        "whatHappened": "US airstrikes in Cuba have sparked widespread diplomatic backlash and increased uncertainty among local residents.",
-        "whyItMatters": "Realigns regional geopolitical stability and poses severe humanitarian challenges for the civilian population.",
-        "perspectives": "US officials maintain strategic security arguments, Havana rejects foreign intervention, and international actors urge diplomatic restraint."
+        "whatHappened": "Havana maintains a fragile calm following US airstrikes on naval bases in Cuba.",
+        "whyItMatters": "Military actions in the Caribbean jeopardize regional travel stability and escalate diplomatic confrontation.",
+        "perspectives": "US authorities frame the strikes as national security measures, whereas foreign observers press for diplomatic restraint and humanitarian safeguards."
       },
       "vocab": [
         {
-          "word": "airstrikes",
-          "meaning": "ataques aéreos"
+          "word": "stranded",
+          "translation": "atrapado / varado"
         },
         {
-          "word": "de-escalation",
-          "meaning": "desescalada / reducción de tensiones"
+          "word": "crackdown",
+          "translation": "campaña de represión / medida drástica"
         },
         {
-          "word": "advisories",
-          "meaning": "alertas / recomendaciones oficiales"
+          "word": "escalation",
+          "translation": "escalada de violencia o conflicto"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Trump says US working to get stranded Americans out of Cuba"
         },
         {
           "name": "The Guardian World",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-          "originalTitle": "Cuban president vows never to surrender as US urges Americans to consider leaving island"
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+          "originalTitle": "Cuba releases dissident arrested shortly after US attack on Havana base"
         },
         {
           "name": "DW World",
           "bias": "center",
-          "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "African states condemn US strikes on Cuba"
+          "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "After US airstrikes, an uneasy calm in Havana"
         }
       ]
     },
@@ -277,122 +277,128 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia económica e industrial de alcance global tratada con objetividad periodística por medios públicos internacionales.",
+      "biasAnalysis": "Seguimiento riguroso de la cotización del crudo y de las declaraciones oficiales emitidas desde Teherán y Washington en relación con la escalada de fricciones bélicas.",
       "es": {
-        "headline": "Estados Unidos aprueba medidas legislativas para restringir la comercialización de vehículos chinos",
-        "summary": "La normativa rubricada en Washington busca proteger la industria del motor autóctona alegando riesgos de seguridad nacional e impacto en el empleo.",
+        "headline": "Subida de precios del petróleo ante el repunte de tensión entre Estados Unidos e Irán",
+        "summary": "Los mercados de materias primas reaccionan con incrementos superiores al 6% tras las declaraciones militares procedentes de Teherán y las deliberaciones de la Casa Blanca.",
         "fullArticle": [
-          "El Gobierno de los Estados Unidos ha ratificado una severa medida legislativa encaminada a vetar la entrada y comercialización de automóviles procedentes del mercado chino. La resolución constituye una de las intervenciones regulatorias más contundentes sobre el sector de la automoción en las últimas décadas.",
-          "Desde Washington se sostiene que la proliferación de vehículos conectados fabricados en China entraña posibles vulnerabilidades de ciberseguridad y recogida no autorizada de datos masivos. Asimismo, se argumenta la necesidad de blindar el empleo en la industria automotriz local frente a precios de importación altamente competitivos.",
-          "La decisión ha suscitado reacciones entre fabricantes globales y socios comerciales, quienes evalúan el impacto de estas barreras arancelarias y normativas en las cadenas de distribución del vehículo eléctrico a escala internacional.",
-          "La medida intensifica la competencia proteccionista entre las dos mayores economías mundiales a las puertas de un nuevo ejercicio presupuestario."
+          "El coste del barril de petróleo ha registrado un repunte superior al 6% en los mercados globales tras la intensificación del cruce de advertencias tácticas entre las autoridades de Irán y la administración de Estados Unidos.",
+          "Fuentes oficiales iraníes afirmaron que sus fuerzas armadas se encuentran en estado de máxima alerta defensiva ante los informes que sugieren la evaluación de posibles incursiones militares adicionales por parte de Washington.",
+          "La volatilidad del sector energético vuelve a proyectar incertidumbre sobre los costes de transporte y carburantes a escala global, amenazando con desacelerar el ritmo de consolidación económica de las principales potencias compradoras.",
+          "Los analistas internacionales advierten que una interrupción prolongada en el estrecho de Ormuz provocaría estrangulamientos en la cadena logística global de suministros de crudo."
         ],
-        "whatHappened": "Estados Unidos aprueba una ley que prohíbe la comercialización de coches chinos en su mercado interno.",
-        "whyItMatters": "Modifica el comercio internacional del automóvil y acelera las dinámicas proteccionistas entre grandes potencias.",
-        "perspectives": "Washington alega seguridad de datos y protección del empleo industrial, mientras analistas prevén represalias comerciales e interrupciones logísticas."
+        "whatHappened": "El petróleo sube significativamente debido a la amenaza de represalias militares en Oriente Medio.",
+        "whyItMatters": "El aumento de los precios del barril presiona al alza la inflación energética global para el inicio de 2027.",
+        "perspectives": "Irán proclama su capacidad de respuesta defensiva, mientras los analistas financieros expresan inquietud por el impacto en las redes de suministro."
       },
       "en": {
-        "headline": "US Signs Legislation Banning Chinese Automobiles from Domestic Market",
-        "summary": "Washington enacts landmark policy prohibiting Chinese-made vehicles over national security and domestic labor concerns.",
+        "headline": "Oil Prices Surge Beyond 6% Amid Escalating Tensions Between US and Iran",
+        "summary": "Global energy markets react sharply as military forces in Tehran signal high readiness following reports of high-level security meetings in Washington.",
         "fullArticle": [
-          "The United States government has signed sweeping legislation aimed at banning Chinese vehicles from entering and operating within the domestic commercial market. The measure marks one of the most substantial regulatory interventions in the automotive industry in modern history.",
-          "Officials in Washington cited national security risks associated with connected vehicle technologies and data collection as primary drivers for the ban. Additionally, policymakers stressed the urgency of protecting domestic manufacturing jobs against subsidized overseas competition.",
-          "The law has prompted immediate analysis from global automakers and trade partners who are assessing how these structural barriers will impact electric vehicle supply chains worldwide.",
-          "This legislative move escalates economic tension between the world's two largest economies as global markets transition into the new business year."
+          "Global crude oil prices spiked over 6% after a series of stern military warnings exchanged between Iranian defense officials and the US administration elevated concerns over regional stability.",
+          "Military commanders in Tehran publicly warned that their armed forces remain fully prepared to respond to any aggressive maneuvers, following reports that strategic options were reviewed at the White House.",
+          "The sudden price surge threatens to reignite global inflationary pressures on logistics, heavy industry, and consumer energy expenses just as the new year begins.",
+          "Financial analysts emphasize that prolonged disruption near key shipping corridors would severely bottleneck global supply chains."
         ],
-        "whatHappened": "The US enacted a legislative ban restricting Chinese-manufactured cars from its domestic market.",
-        "whyItMatters": "Reshapes global automotive supply chains and signals a broader shift toward industrial protectionism.",
-        "perspectives": "US lawmakers highlight data protection and job preservation, while international trade analysts warn of market fragmentation."
+        "whatHappened": "Petroleum prices jumped drastically due to fear of renewed military clashes in the Middle East.",
+        "whyItMatters": "Energy price spikes threaten to fuel renewed global economic inflation.",
+        "perspectives": "Tehran warns of rapid retaliation while economic experts caution against supply chain vulnerability."
       },
       "vocab": [
         {
-          "word": "sweeping",
-          "meaning": "de gran alcance / drástico"
+          "word": "surge",
+          "translation": "aumento repentino / repunte"
         },
         {
-          "word": "connected vehicles",
-          "meaning": "vehículos conectados / inteligentes"
+          "word": "bottleneck",
+          "translation": "estrangulamiento / cuello de botella"
         },
         {
-          "word": "supply chains",
-          "meaning": "cadenas de suministro"
+          "word": "readiness",
+          "translation": "estado de preparación / alerta"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Trump signs legislation to ban Chinese cars from US market"
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
+        },
+        {
+          "name": "DW World",
+          "bias": "center",
+          "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "Emirati business women hit new record in 2026"
         }
       ]
     },
     {
       "id": "int-3",
       "category": "internacional",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reporte de emergencia sobre desastre natural basado en datos oficiales de los equipos de rescate desplegados en el terreno.",
+      "biasAnalysis": "Verificación factual del cumplimiento del tregua temporal acordada para el periodo de Fin de Año entre Ucrania y Rusia.",
       "es": {
-        "headline": "Al menos 31 fallecidos y decenas de desaparecidos por un alud de nieve en la región de Cachemira",
-        "summary": "Los equipos de emergencia trabajan en condiciones extremas tras sepultar un alud masivo una aldea montañosa remota.",
+        "headline": "Rusia y Ucrania completan un intercambio de prisioneros durante la tregua de Año Nuevo",
+        "summary": "El alto el fuego de 48 horas acordado de forma extraordinaria permite la liberación de decenas de combatientes a pesar de denuncias puntuales de violaciones del acuerdo.",
         "fullArticle": [
-          "Un violento alud de nieve registrado en un remoto valle de la región de Cachemira ha causado la muerte de al menos 31 personas y ha dejado a varias decenas más en paradero desconocido, según las primeras evaluaciones comunicadas por los servicios de emergencia.",
-          "El desprendimiento de masa nival sepultó múltiples edificaciones de una pequeña localidad de montaña. Los equipos de rescate locales y personal militar se han desplegado de urgencia en la zona para intentar localizar supervivientes entre los escombros.",
-          "Las severas condiciones meteorológicas y el corte de las vías de acceso terrestres están dificultando el traslado de maquinaria pesada y la evacuación de los heridos hacia centros sanitarios regionales.",
-          "Las autoridades de la zona han activado protocolos de emergencia ante la previsión de que el temporal de nieve persista en las próximas horas, aumentando el peligro de nuevos deslizamientos."
+          "Rusia y Ucrania llevaron a cabo una nueva jornada de intercambio de prisioneros de guerra en la zona fronteriza, aprovechando la tregua temporal de 48 horas pactada con motivo de las festividades de Año Nuevo.",
+          "Organizaciones humanitarias internacionales supervisaron la entrega de los soldados retenidos, confirmando que las operaciones logísticas concluyeron según lo previsto en los puntos de transferencia fijados de antemano.",
+          "A pesar de que ambas partes se acusaron mutuamente de incidentes aislados en varios sectores del frente de combate, la tregua se ha mantenido en líneas generales durante las primeras 24 horas de vigencia.",
+          "Los mediadores diplomáticos confían en que el éxito puntual de esta medida humanitaria abra la posibilidad de extender los diálogos técnicos para futuros intercambios de combatientes."
         ],
-        "whatHappened": "Una avalancha sepulta una aldea montañosa en Cachemira provocando decenas de víctimas mortales.",
-        "whyItMatters": "Pone de relieve la vulnerabilidad de las comunidades aisladas ante fenómenos meteorológicos extremos durante el invierno.",
-        "perspectives": "Equipos de rescate priorizan la búsqueda de supervivientes mientras las autoridades evalúan medidas defensivas adicionales."
+        "whatHappened": "Se ha llevado a cabo un intercambio de prisioneros amparado por un cese temporal de las hostilidades.",
+        "whyItMatters": "Permite un alivio humanitario puntual en el conflicto bélico europeo.",
+        "perspectives": "Ambos bandos celebran el retorno de sus prisioneros mientras se responsabilizan mutuamente de pequeños quebrantamientos del alto el fuego."
       },
       "en": {
-        "headline": "At Least 31 Dead and Dozens Missing After Avalanche Strikes Kashmir Village",
-        "summary": "Search and rescue operations underway following a massive avalanche in a remote mountainous valley.",
+        "headline": "Russia and Ukraine Exchange Prisoners as New Year Ceasefire Holds",
+        "summary": "A temporary 48-hour truce agreed for the holiday season enables the release of captured soldiers, despite isolated reports of violations along the front lines.",
         "fullArticle": [
-          "A devastating avalanche in a remote valley within the Kashmir region has left at least 31 people dead and dozens missing, according to initial reports from local emergency services.",
-          "The massive snowslide engulfed numerous homes in a isolated mountain village. Emergency teams, assisted by military units, have launched urgent search operations to locate individuals trapped beneath the snow.",
-          "Adverse weather conditions and blocked mountain roads are severely hampering the delivery of heavy equipment and emergency medical evacuations.",
-          "Local authorities have placed neighboring high-altitude settlements on high alert as continued snowfall threatens further instability on mountain slopes."
+          "Russia and Ukraine successfully executed a major prisoner exchange along designated border checkpoints under a temporary 48-hour New Year truce.",
+          "International observers coordinated the transfer of detained personnel, ensuring humanitarian protocols were respected during the logistical operation.",
+          "Despite minor skirmishes reported by military officials on both sides, the overall cessation of heavy artillery strikes has largely held across key defense sectors.",
+          "Diplomatic intermediaries hope this limited humanitarian success could pave the way for further technical talks regarding captive releases."
         ],
-        "whatHappened": "A massive avalanche buried a village in Kashmir, resulting in significant casualties.",
-        "whyItMatters": "Highlights the extreme environmental hazards facing isolated rural communities in alpine regions.",
-        "perspectives": "Emergency responders focus on time-sensitive recovery efforts amid ongoing severe weather warnings."
+        "whatHappened": "Both nations completed a prisoner swap during a short New Year truce.",
+        "whyItMatters": "It offers a temporary humanitarian window in the ongoing conflict.",
+        "perspectives": "Both sides welcome the return of servicemen while exchanging accusations over localized ceasefire breaches."
       },
       "vocab": [
         {
-          "word": "avalanche",
-          "meaning": "alud / avalancha"
+          "word": "truce",
+          "translation": "tregua / alto el fuego"
         },
         {
-          "word": "engulfed",
-          "meaning": "sepultó / envolvió"
+          "word": "skirmishes",
+          "translation": "escaramuzas / enfrentamientos menores"
         },
         {
-          "word": "hampering",
-          "meaning": "dificultando / obstaculizando"
+          "word": "pave the way",
+          "translation": "allanar el camino / preparar el terreno"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "At least 31 dead and dozens missing after avalanche buries Kashmir village"
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Russia and Ukraine exchange more prisoners as new year ceasefire holds"
         }
       ]
     },
@@ -403,110 +409,110 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/81dd87/cable-submarino-medusa/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Divulgación de infraestructuras tecnológicas explicada con rigor técnico y sin elementos de sensacionalismo.",
+      "biasAnalysis": "Análisis tecnológico de fondo sobre el cierre de repositories digitales y la tensión legal entre el uso de propiedad intelectual por desarrolladores de IA frente a los derechos de los autores.",
       "es": {
-        "headline": "El proyecto del cable submarino Medusa unirá la península ibérica con el Mediterráneo en 2027",
-        "summary": "La infraestructura de fibra óptica recorrerá 8.700 kilómetros para conectar el sur de Europa y el norte de África a gran velocidad.",
+        "headline": "El cierre forzado de Anna's Archive intensifica el debate sobre los derechos digitales y la IA",
+        "summary": "La suspensión de la plataforma académica evidencia el contraste entre la persecución a bibliotecas comunitarias y la masiva absorción de datos por corporaciones de inteligencia artificial.",
         "fullArticle": [
-          "Frente a la creencia popular de que las comunicaciones globales dependen prioritariamente de redes satelitales, más del 98% de la transferencia de datos en internet circula por cables submarinos de fibra óptica. En este contexto avanza la construcción del cable Medusa, un trazado de 8.700 kilómetros de longitud.",
-          "La infraestructura contará con cuatro amarres estratégicos en territorio español, distribuidos entre las costas de Cataluña y Andalucía. El objetivo principal es multiplicar la capacidad de conexión directa entre el sur del continente europeo y los países de la cuenca mediterránea.",
-          "Las labores de ingeniería prevén que la instalación esté plenamente operativa a mediados de 2027, consolidando a la península ibérica como un nodo neurálgico en el mapa internacional del tráfico de datos.",
-          "Este despliegue responde a la creciente demanda de ancho de banda impulsada por los servicios en la nube, las plataformas de contenidos y la computación distribuida."
+          "El repositorio digital comunitario conocido como Anna's Archive ha anunciado la interrupción total de sus servicios en la red tras perder el acceso a sus servidores principales y sufrir bloqueos judiciales masivos en múltiples jurisdicciones.",
+          "La plataforma, que permitía la consulta libre de millones de volúmenes científicos y académicos, había sido objeto de severas demandas por infracción de derechos de propiedad intelectual por parte de los grandes grupos editoriales tradicionales.",
+          "El cierre ha generado una encendida controversia en foros de la cultura digital. Diversos investigadores denuncian la asimetría existente entre el uso indiscriminado de obras protegidas para entrenar modelos comerciales de inteligencia artificial y la penalización estricta sobre repositorios abiertos sin ánimo de lucro.",
+          "La desaparición del portal abre un debate ético sobre las barreras económicas de acceso a la ciencia y la concentración de la información académica en manos de consorcios privados."
         ],
-        "whatHappened": "Avanzan los trabajos del cable submarino Medusa para conectar la península con el Mediterráneo.",
-        "whyItMatters": "Garantiza la soberanía digital y refuerza la capacidad de conexión a internet de alta velocidad.",
-        "perspectives": "Expertos en telecomunicaciones destacan el papel clave de las infraestructuras físicas submarinas en la economía digital."
+        "whatHappened": "Anna's Archive deja de funcionar tras perder el control de sus servidores por acciones legales.",
+        "whyItMatters": "Refleja la tensión entre la preservación del conocimiento abierto y la protección mercantil del copyright.",
+        "perspectives": "Los defensores del acceso libre critican la doble vara de medir respecto a los modelos corporativos de IA, mientras la industria editorial defiende la legalidad y el derecho de autor."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
-          "originalTitle": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa"
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
+          "originalTitle": "Anna's Archive ha desaparecido de Internet"
+        },
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
+          "originalTitle": "El cierre de Anna's Archive refrenda el internet de dos velocidades"
         }
       ]
     },
     {
       "id": "vir-2",
       "category": "viral",
-      "importance": 2,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b3632c02c07e6-77572998.png",
+      "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Explicación etológica y biológica frente a teorías de la conspiración o especulaciones virales erróneas en plataformas digitales.",
+      "biasAnalysis": "Noticia sobre la creación de herramientas de transparencia de origen colaborativo para registrar vulnerabilidades cibernéticas en España.",
       "es": {
-        "headline": "La explicación biológica tras la filmación viral de un rebaño de renos caminando en espiral",
-        "summary": "Expertos aclaran que el comportamiento defensivo del ganado busca proteger al grupo frente a depredadores y temperaturas extremas.",
+        "headline": "Un programador crea un registro independiente para catalogar los ciberataques en España",
+        "summary": "Ante la fragmentación de la información oficial, una iniciativa web de código abierto recopila los incidentes de seguridad que afectan a empresas e instituciones públicas.",
         "fullArticle": [
-          "En los últimos días, un vídeo grabado en regiones árticas ha acumulado millones de visualizaciones al mostrar a cientos de renos desplazándose en círculos concéntricos perfectamente coordinados. El fenómeno provocó múltiples especulaciones en redes sociales, donde algunos usuarios sugirieron erróneamente que se trataba de una simulación generada por ordenador.",
-          "Zoólogos y etólogos han aclarado que esta formación circular constituye un comportamiento instintivo de defensa conocido como 'espiral de protección'. Al girar continuamente, el rebaño dificulta que los depredadores visualicen y aislen a las crías o a los ejemplares más vulnerables.",
-          "Adicionalmente, las comunidades indígenas que conviven con estas especies señalan que la rotación constante ayuda a mantener el calor corporal del grupo frente a los vientos helados de la tundra.",
-          "La rápida difusión de estas imágenes pone de relieve el interés de la audiencia por los fenómenos de la naturaleza cuando son documentados en alta definición."
+          "Un desarrollador de software independiente ha puesto en marcha un portal público dedicado a contabilizar y sistematizar las brechas de seguridad informática ocurridas en España durante los últimos meses.",
+          "La plataforma nace como respuesta a la ausencia de un panel único gubernamental de acceso público que detalle en tiempo real los incidentes que afectan a servicios esenciales, pasarelas de pago y organismos de la administración.",
+          "El proyecto centraliza datos de dominio público verificados, permitiendo a analistas de ciberseguridad y a ciudadanos consultar el alcance real de las incidencias reportadas en la infraestructura digital nacional.",
+          "La iniciativa ha obtenido una acogida muy positiva en las comunidades técnicas, que señalan la urgencia de fortalecer la transparencia en torno a los riesgos tecnológicos que afectan a la población."
         ],
-        "whatHappened": "Especialistas explican el fundamento zoológico detrás del movimiento circular de los renos que se hizo viral en internet.",
-        "whyItMatters": "Desmonta bulos sobre contenido sintético y divulga el conocimiento científico sobre fauna ártica.",
-        "perspectives": "Científicos y pueblos originarios coinciden en señalar la eficacia biológica de este comportamiento adaptativo."
+        "whatHappened": "Se crea un portal independiente para visibilizar los ataques informáticos sufridos en territorio español.",
+        "whyItMatters": "Ayuda a los ciudadanos a conocer la frecuencia con la que sus datos personales o servicios bancarios sufren riesgos.",
+        "perspectives": "La comunidad de desarrolladores defiende el valor del monitoreo colaborativo frente al hermetismo habitual de los gabinetes de comunicación corporativos."
       },
       "sources": [
         {
-          "name": "20Minutos Tendencias",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/una-explicacion-biologica-y-la-lucha-de-un-pueblo-indigena-verdad-detras-video-viral-unos-renos-andando-espiral_7079439_0.html",
-          "originalTitle": "Una explicación biológica y la lucha de un pueblo indígena: la verdad detrás del vídeo viral de unos renos andando en espiral"
+          "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
+          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace, así que un programador los está recopilando todos en una web"
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/31/20261231138478_1.jpg",
+      "verdict": "viral_sin_confirmar",
+      "imageUrl": "https://media.vandal.net/m/12-2026/31/202612311136536_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Cobertura neutral enfocada en las peticiones formales de colectivos profesionales ante los contenidos del videojuego y la réplica de los actores involucrados.",
+      "biasAnalysis": "Noticia curiosa de la industria del videojuego sobre la aparición imprevista de la denominación de una empresa real dentro de un entorno virtual de Rockstar Games.",
       "es": {
-        "headline": "Organizaciones sanitarias de EE. UU. solicitan modificaciones en una misión interactiva de GTA VI",
-        "summary": "El Colegio Americano de Médicos de Emergencia insta a Rockstar Games a revisar la representación de violencia hacia el personal médico.",
+        "headline": "Una empresa de transportes reacciona al hallazgo de su marca real dentro del mapa de GTA VI",
+        "summary": "Jugadores descubren un elemento publicitario que nombra directamente a una compañía de servicios urbanos, provocando respuestas humorísticas en redes sociales.",
         "fullArticle": [
-          "El lanzamiento de Grand Theft Auto VI continúa generando debate público más allá del ámbito estrictamente lúdico. En esta ocasión, el Colegio Americano de Médicos de Emergencia ha remitido una carta formal a la desarrolladora Rockstar Games solicitando cambios en una de las secuencias del videojuego.",
-          "La organización profesional expresa su inquietud por la posibilidad de ejercer violencia interactiva contra el personal de ambulancias y urgencias en una misión concreta, argumentando que puede banalizar las agresiones reales que sufre el colectivo en los centros de salud.",
-          "Por otra parte, miembros del reparto de voz del título han salido al paso de las críticas sobre la industria del videojuego, defendiendo la complejidad narrativa de la obra y su valor como manifestación de entretenimiento adulto.",
-          "Hasta el momento, Rockstar Games no ha emitido una respuesta oficial sobre si aplicará ajustes mediante parches de actualización a las secuencias señaladas."
+          "La comunidad de usuarios de Grand Theft Auto VI ha descubierto la presencia inusitada de una marca de transporte urbano real en uno de los carteles promocionales distribuidos por el mapa del videojuego.",
+          "Históricamente, la compañía desarrolladora Rockstar Games se ha caracterizado por parodiar firmas corporativas y productos de la cultura popular utilizando denominaciones ficticias modificadas con tono satírico.",
+          "La entidad involucrada reaccionó públicamente a través de sus canales corporativos con un mensaje distendido en el que bromeaba sobre las circunstancias bajo las que su nombre terminó incluido en el entorno digital de Leonida.",
+          "Especialistas del sector especulan si se trata de un guiño insertado por los diseñadores gráficos durante el desarrollo o de un error fortuito en la generación de texturas publicitarias secundarias."
         ],
-        "whatHappened": "Colectivos médicos solicitan a Rockstar ajustar secuencias de violencia contra sanitarios en GTA VI.",
-        "whyItMatters": "Abre el debate sobre los límites de la ficción interactiva y la responsabilidad social del entretenimiento masivo.",
-        "perspectives": "Los médicos piden mayor sensibilidad institucional mientras defensores del sector reivindican la libertad creativa de la narrativa adulta."
+        "whatHappened": "Una firma comercial real ha sido localizada dentro de la escenografía urbana de GTA VI.",
+        "whyItMatters": "Resalta el nivel de minuciosidad del mundo virtual y el choque sutil entre la sátira del juego y las empresas del mundo real.",
+        "perspectives": "La empresa ha optado por capitalizar la anécdota en redes sociales, mientras la comunidad analiza si Rockstar modificará la textura mediante un parche."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026365012/medicos-de-estados-unidos-piden-a-rockstar-que-cambien-una-de-las-misiones-mas-celebradas-de-gta-6/",
-          "originalTitle": "Mdicos de Estados Unidos piden a Rockstar que cambien una de las misiones ms celebradas de GTA 6"
-        },
-        {
-          "name": "IGN Games",
-          "bias": "center",
-          "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
-          "originalTitle": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'"
+          "url": "https://vandal.elespanol.com/noticia/2026365022/una-marca-real-se-cuela-en-gta-6-sin-consentimiento-y-sus-responsables-reaccionan-tenemos-preguntas/",
+          "originalTitle": "Una marca real se cuela en GTA 6 sin consentimiento y sus responsables reaccionan"
         }
       ]
     },
@@ -517,38 +523,38 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/31/2026123111114610_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/31/202612311762271_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Análisis de datos de mercado y métricas de uso recopilados por firmas especializadas en la industria del software interactivo.",
+      "biasAnalysis": "Seguimiento comercial de las promociones de fin de año en tiendas digitales de videojuegos de PC.",
       "es": {
-        "headline": "GTA VI encabeza el volumen de actividad comercial del mercado global de consolas",
-        "summary": "Informes de analistas destacan el diferencial de usuarios activos diarios entre plataformas tras un mes de disponibilidad en el mercado.",
+        "headline": "Epic Games Store regala Payday 3 para cerrar su campaña de promociones navideñas",
+        "summary": "La plataforma de videojuegos para ordenador ofrece de manera gratuita el título táctico de atracos durante las últimas horas del año.",
         "fullArticle": [
-          "Los últimos datos facilitados por la firma de análisis de mercado Sensor Tower confirman la magnitud comercial del nuevo título de Rockstar Games. Tras cumplirse su primer mes en los escaparates internacionales, el volumen de ingresos generado por la obra supera holgadamente a la suma del resto de títulos principales del mercado.",
-          "El estudio estadístico revela una marcada preferencia de la comunidad por la versión de PlayStation 5, con una diferencia significativa en el número de jugadores activos diarios respecto a la plataforma Xbox Series.",
-          "Este impacto comercial ha reestructurado temporalmente las horas de uso global asignadas a otros videojuegos contemporáneos, concentrando una cuota sin precedentes de la atención de los usuarios.",
-          "El rendimiento financiero de esta producción reafirma la capacidad de las grandes franquicias para liderar los balances anuales de la industria del entretenimiento."
+          "La tienda digital Epic Games Store ha seleccionado el título cooperativo de atracos Payday 3 como su última recompensa gratuita dentro de la campaña de incentivos diarios activada para despedir el año 2026.",
+          "Los jugadores de PC disponen de un plazo de 24 horas para añadir permanentemente la obra a sus bibliotecas personales sin coste alguno, concluyendo así una rotación de entregas de gran repercusión comercial.",
+          "La iniciativa promocional busca aumentar la cuota de usuarios activos frente a la competencia de tiendas consolidadas como Steam durante el periodo de vacaciones invernales.",
+          "El sector del videojuego cierra un curso económico histórico marcado por cifras récord de ventas en superproducciones y la consolidación del modelo de distribución digital."
         ],
-        "whatHappened": "GTA VI registra récords comerciales y de usuarios activos a un mes de su lanzamiento.",
-        "whyItMatters": "Demuestra la enorme concentración de consumo en las grandes producciones dentro del sector del videojuego.",
-        "perspectives": "Analistas financieros destacan el hito comercial mientras estudios competidores ajustan sus calendarios de lanzamiento."
+        "whatHappened": "Epic Games regala Payday 3 para ordenadores durante el último día de la promoción navideña.",
+        "whyItMatters": "Permite a los usuarios acceder sin coste a uno de los títulos cooperativos más destacados del mercado.",
+        "perspectives": "Los jugadores celebran la oferta navideña, mientras la industria consolida el uso de regalos diarios como estrategia de fidelización."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026365009/gta-6-se-juega-mas-en-ps5-que-en-xbox-la-diferencia-es-de-20-millones-de-jugadores-diarios/",
-          "originalTitle": "GTA 6 se juega ms en PS5 que en Xbox: la diferencia es de 20 millones de jugadores diarios"
+          "url": "https://vandal.elespanol.com/noticia/2026365018/epic-games-store-regala-para-siempre-este-juego-de-atracos-cooperativos-consigue-gratis-payday-3-solo-hoy/",
+          "originalTitle": "Epic Games Store regala para siempre este juego de atracos cooperativos: consigue gratis Payday 3 solo hoy"
         },
         {
-          "name": "Google News — GTA VI",
+          "name": "3DJuegos",
           "bias": "center",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2c0SWVOZmhVZFBPUWFTck1lNzl5dEJRTTZxSjgyVzg0YUFqS1cwQmtpakhmR1dmenlKYkdqd3pCRmJRdEFtWXU5bU91U0c1UWNYbUhlWE9lcGFmOGx0cWVCMUlxblFXMWlpNWpqUTVUU3FIT2c2ZnZGY2xNSWU1dTg0aG12aEJFeHNITUs0djUzQ2ZrZlVYODJERHZfREdHVDFQSXNzVzhweG1nLVZsYUIwdm1TallV0gG-AUFVX3lxTFBRMXg5aTFwT2xuUEFJNU9KVFJQampQczRhbEU3d0xlRmphZ3djUUxPSXRick5kN0hXQ2NLREQ4WDdBeEZoVE5lc1llNTFXTEYyMnMyYlhpLWxob0dJNHVMM2NLbGZEVWZKRHpfWUF0VXNQRmVDYS04bC1PMmhMQzBhRXFtbm9ZdVJabHNMcHNEOFppRklFNU5qSjh1azFYaEZveTkxRy16R3pkRTBVWTY4N21TY0VxdlJVN1F1RlE?oc=5",
-          "originalTitle": "GTA 6 factura más que el resto del Top 10 de PC y consolas combinado - Vandal"
+          "url": "https://www.3djuegos.com/juegos/payday-3/noticias/juegas-pc-puedes-descargar-gratis-quedarte-para-siempre-nuevo-regalo-epic-games-solo-tienes-unas-horas-para-hacerte-payday-3",
+          "originalTitle": "Si juegas en PC, ya puedes descargar gratis y quedarte para siempre el nuevo regalo de Epic Games"
         }
       ]
     },
@@ -558,33 +564,39 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "opinativo",
-      "imageUrl": "https://i.blogs.es/9dc91e/retrato-editorial-de-mustafa-suleyman-en-azul-retro/1024_2000.jpeg",
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/841d7f/49062863796_2312335dd6_k/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Artículo basado en reflexiones prospectivas del máximo responsable de IA de Microsoft sobre la evolución futura de la tecnología.",
+      "biasAnalysis": "Informe técnico sobre los retos de la infraestructura eléctrica española frente al rápido crecimiento del consumo energético demandado por los centros de datos de IA.",
       "es": {
-        "headline": "Mustafa Suleyman dibuja las tendencias clave de la inteligencia artificial para 2027",
-        "summary": "El responsable de Microsoft IA vislumbra el avance hacia sistemas autónomos avanzados y plantea la necesidad de marcos de seguridad rigurosos.",
+        "headline": "La demanda de los centros de datos de IA reconfigura la planificación energética en España",
+        "summary": "Las comunidades del norte peninsular ganan atractivo industrial por su mayor disponibilidad de generación limpia y recursos hídricos frente a la saturación de las redes de Madrid.",
         "fullArticle": [
-          "En el balance prospectivo de cara al próximo ejercicio, el máximo ejecutivo de Microsoft AI, Mustafa Suleyman, ha hecho públicas quince proyecciones sobre la transformación que experimentará la inteligencia artificial en los próximos doce meses.",
-          "Suleyman sostiene que la industria tecnológica está transitando hacia la aparición de modelos con capacidades adaptativas inéditas, comparables en su impacto a una forma de inteligencia ajena a los patrones humanos tradicionales.",
-          "Entre los ejes de su análisis destacan la integración de agentes autónomos en la productividad empresarial y la urgencia de establecer protocolos éticos de contención para evitar usos maliciosos en ciberseguridad.",
-          "Estas previsiones se alinean con las demandas del sector científico, que insiste en coordinar la innovación computacional con regulaciones públicas eficaces."
+          "El vertiginoso despliegue de infraestructuras para el procesamiento de inteligencia artificial está transformando el mapa de consumo energético de la Península Ibérica. Las grandes firmas tecnológicas demandan volúmenes masivos de electricidad continuada.",
+          "Aunque regiones como Madrid y Aragón han concentrado históricamente la mayoría de los proyectos, la saturación puntual de la red eléctrica nacional está dirigiendo el interés hacia comunidades como Galicia o Asturias.",
+          "El norte de España reúne condiciones idóneas gracias a la alta penetración de energía eólica e hidráulica y a un clima moderado que reduce los requerimientos térmicos de refrigeración de los servidores masivos.",
+          "Los expertos enfatizan la necesidad de reforzar las redes de transporte de alta tensión para evitar desequilibrios territoriales y asegurar que la transición digital sea compatible con los objetivos de descarbonización."
         ],
-        "whatHappened": "Mustafa Suleyman publica su visión estratégica sobre el desarrollo futuro de la inteligencia artificial.",
-        "whyItMatters": "Anticipa la orientación técnica e inversión que adoptarán las principales multinacionales del sector.",
-        "perspectives": "Los líderes de las grandes tecnológicas destacan el potencial transformador mientras investigadores independientes urgen mayor cautela y regulación."
+        "whatHappened": "Las tecnológicas buscan instalar centros de procesamiento de datos en el norte peninsular por la solidez de sus infraestructuras limpias.",
+        "whyItMatters": "La expansión de la IA requiere adaptar la red eléctrica para evitar cuellos de botella energéticos en el futuro.",
+        "perspectives": "Las administraciones regionales ven una oportunidad de atracción de inversiones tecnológicas, mientras los reguladores insisten en primar la eficiencia de la red."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
-          "originalTitle": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\""
+          "url": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+          "originalTitle": "La IA está cambiando el mapa energético de España"
+        },
+        {
+          "name": "Xataka",
+          "bias": "center",
+          "url": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
+          "originalTitle": "España produce cada vez más electricidad renovable"
         }
       ]
     },
@@ -595,74 +607,74 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/f08412/bateria/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/d4e474/artemis-iii-starship-orion/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información industrial respaldada por datos de inversión empresarial e hitos administrativos del proyecto energético en la Comunitat Valenciana.",
+      "biasAnalysis": "Repaso divulgativo y científico a los grandes hitos de la exploración espacial previstos para el ejercicio 2027.",
       "es": {
-        "headline": "Proyectan un complejo industrial de baterías de 150 millones de euros en Castellón",
-        "summary": "La multinacional Sungrow tramita los permisos para instalar tres plantas de almacenamiento eléctrico en La Vall d’Uixó.",
+        "headline": "Los hitos espaciales que marcarán la ciencia orbital durante el año 2027",
+        "summary": "La misión Artemis III, nuevos lanzamientos de exploración planetaria y eventos astronómicos excepcionales protagonizarán la agenda astronómica internacional.",
         "fullArticle": [
-          "El municipio de La Vall d’Uixó, en la provincia de Castellón, tramita las licencias correspondientes para albergar una importante infraestructura de almacenamiento energético promovida por la compañía tecnológica Sungrow.",
-          "El proyecto prevé una inversión global de 150 millones de euros destinada a la construcción de tres plantas capaces de inyectar electricidad a la red nacional con una autonomía de almacenamiento continuo de cuatro horas.",
-          "Esta instalación busca mitigar la intermitencia de las fuentes renovables eólicas y solares, garantizando la estabilidad del suministro eléctrico en los momentos de mayor demanda en el levante peninsular.",
-          "La puesta en marcha de estas instalaciones situará a la región como un referente de la transición energética y la tecnología de almacenamiento masivo."
+          "El sector aeroespacial internacional perfila un 2027 repleto de lanzamientos e hitos científicos determinantes para la investigación de nuestro sistema solar y el universo profundo.",
+          "Entre los proyectos de mayor calado destaca el programa Artemis III de la NASA y la ESA, enfocado en llevar de nuevo tripulaciones humanas al entorno lunar, así como el inicio de misiones robóticas para la detección de exoplanetas habitables.",
+          "Asimismo, el calendario astronómico reserva observaciones destacadas, incluyendo un eclipse solar visible desde diversos puntos de la península ibérica y del sur de Europa.",
+          "La comunidad científica confía en que los nuevos observatorios espaciales de nueva generación proporcionen datos clave para comprender el origen de la formación estelar en la galaxia."
         ],
-        "whatHappened": "Sungrow inicia los trámites para construir un complejo de baterías en Castellón.",
-        "whyItMatters": "Aporta flexibilidad a la red eléctrica y promueve la integración de energía renovable sin interrupciones.",
-        "perspectives": "Instituciones locales y promotores destacan la atracción de inversiones frente a colectivos que supervisan el cumplimiento ambiental."
+        "whatHappened": "La agenda de 2027 incluye misiones clave a la Luna y observaciones astronómicas singulares.",
+        "whyItMatters": "Los avances consolidan la presencia humana en el espacio y la investigación astronómica de frontera.",
+        "perspectives": "Las agencias espaciales destacan la cooperación internacional como el único camino sostenible para explorar el cosmos."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
-          "originalTitle": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón"
+          "url": "https://www.xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
+          "originalTitle": "Estos son los hitos espaciales que marcarán 2027"
         }
       ]
     },
     {
       "id": "dep-1",
       "category": "deportes",
-      "importance": 3,
+      "importance": 4,
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/H4XIJMZFIBCGVE2XKBEGZJHRF4.jpg?auth=97526f799169d2fa9f90ffdb9fcc972219021c7bc9e2a9c325c3f768768c54bc",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/RQPWTXTJNRIZHHR4IBIJB5N63U.jpg?auth=e80ee3ff096b1fedecf806b12d9c24a29b2f9f8eb3ac97d4187849cea179242c",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo balanceado basado en votaciones de lectores y partes médicos oficiales del Real Madrid.",
+      "biasAnalysis": "Resumen deportivo neutro centrado en los vencedores de las tradicionales pruebas atléticas de San Silvestre y las novedades del mercado del fútbol español.",
       "es": {
-        "headline": "Kylian Mbappé lidera los balances del año 2026 mientras el Real Madrid confirma la baja de Courtois",
-        "summary": "El delantero francés resulta elegido como el atacante más destacado del ejercicio en las encuestas de final de año.",
+        "headline": "La San Silvestre Vallecana despide un año histórico para el deporte español",
+        "summary": "Jimmy Gressier y Marta García conquistan la 62ª edición de la San Silvestre en Madrid, en una jornada festiva marcada por las carreras populares en toda España.",
         "fullArticle": [
-          "El delantero del Real Madrid Kylian Mbappé ha cerrado el año 2026 encabeza de forma mayoritaria las votaciones y encuestas periodísticas sobre los futbolistas más destacados del panorama internacional a lo largo del último curso.",
-          "La actualidad del club blanco queda no obstante ensombrecida en la última jornada del año tras confirmarse el parte médico del guardameta Thibaut Courtois.",
-          "El portero belga sufre un esguince de grado dos en su tobillo derecho producto de una mala caída durante una sesión de entrenamiento con público, lo que le mantendrá apartado de los terrenos de juego entre tres y cuatro semanas.",
-          "Con este panorama, la plantilla madridista afronta el reinicio de las competiciones en enero combinando el excelente momento rematador de sus atacantes con ajustes en la portería."
+          "El atletismo de ruta despidió el año 2026 con la celebración multitudinaria de la San Silvestre Vallecana en Madrid, donde más de 40.000 corredores tomaron la salida en las modalidades popular e internacional.",
+          "En la categoría profesional, el francés Jimmy Gressier se alzó con la victoria masculina registrando un tiempo de 27:05, mientras que la palentina Marta García firmó un triplete histórico en la categoría femenina al imponerse con una marca de 31:23.",
+          "Paralelamente, las portadas de los diarios deportivos destacan el balance de un 2026 dorado para la selección española de fútbol y los últimos movimientos de plantilla de los grandes clubes europeos de cara al mercado de fichajes de invierno.",
+          "El deporte español cierra el año festejando éxitos en múltiples disciplinas colectivas e individuales y fijando sus metas competitivas en el nuevo curso de 2027."
         ],
-        "whatHappened": "Mbappé es reconocido como el mejor delantero de 2026 y Courtois cae lesionado para un mes.",
-        "whyItMatters": "Condiciona las alineaciones del Real Madrid al inicio del año deportivo 2027.",
-        "perspectives": "Los análisis deportivos alaban el rendimiento realizador de Mbappé y lamentan el contratiempo físico bajo palos."
+        "whatHappened": "Gressier y Marta García ganaron la San Silvestre Vallecana en el cierre deportivo del año.",
+        "whyItMatters": "La carrera de Vallecas representa el evento de atletismo popular más importante de la despedida del año en España.",
+        "perspectives": "Corredores profesionales y aficionados celebraron la fiesta del atletismo compartiendo la pasión deportiva por las calles de Madrid."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/mbappe-rey-indiscutible-f202612-n/",
-          "originalTitle": "Mbappé, rey indiscutible"
+          "url": "https://as.com/masdeporte/atletismo/el-extraterrestre-y-la-emperatriz-conquistan-vallecas-f202612-n/",
+          "originalTitle": "El extraterrestre y la emperatriz conquistan Vallecas"
         },
         {
-          "name": "AS Deportes",
+          "name": "Marca",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/alarma-con-courtois-f202612-n/",
-          "originalTitle": "Casi un mes sin Courtois"
+          "url": "https://www.marca.com/futbol/album/2026/12/31/portadas-dia.html",
+          "originalTitle": "Se acaba un 2026 de oro..."
         }
       ]
     }
