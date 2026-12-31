@@ -1,34 +1,34 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T00:09:17.741Z",
-  "dailyDigest": "España despide el año 2026 con la designación parlamentaria para la investidura de Alberto Núñez Feijóo y el homenaje de Pedro Sánchez a Manuel Azaña. En la esfera internacional, el conflicto entre la administración estadounidense y Cuba escala tras los ataques en La Habana.",
+  "generatedAt": "2026-12-31T14:59:00.650Z",
+  "dailyDigest": "España despide el año 2026 inmersa en intensas negociaciones políticas previas a la investidura de enero y atenta a las proyecciones económicas de 2027. En la escena internacional, la escalada de tensión entre Estados Unidos y Cuba marca el pulso global en la última jornada del año.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b33c1f27ed4d6-59343833.png",
+      "imageUrl": "https://images.ecestaticos.com/gUdEAdK4_0AOe_XAvGnKOlrmJus=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F029%2F49e%2F374%2F02949e3748b9cfffe8445a5495c7ee9d.jpg",
       "biasDistribution": {
         "left": 2,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "La designación real es un hecho institucional incuestionable. La discrepancia entre medios radica en el tono sobre la firmeza del pacto PP-Vox: la izquierda enfatiza la presión y las discrepancias de Abascal, mientras la prensa de centro se enfoca en los plazos fijados por el Congreso.",
+      "biasAnalysis": "La cobertura sobre el proceso de investidura muestra un marcado enfoque institucional en medios de centro, mientras que las cabeceras de izquierda enfatizan el hermetismo de las conversaciones entre PP y Vox y la distancia con los partidos independentistas.",
       "es": {
-        "headline": "El Rey propone a Alberto Núñez Feijóo como candidato a la Presidencia del Gobierno",
-        "summary": "Felipe VI encomienda la formación de Gobierno al líder del PP, fijándose el debate de investidura para los días 12 y 13 de enero tras recabar los apoyos iniciales.",
+        "headline": "Alberto Núñez Feijóo perfila la ronda de contactos parlamentarios previa al pleno de investidura de enero",
+        "summary": "El candidato designado por el Rey prevé iniciar sus reuniones con las fuerzas parlamentarias a partir del 7 de enero de cara a la sesión fijada para los días 12 y 13.",
         "fullArticle": [
-          "El Rey Felipe VI ha designado formalmente a Alberto Núñez Feijóo como candidato a la Presidencia del Gobierno tras concluir la ronda de consultas institucionales en el Palacio de la Zarzuela. La presidenta del Congreso de los Diputados, Cayetana Álvarez de Toledo, anunció de forma oficial la convocatoria del Pleno de investidura para los días 12 y 13 de enero de 2027.",
-          "El candidato popular acude al trámite parlamentario con el respaldo amarrado de su grupo parlamentario, así como los apoyos manifestados por Vox y Unión del Pueblo Navarro (UPN). Esta suma alcanza los 186 escaños en la Cámara Baja, holgadamente por encima del umbral de la mayoría absoluta requerido para superar la votación en la primera vuelta.",
-          "Sin embargo, la arquitectura interna del acuerdo definitivo entre PP y Vox continúa perfilándose. Desde la dirección popular se presiona para rubricar una estructura de gobierno conjunto antes de la cita en el Congreso, mientras que la formación encabezada por Santiago Abascal prefiere no precipitar el anuncio y mantiene abierta la alternativa de ofrecer un respaldo externo supeditado a acuerdos normativos concretos.",
-          "El inicio del debate parlamentario marcará un punto de inflexión en la gobernabilidad del país, poniendo fin al periodo de interinidad en el Ejecutivo central. Los grupos de la oposición han criticado la gestión del calendario por parte de la Presidencia de la Cámara, mientras se prevé que las comisiones de negociación apuren los plazos para formalizar el programa de legislatura."
+          "El panorama político español enfoca los últimos compases del año con la vista puesta en el debate de investidura de Alberto Núñez Feijóo, convocado por la Presidencia del Congreso de los Diputados para los días 12 y 13 de enero. Tras recibir la encomienda del jefe del Estado, el líder del Partido Popular encara un calendario ajustado para asegurar los respaldos necesarios en la Cámara Baja.",
+          "Las negociaciones se desarrollan en un contexto de discreción política. El equipo del candidato prevé iniciar la ronda formal de contactos el 7 de enero con la mayoría de las formaciones con representación parlamentaria, exceptuando a EH Bildu. El PSOE ha confirmado que asistirá al encuentro programado por el candidato popular, aunque ha reclamado transparencia sobre el alcance de las conversaciones que el PP mantiene de forma paralela con Vox.",
+          "Por su parte, diversas fuerzas soberanistas e independentistas como el BNG y ERC se han desmarcado del proceso de diálogo al considerarlo un mero formalismo previo a la votación. Mientras el PP busca consolidar una mayoría suficiente, la bancada socialista ultima los preparativos para su propio proceso orgánico tras la investidura.",
+          "El pleno de enero marcará el inicio del nuevo curso político y determinará la gobernabilidad del país en un horizonte legislativo condicionado por trascendentales debates económicos y presupuestarios en el ámbito de la Unión Europea."
         ],
-        "whatHappened": "Felipe VI ha designado a Feijóo candidato a la investidura, fijada para el 12 y 13 de enero con el apoyo asegurado de PP, Vox y UPN.",
-        "whyItMatters": "Permite iniciar el proceso formal para constituir un nuevo Gobierno y poner fin al periodo en funciones del Ejecutivo saliente.",
-        "perspectives": "Los titulares progresistas señalan la tensión en la negociación con Vox y critican la falta de neutralidad institucional, mientras el centro resalta el cumplimiento del procedimiento legal."
+        "whatHappened": "Feijóo programa las reuniones parlamentarias previas al pleno de investidura fijado para el 12 y 13 de enero.",
+        "whyItMatters": "El resultado determinará la composición del nuevo Gobierno y las alianzas políticas del próximo ciclo presupuestario.",
+        "perspectives": "El PP destaca la búsqueda de estabilidad institucional, el PSOE exige conocer los detalles de las negociaciones con Vox, y varios partidos periféricos rehúsan participar."
       },
       "sources": [
         {
@@ -40,20 +40,20 @@
         {
           "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html",
-          "originalTitle": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente"
+          "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+          "originalTitle": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan"
         },
         {
-          "name": "20Minutos",
+          "name": "20Minutos Nacional",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
-          "originalTitle": "El Rey designa como candidato a la Presidencia a Feijóo y el debate de investidura será el 12 y 13 de enero"
+          "url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
+          "originalTitle": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox"
         },
         {
-          "name": "20Minutos",
+          "name": "El Confidencial",
           "bias": "center",
-          "url": "https://www.20minutos.es/nacional/acuerdo-pp-vox-entra-terreno-incierto-feijoo-empuja-para-gobernar-juntos-pero-abascal-no-descarta-un-apoyo-ley-ley_7078831_0.html",
-          "originalTitle": "El acuerdo de PP y Vox entra en terreno incierto: Feijóo empuja para gobernar juntos pero Abascal no descarta un apoyo \"ley a ley\""
+          "url": "https://www.elconfidencial.com/espana/2026-12-31/feijoo-ronda-contactos-investidura-pp-1hms_4496783/",
+          "originalTitle": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero"
         }
       ]
     },
@@ -63,45 +63,45 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/f93ae3b6-1e2b-4c6c-bb95-35c6274fd80d_16-9-discover-aspect-ratio_default_0_x716y86.jpg",
+      "verdict": "opinativo",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/UMWUREF6LFGJHASA3S2Z7MGO3M.jpg?auth=956930c4a88194da63e64d186a4282532c21d314e2e7eda0163ad7af2471c0fc",
       "biasDistribution": {
-        "left": 2,
+        "left": 1,
         "center": 0,
-        "right": 1
+        "right": 2
       },
-      "biasAnalysis": "El viaje oficial es un hecho verificado. Los medios de izquierda subrayan el valor histórico y republicano de la visita institucional, mientras la prensa conservadora encuadra el acto como la despedida simbólica de Sánchez antes del cambio de ciclo político.",
+      "biasAnalysis": "Los análisis varían sustancialmente según la línea editorial: la prensa conservadora pone el acento en el control de fronteras y las relaciones con Rabat, mientras que los diarios progresistas prestan atención al debate ético y doctrinal abierto por la Conferencia Episcopal ante las propuestas migratorias más restrictivas.",
       "es": {
-        "headline": "Pedro Sánchez rinde tributo a Manuel Azaña en Montauban antes del relevo de Gobierno",
-        "summary": "El presidente en funciones realiza un acto institucional frente a la tumba del último presidente de la Segunda República en territorio francés.",
+        "headline": "El debate sobre la gestión migratoria y la frontera sur marca el final de la legislatura",
+        "summary": "Las posturas contrapuestas sobre el control de las fronteras en Ceuta y la posición de las autoridades eclesiásticas centran la discusión política.",
         "fullArticle": [
-          "El presidente del Gobierno en funciones, Pedro Sánchez, ha acudido al cementerio francés de Montauban para realizar una ofrenda floral ante la tumba de Manuel Azaña. La visita, enmarcada en los actos organizados por el Ministerio de Memoria Democrática, ha coincidido con los últimos días de la actual legislatura previa a la investidura de su sucesor.",
-          "Sánchez ya había rendido homenaje en este mismo enclave memorialístico en los años 2019 y 2021. En esta ocasión, la ceremonia adquiere una especial carga simbólica al tratarse previsiblemente del último desplazamiento internacional oficial del jefe del Ejecutivo saliente antes del traspaso de poderes en el Palacio de la Moncloa.",
-          "Durante el acto, la representación institucional ha reivindicado el legado intelectual del político y escritor republicano, destacando la importancia de mantener viva la memoria histórica y los valores democráticos frente a las anunciadas revisiones legislativas del próximo bloque de gobierno.",
-          "El homenaje se produce en un escenario de transición donde la dirección del PSOE prepara su reestructuración organizativa, mientras el partido comienza a articular su futura estrategia de oposición en las Cortes Generales."
+          "La política de control de fronteras y la gestión migratoria en las ciudades autónomas continúan en el centro del debate público al término de 2026. Tras episodios complejos vividos a lo largo del año en la frontera sur, los análisis institucionales coinciden en la relevancia de mantener la cooperación de seguridad con los países vecinos.",
+          "En el plano doctrinal y ético, la Conferencia Episcopal ha recordado en sus intervenciones públicas la prioridad defensora de la dignidad humana y la atención social. Esta postura pone de manifiesto ciertos desacuerdos con los discursos más duros planteados por formaciones situadas a la derecha del arco parlamentario.",
+          "Por su parte, análisis procedentes de ámbitos policiales e instructivos subrayan la complejidad geopolítica del paso migratorio, incidiendo en que la estabilidad de los pasos fronterizos en Ceuta y Melilla depende en gran medida de los acuerdos bilaterales de contención.",
+          "El cruce de reproches entre partidos presagia que las políticas de extranjería y la atención humanitaria seguirán siendo piezas clave del debate de control gubernamental durante los primeros meses del próximo año."
         ],
-        "whatHappened": "Pedro Sánchez ha visitado la tumba de Manuel Azaña en Francia dentro de un acto oficial de memoria histórica.",
-        "whyItMatters": "Constituye un acto de alto valor simbólico en las jornadas previas al relevo institucional en la Presidencia del Gobierno.",
-        "perspectives": "La izquierda enfatiza el respeto democrático a la figura de Azaña, mientras la derecha lo aborda como la escenificación final de la salida de Sánchez del poder."
+        "whatHappened": "Aumenta la controversia política sobre la seguridad fronteriza en Ceuta y el posicionamiento eclesiástico ante los discursos migratorios.",
+        "whyItMatters": "Define las prioridades internacionales y los compromisos éticos del país en materia de seguridad regional y derechos humanos.",
+        "perspectives": "Sectores de derecha priorizan la firmeza fronteriza y la seguridad, mientras corrientes de izquierda y la Iglesia subrayan el respeto a los convenios humanitarios."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html",
-          "originalTitle": "Sánchez retoma su agenda pública para rendir homenaje a Azaña"
-        },
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
-          "originalTitle": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa"
+          "url": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html",
+          "originalTitle": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
-          "originalTitle": "Sánchez viaja a Francia para hacer una simbólica ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente"
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3554dce9cf4a787b8b459b.html",
+          "originalTitle": "Marruecos, bajo la lupa de la instrucción judicial cinco meses después del salto masivo"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/31/6b3551f2fc6c83d4158b45bd.html",
+          "originalTitle": "Ni los millones de la UE ni la buena sintonía de Moncloa: Marruecos sigue teniendo la llave de la frontera sur"
         }
       ]
     },
@@ -112,32 +112,44 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://static.eldiario.es/clip/aed68440-42e8-4747-8abb-b709d9ad71c6_16-9-discover-aspect-ratio_default_0_x757y593.jpg",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b3611b3ece246-11207204.webp",
       "biasDistribution": {
-        "left": 1,
-        "center": 0,
-        "right": 0
+        "left": 0,
+        "center": 1,
+        "right": 2
       },
-      "biasAnalysis": "Resolución judicial confirmada mediante auto del Tribunal Supremo. La cobertura informativa refleja el criterio jurídico de la Sala Penal, que rechaza de forma reiterada abrir causa por meras conjeturas políticas.",
+      "biasAnalysis": "Información económica sólida basada en proyecciones tarifarias y balances de final de año. Los diarios de centro analizan el impacto general en el consumo, mientras que la información de ámbito autonómico enfatiza el reclamo presupuestario de las regiones.",
       "es": {
-        "headline": "El Tribunal Supremo inadmite la querella contra Pedro Sánchez por la tramitación de la amnistía",
-        "summary": "La Sala de lo Penal desestima las acusaciones presentadas por Manos Limpias al reiterar que las meras deducciones no fundamentan una causa penal.",
+        "headline": "Las previsiones de precios para 2027 y la demanda de financiación regional centran los discursos de Fin de Año",
+        "summary": "El incremento en el coste de los suministros básicos y los peajes de transporte convive con la reivindicación de un reparto fiscal autonómico renovado.",
         "fullArticle": [
-          "La Sala de lo Penal del Tribunal Supremo ha dictado un auto por el que acuerda la inadmisió de la querella presentada por el colectivo Manos Limpias contra el presidente del Gobierno en funciones, Pedro Sánchez, en relación con las negociaciones y la posterior aprobación de la Ley de Amnistía.",
-          "El alto tribunal ha recordado en su resolución que no es la primera vez que rechaza iniciativas penales de índole similar articuladas contra miembros del Ejecutivo por su actividad política. Los magistrados subrayan que el ejercicio de la acción penal exige indicios objetivos de delito y no puede basarse en meras conjeturas o valoraciones partidistas.",
-          "La querella pretendía vincular la actuación del presidente con delitos de prevaricación a partir de recientes manifestaciones públicas de dirigentes de Junts. No obstante, el Supremo concluye que dichas declaraciones no aportan novedad alguna que justifique una investigación en sede judicial.",
-          "Con este archivo se cierra un nuevo recorrido penal en los tribunales ordinarios contra las decisiones parlamentarias adoptadas en la anterior legislatura, delimitando de nuevo la frontera entre el debate político y el ámbito del derecho penal."
+          "El inicio de 2027 vendrá acompañado de una actualización tarifaria que afectará a servicios fundamentales como la electricidad, el agua, el gas y los transportes públicos. Los analistas económicos achacan estos repuntes al impacto continuado de las tensiones energéticas internacionales en la cadena de suministros a lo largo del último año.",
+          "Junto a los ajustes en la cesta del consumo familiar, los discursos institucionales de los presidentes autonómicos con motivo del Fin de Año han vuelto a colocar en la primera línea el debate sobre el sistema de financiación regional.",
+          "Líderes territoriales de diversas comunidades han expresado la necesidad de que la nueva legislatura traiga consigo una reforma equitativa del modelo de transferencias estatales, garantizando la cobertura de los servicios públicos y el agua.",
+          "El panorama macroeconómico obligará al futuro Ejecutivo nacional a equilibrar las exigencias de prudencia fiscal de la Unión Europea con el sostenimiento del poder adquisitivo de los ciudadanos."
         ],
-        "whatHappened": "El Tribunal Supremo ha rechazado investigar penalmente a Pedro Sánchez por la Ley de Amnistía tras la denuncia de Manos Limpias.",
-        "whyItMatters": "Reafirma la doctrina del Supremo de no judicializar las negociaciones o acuerdos de carácter estrictamente político.",
-        "perspectives": "Los sectores denunciantes acusaban al Ejecutivo de prevaricación, mientras la resolución judicial establece la falta absoluta de indicio delictivo."
+        "whatHappened": "Se confirman alzas tarifarias en los servicios básicos para 2027 y los líderes autonómicos exigen un nuevo modelo de financiación.",
+        "whyItMatters": "Afecta directamente al presupuesto de los hogares y a la liquidez financiera de los gobiernos regionales.",
+        "perspectives": "Analistas del consumo advierten del riesgo de pérdida de poder adquisitivo, mientras los ejecutivos regionales urgen una reforma distributiva equitativa."
       },
       "sources": [
         {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/supremo-tumba-ultimo-manos-limpias-imputar-sanchez-amnistia-no-bastan-conjeturas_1_13766117.html",
-          "originalTitle": "El Supremo tumba el último intento de Manos Limpias para imputar a Sánchez por la amnistía: \"No bastan conjeturas\""
+          "name": "20Minutos Nacional",
+          "bias": "center",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/luz-agua-gas-telefono-correos-transporte-gasolinas-todo-que-nos-subira-precio-2027_7079078_0.html",
+          "originalTitle": "Luz, agua, gas, teléfono, correos, transporte, gasolinas... todo lo que nos subirá de precio en 2027"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/aragon/azcon-elige-dos-simbolos-aragon-pedir-feijoo-20261231140028-nt.html",
+          "originalTitle": "Azcón elige dos símbolos de Aragón para pedir a Feijóo una financiación autonómica más justa"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/comunidad-valenciana/llorca-anuncia-discurso-fin-ano-reclamara-feijoo-20261231141141-nt.html",
+          "originalTitle": "Llorca anuncia en su discurso de fin de año que reclamará a Feijóo «agua y financiación»"
         }
       ]
     },
@@ -145,35 +157,41 @@
       "id": "esp-4",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/257-image-56-1024x576.jpg",
+      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b3655da1198020261231-iglesia-mahamud-burgos-mezquita-png.png",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Bulo desmentido mediante verificación genealógica y fotográfica. Las publicaciones virales utilizaban un parentesco lejano para atribuir falsamente una relación directa entre el padre de la dirigente política y la junta militar argentina.",
+      "biasAnalysis": "Verificación técnica de desinformación basada en análisis forense digital y marcas de agua de modelos sintéticos. Se confirma la falsidad de los contenidos virales analizados.",
       "es": {
-        "headline": "Es falso que el padre de Cayetana Álvarez de Toledo aparezca en una imagen junto al dictador Videla",
-        "summary": "Los verificadores confirman que la persona señalada en redes sociales corresponde a un familiar lejano y no al progenitor de la diputada.",
+        "headline": "Desmentida la falsa portada periodística generada con IA sobre un templo religioso en Burgos",
+        "summary": "Verificadores señalan que la imagen manipulada mediante inteligencia artificial forma parte de las tendencias de desinformación detectadas a finales de año.",
         "fullArticle": [
-          "Durante los últimos días ha circulado con amplitud en diversas plataformas digitales una fotografía antigua en la que supuestamente se observaba al padre de la presidenta del Congreso, Cayetana Álvarez de Toledo, manteniendo una reunión con el dictador argentino Jorge Rafael Videla.",
-          "Sin embargo, las comprobaciones biográficas y de archivos históricos realizadas por las plataformas de verificación han desmentido categóricamente la veracidad del mensaje. La persona que figura en el documento gráfico original es Patricio Peralta Ramos, empresario argentino que ostentaba un parentesco de primo segundo con la madre de la política parlamentaria.",
-          "El montaje y los textos adjuntos buscaban vincular falsamente el entorno familiar directo de la representante política con la dictadura militar argentina de los años setenta, valiéndose de la coincidencia de apellidos dentro del árbol genealógico.",
-          "Este tipo de desinformaciones sobre figuras públicas suele intensificarse en periodos de alta crispación o transiciones institucionales, buscando desgastar la imagen reputacional de los cargos públicos mediante datos descontextualizados."
+          "Las plataformas de verificación digital han desmontado la difusión viral de una portada falsa atribuida al Diario de Burgos en la que se afirmaba engañosamente la conversión de una iglesia del municipio de Mahamud en una mezquita. El análisis técnico confirmó el uso de herramientas sintéticas.",
+          "Los expertos de Maldita.es y Newtral han advertido del incremento en el uso de herramientas generativas para simular maquetaciones de medios de comunicación acreditados con el objetivo de infundir desconfianza social.",
+          "Asimismo, los equipos de fact-checking han rastreado en las últimas semanas otros intentos de manipulación informativa vinculados a acontecimientos internacionales e incidentes locales, utilizando vídeos descontextualizados.",
+          "Las entidades de alfabetización mediática recomiendan a la ciudadanía acudir a canales oficiales y corroborar la autenticidad de las imágenes antes de compartirlas en redes sociales."
         ],
-        "whatHappened": "Una imagen viral relacionaba falsamente al progenitor de Cayetana Álvarez de Toledo con el dictador Jorge Rafael Videla.",
-        "whyItMatters": "Ilustra las estrategias de desinformación ad hominem orientadas a la manipulación de la opinión pública.",
-        "perspectives": "Las plataformas independientes de verificación han desmentido la imagen mediante el rastreo del archivo histórico y la genealogía familiar."
+        "whatHappened": "Herramientas de verificación demuestran que la portada sobre la iglesia de Mahamud fue creada mediante inteligencia artificial.",
+        "whyItMatters": "Alerta sobre el impacto del contenido sintético en la distorsión de la conversación pública y la reputación mediática.",
+        "perspectives": "Los verificadores independientes recuerdan la necesidad de contrastar las fuentes frente al crecimiento del fenómeno denominado 'slopaganda'."
       },
       "sources": [
         {
-          "name": "Newtral",
+          "name": "Maldita.es (Verificación)",
           "bias": "center",
-          "url": "https://www.newtral.es/foto-padre-cayetana-alvarez-de-toledo-dictador-videla/20261230/",
-          "originalTitle": "En esta fotografía no aparece el padre de Cayetana Álvarez de Toledo junto al dictador argentino Videla"
+          "url": "https://maldita.es/desinfo/20261231/la-iglesia-de-mahamud-burgos-sera-la-nueva-mezquita-de-la-zona-sur-de-la-region/",
+          "originalTitle": "No, esta portada del Diario de Burgos sobre que la iglesia del municipio de Mahamud será una mezquita no es real: es IA"
+        },
+        {
+          "name": "Newtral (Verificación)",
+          "bias": "center",
+          "url": "https://www.newtral.es/ia-crisis-mundo-2026/20261231/",
+          "originalTitle": "De la captura de Maduro al accidente de Adamuz: el papel de la IA en la desinformación durante las crisis de 2026"
         }
       ]
     },
@@ -184,71 +202,71 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
       "biasDistribution": {
         "left": 1,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Coyuntura internacional compleja con amplia cobertura internacional. La narrativa oficial cubana rechaza el ataque como una agresión soberana, mientras que el análisis diplomático evalúa el cálculo político de la administración estadounidense en América Latina.",
+      "biasAnalysis": "La cobertura internacional combina testimonios de ciudadanos sobre el terreno en La Habana con pronunciamientos diplomáticos de terceras naciones que solicitan la desescalada en la región.",
       "es": {
-        "headline": "Aumenta la tensión diplomática tras la intervención militar estadounidense en astilleros de La Habana",
-        "summary": "El presidente cubano Miguel Díaz-Canel afirma que la isla no se someterá tras las incursiones aéreas de EE.UU. contra objetivos militares en la capital.",
+        "headline": "Crece la preocupación en La Habana tras las acciones militares de Estados Unidos y las advertencias diplomáticas",
+        "summary": "La población civil cubana observa con incertidumbre las repercusiones de los recientes ataques aéreos mientras los gobiernos regionales piden contención.",
         "fullArticle": [
-          "La crisis diplomática en el Caribe ha alcanzado su punto más crítico en décadas tras los ataques aéreos llevados a cabo por las fuerzas armadas de Estados Unidos contra instalaciones de astilleros e infraestructura militar en La Habana. El presidente de Cuba, Miguel Díaz-Canel, ha emitido un discurso institucional asegurando que el país 'no se arrodillará ante el imperio' y mantendrá su soberanía nacional.",
-          "La acción ejecutada bajo las órdenes de la Casa Blanca ha suscitado inmediatas reacciones de condena entre diversos gobiernos latinoamericanos y africanos, quienes califican la ofensiva militar como una violación directa del Derecho Internacional. Por su parte, la diplomacia estadounidense defiende las operaciones alegando la neutralización de presuntas amenazas para la seguridad regional.",
-          "Analistas internacionales sugieren que este movimiento responde a un viraje de la política exterior de Washington orientado a presionar un cambio político en el régimen habanero. Sin embargo, observadores multilaterales advierten de los riesgos de una desestabilización prolongada con repercusiones en los flujos migratorios de la región.",
-          "Mientras se suceden las reuniones de urgencia en foros internacionales, las autoridades locales intentan evaluar los daños materiales en el puerto habanero bajo un dispositivo de alta alerta militar y en medio de protestas internacionales."
+          "Los recientes ataques aéreos llevados a cabo por las fuerzas armadas estadounidenses sobre puntos estratégicos en territorio cubano han abierto un periodo de alta volatilidad diplomática en el área del Caribe. En las calles de La Habana, la población local manifiesta inquietud ante la posibilidad de que estas medidas agraven la situación económica y los suministros cotidianos.",
+          "El presidente cubano, Miguel Díaz-Canel, ha rechazado tajantemente las pretensiones de Washington, afirmando que el país defenderá su soberanía. Al mismo tiempo, representaciones diplomáticas internacionales han aconsejado a sus nacionales extremar las precauciones o valorar la salida de la isla.",
+          "Diversos países africanos y organizaciones regionales han emitido comunicados de condena a las acciones militares, apelando al estricto respeto del derecho internacional y al inicio de vías de diálogo diplomático.",
+          "Analistas en política exterior destacan la dificultad de extrapolar escenarios bélicos o modelos de cambio político entre naciones del ámbito latinoamericano debido a las profundas diferencias en sus estructuras institucionales internas."
         ],
-        "whatHappened": "EE.UU. atacó instalaciones navales en La Habana y el Gobierno de Díaz-Canel ha rechazado contundentemente la agresión militar.",
-        "whyItMatters": "Pone en riesgo la estabilidad del Caribe y marca una drástica escalada en el escenario geopolítico de América Latina.",
-        "perspectives": "Washington argumenta la necesidad de neutralizar amenazas militares en el golfo, mientras La Habana y aliados internacionales denuncian un ataque ilegal contra la soberanía estatal."
+        "whatHappened": "Crece la incertidumbre diplomática y social tras las acciones militares unilaterales de EE. UU. en Cuba.",
+        "whyItMatters": "Modifica el equilibrio geopolítico regional y amenaza con endurecer la crisis de abastecimiento para la población civil.",
+        "perspectives": "Washington argumenta razones de seguridad estratégica, las autoridades cubanas rechazan la injerencia exterior y aliados internacionales piden la vía diplomática."
       },
       "en": {
-        "headline": "Diplomatic Tensions Escalate Following U.S. Military Strikes on Havana Shipyards",
-        "summary": "Cuban President Miguel Díaz-Canel vows that the island nation will not yield following American airstrikes targeting military assets in Havana.",
+        "headline": "Concerns Escalate in Havana Following US Airstrikes and Diplomatic Warnings",
+        "summary": "Cuban civilians face uncertainty regarding the aftermath of recent military strikes while international leaders call for de-escalation.",
         "fullArticle": [
-          "Diplomatic friction in the Caribbean has reached unprecedented levels following air strikes launched by the United States military against shipyard facilities and military sites in Havana. Cuban President Miguel Díaz-Canel delivered a defiant national address, asserting that the country 'will not kneel before the empire' and will safeguard its national sovereignty.",
-          "The military operation authorized by the White House triggered swift condemnation from various governments across Latin America and Africa, which denounced the action as a breach of international law. Conversely, U.S. officials defended the strikes as necessary steps to neutralize alleged national security threats in the region.",
-          "Foreign policy analysts suggest this aggressive maneuver reflects a broader strategy by Washington to compel political transformation on the island. However, regional experts caution that unilateral actions could destabilize the Caribbean basin and trigger wider humanitarian challenges.",
-          "As emergency consultations take place in international forums, local authorities in Havana are assessing structural damage around the port district under heightened security protocols and rising geopolitical uncertainty."
+          "Recent military airstrikes conducted by United States forces against targets in Cuba have introduced a wave of heightened diplomatic volatility across the Caribbean region. On the streets of Havana, local residents express deep concern that these security operations may further deteriorate daily living conditions and supply chains.",
+          "Cuban President Miguel Díaz-Canel strongly condemned the military actions, asserting that the nation will maintain its sovereignty. Concurrently, foreign embassies have issued travel advisories encouraging their citizens to exercise extreme caution or consider departing the island.",
+          "Several international governments and regional blocs, particularly across Africa, have released formal statements urging immediate de-escalation and strict adherence to international legal frameworks.",
+          "Foreign policy experts emphasize that attempting to apply external regime-change strategies to the island overlooks unique domestic institutional dynamics and historic socio-political structures."
         ],
-        "whatHappened": "The U.S. conducted targeted airstrikes on Cuban naval sites, prompting a strong rejection from President Díaz-Canel.",
-        "whyItMatters": "It marks a severe escalation in Western Hemisphere security and threatens long-term regional stability.",
-        "perspectives": "U.S. officials frame the strikes as national defense measures, whereas Cuban leaders and international critics denounce them as illegal aggression."
+        "whatHappened": "US airstrikes in Cuba have sparked widespread diplomatic backlash and increased uncertainty among local residents.",
+        "whyItMatters": "Realigns regional geopolitical stability and poses severe humanitarian challenges for the civilian population.",
+        "perspectives": "US officials maintain strategic security arguments, Havana rejects foreign intervention, and international actors urge diplomatic restraint."
       },
       "vocab": [
         {
-          "word": "defiant",
-          "meaning": "Desafiante, en postura de rebeldía o resistencia firme."
+          "word": "airstrikes",
+          "meaning": "ataques aéreos"
         },
         {
-          "word": "breach",
-          "meaning": "Vulneración, quebrantamiento o violación de una norma o tratado."
+          "word": "de-escalation",
+          "meaning": "desescalada / reducción de tensiones"
         },
         {
-          "word": "heightened",
-          "meaning": "Elevado, intensificado o en estado de máxima alerta."
+          "word": "advisories",
+          "meaning": "alertas / recomendaciones oficiales"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Cuba 'will not kneel before the empire', President Díaz-Canel says"
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
         },
         {
           "name": "The Guardian World",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-          "originalTitle": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened"
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "originalTitle": "Cuban president vows never to surrender as US urges Americans to consider leaving island"
         },
         {
           "name": "DW World",
           "bias": "center",
-          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "By attacking Cuba, what is Trump trying to achieve?"
+          "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "African states condemn US strikes on Cuba"
         }
       ]
     },
@@ -259,59 +277,59 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información contrastada sobre el frente bélico europeo. Se reporta el cese temporal de hostilidades acordado para el periodo festivo de Fin de Año sin alterar las posturas estratégicas de fondo.",
+      "biasAnalysis": "Noticia económica e industrial de alcance global tratada con objetividad periodística por medios públicos internacionales.",
       "es": {
-        "headline": "Entra en vigor una segunda tregua de 48 horas entre Ucrania y Rusia por el periodo de Fin de Año",
-        "summary": "El alto el fuego temporal se mantendrá hasta la noche del 1 de enero tras recientes jornadas de intensos ataques cruzados.",
+        "headline": "Estados Unidos aprueba medidas legislativas para restringir la comercialización de vehículos chinos",
+        "summary": "La normativa rubricada en Washington busca proteger la industria del motor autóctona alegando riesgos de seguridad nacional e impacto en el empleo.",
         "fullArticle": [
-          "Un nuevo periodo de tregua temporal de 48 horas acordado entre Ucrania y Rusia ha entrado formalmente en vigor con motivo de las festividades de Año Nuevo. Según los términos estipulados por ambas partes, el cese momentáneo de las operaciones militares se extenderá hasta la noche del 1 de enero de 2027.",
-          "El acuerdo llega inmediatamente después de varias jornadas marcadas por mortíferos bombardeos de artillería e incursiones con drones sobre objetivos estratégicos en ambos lados de la línea del frente. Fuentes sobre el terreno informan de una drástica disminución de los combates desde las primeras horas de la madrugada.",
-          "Pese a la pausa formal en los combates, los mandos militares de Kiev y Moscú mantienen la máxima vigilancia operativa ante el temor de posibles violaciones del pacto. La tregua busca proporcionar un breve respiro a las poblaciones civiles gravemente afectadas por el invierno militar.",
-          "Mediadores diplomáticos de la comunidad internacional valoran de forma prudente este cese el fuego de corta duración, advirtiendo que no reemplaza la urgente necesidad de reactivar las conversaciones para un acuerdo de paz duradero."
+          "El Gobierno de los Estados Unidos ha ratificado una severa medida legislativa encaminada a vetar la entrada y comercialización de automóviles procedentes del mercado chino. La resolución constituye una de las intervenciones regulatorias más contundentes sobre el sector de la automoción en las últimas décadas.",
+          "Desde Washington se sostiene que la proliferación de vehículos conectados fabricados en China entraña posibles vulnerabilidades de ciberseguridad y recogida no autorizada de datos masivos. Asimismo, se argumenta la necesidad de blindar el empleo en la industria automotriz local frente a precios de importación altamente competitivos.",
+          "La decisión ha suscitado reacciones entre fabricantes globales y socios comerciales, quienes evalúan el impacto de estas barreras arancelarias y normativas en las cadenas de distribución del vehículo eléctrico a escala internacional.",
+          "La medida intensifica la competencia proteccionista entre las dos mayores economías mundiales a las puertas de un nuevo ejercicio presupuestario."
         ],
-        "whatHappened": "Rusia y Ucrania han iniciado un cese el fuego de 48 horas para facilitar la celebración del Año Nuevo.",
-        "whyItMatters": "Proporciona un descanso temporal a la población golpeada por el conflicto, aunque no implica avances diplomáticos profundos.",
-        "perspectives": "Ambas partes observan el pacto con prudencia mutua para evitar vulneraciones durante las horas acordadas."
+        "whatHappened": "Estados Unidos aprueba una ley que prohíbe la comercialización de coches chinos en su mercado interno.",
+        "whyItMatters": "Modifica el comercio internacional del automóvil y acelera las dinámicas proteccionistas entre grandes potencias.",
+        "perspectives": "Washington alega seguridad de datos y protección del empleo industrial, mientras analistas prevén represalias comerciales e interrupciones logísticas."
       },
       "en": {
-        "headline": "Second 48-Hour Ceasefire Between Ukraine and Russia Takes Effect for New Year",
-        "summary": "The temporary truce will remain active until the evening of January 1 following a surge in deadly missile strikes.",
+        "headline": "US Signs Legislation Banning Chinese Automobiles from Domestic Market",
+        "summary": "Washington enacts landmark policy prohibiting Chinese-made vehicles over national security and domestic labor concerns.",
         "fullArticle": [
-          "A second 48-hour temporary ceasefire agreed between Ukraine and Russia has officially come into force to mark the New Year festivities. Under the terms outlined by both nations, the pause in combat operations is scheduled to remain until the evening of January 1, 2027.",
-          "This humanitarian intermission follows days of heavy exchanges featuring drone swarms and artillery bombardments along key frontlines. Monitoring agencies report a significant reduction in active engagements since the truce took effect at midnight.",
-          "Despite the official cessation of hostilities, military commanders on both sides remain on high alert due to fears of localized breaches. The brief respite aims to offer minimal relief to civilians facing harsh winter conditions near active conflict zones.",
-          "International observers have welcomed the brief pause while stressing that temporary truces must be accompanied by renewed commitment toward comprehensive peace negotiations."
+          "The United States government has signed sweeping legislation aimed at banning Chinese vehicles from entering and operating within the domestic commercial market. The measure marks one of the most substantial regulatory interventions in the automotive industry in modern history.",
+          "Officials in Washington cited national security risks associated with connected vehicle technologies and data collection as primary drivers for the ban. Additionally, policymakers stressed the urgency of protecting domestic manufacturing jobs against subsidized overseas competition.",
+          "The law has prompted immediate analysis from global automakers and trade partners who are assessing how these structural barriers will impact electric vehicle supply chains worldwide.",
+          "This legislative move escalates economic tension between the world's two largest economies as global markets transition into the new business year."
         ],
-        "whatHappened": "A 48-hour holiday ceasefire between Ukrainian and Russian forces has begun along the frontlines.",
-        "whyItMatters": "It grants temporary humanitarian relief to civilians and troops despite ongoing operational tensions.",
-        "perspectives": "Military forces on both sides maintain defensive postures to deter potential violations during the holiday window."
+        "whatHappened": "The US enacted a legislative ban restricting Chinese-manufactured cars from its domestic market.",
+        "whyItMatters": "Reshapes global automotive supply chains and signals a broader shift toward industrial protectionism.",
+        "perspectives": "US lawmakers highlight data protection and job preservation, while international trade analysts warn of market fragmentation."
       },
       "vocab": [
         {
-          "word": "ceasefire",
-          "meaning": "Alto el fuego o cese temporal de las hostilidades bélicas."
+          "word": "sweeping",
+          "meaning": "de gran alcance / drástico"
         },
         {
-          "word": "intermission",
-          "meaning": "Pausa, interrupción o periodo de descanso entre acontecimientos."
+          "word": "connected vehicles",
+          "meaning": "vehículos conectados / inteligentes"
         },
         {
-          "word": "respite",
-          "meaning": "Respiro, alivio o tregua temporal en medio de una situación difícil."
+          "word": "supply chains",
+          "meaning": "cadenas de suministro"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Second 48-hour ceasefire between Ukraine and Russia takes effect"
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Trump signs legislation to ban Chinese cars from US market"
         }
       ]
     },
@@ -322,215 +340,215 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Acuerdo judicial de carácter corporativo y regulatorio. Refleja el escrutinio creciente de los reguladores estadounidenses sobre las plataformas tecnológicas y la protección de menores.",
+      "biasAnalysis": "Reporte de emergencia sobre desastre natural basado en datos oficiales de los equipos de rescate desplegados en el terreno.",
       "es": {
-        "headline": "Snapchat acepta pagar hasta 500 millones de dólares para cerrar un litigio por la protección de menores en EE.UU.",
-        "summary": "La tecnológica implementará controles diarios de tiempo de pantalla para adolescentes tras pactar el archivo de las demandas judiciales.",
+        "headline": "Al menos 31 fallecidos y decenas de desaparecidos por un alud de nieve en la región de Cachemira",
+        "summary": "Los equipos de emergencia trabajan en condiciones extremas tras sepultar un alud masivo una aldea montañosa remota.",
         "fullArticle": [
-          "La empresa matriz de Snapchat, Snap Inc., ha alcanzado un acuerdo extrajudicial en Estados Unidos por el que abonará hasta 500 millones de dólares. El pacto resuelve múltiples demandas interpuestas por reguladores y colectivos de familias que acusaban a la aplicación de carecer de salvaguardas suficientes para proteger a los usuarios menores de edad.",
-          "Como parte de los compromisos asumidos, la compañía tecnológica desplegará nuevas herramientas obligatorias de control parental. Entre ellas destaca la imposición por defecto de límites diarios de uso de pantalla para cuentas de adolescentes en diversos estados del país norteamericano.",
-          "El acuerdo económico busca poner fin a un prolongado litigio que amenazaba con derivar en severas sanciones administrativas e inspecciones de salud pública sobre los patrones de adicción digital promovidos por los algoritmos de la red social.",
-          "La resolución sienta un importante precedente regulatorio para la industria de las plataformas sociales, coincidiendo con un movimiento global para restringir el acceso indiscriminado de los jóvenes a entornos digitales sin supervisión."
+          "Un violento alud de nieve registrado en un remoto valle de la región de Cachemira ha causado la muerte de al menos 31 personas y ha dejado a varias decenas más en paradero desconocido, según las primeras evaluaciones comunicadas por los servicios de emergencia.",
+          "El desprendimiento de masa nival sepultó múltiples edificaciones de una pequeña localidad de montaña. Los equipos de rescate locales y personal militar se han desplegado de urgencia en la zona para intentar localizar supervivientes entre los escombros.",
+          "Las severas condiciones meteorológicas y el corte de las vías de acceso terrestres están dificultando el traslado de maquinaria pesada y la evacuación de los heridos hacia centros sanitarios regionales.",
+          "Las autoridades de la zona han activado protocolos de emergencia ante la previsión de que el temporal de nieve persista en las próximas horas, aumentando el peligro de nuevos deslizamientos."
         ],
-        "whatHappened": "Snapchat ha acordado pagar 500 millones de dólares e incorporar restricciones de uso para cerrar demandas sobre la seguridad infantil.",
-        "whyItMatters": "Aumenta la exigencia legal sobre las multinacionales tecnológicas para adaptar sus servicios a la protección efectiva de la infancia.",
-        "perspectives": "Las asociaciones de consumidores celebran las medidas de control obligatorio, mientras la empresa busca proteger su modelo de negocio mediante la regulación acordada."
+        "whatHappened": "Una avalancha sepulta una aldea montañosa en Cachemira provocando decenas de víctimas mortales.",
+        "whyItMatters": "Pone de relieve la vulnerabilidad de las comunidades aisladas ante fenómenos meteorológicos extremos durante el invierno.",
+        "perspectives": "Equipos de rescate priorizan la búsqueda de supervivientes mientras las autoridades evalúan medidas defensivas adicionales."
       },
       "en": {
-        "headline": "Snapchat Owner Agrees to $500 Million Settlement Over U.S. Child Safety Lawsuits",
-        "summary": "Snap Inc. will introduce mandatory daily screen-time limits for teenagers after resolving legal claims regarding youth protection.",
+        "headline": "At Least 31 Dead and Dozens Missing After Avalanche Strikes Kashmir Village",
+        "summary": "Search and rescue operations underway following a massive avalanche in a remote mountainous valley.",
         "fullArticle": [
-          "Snap Inc., the parent company of Snapchat, has agreed to a landmark settlement of up to $500 million in the United States. The agreement resolves multiple lawsuits brought by regulators and parents who alleged the platform lacked adequate safeguards for underage users.",
-          "Under the terms of the settlement, the tech firm will roll out mandatory safety features, including default daily screen-time caps for adolescent accounts across several U.S. states.",
-          "The substantial financial payout ends a protracted legal dispute that highlighted growing public concern over the psychological impacts of algorithmic content delivery on young audiences.",
-          "Industry analysts view this resolution as part of a accelerating regulatory shift demanding greater corporate accountability from social media conglomerates regarding minor safety online."
+          "A devastating avalanche in a remote valley within the Kashmir region has left at least 31 people dead and dozens missing, according to initial reports from local emergency services.",
+          "The massive snowslide engulfed numerous homes in a isolated mountain village. Emergency teams, assisted by military units, have launched urgent search operations to locate individuals trapped beneath the snow.",
+          "Adverse weather conditions and blocked mountain roads are severely hampering the delivery of heavy equipment and emergency medical evacuations.",
+          "Local authorities have placed neighboring high-altitude settlements on high alert as continued snowfall threatens further instability on mountain slopes."
         ],
-        "whatHappened": "Snap Inc. agreed to pay $500m and introduce adolescent screen limits to settle U.S. child protection lawsuits.",
-        "whyItMatters": "It establishes a regulatory benchmark for enforcing stricter child safety protocols across global tech platforms.",
-        "perspectives": "Advocacy groups welcome the mandatory restrictions, whereas tech firms are adapting to heightened legal compliance requirements."
+        "whatHappened": "A massive avalanche buried a village in Kashmir, resulting in significant casualties.",
+        "whyItMatters": "Highlights the extreme environmental hazards facing isolated rural communities in alpine regions.",
+        "perspectives": "Emergency responders focus on time-sensitive recovery efforts amid ongoing severe weather warnings."
       },
       "vocab": [
         {
-          "word": "settlement",
-          "meaning": "Acuerdo judicial o transacción extrajudicial que pone fin a un litigio."
+          "word": "avalanche",
+          "meaning": "alud / avalancha"
         },
         {
-          "word": "safeguards",
-          "meaning": "Mecanismos de protección, garantías o medidas de seguridad."
+          "word": "engulfed",
+          "meaning": "sepultó / envolvió"
         },
         {
-          "word": "accountability",
-          "meaning": "Responsabilidad, obligación de rendir cuentas ante la ley o la sociedad."
+          "word": "hampering",
+          "meaning": "dificultando / obstaculizando"
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "At least 31 dead and dozens missing after avalanche buries Kashmir village"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/81dd87/cable-submarino-medusa/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Acontecimiento relevante en la cultura digital y el ecosistema de Internet. Analiza el cierre de una importante biblioteca de acceso libre y contrasta los intereses de la propiedad intelectual con el entrenamiento de modelos de inteligencia artificial.",
+      "biasAnalysis": "Divulgación de infraestructuras tecnológicas explicada con rigor técnico y sin elementos de sensacionalismo.",
       "es": {
-        "headline": "El cierre forzoso de Anna's Archive reabre el debate sobre los derechos de autor y el entrenamiento de la IA",
-        "summary": "El buscador educativo pierde el acceso a sus servidores mientras la comunidad internauta denuncia una doble vara de medir frente a las grandes tecnológicas.",
+        "headline": "El proyecto del cable submarino Medusa unirá la península ibérica con el Mediterráneo en 2027",
+        "summary": "La infraestructura de fibra óptica recorrerá 8.700 kilómetros para conectar el sur de Europa y el norte de África a gran velocidad.",
         "fullArticle": [
-          "La plataforma Anna's Archive, una de las mayores bibliotecas de acceso libre que albergaba millones de libros y artículos académicos descargados por usuarios en todo el mundo, ha anunciado el cese definitivo de sus operaciones tras perder el control de sus servidores centrales.",
-          "El proyecto, que funcionaba como un repositorio distribuido mediante colaboración voluntaria, se encontraba en el punto de mira de las grandes editoriales comerciales por ofrecer contenidos protegidos por derechos de autor sin las pertinentes licencias de distribución.",
-          "El cierre ha desencadenado una intensa controversia en redes sociales. Múltiples analistas del entorno digital señalan la paradoja de bloquear repositorios populares por infracción de derechos, mientras grandes corporaciones de inteligencia artificial utilizan masivamente esas mismas bases de datos para entrenar sus modelos comerciales.",
-          "Este hito marca la consolidación de una red de dos velocidades, donde los usuarios individuales ven restringido el acceso abierto al conocimiento académico mientras las grandes firmas tecnológicas rentabilizan la extracción masiva de datos en la red."
+          "Frente a la creencia popular de que las comunicaciones globales dependen prioritariamente de redes satelitales, más del 98% de la transferencia de datos en internet circula por cables submarinos de fibra óptica. En este contexto avanza la construcción del cable Medusa, un trazado de 8.700 kilómetros de longitud.",
+          "La infraestructura contará con cuatro amarres estratégicos en territorio español, distribuidos entre las costas de Cataluña y Andalucía. El objetivo principal es multiplicar la capacidad de conexión directa entre el sur del continente europeo y los países de la cuenca mediterránea.",
+          "Las labores de ingeniería prevén que la instalación esté plenamente operativa a mediados de 2027, consolidando a la península ibérica como un nodo neurálgico en el mapa internacional del tráfico de datos.",
+          "Este despliegue responde a la creciente demanda de ancho de banda impulsada por los servicios en la nube, las plataformas de contenidos y la computación distribuida."
         ],
-        "whatHappened": "Anna's Archive ha dejado de funcionar tras perder el acceso a sus servidores principales debido a presiones legales por derechos de autor.",
-        "whyItMatters": "Pone de manifiesto la tensión entre la democratización del acceso a la ciencia y la protección comercial de la propiedad intelectual.",
-        "perspectives": "Los defensores de la cultura libre lamentan la pérdida de la biblioteca digital, mientras la industria editorial defiende la persecución de la piratería masiva."
+        "whatHappened": "Avanzan los trabajos del cable submarino Medusa para conectar la península con el Mediterráneo.",
+        "whyItMatters": "Garantiza la soberanía digital y refuerza la capacidad de conexión a internet de alta velocidad.",
+        "perspectives": "Expertos en telecomunicaciones destacan el papel clave de las infraestructuras físicas submarinas en la economía digital."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
-          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
-        },
-        {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
-          "originalTitle": "El cierre de Anna's Archive refrenda el internet de dos velocidades: privilegios para la industria, perjuicios para el individuo"
+          "url": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
+          "originalTitle": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa"
         }
       ]
     },
     {
       "id": "vir-2",
       "category": "viral",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/30/6b34f25688e988-22325350.webp",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b3632c02c07e6-77572998.png",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de curiosidad y superación personal plenamente confirmada por la organización Guinness World Records. Sin carga ideológica ni polémica periodística.",
+      "biasAnalysis": "Explicación etológica y biológica frente a teorías de la conspiración o especulaciones virales erróneas en plataformas digitales.",
       "es": {
-        "headline": "Dos amigos de Valencia baten el récord Guinness tras asistir a 140 conciertos durante el año 2026",
-        "summary": "La pareja de melómanos logra la marca mundial de asistencia a eventos musicales en directo tras un intenso recorrido por salas de toda España.",
+        "headline": "La explicación biológica tras la filmación viral de un rebaño de renos caminando en espiral",
+        "summary": "Expertos aclaran que el comportamiento defensivo del ganado busca proteger al grupo frente a depredadores y temperaturas extremas.",
         "fullArticle": [
-          "Dos jóvenes valencianos han logrado inscribir oficialmente sus nombres en el libro Guinness de los récords al completar la asistencia verificada a un total de 140 conciertos de música en directo a lo largo del año 2026.",
-          "El reto comenzó como un proyecto personal entre amigos para apoyar la escena musical local y terminó convirtiéndose en una maratón logística que les ha llevado a desplazarse por salas, festivales y recintos de diversas comunidades autónomas.",
-          "Para certificar la hazaña ante la organización internacional, los participantes debieron registrar comprobantes de entrada, vídeos ininterrumpidos y firmas de los organizadores de cada uno de los espectáculos a los que acudieron.",
-          "Pese a haber rebasado el récord previo a principios de diciembre, ambos aficionados han manifestado su intención de continuar acudiendo a eventos musicales durante las primeras semanas de 2027 para consolidar su registro mundial."
+          "En los últimos días, un vídeo grabado en regiones árticas ha acumulado millones de visualizaciones al mostrar a cientos de renos desplazándose en círculos concéntricos perfectamente coordinados. El fenómeno provocó múltiples especulaciones en redes sociales, donde algunos usuarios sugirieron erróneamente que se trataba de una simulación generada por ordenador.",
+          "Zoólogos y etólogos han aclarado que esta formación circular constituye un comportamiento instintivo de defensa conocido como 'espiral de protección'. Al girar continuamente, el rebaño dificulta que los depredadores visualicen y aislen a las crías o a los ejemplares más vulnerables.",
+          "Adicionalmente, las comunidades indígenas que conviven con estas especies señalan que la rotación constante ayuda a mantener el calor corporal del grupo frente a los vientos helados de la tundra.",
+          "La rápida difusión de estas imágenes pone de relieve el interés de la audiencia por los fenómenos de la naturaleza cuando son documentados en alta definición."
         ],
-        "whatHappened": "Dos ciudadanos valencianos han conseguido el récord mundial Guinness asistiendo a 140 conciertos en un solo año civil.",
-        "whyItMatters": "Destaca como una historia de pasión cultural y dedicación que se ha vuelto viral en comunidades musicales.",
-        "perspectives": "Los protagonistas destacan el agotamiento físico pero revalidan su compromiso con la música en directo."
+        "whatHappened": "Especialistas explican el fundamento zoológico detrás del movimiento circular de los renos que se hizo viral en internet.",
+        "whyItMatters": "Desmonta bulos sobre contenido sintético y divulga el conocimiento científico sobre fauna ártica.",
+        "perspectives": "Científicos y pueblos originarios coinciden en señalar la eficacia biológica de este comportamiento adaptativo."
       },
       "sources": [
         {
           "name": "20Minutos Tendencias",
           "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/dos-amigos-baten-un-record-guinness-tras-acudir-140-conciertos-un-ano-estamos-muy-contentos-pero-muy-cansados_7079114_0.html",
-          "originalTitle": "Dos amigos baten un récord Guinness tras acudir a 140 conciertos en un año: \"Estamos muy contentos, pero muy cansados\""
+          "url": "https://www.20minutos.es/gonzoo/una-explicacion-biologica-y-la-lucha-de-un-pueblo-indigena-verdad-detras-video-viral-unos-renos-andando-espiral_7079439_0.html",
+          "originalTitle": "Una explicación biológica y la lucha de un pueblo indígena: la verdad detrás del vídeo viral de unos renos andando en espiral"
         }
       ]
     },
     {
       "id": "gta-1",
       "category": "gtavi",
-      "importance": 4,
-      "readMinutes": 2,
+      "importance": 3,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/10/104222/grand-theft-auto-vi-202662412321533_3.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/31/20261231138478_1.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia especializada en la industria del videojuego basada en el análisis de archivos y parches del juego por parte de la comunidad. Fuente primaria verified mediante minería de metadatos.",
+      "biasAnalysis": "Cobertura neutral enfocada en las peticiones formales de colectivos profesionales ante los contenidos del videojuego y la réplica de los actores involucrados.",
       "es": {
-        "headline": "La comunidad de GTA VI detecta ajustes no documentados en la mecánica de relación de Jason y Lucía",
-        "summary": "Analistas de código descubren que el último parche de Rockstar exige mayor interacción para mantener el nivel de afinidad entre los protagonistas.",
+        "headline": "Organizaciones sanitarias de EE. UU. solicitan modificaciones en una misión interactiva de GTA VI",
+        "summary": "El Colegio Americano de Médicos de Emergencia insta a Rockstar Games a revisar la representación de violencia hacia el personal médico.",
         "fullArticle": [
-          "Apenas semanas después del lanzamiento de Grand Theft Auto VI, los miembros más dedicados de la comunidad de jugadores han identificado cambios internos no anunciados en las notas oficiales de la actualización de software 01.003.000.",
-          "Tras examinar los metadatos y archivos del título, diversos creadores de contenido han comprobado que Rockstar Games ha reajustado los multiplicadores de afinidad entre los dos personajes principales, Jason y Lucía.",
-          "La modificación reduce el ritmo con el que aumentan las bonificaciones de relación al realizar actividades secundarias conjuntas, obligando a los usuarios a invertir más tiempo en dinámicas de interacción para conservar los beneficios tácticos en las misiones.",
-          "Aunque Rockstar no ha emitido un comunicado oficial al respecto, las modificaciones en la jugabilidad forman parte de la estrategia habitual de equilibrado de dinámicas en títulos de gran escala tras recopilar datos de millones de usuarios."
+          "El lanzamiento de Grand Theft Auto VI continúa generando debate público más allá del ámbito estrictamente lúdico. En esta ocasión, el Colegio Americano de Médicos de Emergencia ha remitido una carta formal a la desarrolladora Rockstar Games solicitando cambios en una de las secuencias del videojuego.",
+          "La organización profesional expresa su inquietud por la posibilidad de ejercer violencia interactiva contra el personal de ambulancias y urgencias en una misión concreta, argumentando que puede banalizar las agresiones reales que sufre el colectivo en los centros de salud.",
+          "Por otra parte, miembros del reparto de voz del título han salido al paso de las críticas sobre la industria del videojuego, defendiendo la complejidad narrativa de la obra y su valor como manifestación de entretenimiento adulto.",
+          "Hasta el momento, Rockstar Games no ha emitido una respuesta oficial sobre si aplicará ajustes mediante parches de actualización a las secuencias señaladas."
         ],
-        "whatHappened": "Rockstar habría modificado de forma discreta la dificultad para subir de nivel la afinidad entre los protagonistas de GTA VI.",
-        "whyItMatters": "Muestra cómo el desarrollador continúa ajustando la experiencia de juego de su título estrella mediante parches post-lanzamiento.",
-        "perspectives": "Parte de los usuarios considera que la medida incrementa el realismo, mientras otros jugadores critican la necesidad de dedicar más tiempo de juego reiterativo."
+        "whatHappened": "Colectivos médicos solicitan a Rockstar ajustar secuencias de violencia contra sanitarios en GTA VI.",
+        "whyItMatters": "Abre el debate sobre los límites de la ficción interactiva y la responsabilidad social del entretenimiento masivo.",
+        "perspectives": "Los médicos piden mayor sensibilidad institucional mientras defensores del sector reivindican la libertad creativa de la narrativa adulta."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026364026/los-fans-de-gta-6-sospechan-que-rockstar-ha-empeorado-en-secreto-el-sistema-de-relacion-de-jason-y-lucia/",
-          "originalTitle": "Los fans de GTA 6 sospechan que Rockstar ha empeorado en secreto el sistema de relacin de Jason y Luca"
+          "url": "https://vandal.elespanol.com/noticia/2026365012/medicos-de-estados-unidos-piden-a-rockstar-que-cambien-una-de-las-misiones-mas-celebradas-de-gta-6/",
+          "originalTitle": "Mdicos de Estados Unidos piden a Rockstar que cambien una de las misiones ms celebradas de GTA 6"
         },
         {
           "name": "IGN Games",
           "bias": "center",
-          "url": "https://www.ign.com/articles/relationship-level-patch-gta-6",
-          "originalTitle": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch"
+          "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+          "originalTitle": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'"
         }
       ]
     },
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/30/2026123017411130_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/12-2026/31/2026123111114610_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Filtración técnica respaldada por archivos de controladores oficializados por fabricantes de hardware. Reporte periodístico riguroso sobre componentes tecnológicos de futura generación.",
+      "biasAnalysis": "Análisis de datos de mercado y métricas de uso recopilados por firmas especializadas en la industria del software interactivo.",
       "es": {
-        "headline": "Hallan referencias al procesador gráfico de la futura PS6 en los últimos controladores de AMD",
-        "summary": "La inspección del código de los drivers RDNA 5 desvela identificadores asociados a las arquitecturas de las próximas consolas de sobremesa y portátil.",
+        "headline": "GTA VI encabeza el volumen de actividad comercial del mercado global de consolas",
+        "summary": "Informes de analistas destacan el diferencial de usuarios activos diarios entre plataformas tras un mes de disponibilidad en el mercado.",
         "fullArticle": [
-          "Especialistas en hardware han descubierto referencias directas al desarrollo de los semiconductores de la próxima generación de consolas PlayStation al analizar la última actualización de controladores gráficos de la compañía AMD.",
-          "Las líneas de código halladas en los drivers para Windows vinculados a la arquitectura RDNA 5 contienen identificadores específicos que la industria asocia con el SoC (sistema en chip) destinado a impulsar la futura PlayStation 6.",
-          "Las filtraciones no solo confirman el estado avanzado del diseño del procesador principal de sobremesa, sino que también incluyen nomenclaturas vinculadas a una variante optimizada para dispositivos portátiles de alta eficiencia energética.",
-          "Este hallazgo confirma que Sony y AMD continúan avanzando en el ciclo de diseño del nuevo ecosistema de consolas, cuya fase de prototipado se sitúa en un estadio clave dentro de la hoja de ruta de la industria tecnológica."
+          "Los últimos datos facilitados por la firma de análisis de mercado Sensor Tower confirman la magnitud comercial del nuevo título de Rockstar Games. Tras cumplirse su primer mes en los escaparates internacionales, el volumen de ingresos generado por la obra supera holgadamente a la suma del resto de títulos principales del mercado.",
+          "El estudio estadístico revela una marcada preferencia de la comunidad por la versión de PlayStation 5, con una diferencia significativa en el número de jugadores activos diarios respecto a la plataforma Xbox Series.",
+          "Este impacto comercial ha reestructurado temporalmente las horas de uso global asignadas a otros videojuegos contemporáneos, concentrando una cuota sin precedentes de la atención de los usuarios.",
+          "El rendimiento financiero de esta producción reafirma la capacidad de las grandes franquicias para liderar los balances anuales de la industria del entretenimiento."
         ],
-        "whatHappened": "Aparecen datos en el código de AMD que apuntan al desarrollo avanzado de los chips de PlayStation 6.",
-        "whyItMatters": "Anticipa la dirección técnica y la continuidad de la alianza estratégica entre Sony y AMD para la siguiente generación de consolas.",
-        "perspectives": "Analistas del sector destacan el avance tecnológico mientras Sony evita comentar filtraciones sobre productos no anunciados."
+        "whatHappened": "GTA VI registra récords comerciales y de usuarios activos a un mes de su lanzamiento.",
+        "whyItMatters": "Demuestra la enorme concentración de consumo en las grandes producciones dentro del sector del videojuego.",
+        "perspectives": "Analistas financieros destacan el hito comercial mientras estudios competidores ajustan sus calendarios de lanzamiento."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026364030/el-chip-de-ps6-estaria-en-un-estado-avanzado-del-desarrollo-descubren-referencias-en-el-ultimo-driver-de-amd/",
-          "originalTitle": "El chip de PS6 estara en un estado avanzado del desarrollo: descubren referencias en el ltimo driver de AMD"
+          "url": "https://vandal.elespanol.com/noticia/2026365009/gta-6-se-juega-mas-en-ps5-que-en-xbox-la-diferencia-es-de-20-millones-de-jugadores-diarios/",
+          "originalTitle": "GTA 6 se juega ms en PS5 que en Xbox: la diferencia es de 20 millones de jugadores diarios"
+        },
+        {
+          "name": "Google News — GTA VI",
+          "bias": "center",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2c0SWVOZmhVZFBPUWFTck1lNzl5dEJRTTZxSjgyVzg0YUFqS1cwQmtpakhmR1dmenlKYkdqd3pCRmJRdEFtWXU5bU91U0c1UWNYbUhlWE9lcGFmOGx0cWVCMUlxblFXMWlpNWpqUTVUU3FIT2c2ZnZGY2xNSWU1dTg0aG12aEJFeHNITUs0djUzQ2ZrZlVYODJERHZfREdHVDFQSXNzVzhweG1nLVZsYUIwdm1TallV0gG-AUFVX3lxTFBRMXg5aTFwT2xuUEFJNU9KVFJQampQczRhbEU3d0xlRmphZ3djUUxPSXRick5kN0hXQ2NLREQ4WDdBeEZoVE5lc1llNTFXTEYyMnMyYlhpLWxob0dJNHVMM2NLbGZEVWZKRHpfWUF0VXNQRmVDYS04bC1PMmhMQzBhRXFtbm9ZdVJabHNMcHNEOFppRklFNU5qSjh1azFYaEZveTkxRy16R3pkRTBVWTY4N21TY0VxdlJVN1F1RlE?oc=5",
+          "originalTitle": "GTA 6 factura más que el resto del Top 10 de PC y consolas combinado - Vandal"
         }
       ]
     },
@@ -540,33 +558,33 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/34f70a/mn5-jpg/1024_2000.jpeg",
+      "verdict": "opinativo",
+      "imageUrl": "https://i.blogs.es/9dc91e/retrato-editorial-de-mustafa-suleyman-en-azul-retro/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia económica e industrial formalmente confirmada. Muestra el posicionamiento estratégico de España en la infraestructura europea de supercomputación e IA.",
+      "biasAnalysis": "Artículo basado en reflexiones prospectivas del máximo responsable de IA de Microsoft sobre la evolución futura de la tecnología.",
       "es": {
-        "headline": "Tarragona albergará la candidatura de España para la gigafactoría de inteligencia artificial europea",
-        "summary": "El proyecto se ubicará en Móra la Nova para competir formalmente por la gran infraestructura de supercomputación financiada por la Unión Europea.",
+        "headline": "Mustafa Suleyman dibuja las tendencias clave de la inteligencia artificial para 2027",
+        "summary": "El responsable de Microsoft IA vislumbra el avance hacia sistemas autónomos avanzados y plantea la necesidad de marcos de seguridad rigurosos.",
         "fullArticle": [
-          "El consorcio impulsor de la candidatura española para albergar una de las grandes gigafactorías de inteligencia artificial promotoras de la Unión Europea ha confirmado formalmente la elección de Móra la Nova, en la provincia de Tarragona, como sede oficial de la propuesta.",
-          "La presentación del proyecto se formalizó ante los organismos europeos al límite del plazo regulatorio. La ubicación seleccionada cuenta con la infraestructura eléctrica y de conectividad de datos necesaria para soportar los exigentes requerimientos de consumo energéticos de un centro de datos de esta envergadura.",
-          "De ser seleccionada por las autoridades europeas, la instalación albergará clústeres de supercomputación dedicados al entrenamiento de modelos avanzados de aprendizaje profundo de acceso para investigadores y empresas de todo el continente.",
-          "La candidatura representa una oportunidad para atraer inversiones millonarias en el sector tecnológico nacional y consolidar la posición de España dentro del mapa estratégico de soberanía digital de la Unión Europea."
+          "En el balance prospectivo de cara al próximo ejercicio, el máximo ejecutivo de Microsoft AI, Mustafa Suleyman, ha hecho públicas quince proyecciones sobre la transformación que experimentará la inteligencia artificial en los próximos doce meses.",
+          "Suleyman sostiene que la industria tecnológica está transitando hacia la aparición de modelos con capacidades adaptativas inéditas, comparables en su impacto a una forma de inteligencia ajena a los patrones humanos tradicionales.",
+          "Entre los ejes de su análisis destacan la integración de agentes autónomos en la productividad empresarial y la urgencia de establecer protocolos éticos de contención para evitar usos maliciosos en ciberseguridad.",
+          "Estas previsiones se alinean con las demandas del sector científico, que insiste en coordinar la innovación computacional con regulaciones públicas eficaces."
         ],
-        "whatHappened": "España ha registrado la candidatura de Tarragona para construir una gigafactoría de inteligencia artificial financiada por la UE.",
-        "whyItMatters": "Podría convertir a la región en un polo de desarrollo industrial tecnológico y atracción de talento científico de primer orden.",
-        "perspectives": "Las administraciones promotoras destacan las ventajas logísticas de la sede mientras la decisión final depende de la evaluación técnica de Bruselas."
+        "whatHappened": "Mustafa Suleyman publica su visión estratégica sobre el desarrollo futuro de la inteligencia artificial.",
+        "whyItMatters": "Anticipa la orientación técnica e inversión que adoptarán las principales multinacionales del sector.",
+        "perspectives": "Los líderes de las grandes tecnológicas destacan el potencial transformador mientras investigadores independientes urgen mayor cautela y regulación."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
-          "originalTitle": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona"
+          "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
+          "originalTitle": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\""
         }
       ]
     },
@@ -577,32 +595,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/cb444f/john-cameron-2f0x4cdjseo-unsplash/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/f08412/bateria/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Dato industrial basado en el Estudio Macroeconómico del Sector Eólico. Información contrastada de carácter macroeconómico sobre la capacidad manufacturera española.",
+      "biasAnalysis": "Información industrial respaldada por datos de inversión empresarial e hitos administrativos del proyecto energético en la Comunitat Valenciana.",
       "es": {
-        "headline": "España se consolida como el cuarto mayor exportador mundial de aerogeneradores eólicos",
-        "summary": "La industria eólica nacional tan solo es superada por China, Alemania y Dinamarca en la fabricación de tecnología de generación limpia.",
+        "headline": "Proyectan un complejo industrial de baterías de 150 millones de euros en Castellón",
+        "summary": "La multinacional Sungrow tramita los permisos para instalar tres plantas de almacenamiento eléctrico en La Vall d’Uixó.",
         "fullArticle": [
-          "España se ha afianzado como una potencia industrial global en el sector de las energías renovables al situarse como el cuarto exportador mundial de aerogeneradores y componentes eólicos, según los datos del último informe del sector.",
-          "La capacidad productiva de las plantas instaladas en territorio español únicamente es superada a escala global por los sectores manufactureros de China, Alemania y Dinamarca, exportando turbinas y equipos de alta tecnología a mercados de los cinco continentes.",
-          "El desarrollo de una cadena de suministro propia ha permitido a la industria nacional mantener altos niveles de competitividad pese a la presión de los costes de las materias primas y los cambios de modelo en las subastas internacionales.",
-          "El informe resalta que la fortaleza exportadora eólica contribuye decisivamente a la balanza comercial tecnológica española y apuntala los objetivos de transición energética marcados para la presente década."
+          "El municipio de La Vall d’Uixó, en la provincia de Castellón, tramita las licencias correspondientes para albergar una importante infraestructura de almacenamiento energético promovida por la compañía tecnológica Sungrow.",
+          "El proyecto prevé una inversión global de 150 millones de euros destinada a la construcción de tres plantas capaces de inyectar electricidad a la red nacional con una autonomía de almacenamiento continuo de cuatro horas.",
+          "Esta instalación busca mitigar la intermitencia de las fuentes renovables eólicas y solares, garantizando la estabilidad del suministro eléctrico en los momentos de mayor demanda en el levante peninsular.",
+          "La puesta en marcha de estas instalaciones situará a la región como un referente de la transición energética y la tecnología de almacenamiento masivo."
         ],
-        "whatHappened": "El tejido industrial español alcanza la cuarta posición mundial en exportación de aerogeneradores y tecnología eólica.",
-        "whyItMatters": "Demuestra la solidez y competitividad de la industria manufacturera limpia española en el mercado global.",
-        "perspectives": "La patronal eólica pone en valor el impulso tecnológico mientras reclama seguridad jurídica para sostener las inversiones futuras."
+        "whatHappened": "Sungrow inicia los trámites para construir un complejo de baterías en Castellón.",
+        "whyItMatters": "Aporta flexibilidad a la red eléctrica y promueve la integración de energía renovable sin interrupciones.",
+        "perspectives": "Instituciones locales y promotores destacan la atracción de inversiones frente a colectivos que supervisan el cumplimiento ambiental."
       },
       "sources": [
         {
           "name": "Xataka",
           "bias": "center",
-          "url": "https://www.xataka.com/energia/espana-compite-china-alemania-cuarto-mayor-exportador-aerogeneradores-mundo",
-          "originalTitle": "España ya compite con China y Alemania: es el cuarto mayor exportador de aerogeneradores del mundo"
+          "url": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
+          "originalTitle": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón"
         }
       ]
     },
@@ -613,38 +631,38 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/H4XIJMZFIBCGVE2XKBEGZJHRF4.jpg?auth=97526f799169d2fa9f90ffdb9fcc972219021c7bc9e2a9c325c3f768768c54bc",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo del día. Información verificada basada en los resultados de competiciones oficiales de fútbol y baloncesto.",
+      "biasAnalysis": "Resumen deportivo balanceado basado en votaciones de lectores y partes médicos oficiales del Real Madrid.",
       "es": {
-        "headline": "El Real Madrid planifica la remontada liguera mientras el Barça de baloncesto sufre en la Euroliga",
-        "summary": "El cuerpo técnico blanco prepara el asalto al liderato en el inicio de 2027, mientras Sekulic queda en situación crítica tras caer en Estambul.",
+        "headline": "Kylian Mbappé lidera los balances del año 2026 mientras el Real Madrid confirma la baja de Courtois",
+        "summary": "El delantero francés resulta elegido como el atacante más destacado del ejercicio en las encuestas de final de año.",
         "fullArticle": [
-          "El Real Madrid despide el año preparando una estrategia intensiva para recortar la desventaja de ocho puntos que le separa del FC Barcelona en la cabeza de LaLiga, confiando en la recuperación de efectivos clave para el tramo decisivo de la temporada.",
-          "En el plano internacional, el Liverpool completó una vibrante remontada ante el Aston Villa tras la expulsión de Mings, consolidando su ventaja en la Premier League en una jornada en la que el Arsenal doblegó al Fulham de Álvaro Arbeloa.",
-          "En la Euroliga de baloncesto, el FC Barcelona sufrió un severo tropiezo tras caer derrotado de forma abultada ante el Anadolu Efes (101-75) en Estambul. El resultado deja al técnico azulgrana, Sekulic, al borde de la destitución tras una floja imagen del equipo.",
-          "Los clubes apuran además las últimas horas previas a la apertura formal del mercado invernal de fichajes para ultimar las incorporaciones con las que reforzar sus plantillas a partir del mes de enero."
+          "El delantero del Real Madrid Kylian Mbappé ha cerrado el año 2026 encabeza de forma mayoritaria las votaciones y encuestas periodísticas sobre los futbolistas más destacados del panorama internacional a lo largo del último curso.",
+          "La actualidad del club blanco queda no obstante ensombrecida en la última jornada del año tras confirmarse el parte médico del guardameta Thibaut Courtois.",
+          "El portero belga sufre un esguince de grado dos en su tobillo derecho producto de una mala caída durante una sesión de entrenamiento con público, lo que le mantendrá apartado de los terrenos de juego entre tres y cuatro semanas.",
+          "Con este panorama, la plantilla madridista afronta el reinicio de las competiciones en enero combinando el excelente momento rematador de sus atacantes con ajustes en la portería."
         ],
-        "whatHappened": "El Real Madrid planifica su estrategia en LaLiga mientras el Barça de baloncesto sufre una dura derrota europea.",
-        "whyItMatters": "Marca el pulso competitivo de los grandes clubes españoles a las puertas del inicio del nuevo año deportivo.",
-        "perspectives": "Los análisis técnicos se debaten entre la viabilidad de la remontada madridista en fútbol y la inminente toma de decisiones en el banquillo azulgrana de baloncesto."
+        "whatHappened": "Mbappé es reconocido como el mejor delantero de 2026 y Courtois cae lesionado para un mes.",
+        "whyItMatters": "Condiciona las alineaciones del Real Madrid al inicio del año deportivo 2027.",
+        "perspectives": "Los análisis deportivos alaban el rendimiento realizador de Mbappé y lamentan el contratiempo físico bajo palos."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/operacion-remontada-f202612-n/",
-          "originalTitle": "Operación Remontada"
+          "url": "https://as.com/futbol/primera/mbappe-rey-indiscutible-f202612-n/",
+          "originalTitle": "Mbappé, rey indiscutible"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/baloncesto/euroliga/sekulic-se-quema-en-el-bosforo-f202612-n/",
-          "originalTitle": "Sekulic se quema en el Bósforo"
+          "url": "https://as.com/futbol/primera/alarma-con-courtois-f202612-n/",
+          "originalTitle": "Casi un mes sin Courtois"
         }
       ]
     }
