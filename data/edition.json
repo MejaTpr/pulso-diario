@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T14:46:28.003Z",
-  "dailyDigest": "España inicia el camino hacia la investidura de Feijóo mientras el ciberataque a la DGT se salda con el ingreso en prisión de un joven. En el plano internacional, la tensión entre EE. UU. y Cuba marca la agenda diplomática de fin de año.",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T00:09:17.741Z",
+  "dailyDigest": "España despide el año 2026 con la designación parlamentaria para la investidura de Alberto Núñez Feijóo y el homenaje de Pedro Sánchez a Manuel Azaña. En la esfera internacional, el conflicto entre la administración estadounidense y Cuba escala tras los ataques en La Habana.",
   "articles": [
     {
       "id": "esp-1",
@@ -10,25 +10,25 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261229/1253987_144218_video_1800.mp4",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b33c1f27ed4d6-59343833.png",
       "biasDistribution": {
         "left": 2,
-        "center": 1,
-        "right": 1
+        "center": 2,
+        "right": 0
       },
-      "biasAnalysis": "La noticia es un hecho institucional sólido. Los medios de izquierda subrayan la incertidumbre del pacto con Vox, mientras que la derecha pone el foco en la mayoría de 186 votos y la estabilidad del bloque conservador.",
+      "biasAnalysis": "La designación real es un hecho institucional incuestionable. La discrepancia entre medios radica en el tono sobre la firmeza del pacto PP-Vox: la izquierda enfatiza la presión y las discrepancias de Abascal, mientras la prensa de centro se enfoca en los plazos fijados por el Congreso.",
       "es": {
-        "headline": "El Rey designa a Alberto Núñez Feijóo para la investidura los días 12 y 13 de enero",
-        "summary": "Tras la ronda de consultas, el líder del PP cuenta con el apoyo confirmado de Vox y UPN para intentar formar gobierno.",
+        "headline": "El Rey propone a Alberto Núñez Feijóo como candidato a la Presidencia del Gobierno",
+        "summary": "Felipe VI encomienda la formación de Gobierno al líder del PP, fijándose el debate de investidura para los días 12 y 13 de enero tras recabar los apoyos iniciales.",
         "fullArticle": [
-          "El Rey Felipe VI ha propuesto formalmente a Alberto Núñez Feijóo como candidato a la Presidencia del Gobierno tras concluir la ronda de consultas con los grupos parlamentarios. La presidenta del Congreso, Cayetana Álvarez de Toledo, ha anunciado que el debate de investidura se celebrará los próximos días 12 y 13 de enero, marcando el inicio del calendario político de 2027.",
-          "Feijóo acude a la cita con un respaldo garantizado de 186 escaños, sumando los votos del Partido Popular, Vox y UPN. Esta cifra supera la mayoría absoluta necesaria en primera votación, lo que en teoría asegura su elección como presidente. Sin embargo, el camino hacia el Palacio de la Moncloa no está exento de tensiones internas en el bloque de la derecha.",
-          "Desde Vox, Santiago Abascal ha enfriado las expectativas de un acuerdo de coalición inminente, sugiriendo que su apoyo podría limitarse a una investidura para luego negociar 'ley a ley'. Por su parte, el entorno de Feijóo presiona para cerrar un programa de gobierno conjunto que dote de estabilidad a la legislatura desde el primer minuto.",
-          "El PSOE, que ahora encara su transición hacia la oposición, ha criticado lo que denomina 'negociaciones clandestinas' entre PP y Vox. Los socialistas se preparan para un proceso de primarias tras el liderazgo de Pedro Sánchez, mientras observan con escepticismo el recorte de fondos a grupos minoritarios propuesto en la Mesa del Congreso."
+          "El Rey Felipe VI ha designado formalmente a Alberto Núñez Feijóo como candidato a la Presidencia del Gobierno tras concluir la ronda de consultas institucionales en el Palacio de la Zarzuela. La presidenta del Congreso de los Diputados, Cayetana Álvarez de Toledo, anunció de forma oficial la convocatoria del Pleno de investidura para los días 12 y 13 de enero de 2027.",
+          "El candidato popular acude al trámite parlamentario con el respaldo amarrado de su grupo parlamentario, así como los apoyos manifestados por Vox y Unión del Pueblo Navarro (UPN). Esta suma alcanza los 186 escaños en la Cámara Baja, holgadamente por encima del umbral de la mayoría absoluta requerido para superar la votación en la primera vuelta.",
+          "Sin embargo, la arquitectura interna del acuerdo definitivo entre PP y Vox continúa perfilándose. Desde la dirección popular se presiona para rubricar una estructura de gobierno conjunto antes de la cita en el Congreso, mientras que la formación encabezada por Santiago Abascal prefiere no precipitar el anuncio y mantiene abierta la alternativa de ofrecer un respaldo externo supeditado a acuerdos normativos concretos.",
+          "El inicio del debate parlamentario marcará un punto de inflexión en la gobernabilidad del país, poniendo fin al periodo de interinidad en el Ejecutivo central. Los grupos de la oposición han criticado la gestión del calendario por parte de la Presidencia de la Cámara, mientras se prevé que las comisiones de negociación apuren los plazos para formalizar el programa de legislatura."
         ],
-        "whatHappened": "El Rey ha designado a Feijóo como candidato y la investidura será el 12 y 13 de enero.",
-        "whyItMatters": "Determina quién gobernará España los próximos cuatro años y bajo qué condiciones de pacto.",
-        "perspectives": "La izquierda resalta la dependencia de Vox; la derecha celebra la mayoría sólida para el cambio."
+        "whatHappened": "Felipe VI ha designado a Feijóo candidato a la investidura, fijada para el 12 y 13 de enero con el apoyo asegurado de PP, Vox y UPN.",
+        "whyItMatters": "Permite iniciar el proceso formal para constituir un nuevo Gobierno y poner fin al periodo en funciones del Ejecutivo saliente.",
+        "perspectives": "Los titulares progresistas señalan la tensión en la negociación con Vox y critican la falta de neutralidad institucional, mientras el centro resalta el cumplimiento del procedimiento legal."
       },
       "sources": [
         {
@@ -44,16 +44,16 @@
           "originalTitle": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente"
         },
         {
-          "name": "20Minutos Nacional",
+          "name": "20Minutos",
           "bias": "center",
           "url": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
           "originalTitle": "El Rey designa como candidato a la Presidencia a Feijóo y el debate de investidura será el 12 y 13 de enero"
         },
         {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/andalucia/2026/12/30/6b33cc2afdddff333d8b457d.html",
-          "originalTitle": "PP y Vox, al borde de la ruptura en Sevilla mientras Feijóo y Abascal negocian el futuro gobierno de las derechas"
+          "name": "20Minutos",
+          "bias": "center",
+          "url": "https://www.20minutos.es/nacional/acuerdo-pp-vox-entra-terreno-incierto-feijoo-empuja-para-gobernar-juntos-pero-abascal-no-descarta-un-apoyo-ley-ley_7078831_0.html",
+          "originalTitle": "El acuerdo de PP y Vox entra en terreno incierto: Feijóo empuja para gobernar juntos pero Abascal no descarta un apoyo \"ley a ley\""
         }
       ]
     },
@@ -64,25 +64,25 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/yk14GHGDct469IxpV3630y5HszM=/0x172:2272x1450/0x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F87c%2F826%2F394%2F87c826394bf5b8c0585931e35ee4adf6.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/f93ae3b6-1e2b-4c6c-bb95-35c6274fd80d_16-9-discover-aspect-ratio_default_0_x716y86.jpg",
       "biasDistribution": {
         "left": 2,
-        "center": 1,
-        "right": 0
+        "center": 0,
+        "right": 1
       },
-      "biasAnalysis": "Información de carácter simbólico y político. Los medios de izquierda enfatizan el valor de la memoria democrática, mientras que los de centro lo encuadran como un acto de despedida personal del presidente en funciones.",
+      "biasAnalysis": "El viaje oficial es un hecho verificado. Los medios de izquierda subrayan el valor histórico y republicano de la visita institucional, mientras la prensa conservadora encuadra el acto como la despedida simbólica de Sánchez antes del cambio de ciclo político.",
       "es": {
-        "headline": "Pedro Sánchez rinde homenaje a Manuel Azaña en Francia antes de su salida de la Moncloa",
-        "summary": "El presidente en funciones visita la tumba del último presidente de la Segunda República en Montauban.",
+        "headline": "Pedro Sánchez rinde tributo a Manuel Azaña en Montauban antes del relevo de Gobierno",
+        "summary": "El presidente en funciones realiza un acto institucional frente a la tumba del último presidente de la Segunda República en territorio francés.",
         "fullArticle": [
-          "En uno de sus últimos actos oficiales antes de abandonar la presidencia del Gobierno, Pedro Sánchez se ha desplazado a la localidad francesa de Montauban. El objetivo del viaje ha sido rendir homenaje a Manuel Azaña, quien fuera el último presidente de la Segunda República española, enterrado en el exilio tras la Guerra Civil.",
-          "La visita, calificada como privada pero coordinada por el Ministerio de Memoria Democrática, tiene una fuerte carga simbólica. Sánchez ya había visitado este cementerio en 2019 y 2021, consolidando una agenda centrada en la reparación histórica y el reconocimiento de las figuras del exilio republicano.",
-          "Acompañado por el ministro Ángel Víctor Torres, el presidente en funciones ha depositado flores en la tumba de Azaña en un momento de transición política en España. Este gesto se produce apenas 24 horas después de que se fijara la fecha para la investidura de su sucesor, Alberto Núñez Feijóo.",
-          "Desde el entorno del PSOE se subraya que este acto reafirma el compromiso del partido con los valores democráticos y la historia de España. No obstante, la familia de Azaña ha mantenido en el pasado su negativa a repatriar los restos del expresidente, prefiriendo que descansen en la tierra que le acogió durante su exilio."
+          "El presidente del Gobierno en funciones, Pedro Sánchez, ha acudido al cementerio francés de Montauban para realizar una ofrenda floral ante la tumba de Manuel Azaña. La visita, enmarcada en los actos organizados por el Ministerio de Memoria Democrática, ha coincidido con los últimos días de la actual legislatura previa a la investidura de su sucesor.",
+          "Sánchez ya había rendido homenaje en este mismo enclave memorialístico en los años 2019 y 2021. En esta ocasión, la ceremonia adquiere una especial carga simbólica al tratarse previsiblemente del último desplazamiento internacional oficial del jefe del Ejecutivo saliente antes del traspaso de poderes en el Palacio de la Moncloa.",
+          "Durante el acto, la representación institucional ha reivindicado el legado intelectual del político y escritor republicano, destacando la importancia de mantener viva la memoria histórica y los valores democráticos frente a las anunciadas revisiones legislativas del próximo bloque de gobierno.",
+          "El homenaje se produce en un escenario de transición donde la dirección del PSOE prepara su reestructuración organizativa, mientras el partido comienza a articular su futura estrategia de oposición en las Cortes Generales."
         ],
-        "whatHappened": "Sánchez visitó la tumba de Manuel Azaña en Francia como acto de memoria democrática.",
-        "whyItMatters": "Es un gesto simbólico de despedida que refuerza el legado ideológico de su mandato.",
-        "perspectives": "La izquierda lo ve como un acto de dignidad histórica; sectores críticos lo consideran un uso político de la memoria en su salida."
+        "whatHappened": "Pedro Sánchez ha visitado la tumba de Manuel Azaña en Francia dentro de un acto oficial de memoria histórica.",
+        "whyItMatters": "Constituye un acto de alto valor simbólico en las jornadas previas al relevo institucional en la Presidencia del Gobierno.",
+        "perspectives": "La izquierda enfatiza el respeto democrático a la figura de Azaña, mientras la derecha lo aborda como la escenificación final de la salida de Sánchez del poder."
       },
       "sources": [
         {
@@ -98,10 +98,10 @@
           "originalTitle": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa"
         },
         {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-30/pedro-sanchez-montauban-tumba-azana_4496297/",
-          "originalTitle": "Sánchez recupera su agenda internacional con la visita a la tumba de Azaña"
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
+          "originalTitle": "Sánchez viaja a Francia para hacer una simbólica ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente"
         }
       ]
     },
@@ -109,41 +109,35 @@
       "id": "esp-3",
       "category": "espana",
       "importance": 4,
-      "readMinutes": 2,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://images.ecestaticos.com/Z-GH6xpIbL91IWkBw2WTY4IZHZE=/0x0:1920x1280/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Ff4d%2F007%2Fc6a%2Ff4d007c6aaec0706aa1887d88ca576c8.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/aed68440-42e8-4747-8abb-b709d9ad71c6_16-9-discover-aspect-ratio_default_0_x757y593.jpg",
       "biasDistribution": {
         "left": 1,
-        "center": 1,
+        "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Hecho judicial y policial confirmado. La cobertura se centra en la novedad técnica: el uso de inteligencia artificial para automatizar ataques contra infraestructuras críticas del Estado.",
+      "biasAnalysis": "Resolución judicial confirmada mediante auto del Tribunal Supremo. La cobertura informativa refleja el criterio jurídico de la Sala Penal, que rechaza de forma reiterada abrir causa por meras conjeturas políticas.",
       "es": {
-        "headline": "Prisión provisional para el joven acusado del ciberataque con IA contra la DGT",
-        "summary": "Un estudiante de 21 años utilizó herramientas de inteligencia artificial para burlar la seguridad de Tráfico.",
+        "headline": "El Tribunal Supremo inadmite la querella contra Pedro Sánchez por la tramitación de la amnistía",
+        "summary": "La Sala de lo Penal desestima las acusaciones presentadas por Manos Limpias al reiterar que las meras deducciones no fundamentan una causa penal.",
         "fullArticle": [
-          "Un juzgado de Barcelona ha decretado prisión provisional para un joven de 21 años detenido como presunto autor del ciberataque que ha paralizado servicios clave de la Dirección General de Tráfico (DGT) durante los últimos días. El sospechoso, un estudiante con avanzados conocimientos informáticos, habría utilizado una IA ofensiva para automatizar el ataque.",
-          "Según la investigación policial, el uso de inteligencia artificial permitió al detenido lanzar miles de intentos de acceso por segundo, una velocidad inalcanzable para un operador humano. Esto provocó la caída de sistemas críticos, afectando especialmente a la matriculación de vehículos y la gestión de bajas en los desguaces.",
-          "La DGT ha informado de que ya está recuperando la normalidad en algunos de sus servicios, aunque todavía existe un atasco de aproximadamente 2.700 trámites diarios. Pere Navarro, director de la DGT, ha firmado una prórroga de plazos para evitar que los ciudadanos se vean perjudicados por el retraso administrativo.",
-          "Este incidente ha reabierto el debate sobre la vulnerabilidad de las administraciones públicas frente a las nuevas amenazas tecnológicas. Expertos en ciberseguridad advierten que este caso es solo la punta del iceberg de una nueva ola de ataques potenciados por algoritmos de aprendizaje profundo."
+          "La Sala de lo Penal del Tribunal Supremo ha dictado un auto por el que acuerda la inadmisió de la querella presentada por el colectivo Manos Limpias contra el presidente del Gobierno en funciones, Pedro Sánchez, en relación con las negociaciones y la posterior aprobación de la Ley de Amnistía.",
+          "El alto tribunal ha recordado en su resolución que no es la primera vez que rechaza iniciativas penales de índole similar articuladas contra miembros del Ejecutivo por su actividad política. Los magistrados subrayan que el ejercicio de la acción penal exige indicios objetivos de delito y no puede basarse en meras conjeturas o valoraciones partidistas.",
+          "La querella pretendía vincular la actuación del presidente con delitos de prevaricación a partir de recientes manifestaciones públicas de dirigentes de Junts. No obstante, el Supremo concluye que dichas declaraciones no aportan novedad alguna que justifique una investigación en sede judicial.",
+          "Con este archivo se cierra un nuevo recorrido penal en los tribunales ordinarios contra las decisiones parlamentarias adoptadas en la anterior legislatura, delimitando de nuevo la frontera entre el debate político y el ámbito del derecho penal."
         ],
-        "whatHappened": "Detenido y enviado a prisión un joven por hackear la DGT usando inteligencia artificial.",
-        "whyItMatters": "Muestra la peligrosidad de la IA en manos de ciberdelincuentes y la fragilidad de los sistemas estatales.",
-        "perspectives": "Consenso técnico sobre la necesidad de reforzar la ciberseguridad pública ante la IA."
+        "whatHappened": "El Tribunal Supremo ha rechazado investigar penalmente a Pedro Sánchez por la Ley de Amnistía tras la denuncia de Manos Limpias.",
+        "whyItMatters": "Reafirma la doctrina del Supremo de no judicializar las negociaciones o acuerdos de carácter estrictamente político.",
+        "perspectives": "Los sectores denunciantes acusaban al Ejecutivo de prevaricación, mientras la resolución judicial establece la falta absoluta de indicio delictivo."
       },
       "sources": [
         {
-          "name": "El País",
+          "name": "elDiario.es",
           "bias": "left",
-          "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
-          "originalTitle": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT"
-        },
-        {
-          "name": "El Confidencial",
-          "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2026-12-30/detenido-ciberataque-dgt-inteligencia-artificial-1tna-1tps_4496010/",
-          "originalTitle": "Prisión provisional para el estudiante de 21 años detenido por el ciberataque a la DGT"
+          "url": "https://www.eldiario.es/politica/supremo-tumba-ultimo-manos-limpias-imputar-sanchez-amnistia-no-bastan-conjeturas_1_13766117.html",
+          "originalTitle": "El Supremo tumba el último intento de Manos Limpias para imputar a Sánchez por la amnistía: \"No bastan conjeturas\""
         }
       ]
     },
@@ -154,32 +148,32 @@
       "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://files.maldita.es/uploads/images/2026/12/6b34db20496a9dgt-phishing-webp.webp",
+      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/257-image-56-1024x576.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación de hechos pura. Se identifica una campaña de phishing que aprovecha la confusión generada por el ciberataque real a la DGT.",
+      "biasAnalysis": "Bulo desmentido mediante verificación genealógica y fotográfica. Las publicaciones virales utilizaban un parentesco lejano para atribuir falsamente una relación directa entre el padre de la dirigente política y la junta militar argentina.",
       "es": {
-        "headline": "Desmentido: La DGT no está enviando correos electrónicos para el cobro de multas",
-        "summary": "Cuidado con los correos que prometen un 50% de bonificación por pago rápido; se trata de un fraude.",
+        "headline": "Es falso que el padre de Cayetana Álvarez de Toledo aparezca en una imagen junto al dictador Videla",
+        "summary": "Los verificadores confirman que la persona señalada en redes sociales corresponde a un familiar lejano y no al progenitor de la diputada.",
         "fullArticle": [
-          "En medio de la confusión generada por el reciente ciberataque a la Dirección General de Tráfico, ha proliferado una campaña de correos electrónicos fraudulentos. Estos mensajes aseguran al usuario que tiene una multa pendiente y le instan a pagarla en un plazo de 20 días para obtener una bonificación del 50%.",
-          "La plataforma de verificación Maldita.es ha confirmado que se trata de un caso de 'phishing'. La DGT nunca notifica sanciones a través de correo electrónico; las notificaciones oficiales se realizan siempre por correo certificado o a través de la Dirección Electrónica Vial (DEV) si el usuario está dado de alta.",
-          "El objetivo de los estafadores es redirigir a las víctimas a una página web falsa que imita la estética de la administración pública para robar sus datos bancarios y personales. Los expertos recomiendan no hacer clic en ningún enlace y eliminar el mensaje de inmediato.",
-          "Este tipo de estafas suelen repuntar durante periodos de alta movilidad, como las vacaciones de Navidad, y aprovechan noticias reales sobre problemas técnicos en los organismos oficiales para ganar credibilidad ante el ciudadano desprevenido."
+          "Durante los últimos días ha circulado con amplitud en diversas plataformas digitales una fotografía antigua en la que supuestamente se observaba al padre de la presidenta del Congreso, Cayetana Álvarez de Toledo, manteniendo una reunión con el dictador argentino Jorge Rafael Videla.",
+          "Sin embargo, las comprobaciones biográficas y de archivos históricos realizadas por las plataformas de verificación han desmentido categóricamente la veracidad del mensaje. La persona que figura en el documento gráfico original es Patricio Peralta Ramos, empresario argentino que ostentaba un parentesco de primo segundo con la madre de la política parlamentaria.",
+          "El montaje y los textos adjuntos buscaban vincular falsamente el entorno familiar directo de la representante política con la dictadura militar argentina de los años setenta, valiéndose de la coincidencia de apellidos dentro del árbol genealógico.",
+          "Este tipo de desinformaciones sobre figuras públicas suele intensificarse en periodos de alta crispación o transiciones institucionales, buscando desgastar la imagen reputacional de los cargos públicos mediante datos descontextualizados."
         ],
-        "whatHappened": "Se ha detectado un envío masivo de correos falsos suplantando a la DGT para robar datos.",
-        "whyItMatters": "Previene pérdidas económicas y robo de identidad a los ciudadanos.",
-        "perspectives": "Información técnica y de seguridad ciudadana sin sesgo político."
+        "whatHappened": "Una imagen viral relacionaba falsamente al progenitor de Cayetana Álvarez de Toledo con el dictador Jorge Rafael Videla.",
+        "whyItMatters": "Ilustra las estrategias de desinformación ad hominem orientadas a la manipulación de la opinión pública.",
+        "perspectives": "Las plataformas independientes de verificación han desmentido la imagen mediante el rastreo del archivo histórico y la genealogía familiar."
       },
       "sources": [
         {
-          "name": "Maldita.es (Verificación)",
+          "name": "Newtral",
           "bias": "center",
-          "url": "https://maldita.es/desinfo/20261230/la-dgt-esta-notificando-por-mail-a-los-usuarios-que-se-les-ha-impuesto-una-multa-y-tienen-20-dias-naturales-para-abonarla-con-una-bonificacion-del-50/",
-          "originalTitle": "No, la DGT no está notificando por correo electrónico a los usuarios de una multa"
+          "url": "https://www.newtral.es/foto-padre-cayetana-alvarez-de-toledo-dictador-videla/20261230/",
+          "originalTitle": "En esta fotografía no aparece el padre de Cayetana Álvarez de Toledo junto al dictador argentino Videla"
         }
       ]
     },
@@ -190,71 +184,71 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://i.guim.co.uk/img/media/b703bd283363c0bf288d0303abcde12da598c49f/486_0_3716_2973/master/3716.jpg?width=140&quality=85&auto=format&fit=max&s=4d822d4742f7794a222a6dc36b41c30a",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
       "biasDistribution": {
         "left": 1,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "La noticia refleja una crisis diplomática grave. El Guardian (izquierda) destaca el aislamiento de EE. UU. y la condena de la ONU, mientras que la BBC y DW (centro) mantienen un enfoque analítico sobre los objetivos de Trump y la reacción africana.",
+      "biasAnalysis": "Coyuntura internacional compleja con amplia cobertura internacional. La narrativa oficial cubana rechaza el ataque como una agresión soberana, mientras que el análisis diplomático evalúa el cálculo político de la administración estadounidense en América Latina.",
       "es": {
-        "headline": "La comunidad internacional critica los ataques de EE. UU. a Cuba mientras Trump defiende el diálogo",
-        "summary": "El presidente estadounidense afirma mantener contactos diarios con la isla tras los bombardeos que la ONU califica de ilegales.",
+        "headline": "Aumenta la tensión diplomática tras la intervención militar estadounidense en astilleros de La Habana",
+        "summary": "El presidente cubano Miguel Díaz-Canel afirma que la isla no se someterá tras las incursiones aéreas de EE.UU. contra objetivos militares en la capital.",
         "fullArticle": [
-          "La tensión internacional ha escalado tras los recientes ataques aéreos de Estados Unidos contra instalaciones militares y astilleros en La Habana. El secretario general de la ONU, António Guterres, ha liderado las críticas internacionales calificando la acción como una 'violación flagrante del derecho internacional', mientras que varios gobiernos africanos han pedido una desescalada inmediata.",
-          "A pesar de la ofensiva, el presidente Donald Trump ha asegurado que su administración mantiene conversaciones con las autoridades cubanas 'diariamente'. Según Trump, el objetivo de los ataques no es iniciar una guerra, sino forzar un cambio de régimen y eliminar lo que Washington considera una amenaza de drones cubanos cerca de las costas de Florida.",
-          "El presidente cubano, Miguel Díaz-Canel, ha negado rotundamente que su país suponga una amenaza militar para Estados Unidos. Díaz-Canel ha denunciado que las imágenes de drones presentadas por la Casa Blanca corresponden a modelos comerciales básicos y ha acusado a Trump de buscar una distracción política mediante la agresión externa.",
-          "En el Vaticano, el Papa León ha expresado su profunda preocupación por el bienestar del pueblo cubano y ha instado a ambas naciones a abrir un 'diálogo sincero'. Mientras tanto, expertos en energía advierten que la inestabilidad en el Golfo podría poner en riesgo rutas clave de transporte de gas natural licuado, afectando a los precios globales."
+          "La crisis diplomática en el Caribe ha alcanzado su punto más crítico en décadas tras los ataques aéreos llevados a cabo por las fuerzas armadas de Estados Unidos contra instalaciones de astilleros e infraestructura militar en La Habana. El presidente de Cuba, Miguel Díaz-Canel, ha emitido un discurso institucional asegurando que el país 'no se arrodillará ante el imperio' y mantendrá su soberanía nacional.",
+          "La acción ejecutada bajo las órdenes de la Casa Blanca ha suscitado inmediatas reacciones de condena entre diversos gobiernos latinoamericanos y africanos, quienes califican la ofensiva militar como una violación directa del Derecho Internacional. Por su parte, la diplomacia estadounidense defiende las operaciones alegando la neutralización de presuntas amenazas para la seguridad regional.",
+          "Analistas internacionales sugieren que este movimiento responde a un viraje de la política exterior de Washington orientado a presionar un cambio político en el régimen habanero. Sin embargo, observadores multilaterales advierten de los riesgos de una desestabilización prolongada con repercusiones en los flujos migratorios de la región.",
+          "Mientras se suceden las reuniones de urgencia en foros internacionales, las autoridades locales intentan evaluar los daños materiales en el puerto habanero bajo un dispositivo de alta alerta militar y en medio de protestas internacionales."
         ],
-        "whatHappened": "EE. UU. atacó Cuba; la ONU lo condena y Trump dice que sigue negociando.",
-        "whyItMatters": "Afecta a la estabilidad geopolítica del Caribe y podría encarecer la energía global.",
-        "perspectives": "EE. UU. alega defensa propia; Cuba y la ONU denuncian una agresión ilegal."
+        "whatHappened": "EE.UU. atacó instalaciones navales en La Habana y el Gobierno de Díaz-Canel ha rechazado contundentemente la agresión militar.",
+        "whyItMatters": "Pone en riesgo la estabilidad del Caribe y marca una drástica escalada en el escenario geopolítico de América Latina.",
+        "perspectives": "Washington argumenta la necesidad de neutralizar amenazas militares en el golfo, mientras La Habana y aliados internacionales denuncian un ataque ilegal contra la soberanía estatal."
       },
       "en": {
-        "headline": "International community condemns US strikes on Cuba as Trump claims daily dialogue",
-        "summary": "The US President asserts ongoing contact with the island following airstrikes that the UN has labeled as illegal.",
+        "headline": "Diplomatic Tensions Escalate Following U.S. Military Strikes on Havana Shipyards",
+        "summary": "Cuban President Miguel Díaz-Canel vows that the island nation will not yield following American airstrikes targeting military assets in Havana.",
         "fullArticle": [
-          "International tensions have surged following recent US airstrikes against military facilities and shipyards in Havana. UN Secretary-General António Guterres has spearheaded global criticism, describing the action as a 'flagrant violation of international law,' while several African governments have called for an immediate de-escalation of the conflict.",
-          "Despite the military offensive, President Donald Trump has claimed that his administration is engaging in talks with Cuban authorities 'on a daily basis.' According to Trump, the strikes are not intended to spark a full-scale war but rather to force a regime change and neutralize what Washington perceives as a threat from Cuban drones near the Florida coast.",
-          "Cuban President Miguel Díaz-Canel has categorically denied that his nation poses any military threat to the United States. Díaz-Canel denounced the drone imagery presented by the White House as basic commercial models and accused Trump of seeking a political distraction through external aggression.",
-          "At the Vatican, Pope Leo expressed profound concern for the welfare of the Cuban people and urged both nations to enter into a 'sincere dialogue.' Meanwhile, energy experts warn that instability in the Gulf could jeopardize key shipping routes for liquefied natural gas, potentially impacting global energy prices."
+          "Diplomatic friction in the Caribbean has reached unprecedented levels following air strikes launched by the United States military against shipyard facilities and military sites in Havana. Cuban President Miguel Díaz-Canel delivered a defiant national address, asserting that the country 'will not kneel before the empire' and will safeguard its national sovereignty.",
+          "The military operation authorized by the White House triggered swift condemnation from various governments across Latin America and Africa, which denounced the action as a breach of international law. Conversely, U.S. officials defended the strikes as necessary steps to neutralize alleged national security threats in the region.",
+          "Foreign policy analysts suggest this aggressive maneuver reflects a broader strategy by Washington to compel political transformation on the island. However, regional experts caution that unilateral actions could destabilize the Caribbean basin and trigger wider humanitarian challenges.",
+          "As emergency consultations take place in international forums, local authorities in Havana are assessing structural damage around the port district under heightened security protocols and rising geopolitical uncertainty."
         ],
-        "whatHappened": "The US attacked Cuba; the UN condemned it, while Trump claimed negotiations continue.",
-        "whyItMatters": "It impacts Caribbean geopolitical stability and could drive up global energy costs.",
-        "perspectives": "The US claims self-defense; Cuba and the UN denounce it as an illegal act of aggression."
+        "whatHappened": "The U.S. conducted targeted airstrikes on Cuban naval sites, prompting a strong rejection from President Díaz-Canel.",
+        "whyItMatters": "It marks a severe escalation in Western Hemisphere security and threatens long-term regional stability.",
+        "perspectives": "U.S. officials frame the strikes as national defense measures, whereas Cuban leaders and international critics denounce them as illegal aggression."
       },
       "vocab": [
         {
-          "en": "flagrant violation",
-          "es": "violación flagrante"
+          "word": "defiant",
+          "meaning": "Desafiante, en postura de rebeldía o resistencia firme."
         },
         {
-          "en": "regime change",
-          "es": "cambio de régimen"
+          "word": "breach",
+          "meaning": "Vulneración, quebrantamiento o violación de una norma o tratado."
         },
         {
-          "en": "shipping routes",
-          "es": "rutas de navegación/transporte"
+          "word": "heightened",
+          "meaning": "Elevado, intensificado o en estado de máxima alerta."
         }
       ],
       "sources": [
         {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Cuba 'will not kneel before the empire', President Díaz-Canel says"
+        },
+        {
           "name": "The Guardian World",
           "bias": "left",
           "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-          "originalTitle": "Cuba’s drones never posed threat to US, says Cuban president – live updates"
-        },
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Trump says US talking to Cuba 'on daily basis' after strikes"
+          "originalTitle": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened"
         },
         {
           "name": "DW World",
           "bias": "center",
-          "url": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-world-4025-rdf",
-          "originalTitle": "US strikes on Cuba draw African criticism"
+          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf",
+          "originalTitle": "By attacking Cuba, what is Trump trying to achieve?"
         }
       ]
     },
@@ -265,164 +259,164 @@
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reporte directo de hostilidades militares. La fuente es neutral y se limita a describir los hechos en el contexto de un intercambio de prisioneros fallido o complicado por los ataques.",
+      "biasAnalysis": "Información contrastada sobre el frente bélico europeo. Se reporta el cese temporal de hostilidades acordado para el periodo festivo de Fin de Año sin alterar las posturas estratégicas de fondo.",
       "es": {
-        "headline": "Rusia y Ucrania intercambian ataques antes de la tregua de Año Nuevo",
-        "summary": "Ambos bandos lanzan ofensivas letales mientras se prepara un gran intercambio de prisioneros.",
+        "headline": "Entra en vigor una segunda tregua de 48 horas entre Ucrania y Rusia por el periodo de Fin de Año",
+        "summary": "El alto el fuego temporal se mantendrá hasta la noche del 1 de enero tras recientes jornadas de intensos ataques cruzados.",
         "fullArticle": [
-          "A escasas horas de que entre en vigor el alto el fuego pactado para las festividades de Año Nuevo, Rusia y Ucrania han protagonizado una nueva oleada de ataques con misiles y drones. Las autoridades de ambos países han reportado víctimas mortales en zonas residenciales, lo que empaña las esperanzas de una pausa humanitaria duradera.",
-          "Estos ataques coinciden con los preparativos para un intercambio masivo de prisioneros de guerra, uno de los más grandes desde el inicio del conflicto. A pesar de la violencia en el frente, las delegaciones diplomáticas aseguran que el proceso de canje sigue en marcha bajo la supervisión de mediadores internacionales.",
-          "En Ucrania, los sistemas de defensa antiaérea han trabajado a pleno rendimiento para interceptar proyectiles dirigidos hacia infraestructuras energéticas en Kiev y Járkov. Por su parte, Moscú ha denunciado incursiones ucranianas en regiones fronterizas que han causado daños en instalaciones logísticas.",
-          "La comunidad internacional observa con cautela este repunte de la violencia, que parece ser un intento de ambos ejércitos por mejorar sus posiciones tácticas antes de que las armas callen temporalmente. La tregua, aunque breve, es vista como un paso necesario para aliviar el sufrimiento de la población civil."
+          "Un nuevo periodo de tregua temporal de 48 horas acordado entre Ucrania y Rusia ha entrado formalmente en vigor con motivo de las festividades de Año Nuevo. Según los términos estipulados por ambas partes, el cese momentáneo de las operaciones militares se extenderá hasta la noche del 1 de enero de 2027.",
+          "El acuerdo llega inmediatamente después de varias jornadas marcadas por mortíferos bombardeos de artillería e incursiones con drones sobre objetivos estratégicos en ambos lados de la línea del frente. Fuentes sobre el terreno informan de una drástica disminución de los combates desde las primeras horas de la madrugada.",
+          "Pese a la pausa formal en los combates, los mandos militares de Kiev y Moscú mantienen la máxima vigilancia operativa ante el temor de posibles violaciones del pacto. La tregua busca proporcionar un breve respiro a las poblaciones civiles gravemente afectadas por el invierno militar.",
+          "Mediadores diplomáticos de la comunidad internacional valoran de forma prudente este cese el fuego de corta duración, advirtiendo que no reemplaza la urgente necesidad de reactivar las conversaciones para un acuerdo de paz duradero."
         ],
-        "whatHappened": "Ataques mutuos entre Rusia y Ucrania justo antes de un alto el fuego navideño.",
-        "whyItMatters": "Pone en riesgo el intercambio de prisioneros y la seguridad de los civiles en fechas señaladas.",
-        "perspectives": "Ambos bandos se acusan de intentar sabotear la tregua con agresiones de última hora."
+        "whatHappened": "Rusia y Ucrania han iniciado un cese el fuego de 48 horas para facilitar la celebración del Año Nuevo.",
+        "whyItMatters": "Proporciona un descanso temporal a la población golpeada por el conflicto, aunque no implica avances diplomáticos profundos.",
+        "perspectives": "Ambas partes observan el pacto con prudencia mutua para evitar vulneraciones durante las horas acordadas."
       },
       "en": {
-        "headline": "Russia and Ukraine exchange deadly strikes ahead of New Year ceasefire",
-        "summary": "Both sides launch lethal offensives as a major prisoner swap is being prepared.",
+        "headline": "Second 48-Hour Ceasefire Between Ukraine and Russia Takes Effect for New Year",
+        "summary": "The temporary truce will remain active until the evening of January 1 following a surge in deadly missile strikes.",
         "fullArticle": [
-          "Just hours before the agreed New Year's ceasefire is set to take effect, Russia and Ukraine have engaged in a new wave of missile and drone strikes. Authorities from both nations have reported fatalities in residential areas, dampening hopes for a lasting humanitarian pause.",
-          "These attacks coincide with preparations for a massive exchange of prisoners of war, one of the largest since the conflict began. Despite the violence on the front lines, diplomatic delegations insist that the swap process remains on track under the supervision of international mediators.",
-          "In Ukraine, air defense systems have been working at full capacity to intercept projectiles aimed at energy infrastructure in Kyiv and Kharkiv. Meanwhile, Moscow has denounced Ukrainian incursions into border regions that have caused damage to logistical facilities.",
-          "The international community is cautiously observing this spike in violence, which appears to be an attempt by both militaries to improve their tactical positions before the guns fall silent temporarily. The truce, though brief, is seen as a necessary step to alleviate the suffering of the civilian population."
+          "A second 48-hour temporary ceasefire agreed between Ukraine and Russia has officially come into force to mark the New Year festivities. Under the terms outlined by both nations, the pause in combat operations is scheduled to remain until the evening of January 1, 2027.",
+          "This humanitarian intermission follows days of heavy exchanges featuring drone swarms and artillery bombardments along key frontlines. Monitoring agencies report a significant reduction in active engagements since the truce took effect at midnight.",
+          "Despite the official cessation of hostilities, military commanders on both sides remain on high alert due to fears of localized breaches. The brief respite aims to offer minimal relief to civilians facing harsh winter conditions near active conflict zones.",
+          "International observers have welcomed the brief pause while stressing that temporary truces must be accompanied by renewed commitment toward comprehensive peace negotiations."
         ],
-        "whatHappened": "Mutual strikes between Russia and Ukraine occurred right before a holiday ceasefire.",
-        "whyItMatters": "It jeopardizes the prisoner exchange and the safety of civilians during the holidays.",
-        "perspectives": "Both sides accuse each other of trying to sabotage the truce with last-minute aggression."
+        "whatHappened": "A 48-hour holiday ceasefire between Ukrainian and Russian forces has begun along the frontlines.",
+        "whyItMatters": "It grants temporary humanitarian relief to civilians and troops despite ongoing operational tensions.",
+        "perspectives": "Military forces on both sides maintain defensive postures to deter potential violations during the holiday window."
       },
       "vocab": [
         {
-          "en": "ceasefire",
-          "es": "alto el fuego / tregua"
+          "word": "ceasefire",
+          "meaning": "Alto el fuego o cese temporal de las hostilidades bélicas."
         },
         {
-          "en": "prisoner swap",
-          "es": "intercambio de prisioneros"
+          "word": "intermission",
+          "meaning": "Pausa, interrupción o periodo de descanso entre acontecimientos."
         },
         {
-          "en": "air defense",
-          "es": "defensa antiaérea"
+          "word": "respite",
+          "meaning": "Respiro, alivio o tregua temporal en medio de una situación difícil."
         }
       ],
       "sources": [
         {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Second 48-hour ceasefire between Ukraine and Russia takes effect"
         }
       ]
     },
     {
       "id": "int-3",
       "category": "internacional",
-      "importance": 4,
+      "importance": 3,
       "readMinutes": 3,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia de ciberseguridad corporativa. Se enfoca en la implicación del FBI y el valor estratégico del código robado, reflejando la creciente guerra fría tecnológica por la IA.",
+      "biasAnalysis": "Acuerdo judicial de carácter corporativo y regulatorio. Refleja el escrutinio creciente de los reguladores estadounidenses sobre las plataformas tecnológicas y la protección de menores.",
       "es": {
-        "headline": "El FBI investiga el robo de código de la IA Gemini de Google tras un ciberataque",
-        "summary": "Hackers habrían sustraído información crítica de los modelos Hydrogen y Carbon durante las Navidades.",
+        "headline": "Snapchat acepta pagar hasta 500 millones de dólares para cerrar un litigio por la protección de menores en EE.UU.",
+        "summary": "La tecnológica implementará controles diarios de tiempo de pantalla para adolescentes tras pactar el archivo de las demandas judiciales.",
         "fullArticle": [
-          "El FBI ha iniciado una investigación formal sobre un grave ciberataque contra Google que resultó en el robo de código fuente de sus modelos de inteligencia artificial más avanzados, Gemini Hydrogen y Carbon. El incidente, ocurrido durante el periodo navideño, ha puesto en alerta a la industria tecnológica global.",
-          "Según informes de Financial Times, los atacantes lograron vulnerar los sistemas de seguridad de Google y acceder a repositorios de datos altamente sensibles. Aunque la compañía ha minimizado el impacto inicial, expertos sugieren que el código robado podría permitir a competidores o actores estatales replicar o sabotear sus capacidades de IA.",
-          "Google está colaborando estrechamente con las agencias federales para determinar el alcance total de la filtración. Este ataque se suma a una preocupante tendencia de 'espionaje de IA' que ha marcado el año 2026, donde la propiedad intelectual de los algoritmos se ha convertido en el activo más codiciado del mundo.",
-          "La noticia ha generado nerviosismo en los mercados, ya que Gemini es la piedra angular de la estrategia de futuro de Google. La seguridad de los modelos de lenguaje de gran escala (LLM) es ahora una prioridad de seguridad nacional para Estados Unidos, dada su aplicación en sectores que van desde la defensa hasta la medicina."
+          "La empresa matriz de Snapchat, Snap Inc., ha alcanzado un acuerdo extrajudicial en Estados Unidos por el que abonará hasta 500 millones de dólares. El pacto resuelve múltiples demandas interpuestas por reguladores y colectivos de familias que acusaban a la aplicación de carecer de salvaguardas suficientes para proteger a los usuarios menores de edad.",
+          "Como parte de los compromisos asumidos, la compañía tecnológica desplegará nuevas herramientas obligatorias de control parental. Entre ellas destaca la imposición por defecto de límites diarios de uso de pantalla para cuentas de adolescentes en diversos estados del país norteamericano.",
+          "El acuerdo económico busca poner fin a un prolongado litigio que amenazaba con derivar en severas sanciones administrativas e inspecciones de salud pública sobre los patrones de adicción digital promovidos por los algoritmos de la red social.",
+          "La resolución sienta un importante precedente regulatorio para la industria de las plataformas sociales, coincidiendo con un movimiento global para restringir el acceso indiscriminado de los jóvenes a entornos digitales sin supervisión."
         ],
-        "whatHappened": "Robaron código de la IA de Google y el FBI está investigando el caso.",
-        "whyItMatters": "La IA es la tecnología más estratégica del momento; su robo afecta a la soberanía tecnológica.",
-        "perspectives": "Google intenta calmar a los inversores mientras el FBI trata el caso como una amenaza grave."
+        "whatHappened": "Snapchat ha acordado pagar 500 millones de dólares e incorporar restricciones de uso para cerrar demandas sobre la seguridad infantil.",
+        "whyItMatters": "Aumenta la exigencia legal sobre las multinacionales tecnológicas para adaptar sus servicios a la protección efectiva de la infancia.",
+        "perspectives": "Las asociaciones de consumidores celebran las medidas de control obligatorio, mientras la empresa busca proteger su modelo de negocio mediante la regulación acordada."
       },
       "en": {
-        "headline": "FBI investigates theft of Google's Gemini AI code following Christmas hack",
-        "summary": "Hackers reportedly stole critical information from Hydrogen and Carbon models during the holidays.",
+        "headline": "Snapchat Owner Agrees to $500 Million Settlement Over U.S. Child Safety Lawsuits",
+        "summary": "Snap Inc. will introduce mandatory daily screen-time limits for teenagers after resolving legal claims regarding youth protection.",
         "fullArticle": [
-          "The FBI has launched a formal investigation into a major cyberattack against Google that resulted in the theft of source code from its most advanced AI models, Gemini Hydrogen and Carbon. The incident, which occurred during the Christmas period, has put the global tech industry on high alert.",
-          "According to reports from the Financial Times, the attackers managed to breach Google's security systems and access highly sensitive data repositories. While the company has downplayed the initial impact, experts suggest that the stolen code could allow competitors or state actors to replicate or sabotage its AI capabilities.",
-          "Google is working closely with federal agencies to determine the full extent of the leak. This attack adds to a worrying trend of 'AI espionage' that has defined 2026, where the intellectual property of algorithms has become the world's most coveted asset.",
-          "The news has sparked jitters in the markets, as Gemini is the cornerstone of Google's future strategy. The security of Large Language Models (LLMs) is now a national security priority for the United States, given their applications in sectors ranging from defense to medicine."
+          "Snap Inc., the parent company of Snapchat, has agreed to a landmark settlement of up to $500 million in the United States. The agreement resolves multiple lawsuits brought by regulators and parents who alleged the platform lacked adequate safeguards for underage users.",
+          "Under the terms of the settlement, the tech firm will roll out mandatory safety features, including default daily screen-time caps for adolescent accounts across several U.S. states.",
+          "The substantial financial payout ends a protracted legal dispute that highlighted growing public concern over the psychological impacts of algorithmic content delivery on young audiences.",
+          "Industry analysts view this resolution as part of a accelerating regulatory shift demanding greater corporate accountability from social media conglomerates regarding minor safety online."
         ],
-        "whatHappened": "Google's AI code was stolen, and the FBI is currently investigating the breach.",
-        "whyItMatters": "AI is the most strategic technology today; its theft impacts technological sovereignty.",
-        "perspectives": "Google is trying to reassure investors while the FBI treats the case as a serious threat."
+        "whatHappened": "Snap Inc. agreed to pay $500m and introduce adolescent screen limits to settle U.S. child protection lawsuits.",
+        "whyItMatters": "It establishes a regulatory benchmark for enforcing stricter child safety protocols across global tech platforms.",
+        "perspectives": "Advocacy groups welcome the mandatory restrictions, whereas tech firms are adapting to heightened legal compliance requirements."
       },
       "vocab": [
         {
-          "en": "source code",
-          "es": "código fuente"
+          "word": "settlement",
+          "meaning": "Acuerdo judicial o transacción extrajudicial que pone fin a un litigio."
         },
         {
-          "en": "breach",
-          "es": "brecha / vulneración"
+          "word": "safeguards",
+          "meaning": "Mecanismos de protección, garantías o medidas de seguridad."
         },
         {
-          "en": "cornerstone",
-          "es": "piedra angular"
+          "word": "accountability",
+          "meaning": "Responsabilidad, obligación de rendir cuentas ante la ley o la sociedad."
         }
       ],
       "sources": [
         {
-          "name": "The Verge",
-          "bias": "center",
-          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-          "originalTitle": "Google’s Gemini AI code breach is being investigated by the FBI"
-        },
-        {
           "name": "BBC News World",
           "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Google says cutting-edge AI code stolen in Christmas hack"
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "originalTitle": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
         }
       ]
     },
     {
       "id": "vir-1",
       "category": "viral",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/81dd87/cable-submarino-medusa/1024_2000.jpeg",
+      "imageUrl": "https://i.blogs.es/54457b/tom-hermans-9boqxzeeqqm-unsplash/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Información tecnológica de interés general. Explica la infraestructura invisible que sostiene internet, alejándose del sensacionalismo.",
+      "biasAnalysis": "Acontecimiento relevante en la cultura digital y el ecosistema de Internet. Analiza el cierre de una importante biblioteca de acceso libre y contrasta los intereses de la propiedad intelectual con el entrenamiento de modelos de inteligencia artificial.",
       "es": {
-        "headline": "El cable submarino Medusa conectará España con una red de 8.700 kilómetros en 2027",
-        "summary": "Andalucía y Cataluña serán puntos clave para este despliegue de fibra óptica que cruzará el Mediterráneo.",
+        "headline": "El cierre forzoso de Anna's Archive reabre el debate sobre los derechos de autor y el entrenamiento de la IA",
+        "summary": "El buscador educativo pierde el acceso a sus servidores mientras la comunidad internauta denuncia una doble vara de medir frente a las grandes tecnológicas.",
         "fullArticle": [
-          "Aunque tendemos a pensar en internet como algo inalámbrico o satelital, el 98% del tráfico mundial de datos viaja por el fondo del océano. En este contexto, el proyecto Medusa se presenta como una de las infraestructuras más ambiciosas para el sur de Europa, con un cable de 8.700 kilómetros que estará operativo en junio de 2027.",
-          "El cable tendrá cuatro puntos de amarre en España, consolidando a Andalucía y Cataluña como nodos estratégicos de comunicación entre Europa, el norte de África y Oriente Medio. Esta infraestructura permitirá una velocidad de transmisión de datos sin precedentes, reduciendo la latencia y mejorando la conectividad regional.",
-          "El despliegue de Medusa es una respuesta a la creciente demanda de ancho de banda impulsada por el streaming, el teletrabajo y la inteligencia artificial. España se posiciona así como un 'hub' digital fundamental, atrayendo inversiones de grandes tecnológicas que buscan centros de datos con conexiones robustas.",
-          "A diferencia de otros cables propiedad de gigantes como Google o Meta, Medusa es un proyecto de acceso abierto, lo que fomenta la competencia entre operadores y garantiza una mayor resiliencia de la red mediterránea frente a posibles cortes o sabotajes."
+          "La plataforma Anna's Archive, una de las mayores bibliotecas de acceso libre que albergaba millones de libros y artículos académicos descargados por usuarios en todo el mundo, ha anunciado el cese definitivo de sus operaciones tras perder el control de sus servidores centrales.",
+          "El proyecto, que funcionaba como un repositorio distribuido mediante colaboración voluntaria, se encontraba en el punto de mira de las grandes editoriales comerciales por ofrecer contenidos protegidos por derechos de autor sin las pertinentes licencias de distribución.",
+          "El cierre ha desencadenado una intensa controversia en redes sociales. Múltiples analistas del entorno digital señalan la paradoja de bloquear repositorios populares por infracción de derechos, mientras grandes corporaciones de inteligencia artificial utilizan masivamente esas mismas bases de datos para entrenar sus modelos comerciales.",
+          "Este hito marca la consolidación de una red de dos velocidades, donde los usuarios individuales ven restringido el acceso abierto al conocimiento académico mientras las grandes firmas tecnológicas rentabilizan la extracción masiva de datos en la red."
         ],
-        "whatHappened": "Se está instalando un cable submarino gigante que mejorará el internet en España.",
-        "whyItMatters": "Garantiza que nuestra conexión a internet sea más rápida y estable en el futuro.",
-        "perspectives": "Enfoque técnico positivo sobre el desarrollo de infraestructuras en España."
+        "whatHappened": "Anna's Archive ha dejado de funcionar tras perder el acceso a sus servidores principales debido a presiones legales por derechos de autor.",
+        "whyItMatters": "Pone de manifiesto la tensión entre la democratización del acceso a la ciencia y la protección comercial de la propiedad intelectual.",
+        "perspectives": "Los defensores de la cultura libre lamentan la pérdida de la biblioteca digital, mientras la industria editorial defiende la persecución de la piratería masiva."
       },
       "sources": [
         {
           "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
-          "originalTitle": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa"
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/anna-s-archive-ha-desaparecido-internet-su-equipo-ha-perdido-acceso-a-sus-propios-servidores",
+          "originalTitle": "Anna's Archive ha desaparecido de Internet y su equipo ha perdido hasta el acceso a sus propios servidores"
+        },
+        {
+          "name": "Xataka Magnet",
+          "bias": "center",
+          "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
+          "originalTitle": "El cierre de Anna's Archive refrenda el internet de dos velocidades: privilegios para la industria, perjuicios para el individuo"
         }
       ]
     },
@@ -439,26 +433,26 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia curiosa de tendencias. Se basa en la confirmación de un récord oficial, aportando un ángulo humano y local (Valencia).",
+      "biasAnalysis": "Noticia de curiosidad y superación personal plenamente confirmada por la organización Guinness World Records. Sin carga ideológica ni polémica periodística.",
       "es": {
-        "headline": "Dos valencianos baten el récord Guinness tras asistir a 140 conciertos en un año",
-        "summary": "Superan la marca anterior a principios de diciembre y planean seguir hasta finales de enero.",
+        "headline": "Dos amigos de Valencia baten el récord Guinness tras asistir a 140 conciertos durante el año 2026",
+        "summary": "La pareja de melómanos logra la marca mundial de asistencia a eventos musicales en directo tras un intenso recorrido por salas de toda España.",
         "fullArticle": [
-          "Dos amigos de Valencia han logrado inscribir sus nombres en el libro Guinness de los Récords tras una hazaña musical sin precedentes: asistir a 140 conciertos en un solo año. La pareja superó la marca anterior a principios de diciembre, pero su pasión por la música en directo les llevará a seguir sumando eventos hasta finales de enero.",
-          "El reto no solo ha supuesto un esfuerzo económico y logístico considerable, sino también físico. 'Estamos muy contentos, pero muy cansados', han declarado a los medios. Su periplo les ha llevado por salas de toda España, festivales multitudinarios y pequeños recitales acústicos, cubriendo una amplia variedad de géneros.",
-          "Para que el récord sea validado, han tenido que recopilar pruebas exhaustivas de cada asistencia, incluyendo entradas, fotografías en el recinto y testimonios de los organizadores. Este nivel de documentación es requisito indispensable para la organización Guinness.",
-          "La noticia se ha hecho viral en redes sociales, donde muchos usuarios bromean sobre el estado de sus oídos y su cuenta bancaria. Sin embargo, para estos dos valencianos, la experiencia ha sido una forma única de celebrar la cultura tras los años de restricciones en el sector del ocio nocturno."
+          "Dos jóvenes valencianos han logrado inscribir oficialmente sus nombres en el libro Guinness de los récords al completar la asistencia verificada a un total de 140 conciertos de música en directo a lo largo del año 2026.",
+          "El reto comenzó como un proyecto personal entre amigos para apoyar la escena musical local y terminó convirtiéndose en una maratón logística que les ha llevado a desplazarse por salas, festivales y recintos de diversas comunidades autónomas.",
+          "Para certificar la hazaña ante la organización internacional, los participantes debieron registrar comprobantes de entrada, vídeos ininterrumpidos y firmas de los organizadores de cada uno de los espectáculos a los que acudieron.",
+          "Pese a haber rebasado el récord previo a principios de diciembre, ambos aficionados han manifestado su intención de continuar acudiendo a eventos musicales durante las primeras semanas de 2027 para consolidar su registro mundial."
         ],
-        "whatHappened": "Dos amigos de Valencia asistieron a 140 conciertos en un año para batir un récord mundial.",
-        "whyItMatters": "Es una historia de superación personal y pasión por la cultura que resuena en redes sociales.",
-        "perspectives": "Relato optimista y curioso sobre la cultura del ocio en España."
+        "whatHappened": "Dos ciudadanos valencianos han conseguido el récord mundial Guinness asistiendo a 140 conciertos en un solo año civil.",
+        "whyItMatters": "Destaca como una historia de pasión cultural y dedicación que se ha vuelto viral en comunidades musicales.",
+        "perspectives": "Los protagonistas destacan el agotamiento físico pero revalidan su compromiso con la música en directo."
       },
       "sources": [
         {
           "name": "20Minutos Tendencias",
           "bias": "center",
           "url": "https://www.20minutos.es/gonzoo/dos-amigos-baten-un-record-guinness-tras-acudir-140-conciertos-un-ano-estamos-muy-contentos-pero-muy-cansados_7079114_0.html",
-          "originalTitle": "Dos amigos baten un récord Guinness tras acudir a 140 conciertos en un año"
+          "originalTitle": "Dos amigos baten un récord Guinness tras acudir a 140 conciertos en un año: \"Estamos muy contentos, pero muy cansados\""
         }
       ]
     },
@@ -466,89 +460,77 @@
       "id": "gta-1",
       "category": "gtavi",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/c20a88/gta-6-2-/1024_2000.jpeg",
+      "imageUrl": "https://media.vandal.net/m/10/104222/grand-theft-auto-vi-202662412321533_3.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 3,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Noticia legal en el ámbito del entretenimiento. Los medios especializados analizan los documentos judiciales y la postura de Rockstar, manteniendo la neutralidad sobre el posible desenlace del juicio.",
+      "biasAnalysis": "Noticia especializada en la industria del videojuego basada en el análisis de archivos y parches del juego por parte de la comunidad. Fuente primaria verified mediante minería de metadatos.",
       "es": {
-        "headline": "Rockstar Games se defiende ante la demanda de un actor por el uso de su imagen en GTA VI",
-        "summary": "George Anthony Richardson asegura que el personaje 'Boobie Ike' utiliza su rostro sin consentimiento.",
+        "headline": "La comunidad de GTA VI detecta ajustes no documentados en la mecánica de relación de Jason y Lucía",
+        "summary": "Analistas de código descubren que el último parche de Rockstar exige mayor interacción para mantener el nivel de afinidad entre los protagonistas.",
         "fullArticle": [
-          "Rockstar Games se enfrenta a un nuevo desafío legal apenas un mes después del lanzamiento de Grand Theft Auto VI. El actor George Anthony Richardson ha presentado una demanda alegando que la desarrolladora utilizó su apariencia física para el personaje 'Boobie Ike' sin haber obtenido los permisos correspondientes ni ofrecer una compensación justa.",
-          "Según los documentos judiciales que han salido a la luz, Richardson fue contratado originalmente como extra para sesiones de captura de movimiento. Sin embargo, el actor sostiene que su rostro fue escaneado y utilizado para un personaje con mayor peso en la trama de lo acordado inicialmente, lo que constituiría una violación de su contrato.",
-          "Por su parte, Rockstar Games ha defendido que la voz y los rasgos del personaje en cuestión son una amalgama de diferentes fuentes y que la participación de Richardson se limitó a personajes no jugables (NPC). La compañía ha presentado correos electrónicos internos para demostrar que el proceso creativo siguió los cauces legales habituales.",
-          "Este caso recuerda a disputas anteriores sufridas por la saga GTA, como la famosa demanda de Lindsay Lohan contra GTA V, que finalmente fue desestimada. Los expertos legales sugieren que Richardson tendrá que demostrar una similitud inequívoca y un uso comercial no autorizado para que la demanda prospere en los tribunales."
+          "Apenas semanas después del lanzamiento de Grand Theft Auto VI, los miembros más dedicados de la comunidad de jugadores han identificado cambios internos no anunciados en las notas oficiales de la actualización de software 01.003.000.",
+          "Tras examinar los metadatos y archivos del título, diversos creadores de contenido han comprobado que Rockstar Games ha reajustado los multiplicadores de afinidad entre los dos personajes principales, Jason y Lucía.",
+          "La modificación reduce el ritmo con el que aumentan las bonificaciones de relación al realizar actividades secundarias conjuntas, obligando a los usuarios a invertir más tiempo en dinámicas de interacción para conservar los beneficios tácticos en las misiones.",
+          "Aunque Rockstar no ha emitido un comunicado oficial al respecto, las modificaciones en la jugabilidad forman parte de la estrategia habitual de equilibrado de dinámicas en títulos de gran escala tras recopilar datos de millones de usuarios."
         ],
-        "whatHappened": "Un actor demanda a Rockstar alegando que usaron su cara para un personaje de GTA VI sin permiso.",
-        "whyItMatters": "Podría sentar un precedente sobre los derechos de imagen de los actores en la era del escaneo digital.",
-        "perspectives": "El actor reclama derechos de imagen; Rockstar asegura que cumplió el contrato de 'extra'."
+        "whatHappened": "Rockstar habría modificado de forma discreta la dificultad para subir de nivel la afinidad entre los protagonistas de GTA VI.",
+        "whyItMatters": "Muestra cómo el desarrollador continúa ajustando la experiencia de juego de su título estrella mediante parches post-lanzamiento.",
+        "perspectives": "Parte de los usuarios considera que la medida incrementa el realismo, mientras otros jugadores critican la necesidad de dedicar más tiempo de juego reiterativo."
       },
       "sources": [
         {
-          "name": "3DJuegos",
-          "bias": "center",
-          "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/actor-gta-6-demanda-a-rockstar-contrataron-para-ser-extra-asegura-haber-visto-su-cara-donde-no-debia",
-          "originalTitle": "Un actor de GTA 6 demanda a Rockstar"
-        },
-        {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026364016/los-creadores-de-gta-6-defienden-que-la-voz-del-actor-que-demanda-a-rockstar-solo-se-ha-usado-en-npc/",
-          "originalTitle": "Los creadores de GTA 6 defienden que la voz del actor que demanda a Rockstar solo se ha usado en NPC"
+          "url": "https://vandal.elespanol.com/noticia/2026364026/los-fans-de-gta-6-sospechan-que-rockstar-ha-empeorado-en-secreto-el-sistema-de-relacion-de-jason-y-lucia/",
+          "originalTitle": "Los fans de GTA 6 sospechan que Rockstar ha empeorado en secreto el sistema de relacin de Jason y Luca"
         },
         {
           "name": "IGN Games",
           "bias": "center",
-          "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
-          "originalTitle": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness"
+          "url": "https://www.ign.com/articles/relationship-level-patch-gta-6",
+          "originalTitle": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch"
         }
       ]
     },
     {
       "id": "gta-2",
       "category": "gtavi",
-      "importance": 3,
-      "readMinutes": 2,
+      "importance": 4,
+      "readMinutes": 3,
       "bilingual": false,
-      "verdict": "viral_sin_confirmar",
-      "imageUrl": "https://assets-prd.ignimgs.com/2026/12/30/gtavi-16-1798633158366.jpg",
+      "verdict": "contrastado",
+      "imageUrl": "https://media.vandal.net/m/12-2026/30/2026123017411130_1.jpg",
       "biasDistribution": {
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis de metadatos y especulación de la comunidad. Aunque basado en cambios reales del código, las conclusiones sobre futuros DLC son interpretativas.",
+      "biasAnalysis": "Filtración técnica respaldada por archivos de controladores oficializados por fabricantes de hardware. Reporte periodístico riguroso sobre componentes tecnológicos de futura generación.",
       "es": {
-        "headline": "Los jugadores de GTA VI detectan cambios en las mecánicas de relación tras el último parche",
-        "summary": "La comunidad especula con futuros contenidos adicionales tras analizar el código y las zonas recortadas del mapa.",
+        "headline": "Hallan referencias al procesador gráfico de la futura PS6 en los últimos controladores de AMD",
+        "summary": "La inspección del código de los drivers RDNA 5 desvela identificadores asociados a las arquitecturas de las próximas consolas de sobremesa y portátil.",
         "fullArticle": [
-          "La comunidad de jugadores de Grand Theft Auto VI ha detectado cambios sutiles pero significativos tras la instalación del parche 01.003.000. Según análisis de metadatos realizados por cuentas especializadas, Rockstar habría ajustado la dificultad para mantener el nivel de relación entre los protagonistas, Jason y Lucía.",
-          "Este ajuste, que no fue mencionado en las notas oficiales del parche, ha generado debate entre los fans. Algunos sugieren que Rockstar busca incentivar una mayor interacción con las actividades secundarias del juego, mientras que otros lo ven como un equilibrio necesario para la progresión a largo plazo.",
-          "Paralelamente, un grupo de usuarios ha comenzado a cartografiar zonas del mapa que parecen contener 'contenido recortado'. Estas áreas, que incluyen pueblos y mecánicas a medio terminar, han disparado las teorías sobre futuros DLC (contenidos descargables) para un solo jugador, algo que Rockstar no ofreció en su anterior entrega.",
-          "Aunque Rockstar Games admitió en noviembre que algunas zonas del mapa quedaron sin utilizar para optimizar el lanzamiento, la precisión de los nuevos mapas creados por fans sugiere que el estudio podría estar guardando expansiones territoriales para 2027 o 2028, siguiendo el modelo de éxito de sus juegos anteriores."
+          "Especialistas en hardware han descubierto referencias directas al desarrollo de los semiconductores de la próxima generación de consolas PlayStation al analizar la última actualización de controladores gráficos de la compañía AMD.",
+          "Las líneas de código halladas en los drivers para Windows vinculados a la arquitectura RDNA 5 contienen identificadores específicos que la industria asocia con el SoC (sistema en chip) destinado a impulsar la futura PlayStation 6.",
+          "Las filtraciones no solo confirman el estado avanzado del diseño del procesador principal de sobremesa, sino que también incluyen nomenclaturas vinculadas a una variante optimizada para dispositivos portátiles de alta eficiencia energética.",
+          "Este hallazgo confirma que Sony y AMD continúan avanzando en el ciclo de diseño del nuevo ecosistema de consolas, cuya fase de prototipado se sitúa en un estadio clave dentro de la hoja de ruta de la industria tecnológica."
         ],
-        "whatHappened": "Un nuevo parche de GTA VI ha cambiado mecánicas de juego y los fans creen haber encontrado pistas de futuros DLC.",
-        "whyItMatters": "Mantiene el interés activo en el juego más importante de la década y anticipa su evolución.",
-        "perspectives": "Los fans están entusiasmados con posibles expansiones; Rockstar guarda silencio oficial."
+        "whatHappened": "Aparecen datos en el código de AMD que apuntan al desarrollo avanzado de los chips de PlayStation 6.",
+        "whyItMatters": "Anticipa la dirección técnica y la continuidad de la alianza estratégica entre Sony y AMD para la siguiente generación de consolas.",
+        "perspectives": "Analistas del sector destacan el avance tecnológico mientras Sony evita comentar filtraciones sobre productos no anunciados."
       },
       "sources": [
         {
-          "name": "IGN Games",
-          "bias": "center",
-          "url": "https://www.ign.com/articles/relationship-level-patch-gta-6",
-          "originalTitle": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level"
-        },
-        {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026364020/los-fans-de-gta-6-especulan-con-proximos-dlc-para-un-jugador-a-partir-del-contenido-recortado-por-rockstar/",
-          "originalTitle": "Los fans de GTA 6 especulan con próximos DLC para un jugador"
+          "url": "https://vandal.elespanol.com/noticia/2026364030/el-chip-de-ps6-estaria-en-un-estado-avanzado-del-desarrollo-descubren-referencias-en-el-ultimo-driver-de-amd/",
+          "originalTitle": "El chip de PS6 estara en un estado avanzado del desarrollo: descubren referencias en el ltimo driver de AMD"
         }
       ]
     },
@@ -556,7 +538,43 @@
       "id": "tec-1",
       "category": "tecnologia",
       "importance": 4,
-      "readMinutes": 2,
+      "readMinutes": 3,
+      "bilingual": false,
+      "verdict": "contrastado",
+      "imageUrl": "https://i.blogs.es/34f70a/mn5-jpg/1024_2000.jpeg",
+      "biasDistribution": {
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Noticia económica e industrial formalmente confirmada. Muestra el posicionamiento estratégico de España en la infraestructura europea de supercomputación e IA.",
+      "es": {
+        "headline": "Tarragona albergará la candidatura de España para la gigafactoría de inteligencia artificial europea",
+        "summary": "El proyecto se ubicará en Móra la Nova para competir formalmente por la gran infraestructura de supercomputación financiada por la Unión Europea.",
+        "fullArticle": [
+          "El consorcio impulsor de la candidatura española para albergar una de las grandes gigafactorías de inteligencia artificial promotoras de la Unión Europea ha confirmado formalmente la elección de Móra la Nova, en la provincia de Tarragona, como sede oficial de la propuesta.",
+          "La presentación del proyecto se formalizó ante los organismos europeos al límite del plazo regulatorio. La ubicación seleccionada cuenta con la infraestructura eléctrica y de conectividad de datos necesaria para soportar los exigentes requerimientos de consumo energéticos de un centro de datos de esta envergadura.",
+          "De ser seleccionada por las autoridades europeas, la instalación albergará clústeres de supercomputación dedicados al entrenamiento de modelos avanzados de aprendizaje profundo de acceso para investigadores y empresas de todo el continente.",
+          "La candidatura representa una oportunidad para atraer inversiones millonarias en el sector tecnológico nacional y consolidar la posición de España dentro del mapa estratégico de soberanía digital de la Unión Europea."
+        ],
+        "whatHappened": "España ha registrado la candidatura de Tarragona para construir una gigafactoría de inteligencia artificial financiada por la UE.",
+        "whyItMatters": "Podría convertir a la región en un polo de desarrollo industrial tecnológico y atracción de talento científico de primer orden.",
+        "perspectives": "Las administraciones promotoras destacan las ventajas logísticas de la sede mientras la decisión final depende de la evaluación técnica de Bruselas."
+      },
+      "sources": [
+        {
+          "name": "Xataka",
+          "bias": "center",
+          "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+          "originalTitle": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona"
+        }
+      ]
+    },
+    {
+      "id": "tec-2",
+      "category": "tecnologia",
+      "importance": 3,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://i.blogs.es/cb444f/john-cameron-2f0x4cdjseo-unsplash/1024_2000.jpeg",
@@ -565,19 +583,19 @@
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia económica y tecnológica basada en datos macroeconómicos oficiales. Refleja el éxito de un sector industrial específico en España.",
+      "biasAnalysis": "Dato industrial basado en el Estudio Macroeconómico del Sector Eólico. Información contrastada de carácter macroeconómico sobre la capacidad manufacturera española.",
       "es": {
-        "headline": "España se consolida como el cuarto exportador mundial de aerogeneradores",
-        "summary": "La industria nacional ya compite directamente con potencias como China, Alemania y Dinamarca.",
+        "headline": "España se consolida como el cuarto mayor exportador mundial de aerogeneradores eólicos",
+        "summary": "La industria eólica nacional tan solo es superada por China, Alemania y Dinamarca en la fabricación de tecnología de generación limpia.",
         "fullArticle": [
-          "España ha logrado un hito histórico en su sector industrial al convertirse en el cuarto mayor exportador de aerogeneradores del mundo. Según el último Estudio Macroeconómico del Impacto del Sector Eólico, nuestro país solo es superado en este ámbito por gigantes como China, Alemania y Dinamarca.",
-          "Este éxito se debe a una cadena de suministro robusta y a la capacidad de fabricar tecnología puntera que es demandada en mercados internacionales. La exportación de estos equipos no solo genera miles de empleos cualificados, sino que también posiciona a España como un actor clave en la transición energética global.",
-          "El informe destaca que la industria eólica española ha sabido adaptarse a los retos logísticos y de costes, manteniendo una competitividad alta frente a los subsidios masivos de otros mercados. Las fábricas españolas están produciendo componentes críticos, desde palas de gran tamaño hasta sistemas de control inteligente.",
-          "Este posicionamiento estratégico es fundamental para los objetivos de descarbonización de la Unión Europea. Con la mirada puesta en 2030, el sector eólico español espera seguir creciendo, apoyado en la innovación tecnológica y en la apertura de nuevos mercados en América Latina y el sudeste asiático."
+          "España se ha afianzado como una potencia industrial global en el sector de las energías renovables al situarse como el cuarto exportador mundial de aerogeneradores y componentes eólicos, según los datos del último informe del sector.",
+          "La capacidad productiva de las plantas instaladas en territorio español únicamente es superada a escala global por los sectores manufactureros de China, Alemania y Dinamarca, exportando turbinas y equipos de alta tecnología a mercados de los cinco continentes.",
+          "El desarrollo de una cadena de suministro propia ha permitido a la industria nacional mantener altos niveles de competitividad pese a la presión de los costes de las materias primas y los cambios de modelo en las subastas internacionales.",
+          "El informe resalta que la fortaleza exportadora eólica contribuye decisivamente a la balanza comercial tecnológica española y apuntala los objetivos de transición energética marcados para la presente década."
         ],
-        "whatHappened": "España es ahora el cuarto país que más tecnología eólica exporta en todo el mundo.",
-        "whyItMatters": "Demuestra que España puede ser una potencia tecnológica e industrial, no solo turística.",
-        "perspectives": "Orgullo industrial y optimismo económico en el sector de las renovables."
+        "whatHappened": "El tejido industrial español alcanza la cuarta posición mundial en exportación de aerogeneradores y tecnología eólica.",
+        "whyItMatters": "Demuestra la solidez y competitividad de la industria manufacturera limpia española en el mercado global.",
+        "perspectives": "La patronal eólica pone en valor el impulso tecnológico mientras reclama seguridad jurídica para sostener las inversiones futuras."
       },
       "sources": [
         {
@@ -589,85 +607,44 @@
       ]
     },
     {
-      "id": "tec-2",
-      "category": "tecnologia",
-      "importance": 4,
-      "readMinutes": 2,
-      "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/bd3cae/caminata-espacial-anil-menon/1024_2000.jpeg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Crónica de actualidad científica y espacial. Se basa en comunicados oficiales de la NASA sobre operaciones críticas en la EEI.",
-      "es": {
-        "headline": "La NASA completa con éxito tres caminatas espaciales para reparar la refrigeración de la EEI",
-        "summary": "Los astronautas trabajaron durante las Navidades para solucionar un fallo que obligó a apagar equipos científicos.",
-        "fullArticle": [
-          "La Estación Espacial Internacional (EEI) vuelve a operar a pleno rendimiento tras una serie de reparaciones críticas realizadas en plena Navidad. La NASA tuvo que programar tres caminatas espaciales de emergencia para solucionar un problema persistente en el sistema de refrigeración externa.",
-          "El fallo había obligado a los astronautas a apagar varios instrumentos científicos y sistemas no esenciales para evitar el sobrecalentamiento de la estación. Dos astronautas realizaron las salidas al exterior, enfrentándose a las dificultades técnicas de manipular conductos de amoníaco en condiciones de microgravedad.",
-          "Finalmente, la tercera caminata espacial completada ayer confirmó que todas las fugas han sido selladas y que el flujo de refrigerante es estable. La NASA ha elogiado la rapidez y precisión de la tripulación, que tuvo que sacrificar sus días de descanso festivo para garantizar la seguridad de la plataforma orbital.",
-          "Con la refrigeración restaurada, la EEI se prepara ahora para recibir una nueva cápsula de suministros en enero. Este incidente subraya la complejidad de mantener una infraestructura que lleva más de dos décadas en el espacio y que requiere un mantenimiento constante frente al desgaste y los impactos de micrometeoritos."
-        ],
-        "whatHappened": "Astronautas de la NASA repararon el sistema de refrigeración de la EEI tras tres salidas al espacio.",
-        "whyItMatters": "Garantiza la continuidad de la investigación científica y la seguridad de los astronautas en el espacio.",
-        "perspectives": "Reconocimiento al esfuerzo técnico y humano en condiciones extremas."
-      },
-      "sources": [
-        {
-          "name": "Xataka",
-          "bias": "center",
-          "url": "https://www.xataka.com/espacio/nasa-ha-tenido-que-salir-al-espacio-tres-veces-plena-navidad-para-arreglar-refrigeracion-eei-suerte-todo-se-ha-solucionado-completo",
-          "originalTitle": "La NASA ha tenido que salir al espacio tres veces en plena Navidad para arreglar la refrigeración de la EEI"
-        }
-      ]
-    },
-    {
       "id": "dep-1",
       "category": "deportes",
       "importance": 3,
-      "readMinutes": 1,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/TQQSUKGF4NBT3PBCXWW6I5VACQ.jpg?auth=235cf367b121cfa6c7d6f830d80ce78796fa5ded8dba8232edc6d76282b54576",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/DNNTDTWSM5CR3EZSE5LY64MXEM.JPG?auth=06794d0a021b47e0875e3b02dd3ba2a989ceeb1fa22e8b8aab5e3f47bb6cb7d7",
       "biasDistribution": {
         "left": 0,
-        "center": 3,
+        "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Resumen deportivo del día. Combina resultados de baloncesto con una noticia trágica del fútbol internacional, manteniendo un tono informativo y respetuoso.",
+      "biasAnalysis": "Resumen deportivo del día. Información verificada basada en los resultados de competiciones oficiales de fútbol y baloncesto.",
       "es": {
-        "headline": "Crisis en el Real Madrid de baloncesto y luto en Brasil por la muerte del portero del Santos",
-        "summary": "El equipo blanco sufre una dura derrota en Euroliga mientras el fútbol brasileño llora la pérdida de Diógenes Vinicius.",
+        "headline": "El Real Madrid planifica la remontada liguera mientras el Barça de baloncesto sufre en la Euroliga",
+        "summary": "El cuerpo técnico blanco prepara el asalto al liderato en el inicio de 2027, mientras Sekulic queda en situación crítica tras caer en Estambul.",
         "fullArticle": [
-          "El Real Madrid de baloncesto atraviesa uno de sus momentos más complicados de la temporada tras caer derrotado ante el Dubai BC en la Euroliga. El equipo dirigido por Pedro Martínez mostró una imagen de impotencia que aleja sus posibilidades de conseguir el factor cancha en los cuartos de final, marcando su peor ritmo en una fase regular en años. Sergio Llull fue muy crítico al término del encuentro, señalando la falta de preparación mental del grupo.",
-          "Por otro lado, el mundo del fútbol está conmocionado por la tragedia ocurrida en Brasil. Diógenes Vinicius, portero del Santos y compañero de Neymar, ha sido hallado sin vida tras un accidente marítimo. En el percance también fallecieron su madre, su hijo y la niñera de la familia, provocando una ola de mensajes de condolencia desde todos los rincones del deporte internacional.",
-          "En el mercado de fichajes de fútbol, el centrocampista Rodri ha generado expectación con sus declaraciones sobre su llegada al FC Barcelona, asegurando que viene a dar el 'empujón definitivo' para conquistar la Champions League. Mientras tanto, en el Atlético de Madrid, se celebran los 15 años de Diego Simeone al frente del banquillo, destacando la estabilidad histórica que el técnico argentino ha aportado al club colchonero."
+          "El Real Madrid despide el año preparando una estrategia intensiva para recortar la desventaja de ocho puntos que le separa del FC Barcelona en la cabeza de LaLiga, confiando en la recuperación de efectivos clave para el tramo decisivo de la temporada.",
+          "En el plano internacional, el Liverpool completó una vibrante remontada ante el Aston Villa tras la expulsión de Mings, consolidando su ventaja en la Premier League en una jornada en la que el Arsenal doblegó al Fulham de Álvaro Arbeloa.",
+          "En la Euroliga de baloncesto, el FC Barcelona sufrió un severo tropiezo tras caer derrotado de forma abultada ante el Anadolu Efes (101-75) en Estambul. El resultado deja al técnico azulgrana, Sekulic, al borde de la destitución tras una floja imagen del equipo.",
+          "Los clubes apuran además las últimas horas previas a la apertura formal del mercado invernal de fichajes para ultimar las incorporaciones con las que reforzar sus plantillas a partir del mes de enero."
         ],
-        "whatHappened": "Derrota crítica del Madrid en basket y fallecimiento trágico de un portero en Brasil.",
-        "whyItMatters": "Refleja la actualidad competitiva y el impacto humano en el deporte de élite.",
-        "perspectives": "Preocupación por el rendimiento del Madrid y solidaridad global con el Santos."
+        "whatHappened": "El Real Madrid planifica su estrategia en LaLiga mientras el Barça de baloncesto sufre una dura derrota europea.",
+        "whyItMatters": "Marca el pulso competitivo de los grandes clubes españoles a las puertas del inicio del nuevo año deportivo.",
+        "perspectives": "Los análisis técnicos se debaten entre la viabilidad de la remontada madridista en fútbol y la inminente toma de decisiones en el banquillo azulgrana de baloncesto."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/baloncesto/euroliga/un-real-madrid-en-horas-muy-bajas-f202612-n/",
-          "originalTitle": "Un Real Madrid en horas muy bajas"
+          "url": "https://as.com/futbol/primera/operacion-remontada-f202612-n/",
+          "originalTitle": "Operación Remontada"
         },
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/futbol/internacional/drama-en-brasil-el-portero-de-santos-desaparece-en-el-mar-f202612-n/",
-          "originalTitle": "Drama en Brasil: encuentran sin vida al portero de Santos"
-        },
-        {
-          "name": "Marca",
-          "bias": "center",
-          "url": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
-          "originalTitle": "Rodri: 'Vengo a dar un empujón que sirva para ganar la Champions'"
+          "url": "https://as.com/baloncesto/euroliga/sekulic-se-quema-en-el-bosforo-f202612-n/",
+          "originalTitle": "Sekulic se quema en el Bósforo"
         }
       ]
     }
