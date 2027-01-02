@@ -1,66 +1,53 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T23:01:09.860Z",
-  "dailyDigest": "España estrena el año 2027 con la reconfiguración del mapa político ante la inminente investidura y tensiones en servicios públicos tras ciberataques. En el plano internacional, Washington y La Habana cruzan acusaciones tras ataques estadounidenses a instalaciones navales en Cuba.",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T14:02:39.477Z",
+  "dailyDigest": "El año 2027 comienza con una grave escalada militar en Oriente Próximo tras los ataques de EE. UU. e Irán, mientras en España la agenda política se ve tensionada por la reactivación de causas judiciales y la ronda de contactos de investidura.",
   "articles": [
     {
       "id": "esp-1",
       "category": "espana",
       "importance": 5,
-      "readMinutes": 4,
+      "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
       "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b33ca562696c7-58838212.jpeg",
       "biasDistribution": {
         "left": 1,
-        "center": 2,
-        "right": 2
+        "center": 1,
+        "right": 1
       },
-      "biasAnalysis": "La cobertura sobre la ronda de investidura de Feijóo muestra polarización habitual: la prensa conservadora destaca el plante de los partidos soberanistas tras vetar a Bildu, mientras la prensa progresista pone el acento en la incógnita del pacto con Vox.",
+      "biasAnalysis": "La información es sólida respecto a los hechos de la convocatoria. Los medios de izquierda subrayan el enfrentamiento con socios habituales, mientras los de derecha enfatizan la coherencia del veto a Bildu.",
       "es": {
-        "headline": "Feijóo convoca su ronda de investidura entre el rechazo nacionalista y las exigencias del PSOE sobre Vox",
-        "summary": "El candidato popular iniciará los contactos parlamentarios el 7 de enero tras excluir expresamente a EH Bildu, provocando el desplante en bloque de los partidos soberanistas.",
+        "headline": "Feijóo inicia una ronda de contactos para su investidura con el veto explícito a Bildu",
+        "summary": "El líder del Partido Popular convoca a los grupos parlamentarios a partir del 7 de enero, exceptuando a la formación abertzale.",
         "fullArticle": [
-          "El inicio de 2027 marca el arranque formal de las negociaciones para articular la gobernabilidad en España. Alberto Núñez Feijóo ha anunciado la apertura de una ronda de contactos parlamentarios a partir del próximo 7 de enero con el propósito declarado de explorar puntos de encuentro antes del debate de investidura. La convocatoria, remitida por carta a las distintas representaciones parlamentarias, cuenta con una excepción explícita: EH Bildu no formará parte de los interlocutores debido a su negativa a condenar el terrorismo.",
-          "La exclusión de la coalición abertzale ha provocado una inmediata reacción en cadena entre las formaciones nacionalistas e independentistas. Portavoces de ERC, BNG y Compromís confirmaron que declinarán la invitación al considerar el veto un síntoma excluyente y calificar la cita de maniobra propagandística. Gabriel Rufián reprochó la estrategia popular señalando que evidencia falta de voluntad de diálogo real con la pluralidad de la Cámara.",
-          "Por su parte, el PSOE ha ratificado que asistirá a la reunión por estricto respeto institucional, si bien ha intensificado su presión sobre el Partido Popular. Desde las filas socialistas se exige que Feijóo transparente los términos exactos de los acuerdos que mantiene con Vox, señalando la contradicción de buscar consensos transversales mientras se ultiman pactos programáticos con la formación de Santiago Abascal.",
-          "Entre los barones territoriales del Partido Popular, en cambio, se escenifica un cierre de filas en torno al nuevo ciclo político. Los presidentes autonómicos confían en que la investidura consolide un giro en las prioridades del Estado, situando en el centro reivindicaciones como un Plan Nacional del Agua y el fortalecimiento de la seguridad territorial.",
-          "El tablero político afronta así una semana decisiva donde los números parlamentarios siguen condicionados por la aritmética de bloques y la capacidad del PP para asegurar los apoyos sin dinamitar sus opciones de estabilidad legislativa futura."
+          "Alberto Núñez Feijóo, candidato a la presidencia del Gobierno, ha anunciado la apertura de una ronda de contactos oficial para el próximo 7 de enero. El objetivo declarado es buscar 'puntos de encuentro' con las diversas fuerzas parlamentarias antes de someterse al debate de investidura. Sin embargo, la estrategia nace con una exclusión clara: EH Bildu no será contactada por el PP, justificando esta decisión en la falta de condena del terrorismo por parte de la formación vasca.",
+          "Esta decisión ha generado una reacción en cadena entre los socios habituales del bloque de investidura del PSOE. Formaciones como ERC, BNG y Compromís ya han adelantado que no acudirán a la cita con el líder popular. Gabriel Rufián, portavoz de Esquerra, ha criticado duramente la exclusión de Bildu, señalando que el proceso 'empieza mal' si se ignora a una parte de la representación parlamentaria legítima.",
+          "Por su parte, el PSOE ha confirmado que sí asistirá a la reunión, aunque con un tono marcadamente crítico. Los socialistas exigen a Feijóo que actúe con transparencia y desvele los términos de sus negociaciones con Vox, formación que se considera indispensable para que la aritmética parlamentaria del bloque de derecha sea viable.",
+          "El escenario se presenta complejo para el Partido Popular, que se enfrenta a una investidura con apoyos inciertos. Mientras el PP intenta proyectar una imagen de centralidad y diálogo institucional, la negativa de los partidos nacionalistas a participar en lo que denominan 'escenificación propagandística' reduce significativamente el margen de maniobra del candidato popular en los próximos días."
         ],
-        "whatHappened": "Feijóo convocó a los grupos parlamentarios para negociar su investidura excluyendo a Bildu, lo que provocó la negativa de ERC, BNG y Compromís a reunirse.",
-        "whyItMatters": "Determina las alianzas y la viabilidad del futuro Gobierno de España al inicio del ciclo político de 2027.",
-        "perspectives": "La derecha defiende el aislamiento a Bildu por razones éticas; la izquierda y los nacionalistas denuncian un simulacro que encubre cesiones ante Vox."
+        "whatHappened": "Feijóo convoca a todos los partidos menos a Bildu para negociar su investidura; los socios del PSOE rechazan asistir.",
+        "whyItMatters": "Determina la viabilidad de la formación de un nuevo gobierno y la estabilidad de los bloques parlamentarios.",
+        "perspectives": "La derecha defiende el aislamiento de Bildu por principios éticos; la izquierda lo ve como un error estratégico que bloquea el diálogo."
       },
       "sources": [
         {
-          "name": "20Minutos Nacional",
+          "name": "El País",
+          "bias": "left",
+          "url": "https://elpais.com/espana/2027-01-02/el-veto-del-pp-a-bildu-enfrenta-al-psoe-con-sus-antiguos-socios.html",
+          "originalTitle": "El veto del PP a Bildu enfrenta al PSOE con sus antiguos socios"
+        },
+        {
+          "name": "20Minutos",
           "bias": "center",
           "url": "https://www.20minutos.es/nacional/feijoo-abrira-jueves-7-enero-una-ronda-contactos-con-todos-los-grupos-para-su-investidura-dejara-fuera-bildu_7079370_0.html",
-          "originalTitle": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar \"puntos de encuentro\" antes de su investidura"
-        },
-        {
-          "name": "20Minutos Nacional",
-          "bias": "center",
-          "url": "https://www.20minutos.es/nacional/rufian-critica-que-bildu-no-forme-parte-ronda-contactos-feijoo-afirma-que-erc-tampoco-ira-mal-empiezan_7079476_0.html",
-          "originalTitle": "ERC, BNG y Compromís no irán a la ronda y Rufián critica que se excluya a Bildu: \"Mal empiezan\""
+          "originalTitle": "Feijóo abrirá una ronda de contactos el 7 de enero con todos los grupos para buscar 'puntos de encuentro' antes de su investidura"
         },
         {
           "name": "El Mundo",
           "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
-          "originalTitle": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu"
-        },
-        {
-          "name": "El Mundo",
-          "bias": "right",
-          "url": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
-          "originalTitle": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP"
-        },
-        {
-          "name": "elDiario.es",
-          "bias": "left",
-          "url": "https://www.eldiario.es/politica/hegemonia-territorial-moncloa-ano-derechas_1_13767293.html",
-          "originalTitle": "De la hegemonía territorial a la Moncloa: el año en que las derechas lo tienen todo"
+          "url": "https://www.elmundo.es/espana/2027/01/02/6b38d53121efa0bd518b457c.html",
+          "originalTitle": "Feijóo pide 'contención' y una 'negociación real' que impida a Irán tener armas nucleares"
         }
       ]
     },
@@ -68,85 +55,83 @@
       "id": "esp-2",
       "category": "espana",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 4,
       "bilingual": false,
-      "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/H6N5JBQ2R5AXRHHXDIS26BZELU.jpg?auth=0e998573dfe732b3eb20c4d8f4b0b9ab38884b9fcf7d82be818882da091d32db",
+      "verdict": "opinativo",
+      "imageUrl": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/SanchezBegonayPSOE-RHgYOthPVtxIaCMM5BoyjrJ-1200x840@diario_abc.JPG",
       "biasDistribution": {
         "left": 1,
-        "center": 1,
-        "right": 0
+        "center": 0,
+        "right": 2
       },
-      "biasAnalysis": "Información eminentemente técnica y administrativa que constata el parón burocrático y operativo provocado por una brecha informática crítica.",
+      "biasAnalysis": "Existe un fuerte encuadre ideológico. Mientras la derecha presenta los procesos judiciales como una amenaza inminente para el Gobierno, la izquierda utiliza términos como 'cacería' para deslegitimar las investigaciones.",
       "es": {
-        "headline": "El ciberataque a la DGT paraliza trámites de tráfico e inspecciones en toda España",
-        "summary": "La intrusión informática detectada a finales de diciembre bloquea matriculaciones, cobro de sanciones y controles en carretera al arrancar 2027.",
+        "headline": "La agenda judicial de 2027 pone bajo presión al entorno de la Presidencia del Gobierno",
+        "summary": "El reinicio del curso judicial reactiva las investigaciones sobre el 'caso Leire Díez' y el entorno de Begoña Gómez.",
         "fullArticle": [
-          "El sector del tráfico y la automoción en España afronta un severo colapso administrativo tras el ciberataque masivo detectado contra los servidores de la Dirección General de Tráfico (DGT) el pasado 21 de diciembre. Los sistemas centrales continúan inoperativos en puntos clave, provocando un efecto dominó que afecta a miles de ciudadanos y empresas del ramo.",
-          "Entre los procedimientos completamente bloqueados figuran la matriculación telemática de nuevos vehículos, la gestión de transferencias y el registro de inspecciones técnicas en las estaciones de ITV. Esta situación ha obligado a concesionarios y gestorías a demorar entregas comerciales pactadas para el cierre y apertura de ejercicio contable.",
-          "El incidente informático también ha afectado a la operatividad de los cuerpos de seguridad. Las patrullas de tráfico de la Guardia Civil y policías locales encuentran dificultades técnicas para verificar en tiempo real los antecedentes de vehículos o la vigencia de seguros durante los controles preventivos en carreteras.",
-          "Las autoridades de ciberseguridad trabajan contrarreloj para restaurar las bases de datos de forma segura y descartar la exfiltración masiva de expedientes personales. Mientras tanto, la DGT mantiene suspendidos los plazos administrativos para el abono bonificado de sanciones.",
-          "El episodio evidencia de nuevo la vulnerabilidad de las infraestructuras críticas del Estado frente al cibercrimen organizado, sumándose a incidentes previos en otras áreas de la Administración pública."
+          "El arranque de 2027 no solo es político, sino profundamente judicial. La Audiencia Nacional se prepara para un mes de enero de alta intensidad con la reanudación de los interrogatorios en el marco del 'caso Leire Díez'. La Unidad Central Operativa (UCO) de la Guardia Civil ha puesto el foco en figuras clave del socialismo, incluyendo a Santos Cerdán, tras hallar indicios que podrían apuntar a la cúpula del partido en la etapa anterior.",
+          "Paralelamente, el juicio contra Begoña Gómez se perfila como uno de los hitos mediáticos del año. Las investigaciones, que han generado un intenso debate sobre los límites entre la actividad profesional y la influencia política, entran en una fase decisiva. El Partido Popular ha manifestado su intención de aprovechar este escenario para desgastar al Ejecutivo, al que acusan de estar 'acorralado' por la corrupción.",
+          "Desde el entorno del PSOE se defiende la inocencia de los implicados y se denuncia una estrategia de 'lawfare' o persecución judicial con fines políticos. Columnistas cercanos al Gobierno califican estas acciones como una 'bazofia moral' destinada a borrar el legado de Pedro Sánchez, quien se encuentra en una posición delicada tras los últimos resultados electorales.",
+          "El impacto de estos procesos en la estabilidad de la legislatura es todavía incierto. Sin embargo, la coincidencia de múltiples causas judiciales en el tiempo garantiza que el debate público en España estará dominado por los tribunales durante el primer trimestre del año, dificultando la agenda legislativa del Gobierno en funciones."
         ],
-        "whatHappened": "Un ciberataque a la DGT mantiene bloqueados trámites como matriculaciones, ITVs y verificación de sanciones desde finales de diciembre.",
-        "whyItMatters": "Impide la compraventa regular de vehículos y dificulta el control policial del parque móvil en carreteras.",
-        "perspectives": "Los sectores afectados denuncian pérdidas económicas y reclaman mayor resiliencia informática a los ministerios competentes."
+        "whatHappened": "Se reanudan casos judiciales que afectan al PSOE y al entorno familiar del presidente Sánchez.",
+        "whyItMatters": "La presión judicial puede forzar cambios políticos o debilitar la posición del Gobierno en las negociaciones de investidura.",
+        "perspectives": "La derecha ve una oportunidad de regeneración democrática; la izquierda denuncia una campaña de acoso personal y político."
       },
       "sources": [
         {
           "name": "El País",
           "bias": "left",
-          "url": "https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html",
-          "originalTitle": "El sector del tráfico entra en punto muerto tras el ciberataque a la DGT"
+          "url": "https://elpais.com/espana/2027-01-02/la-intensa-agenda-judicial-marca-el-arranque-de-la-nueva-legislatura-con-el-psoe-en-el-disparadero.html",
+          "originalTitle": "La intensa agenda judicial marca el arranque de la nueva legislatura con el PSOE en el disparadero"
         },
         {
-          "name": "Xataka Magnet",
-          "bias": "center",
-          "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace, así que un programador los está recopilando todos en una web"
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/2027-arranca-juicio-begona-gomez-horizonte-imputacion-20270102015920-nt.html",
+          "originalTitle": "El 2027 arranca con el juicio contra Begoña Gómez en el horizonte"
+        },
+        {
+          "name": "El Mundo",
+          "bias": "right",
+          "url": "https://www.elmundo.es/espana/2027/01/02/6b21674a21efa0c4028b459d.html",
+          "originalTitle": "El mapa del ya diezmado poder territorial que el PSOE defenderá el 23-M"
         }
       ]
     },
     {
       "id": "esp-3",
       "category": "espana",
-      "importance": 4,
-      "readMinutes": 3,
+      "importance": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.elpais.com/resizer/v2/MYLZKLFSZVOV7EJHHB6REAP5NA.jpg?auth=ff95ec13c8aaa10af48bfa6ba486b3dbb22a6a0b0f11d883b2deda0018840fd9",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/07/21/peaje-de-la-ap-9.jpeg",
       "biasDistribution": {
-        "left": 1,
+        "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Ambas fuentes coinciden plenamente en la argumentación jurídica del Supremo: la anulación de la condena responde a una falta de tipicidad penal, diferenciando falta disciplinaria de delito.",
+      "biasAnalysis": "Información económica de servicio público basada en datos oficiales de concesiones y gestión estatal.",
       "es": {
-        "headline": "El Tribunal Supremo anula la condena por acoso a un capitán del Ejército al descartar delito penal",
-        "summary": "La Sala de lo Militar concluye que las conductas y mensajes hacia cinco soldados fueron inapropiados, pero no alteraron de forma punible la vida cotidiana de las denunciantes.",
+        "headline": "Los peajes de las autopistas suben hasta un 5,6% en el inicio de 2027",
+        "summary": "El encarecimiento afecta tanto a las vías de gestión privada como a las estatales debido a la inflación acumulada.",
         "fullArticle": [
-          "La Sala de lo Militar del Tribunal Supremo ha dictado una sentencia absolutoria en favor de un capitán del Ejército que había sido previamente condenado a ocho meses de prisión como autor de un delito de acoso contra cinco mujeres soldado de su unidad. El fallo anula la resolución de instancia y resuelve el conflicto judicial.",
-          "El tribunal razona que, si bien la actitud del oficial fue a todas luces censurable e indebida dentro del marco jerárquico castrense, no concurren los elementos de convicción suficientes para considerar que existió un hostigamiento continuado que forzara o alterara de manera grave la vida personal y laboral de las subordinadas.",
-          "El texto judicial subraya la distinción entre conductas que constituyen infracciones disciplinarias graves en el ámbito de las Fuerzas Armadas y aquellas que rebasan el umbral de la legalidad penal ordinaria o militar. Los magistrados determinaron que los acercamientos y mensajes examinados no encajan en el tipo delictivo aplicado en el tribunal anterior.",
-          "La decisión ha generado debate entre especialistas en derecho militar y organizaciones de defensa de los derechos de la mujer en las fuerzas armadas, que advierten sobre las dificultades de delimitación de las conductas de acoso en estructuras de mando verticales.",
-          "El fallo agota la vía judicial militar ordinaria en España, quedando cerrada la causa penal en torno a los hechos instruidos en la unidad de destino del oficial."
+          "Los conductores españoles se enfrentan a un incremento en el coste de los desplazamientos por autopista desde este 2 de enero. Las tarifas de las autopistas bajo régimen de concesión administrativa han experimentado una subida que oscila entre el 4,54% y el 5,67%. Por su parte, las vías de gestión estatal directa han aplicado un incremento más moderado del 2%.",
+          "Este encarecimiento responde a la actualización anual vinculada al Índice de Precios al Consumo (IPC). Además, 2027 marca el fin de la medida extraordinaria que limitaba las subidas al 4%, una restricción que se impuso en 2022 para paliar los efectos económicos derivados de la guerra en Ucrania. Al desaparecer esta subvención, el impacto de la inflación se traslada ahora de forma íntegra al usuario.",
+          "Las asociaciones de transportistas han expresado su preocupación por el impacto que esta subida tendrá en los costes logísticos, lo que podría derivar en un ligero aumento de los precios de consumo final. No obstante, el Ministerio de Transportes defiende la necesidad de estas actualizaciones para garantizar el mantenimiento de las infraestructuras y la seguridad vial.",
+          "A pesar de las subidas, el Gobierno mantiene ciertos descuentos para usuarios habituales y vehículos de bajas emisiones en tramos específicos, buscando incentivar una movilidad más sostenible sin comprometer la viabilidad financiera de las empresas concesionarias."
         ],
-        "whatHappened": "El Tribunal Supremo revocó una condena de prisión a un capitán militar acusado de acoso por cinco soldados, juzgando su conducta reprochable pero no penalmente punible.",
-        "whyItMatters": "Sienta jurisprudencia sobre los límites entre la falta disciplinaria interna y el delito penal de acoso en el ejército.",
-        "perspectives": "La judicatura enfatiza el principio de tipicidad penal estricta, mientras colectivos sociales alertan sobre la desprotección de subordinadas."
+        "whatHappened": "Subida generalizada de los precios de los peajes en España por la inflación y el fin de las limitaciones estatales.",
+        "whyItMatters": "Afecta directamente al bolsillo de los ciudadanos y a los costes del transporte de mercancías.",
+        "perspectives": "El sector oficialista lo justifica por mantenimiento; los usuarios y transportistas critican la presión inflacionaria adicional."
       },
       "sources": [
         {
-          "name": "El País",
-          "bias": "left",
-          "url": "https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html",
-          "originalTitle": "El Supremo absuelve a un capitán al que denunciaron por acoso cinco mujeres soldado"
-        },
-        {
-          "name": "El Confidencial",
+          "name": "20Minutos",
           "bias": "center",
-          "url": "https://www.elconfidencial.com/espana/2027-01-01/supremo-absuelve-capitan-acoso-soldados-1tps_4497042/",
-          "originalTitle": "El Supremo absuelve a un capitán de acoso a varias subordinadas al no ver \"hostigamiento\""
+          "url": "https://www.20minutos.es/nacional/peaje-las-autopistas-concesionadas-sube-entre-4-54-5-67-2027-las-gestion-estatal-un-2_7079446_0.html",
+          "originalTitle": "El peaje de las autopistas concesionadas sube entre 4,54% y 5,67% en 2027 y las de gestión estatal, un 2%"
         }
       ]
     },
@@ -154,36 +139,35 @@
       "id": "esp-4",
       "category": "espana",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "bulo_desmentido",
-      "imageUrl": "https://www.newtral.es/wp-content/uploads/2026/12/257-image-56-1024x576.jpg",
+      "imageUrl": "https://www.newtral.es/wp-content/uploads/2027/01/Diseno-sin-titulo-72-1024x576.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Verificación factual rigurosa de Newtral que desmonta una narrativa difamatoria difundida en redes sociales mediante análisis genealógico y fotográfico.",
+      "biasAnalysis": "Verificación de hechos basada en el análisis de metadatos y cronología de vídeos virales.",
       "es": {
-        "headline": "Desmentido: la fotografía histórica que no muestra al padre de Álvarez de Toledo con Videla",
-        "summary": "Una imagen viralizada en redes atribuye erróneamente la identidad del progenitor de la política a un pariente lejano de la rama materna.",
+        "headline": "Desmentido: El vídeo de un supuesto ataque iraní a la petrolera Aramco es de 2026",
+        "summary": "Verificadores confirman que las imágenes que circulan por redes sociales no corresponden a la escalada bélica actual.",
         "fullArticle": [
-          "Durante los últimos días de 2026 y el inicio de 2027 ha circulado con insistencia en plataformas digitales una fotografía de época en la que supuestamente aparecía el padre de la dirigente política Cayetana Álvarez de Toledo junto al dictador argentino Jorge Rafael Videla.",
-          "Las comprobaciones documentales y el rastreo biográfico efectuado por equipos de verificación han acreditado que la afirmación es completamente falsa. El varón retratado en el documento gráfico junto al dictador militar no es el padre de Álvarez de Toledo, sino Patricio Peralta Ramos.",
-          "La investigación histórica constata que Peralta Ramos mantenía un parentesco distante con la madre de la diputada, concretamente como primo segundo, sin relación de filiación directa con la política ni coincidencia con su línea paterna.",
-          "Este tipo de desinformaciones genealógicas se inserta en un patrón recurrente de descrédito personal en redes sociales, donde se manipula material fotográfico de archivo aprovechando similitudes patronímicas o lazos familiares remotos.",
-          "Los verificadores recuerdan la importancia de cotejar fuentes y aplicar criterios contrastados antes de difundir contenidos históricos que pretenden asociar figuras de la vida pública contemporánea con regímenes autoritarios."
+          "En las últimas horas, un vídeo de un gran incendio ha circulado masivamente en redes sociales, afirmando mostrar un ataque exitoso de Irán contra las instalaciones de la petrolera saudí Aramco. Sin embargo, equipos de verificación han confirmado que se trata de un bulo que utiliza imágenes descontextualizadas para generar alarma en el mercado energético.",
+          "El incendio que se observa en las imágenes corresponde en realidad al depósito de Aghdasieh en Teherán. El suceso tuvo lugar en marzo de 2026, tras una serie de ataques israelíes contra depósitos de combustible en territorio iraní. Por tanto, no existe relación alguna con las operaciones militares iniciadas este fin de semana.",
+          "La difusión de este tipo de contenidos falsos suele aumentar durante crisis internacionales para manipular la opinión pública o influir en la volatilidad de los precios del petróleo. Los expertos recomiendan acudir a fuentes oficiales y medios contrastados antes de compartir material audiovisual de origen incierto.",
+          "Este desmentido se suma a otros vídeos virales que circulan estos días, como supuestas protestas masivas en Tel Aviv que en realidad fueron grabadas semanas antes de los bombardeos actuales. La desinformación se confirma, una vez más, como una herramienta de guerra híbrida en el conflicto de Oriente Próximo."
         ],
-        "whatHappened": "Una imagen viralizada en redes aseguraba erróneamente que el padre de Cayetana Álvarez de Toledo posaba con el dictador argentino Videla.",
-        "whyItMatters": "Combate bulos dirigidos a erosionar la reputación de figuras públicas mediante vínculos familiares fabricados.",
-        "perspectives": "Los verificadores independientes desmontan el material gráfico tras contrastar los registros de archivo familiar y fotográfico."
+        "whatHappened": "Un vídeo viral falso afirma que Irán atacó a Aramco; las imágenes son antiguas y de un lugar diferente.",
+        "whyItMatters": "Evita el pánico innecesario sobre el suministro de energía y la manipulación informativa.",
+        "perspectives": "Neutral: Basado exclusivamente en la verificación técnica de los hechos."
       },
       "sources": [
         {
-          "name": "Newtral (Verificación)",
+          "name": "Newtral",
           "bias": "center",
-          "url": "https://www.newtral.es/foto-padre-cayetana-alvarez-de-toledo-dictador-videla/20261230/",
-          "originalTitle": "En esta fotografía no aparece el padre de Cayetana Álvarez de Toledo junto al dictador argentino Videla"
+          "url": "https://www.newtral.es/video-iran-aramco-arabia-saudi-teheran-marzo/20270102/",
+          "originalTitle": "Este vídeo no muestra un ataque de Irán contra la petrolera saudí Aramco"
         }
       ]
     },
@@ -194,73 +178,71 @@
       "readMinutes": 4,
       "bilingual": true,
       "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+      "imageUrl": "https://static.eldiario.es/clip/8252020b-0683-4e80-8ceb-c3d22f37bb7c_16-9-discover-aspect-ratio_default_1158964.jpg",
       "biasDistribution": {
         "left": 1,
-        "center": 2,
-        "right": 0
+        "center": 1,
+        "right": 1
       },
-      "biasAnalysis": "El acontecimiento cuenta con cobertura directa en La Habana. Los medios británicos recogen la postura de la dirigencia cubana que defiende el carácter defensivo de sus instalaciones frente a la justificación de Washington.",
+      "biasAnalysis": "La noticia está ampliamente cubierta. Los medios de izquierda critican la agresividad de Trump, mientras que los de derecha y centro se enfocan en los objetivos estratégicos y la respuesta militar.",
       "es": {
-        "headline": "Cuba insiste en el carácter defensivo de los drones tras los ataques estadounidenses en La Habana",
-        "summary": "Raúl Castro pide serenidad ante las agresiones aéreas de Washington mientras el Ejército cubano evalúa los daños en sus astilleros navales.",
+        "headline": "EE. UU. e Israel lanzan una ofensiva a gran escala contra objetivos estratégicos en Irán",
+        "summary": "El uso de armamento pesado, incluida la 'madre de todas las bombas', marca una nueva fase en el conflicto de Oriente Próximo.",
         "fullArticle": [
-          "La tensión en el estrecho de Florida ha alcanzado niveles críticos en el comienzo de 2027 tras el ataque con misiles ejecutado por fuerzas estadounidenses contra un complejo militar y astillero naval en la bahía de La Habana. Las autoridades cubanas han mostrado a observadores y corresponsales el alcance de la destrucción en las instalaciones portuarias.",
-          "El mando militar a cargo del complejo bombardeado ha señalado que en el lugar se custodiaban decenas de drones aéreos y navales diseñados exclusivamente para tareas de patrulla y defensa costera, desmintiendo que constituyesen una amenaza bélica ofensiva para la región.",
-          "En su primer pronunciamiento público tras el incidente, el expresidente Raúl Castro difundió un mensaje de Año Nuevo instando a la ciudadanía a 'superar todos los obstáculos' frente a lo que califica como una grave violación de la soberanía cubana. El dirigente reiteró la firmeza ideológica del régimen insular.",
-          "Desde Washington, declaraciones del entorno de Donald Trump anticipan presiones añadidas sobre la cúpula gobernante en la isla caribeña, sosteniendo que las instalaciones golpeadas albergaban capacidades militares encubiertas que ponían en riesgo la navegación territorial.",
-          "La comunidad diplomática latinoamericana e internacional sigue con inquietud este nuevo repunte de hostilidades directas en el Caribe, temiendo un agravamiento del bloqueo económico y una desestabilización duradera."
+          "Estados Unidos e Israel han iniciado una oleada de bombardeos conjuntos sobre territorio iraní en la madrugada de este sábado. La operación, autorizada por el presidente Donald Trump, tiene como objetivo declarado la degradación de la capacidad militar de la República Islámica y, según fuentes de inteligencia, el intento de neutralizar a figuras clave de la cúpula de poder en Teherán.",
+          "Entre el armamento utilizado destaca el despliegue de la GBU-43/B, conocida como la 'madre de todas las bombas'. Es la munición no nuclear más potente del arsenal estadounidense, empleada anteriormente solo en Afganistán en 2017. El impacto de estos ataques ha provocado nubes de humo visibles desde grandes distancias y ha desatado una respuesta inmediata de Irán con misiles dirigidos hacia Tel Aviv.",
+          "La comunidad internacional observa con alarma esta escalada. Mientras que Washington justifica la acción como una medida preventiva contra el programa nuclear iraní, diversos organismos internacionales advierten de una violación del derecho internacional. El líder supremo iraní ha sobrevivido al ataque, según medios locales, aunque se confirma la muerte de altos representantes del Consejo Supremo de Seguridad.",
+          "En España, el Ministerio de Exteriores ha confirmado que los ciudadanos españoles en la región se encuentran a salvo. Las embajadas permanecen operativas, aunque se ha instado a la población civil a utilizar los refugios y evitar cualquier desplazamiento cerca de instalaciones militares en los países del Golfo."
         ],
-        "whatHappened": "EE. UU. lanzó ataques contra un astillero naval en La Habana; el régimen cubano asegura que el material destruido era estrictamente de defensa.",
-        "whyItMatters": "Supone una peligrosa escalada bélica bilateral en una de las fronteras geopolíticas más tensas de América.",
-        "perspectives": "Cuba califica la operación de agresión ilegítima contra medios defensivos; Washington aduce que eran drones con potencial amenazante."
+        "whatHappened": "Ataque masivo de EE. UU. e Israel contra Irán utilizando bombas de gran potencia.",
+        "whyItMatters": "Podría desencadenar una guerra regional total con consecuencias globales para la economía y la seguridad.",
+        "perspectives": "EE. UU. defiende la 'seguridad preventiva'; Irán y sectores de izquierda denuncian una agresión ilegal e irracional."
       },
       "en": {
-        "headline": "Cuba defends drone capabilities following US military strikes on Havana naval shipyard",
-        "summary": "Raúl Castro urges resilience after US airstrikes target Havana harbour, while military officials deny operating offensive drone assets.",
+        "headline": "US and Israel Launch Large-Scale Offensive Against Strategic Targets in Iran",
+        "summary": "The use of heavy weaponry, including the 'Mother of All Bombs', marks a new phase in the Middle East conflict.",
         "fullArticle": [
-          "Tensions across the Florida Straits have surged dramatically at the dawn of 2027 following targeted US strikes against a prominent military complex and shipyard in Havana. International reporters granted access to the perimeter documented extensive structural damage to dry docks and maintenance hangars.",
-          "The head of the military facility publicly defended the installation's purpose, stating that the site housed dozens of aerial and maritime unmanned vehicles designed exclusively for coastal surveillance and territorial defense, firmly rejecting claims of offensive operations.",
-          "In his first public reaction since the attack, former Cuban leader Raúl Castro issued a New Year message expressing utter confidence that the island's population would 'overcome all obstacles' despite heightened geopolitical aggression from Washington.",
-          "In the United States, official rhetoric continues to justify the military operation by characterizing the drone caches as a growing security liability, with political figures suggesting the strikes reflect increased resolve against regional adversaries.",
-          "Diplomatic envoys across the Americas have raised urgent alarms over the potential for miscalculation, warning that direct kinetic actions could unravel regional stability and exacerbate the severe humanitarian conditions on the island."
+          "The United States and Israel launched a wave of joint airstrikes on Iranian territory early Saturday morning. The operation, authorized by President Donald Trump, aims to degrade the Islamic Republic's military capabilities and, according to intelligence sources, attempts to neutralize key figures within Tehran's power structure.",
+          "Among the weaponry used is the GBU-43/B, famously known as the 'Mother of All Bombs'. It is the most powerful non-nuclear munition in the US arsenal, previously used only in Afghanistan in 2017. The impact of these strikes has caused smoke clouds visible from great distances and triggered an immediate response from Iran with missiles directed toward Tel Aviv.",
+          "The international community is watching this escalation with alarm. While Washington justifies the action as a preemptive measure against the Iranian nuclear program, various international organizations warn of a violation of international law. The Iranian Supreme Leader reportedly survived the attack, although the deaths of high-ranking representatives of the Supreme Security Council have been confirmed.",
+          "In Spain, the Ministry of Foreign Affairs has confirmed that Spanish citizens in the region are safe. Embassies remain operational, although civilians have been urged to use shelters and avoid any movement near military installations in the Gulf countries."
         ],
-        "whatHappened": "The US launched military strikes against a Havana shipyard, which Cuba claims was only housing defensive maritime and aerial drones.",
-        "whyItMatters": "The confrontation marks a severe escalation in US-Cuba geopolitical friction, raising alarms over regional armed escalation.",
-        "perspectives": "Havana frames the strike as unprovoked aggression on domestic defense; Washington maintains the facility posed an unacceptable tactical risk."
+        "whatHappened": "Massive US-Israeli attack on Iran using high-power bombs.",
+        "whyItMatters": "It could trigger a full-scale regional war with global consequences for the economy and security.",
+        "perspectives": "The US defends 'preemptive security'; Iran and left-leaning sectors denounce an illegal and irrational aggression."
       },
       "vocab": [
         {
-          "term": "shipyard",
-          "meaning": "astillero (instalación donde se construyen y reparan embarcaciones)"
+          "en": "Preemptive",
+          "es": "Preventivo/a"
         },
         {
-          "term": "kinetic actions",
-          "meaning": "acciones cinéticas (uso directo de fuerza militar activa o letal)"
+          "en": "Munition",
+          "es": "Munición/Armamento"
         },
         {
-          "term": "miscalculation",
-          "meaning": "error de cálculo (apreciación equivocada que acarrea consecuencias imprevistas)"
+          "en": "Escalation",
+          "es": "Escalada (bélica)"
         }
       ],
       "sources": [
         {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Inside Havana shipyard targeted by US strikes"
-        },
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Cuba says drones targeted in US strikes were for 'defensive' use"
-        },
-        {
-          "name": "The Guardian World",
+          "name": "elDiario.es",
           "bias": "left",
-          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-          "originalTitle": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’"
+          "url": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html",
+          "originalTitle": "EEUU e Israel lanzan una nueva oleada de bombardeos contra Irán"
+        },
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+          "originalTitle": "What we know about US and Israel's latest strikes on Iran"
+        },
+        {
+          "name": "ABC",
+          "bias": "right",
+          "url": "https://www.abc.es/espana/armengol-critica-ofensiva-eeuu-iran-podemos-aceptar-20270102113535-nt.html",
+          "originalTitle": "Feijóo pide «contención» para «evitar una nueva escalada regional»"
         }
       ]
     },
@@ -270,6 +252,75 @@
       "importance": 4,
       "readMinutes": 3,
       "bilingual": true,
+      "verdict": "opinativo",
+      "imageUrl": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=140&quality=85&auto=format&fit=max&s=41107313ad03ecd3a14b8d6ceeebb241",
+      "biasDistribution": {
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "biasAnalysis": "Análisis crítico sobre la figura de Trump. El enfoque se centra en la inestabilidad que genera su estilo de liderazgo en el tramo final de su presidencia.",
+      "es": {
+        "headline": "La presidencia de Trump entra en una fase de 'caos controlado' ante el nuevo Congreso",
+        "summary": "Analistas advierten que el debilitamiento político interno de Trump está impulsando acciones militares más agresivas en el exterior.",
+        "fullArticle": [
+          "A pocos días de que se constituya el nuevo Congreso de los Estados Unidos, ahora bajo control demócrata, el presidente Donald Trump parece haber optado por una estrategia de huida hacia adelante. Los recientes ataques contra Cuba e Irán son vistos por muchos analistas como un intento de reafirmar su autoridad en un momento en que su poder legislativo se desvanece.",
+          "Esta conducta, descrita por algunos diplomáticos como la 'teoría del loco', busca proyectar una imagen de irracionalidad deliberada para descolocar a los adversarios. Sin embargo, el riesgo de esta táctica es una escalada incontrolable que comprometa la seguridad de los aliados de EE. UU. en el Golfo y Europa.",
+          "David Miliband, exsecretario de Exteriores británico, ha advertido que 2027 se perfila como un año 'peligroso' debido a la falta de un liderazgo global claro. Según Miliband, un mundo sin 'policías' internacionales efectivos es un caldo de cultivo para conflictos prolongados y crisis humanitarias.",
+          "Mientras tanto, en Washington, la oposición demócrata se prepara para investigar la legalidad de estas órdenes ejecutivas de bombardeo. La tensión entre la Casa Blanca y el Capitolio promete ser la tónica dominante de este año, con implicaciones directas en la política exterior y los tratados de comercio internacional."
+        ],
+        "whatHappened": "Trump intensifica acciones militares mientras pierde control político interno en EE. UU.",
+        "whyItMatters": "La inestabilidad en la potencia mundial afecta a la seguridad y economía de todo el planeta.",
+        "perspectives": "Críticos ven una distracción peligrosa; seguidores de Trump lo ven como una muestra de fortaleza necesaria."
+      },
+      "en": {
+        "headline": "Trump's Presidency Enters 'Controlled Chaos' Phase Ahead of New Congress",
+        "summary": "Analysts warn that Trump's weakening domestic political standing is driving more aggressive military actions abroad.",
+        "fullArticle": [
+          "Just days before the new United States Congress convenes under Democratic control, President Donald Trump appears to have opted for a strategy of doubling down. Recent strikes against Cuba and Iran are seen by many analysts as an attempt to reassert his authority at a time when his legislative power is fading.",
+          "This behavior, described by some diplomats as the 'madman theory,' seeks to project an image of deliberate irrationality to wrong-foot adversaries. However, the risk of this tactic is an uncontrollable escalation that compromises the security of US allies in the Gulf and Europe.",
+          "David Miliband, former British Foreign Secretary, has warned that 2027 is shaping up to be a 'dangerous' year due to the lack of clear global leadership. According to Miliband, a world without effective international 'policemen' is a breeding ground for prolonged conflicts and humanitarian crises.",
+          "Meanwhile, in Washington, the Democratic opposition is preparing to investigate the legality of these executive bombing orders. The tension between the White House and the Capitol promises to be the dominant theme of this year, with direct implications for foreign policy and international trade treaties."
+        ],
+        "whatHappened": "Trump intensifies military actions while losing domestic political control in the US.",
+        "whyItMatters": "Instability in the world's leading power affects global security and the economy.",
+        "perspectives": "Critics see a dangerous distraction; Trump supporters see it as a necessary show of strength."
+      },
+      "vocab": [
+        {
+          "en": "Lame-duck",
+          "es": "Mandatario saliente (sin poder real)"
+        },
+        {
+          "en": "Wrong-foot",
+          "es": "Descolocar / Pillar desprevenido"
+        },
+        {
+          "en": "Breeding ground",
+          "es": "Caldo de cultivo"
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "bias": "left",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+          "originalTitle": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency"
+        },
+        {
+          "name": "BBC News World",
+          "bias": "center",
+          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+          "originalTitle": "David Miliband warns of 'dangerous' 2027 for world"
+        }
+      ]
+    },
+    {
+      "id": "int-3",
+      "category": "internacional",
+      "importance": 3,
+      "readMinutes": 3,
+      "bilingual": true,
       "verdict": "contrastado",
       "imageUrl": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
       "biasDistribution": {
@@ -277,47 +328,45 @@
         "center": 0,
         "right": 0
       },
-      "biasAnalysis": "Crónica humanitaria respaldada por agencias sobre el terreno. El enfoque resalta la urgencia de contener emergencias sanitarias en medio de la violencia endémica en el este del Congo.",
+      "biasAnalysis": "Noticia de carácter humanitario con enfoque en la resolución de conflictos y salud pública.",
       "es": {
-        "headline": "La República Democrática del Congo pacta un alto el fuego de un mes para combatir el ébola",
-        "summary": "El Gobierno y grupos rebeldes acuerdan una tregua humanitaria en las provincias orientales para facilitar la labor del personal sanitario.",
+        "headline": "Tregua humanitaria de un mes en la RD del Congo para frenar el brote de Ébola",
+        "summary": "El Gobierno y los grupos rebeldes acuerdan un cese al fuego para permitir la asistencia médica en el este del país.",
         "fullArticle": [
-          "El Gobierno de la República Democrática del Congo y varias de las principales facciones rebeldes armadas que operan en el convulso este del país han acordado un alto el fuego humanitario de un mes de duración. La medida entra en vigor de forma inmediata en las zonas más afectadas por la inseguridad.",
-          "El objetivo prioritario de este cese temporal de las hostilidades es permitir que los equipos médicos y organizaciones humanitarias internacionales puedan desplegar recursos y vacunas para contener un brote activo de ébola, cuya propagación se ha visto agravada por los desplazamientos forzosos de población.",
-          "Durante los últimos meses, los combates armados habían impedido el aislamiento de casos sospechosos y el rastreo de contactos comunitarios en zonas rurales remotas, provocando el colapso de centros de salud locales y la huida del personal especializado.",
-          "Portavoces sanitarios han recibido con prudente alivio el entendimiento, aunque recuerdan que la fragilidad de acuerdos anteriores obliga a mantener mecanismos estrictos de verificación y garantías de paso seguro sobre el terreno.",
-          "Si la tregua se consolida durante las próximas semanas, las autoridades confían en frenar la cadena de transmisión del virus antes de que alcance grandes núcleos urbanos ribereños."
+          "El Gobierno de la República Democrática del Congo y las principales milicias rebeldes que operan en el este del país han alcanzado un acuerdo histórico: un alto el fuego de un mes por motivos humanitarios. Esta tregua es vital para contener un brote de Ébola que amenaza con descontrolarse debido a la imposibilidad de los equipos médicos de acceder a las zonas de conflicto.",
+          "La violencia persistente en la región había impedido las campañas de vacunación y el seguimiento de los contactos de los infectados. Con este acuerdo, se espera que las organizaciones internacionales puedan desplegar hospitales de campaña y suministros básicos sin temor a ataques directos.",
+          "Sin embargo, la fragilidad del pacto es evidente. Acuerdos similares en el pasado han sido violados a las pocas horas de su firma. La comunidad internacional ha instado a ambas partes a respetar el corredor humanitario, recordando que la epidemia no distingue entre bandos políticos o militares.",
+          "El éxito de esta tregua no solo se medirá en la reducción de los combates, sino en la capacidad del sistema de salud congoleño para estabilizar la situación sanitaria antes de que el virus se propague a los países vecinos, lo que supondría una crisis regional de proporciones mayores."
         ],
-        "whatHappened": "El Gobierno congoleño y grupos armados pactaron un cese de hostilidades de 30 días para frenar un brote de ébola en el este del país.",
-        "whyItMatters": "Permite el acceso indispensable de médicos a áreas inaccesibles por la guerra, previniendo una epidemia de escala continental.",
-        "perspectives": "Equipos humanitarios celebran la tregua pero advierten de que la desconfianza mutua amenaza el cumplimiento de las garantías de seguridad."
+        "whatHappened": "Acuerdo de cese al fuego temporal en el Congo para combatir el Ébola.",
+        "whyItMatters": "Es una oportunidad crítica para salvar miles de vidas frente a una epidemia mortal.",
+        "perspectives": "Optimismo cauteloso por parte de las ONG; escepticismo sobre el cumplimiento por parte de los rebeldes."
       },
       "en": {
-        "headline": "DR Congo and rebel groups agree on month-long humanitarian truce amid Ebola outbreak",
-        "summary": "A temporary ceasefire in the volatile eastern provinces aims to allow critical healthcare teams to curb the spread of the deadly virus.",
+        "headline": "DR Congo Agrees One-Month ‘Humanitarian’ Ceasefire with Rebel Groups",
+        "summary": "The government and rebel groups agree on a ceasefire to allow medical assistance in the east of the country.",
         "fullArticle": [
-          "The government of the Democratic Republic of the Congo and rebel coalitions active in the country's turbulent eastern provinces have negotiated a one-month humanitarian ceasefire, taking effect as 2027 begins.",
-          "The pause in armed operations is intended to establish secure corridors for international relief agencies and domestic epidemiologists attempting to suppress a dangerous resurgence of the Ebola virus, which has worsened under war conditions.",
-          "Sustained hostilities had severed road links to isolated communities, forcing local clinics to shutter and preventing aid workers from tracing high-risk contacts or administering emergency vaccine doses.",
-          "Aid organizations have welcomed the agreement with cautious optimism, noting that past truces repeatedly collapsed due to localized clashes between fragmented militia outfits.",
-          "Public health authorities underscore that if aid teams can operate unimpeded throughout January, containment protocols could prevent the outbreak from spreading into high-density transit hubs."
+          "The government of the Democratic Republic of the Congo and the main rebel militias operating in the east of the country have reached a historic agreement: a one-month ceasefire for humanitarian reasons. This truce is vital to contain an Ebola outbreak that threatens to spiral out of control due to the inability of medical teams to access conflict zones.",
+          "Persistent violence in the region had prevented vaccination campaigns and the tracking of infected contacts. With this agreement, it is expected that international organizations can deploy field hospitals and basic supplies without fear of direct attacks.",
+          "However, the fragility of the pact is evident. Similar agreements in the past have been violated within hours of signing. The international community has urged both sides to respect the humanitarian corridor, reminding them that the epidemic does not distinguish between political or military factions.",
+          "The success of this truce will be measured not only by the reduction in fighting but also by the capacity of the Congolese health system to stabilize the health situation before the virus spreads to neighboring countries, which would mean a regional crisis of major proportions."
         ],
-        "whatHappened": "DR Congo reached a temporary 30-day ceasefire with eastern insurgent factions to allow doctors to fight an Ebola outbreak.",
-        "whyItMatters": "Halting violence is critical to containing a lethal epidemic that could spill across international borders if unmitigated.",
-        "perspectives": "Medical workers emphasize logistical necessity; military observers remain skeptical about the longevity of the ceasefire."
+        "whatHappened": "Temporary ceasefire agreement in Congo to fight Ebola.",
+        "whyItMatters": "It is a critical opportunity to save thousands of lives against a deadly epidemic.",
+        "perspectives": "Cautious optimism from NGOs; skepticism regarding compliance by rebel groups."
       },
       "vocab": [
         {
-          "term": "truce",
-          "meaning": "tregua o cese de hostilidades temporal"
+          "en": "Ceasefire",
+          "es": "Alto el fuego / Tregua"
         },
         {
-          "term": "corridors",
-          "meaning": "corredores (rutas seguras delimitadas en zonas de conflicto)"
+          "en": "Outbreak",
+          "es": "Brote (epidémico)"
         },
         {
-          "term": "unimpeded",
-          "meaning": "sin trabas o sin obstáculos"
+          "en": "Fragility",
+          "es": "Fragilidad"
         }
       ],
       "sources": [
@@ -330,141 +379,80 @@
       ]
     },
     {
-      "id": "int-3",
-      "category": "internacional",
-      "importance": 4,
-      "readMinutes": 3,
-      "bilingual": true,
-      "verdict": "contrastado",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
-      "biasDistribution": {
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "biasAnalysis": "Noticia diplomática de alta sensibilidad. La BBC traslada con prudencia las medidas preventivas del Foreign Office británico y las declaraciones cruzadas entre Washington y Teherán.",
-      "es": {
-        "headline": "Reino Unido retira de forma temporal al personal de su embajada en Irán ante el riesgo de escalada",
-        "summary": "El Foreign Office británico adopta medidas de precaución diplomática mientras Washington matiza que no hay ataques militares inminentes sobre suelo iraní.",
-        "fullArticle": [
-          "El Ministerio de Asuntos Exteriores británico (Foreign Office) ha ordenado la evacuación temporal de parte de su personal diplomático radicado en Teherán como medida de seguridad cautelar frente a las tensiones militares en Oriente Próximo.",
-          "La decisión de Londres llega tras un periodo de intensos rumores e informes de inteligencia sobre posibles ataques aéreos coordinados contra infraestructuras estratégicas en Irán, lo que había encendido las alertas consulares en varias cancillerías occidentales.",
-          "Pese al repliegue británico, el presidente estadounidense Donald Trump afirmó públicamente que no existe ninguna operación militar ofensiva inminente planificada contra el país persa, buscando templar el nerviosismo en los mercados internacionales.",
-          "No obstante, el cuerpo diplomático occidental mantiene la cautela ante la volatilidad de los equilibrios de seguridad regional y los recientes choques indirectos que involucran a milicias afines a Teherán en diversos puntos de la geografía vecina.",
-          "La legación diplomática continuará operando de forma remota y con una presencia consular reducida hasta que una nueva evaluación de riesgos aconseje el retorno pleno del equipo."
-        ],
-        "whatHappened": "El Reino Unido retiró temporalmente a funcionarios de su embajada en Irán por precaución, aunque EE. UU. descartó acciones inminentes.",
-        "whyItMatters": "Ilustra el alto nivel de incertidumbre geopolítica en Oriente Próximo y la vulnerabilidad de las misiones diplomáticas occidentales.",
-        "perspectives": "Reino Unido prioriza la seguridad física de sus empleados; diplomáticos estadounidenses restan alarma para evitar escaladas no deseadas."
-      },
-      "en": {
-        "headline": "UK temporarily withdraws embassy staff from Iran amid heightened regional security concerns",
-        "summary": "The British Foreign Office acts cautiously while Washington insists there are no plans for immediate offensive actions against Tehran.",
-        "fullArticle": [
-          "The British Foreign Office has enacted a temporary withdrawal of embassy staff members stationed in Tehran, framing the move as a protective safeguard in light of fluid regional volatility.",
-          "London's decision comes following intensive intelligence reports and speculative commentary suggesting potential retaliatory strikes against strategic Iranian facilities, prompting heightened consular defense postures.",
-          "In contrast, US President Donald Trump stated that 'nothing imminent' was planned against Iran, an intervention seemingly aimed at soothing panic within energy and diplomatic circles.",
-          "Despite these reassuring statements, European diplomats remain cautious regarding regional stability and the unpredictable dynamics surrounding allied armed factions in adjacent territories.",
-          "The embassy complex will maintain baseline functions through remote personnel until an interagency review determines it is safe to resume regular diplomatic deployments."
-        ],
-        "whatHappened": "Britain pulled staff from its Tehran embassy as a precaution amid heightened international tensions around Iran.",
-        "whyItMatters": "Reflects acute diplomatic apprehension and the fragility of security balances in the Persian Gulf region.",
-        "perspectives": "British officials cite duty of care towards diplomats; American statements attempt to downplay rumors of impending kinetic strikes."
-      },
-      "vocab": [
-        {
-          "term": "safeguard",
-          "meaning": "salvaguarda o medida de protección"
-        },
-        {
-          "term": "imminent",
-          "meaning": "inminente (que está a punto de suceder)"
-        },
-        {
-          "term": "deployments",
-          "meaning": "despliegues de personal sobre el terreno"
-        }
-      ],
-      "sources": [
-        {
-          "name": "BBC News World",
-          "bias": "center",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-          "originalTitle": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
-        }
-      ]
-    },
-    {
       "id": "vir-1",
       "category": "viral",
-      "importance": 3,
-      "readMinutes": 3,
+      "importance": 4,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://i.blogs.es/14fa3f/escritorio-moderno-con-brechas.es-en-pantalla/1024_2000.jpeg",
+      "imageUrl": "https://static.eldiario.es/clip/e4d3835b-2359-49e5-98fc-b5d5661c9c75_16-9-discover-aspect-ratio_default_0_x705y466.jpg",
       "biasDistribution": {
-        "left": 0,
+        "left": 1,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Análisis tecnológico de cultura digital y seguridad ciudadana sobre una iniciativa ciudadana que expone la frecuencia de brechas de datos en España.",
+      "biasAnalysis": "Noticia confirmada por múltiples fuentes. El tono es de obituario y reconocimiento a su carrera profesional.",
       "es": {
-        "headline": "Un programador crea un registro público para monitorizar la oleada de ciberataques en España",
-        "summary": "Ante la ausencia de un portal oficial accesible que detalle los incidentes de seguridad que afectan a ciudadanos, una web independiente recopila las brechas informáticas.",
+        "headline": "Conmoción en la cultura española por la muerte del cómico Raúl Cimas",
+        "summary": "El actor, figura clave del humor de 'Muchachada Nui', fallece repentinamente a los 50 años.",
         "fullArticle": [
-          "Tras meses marcados por continuas vulneraciones a entidades bancarias, agencias públicas y plataformas comerciales, el hartazgo ante la falta de información clara ha cristalizado en una iniciativa independiente. Un desarrollador español ha lanzado una web abierta dedicada a registrar y documentar cada ciberataque conocido en el país.",
-          "La propuesta responde a un vacío institucional: aunque existen organismos como el INCIBE o el CCN-CERT encargados de la supervisión técnica, los usuarios de a pie carecen de un panel unificado y comprensible donde verificar qué servicios han sufrido filtraciones de contraseñas o datos personales.",
-          "Casos sonados como las incidencias en la pasarela de pagos Redsys, la Agencia Tributaria y plataformas de viajes como Booking han disparado la preocupación ciudadana sobre el destino de su privacidad digital.",
-          "La herramienta, convertida en tendencia digital en las primeras horas del año, categoriza la gravedad de cada ataque, las entidades implicadas y los pasos aconsejados para proteger credenciales.",
-          "Expertos en ciberseguridad han valorado positivamente el ejercicio de transparencia ciudadana, subrayando que la pedagogía sobre riesgos informáticos es fundamental para mitigar estafas derivadas de estas filtraciones."
+          "El mundo de la televisión y el espectáculo en España se ha despertado hoy con una noticia desoladora: el fallecimiento del actor y cómico Raúl Cimas a los 50 años. Cimas, conocido por su estilo surrealista y su capacidad para crear personajes inolvidables, ha muerto de forma repentina en su domicilio, según han confirmado fuentes cercanas a su familia.",
+          "Raúl Cimas fue una pieza fundamental en la renovación del humor español a principios de los años 2000. Junto a Joaquín Reyes, Ernesto Sevilla y Julián López, formó parte de programas icónicos como 'La Hora Chanante' y 'Muchachada Nui', que marcaron a toda una generación con un lenguaje propio y un absurdo muy particular.",
+          "Recientemente, el actor había cosechado un gran éxito de crítica con la serie 'Poquita fe', donde demostraba su madurez interpretativa sin perder la chispa cómica que le caracterizaba. Las redes sociales se han llenado de mensajes de despedida de compañeros de profesión, quienes destacan no solo su talento, sino su generosidad y calidad humana.",
+          "Su pérdida deja un vacío difícil de llenar en la comedia nacional. Cimas representaba un tipo de humor inteligente y arriesgado que supo conectar tanto con el público minoritario como con las grandes audiencias, convirtiéndose en un referente indiscutible de la cultura popular contemporánea."
         ],
-        "whatHappened": "Un desarrollador independiente lanzó una plataforma web pública para recopilar todos los ciberataques y brechas de seguridad que sufren las entidades españolas.",
-        "whyItMatters": "Permite a cualquier usuario comprobar si sus datos personales han quedado expuestos en fallos de seguridad de empresas o servicios públicos.",
-        "perspectives": "La comunidad técnica aplaude la iniciativa mientras se reabre el debate sobre la falta de transparencia proactiva de organismos oficiales."
+        "whatHappened": "Fallecimiento inesperado del humorista Raúl Cimas.",
+        "whyItMatters": "Era uno de los cómicos más influyentes y queridos de las últimas dos décadas en España.",
+        "perspectives": "Unanimidad en el reconocimiento a su legado artístico y su impacto en el humor moderno."
       },
       "sources": [
         {
-          "name": "Xataka Magnet",
+          "name": "elDiario.es",
+          "bias": "left",
+          "url": "https://www.eldiario.es/cultura/muere actor-raul-cimas-50-anos_1_13770061.html",
+          "originalTitle": "Muere el actor y cómico Raúl Cimas a los 50 años"
+        },
+        {
+          "name": "AS Deportes",
           "bias": "center",
-          "url": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-          "originalTitle": "España no tiene un registro oficial de ciberataques y falta le hace, así que un programador los está recopilando todos en una web"
+          "url": "https://as.com/tikitakas/famosos/muere-raul-cimas-comico-y-actor-de-muchachada-nui-a-los-50-anos-f202701-n/",
+          "originalTitle": "Muere Raúl Cimas, cómico y actor de ‘Muchachada Nui’, a los 50 años"
         }
       ]
     },
     {
       "id": "vir-2",
       "category": "viral",
-      "importance": 2,
-      "readMinutes": 3,
+      "importance": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b3632c02c07e6-77572998.png",
+      "imageUrl": "https://i.blogs.es/81dd87/cable-submarino-medusa/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Reportaje explicativo que desmonta teorías conspirativas en redes mediante fundamentos etológicos y etnográficos contrastados.",
+      "biasAnalysis": "Información técnica sobre infraestructura de telecomunicaciones. Sin sesgos políticos detectados.",
       "es": {
-        "headline": "La explicación zoológica del vídeo viral de los renos que giran en espiral",
-        "summary": "Frente a las especulaciones en redes que achacaban el fenómeno a inteligencia artificial o causas esotéricas, biólogos aclaran la estrategia de defensa de la manada.",
+        "headline": "El cable submarino Medusa unirá España con el Mediterráneo en junio de 2027",
+        "summary": "La infraestructura de 8.700 kilómetros reforzará la conexión de datos entre Europa y el norte de África.",
         "fullArticle": [
-          "Un breve vídeo en el que se observa a cientos de renos corriendo en círculos concéntricos perfectos ha acaparado millones de visualizaciones en redes sociales al cierre de las fiestas. El hipnótico movimiento de la manada llevó a miles de usuarios a elucubrar sobre simulaciones digitales o anomalías geomagnéticas.",
-          "Sin embargo, la ciencia etológica cuenta con una explicación precisa para este patrón coreográfico. Se trata de una conducta instintiva de defensa conocida comúnmente como 'ciclón de renos', empleada por estos mamíferos ante la presencia de amenazas externas.",
-          "Al desplazarse a gran velocidad formando una espiral cerrada con las crías y ejemplares vulnerables en el núcleo interior, la manada imposibilita que depredadores naturales fijen un blanco individualizado para el ataque.",
-          "Asimismo, especialistas vinculados a comunidades indígenas del norte recuerdan que este comportamiento ancestral es observado habitualmente por pastores autóctonos en épocas de agitación ambiental.",
-          "La divulgación del fundamento biológico del vídeo demuestra cómo conductas naturales complejas suelen ser reinterpretadas erróneamente en internet bajo la etiqueta de contenidos ficticios generados por ordenador."
+          "Internet no vuela, viaja bajo el mar. El proyecto del cable submarino Medusa, una de las infraestructuras de telecomunicaciones más ambiciosas de la década, encara su fase final con el objetivo de estar operativo en junio de 2027. Con una longitud de 8.700 kilómetros, este cable conectará nueve países del Mediterráneo, teniendo en España cuatro puntos críticos de amarre.",
+          "Andalucía y Cataluña serán las principales puertas de entrada de esta autopista de fibra óptica, que permitirá reducir drásticamente la latencia y aumentar la capacidad de tráfico de datos entre el sur de Europa y el norte de África. En un mundo dominado por la IA y el streaming, este tipo de infraestructuras son el verdadero esqueleto de la economía digital.",
+          "El despliegue de Medusa no solo tiene importancia técnica, sino también estratégica. España se consolida así como un 'hub' digital fundamental, atrayendo inversiones de grandes tecnológicas que buscan estabilidad y velocidad en sus conexiones transcontinentales.",
+          "A pesar de la creciente dependencia de los satélites como Starlink, el 98% del tráfico mundial de datos sigue dependiendo de estos cables submarinos. El éxito de Medusa garantizará que la red española esté preparada para las demandas de la próxima década, incluyendo el despliegue masivo de servicios en la nube y computación cuántica."
         ],
-        "whatHappened": "Un vídeo viral de renos corriendo en espiral generó teorías sobre montajes de IA, pero responde a un mecanismo natural de defensa de la especie.",
-        "whyItMatters": "Muestra la tendencia en redes a dudar de la realidad natural y catalogar fenómenos zoológicos reales como generados por tecnología.",
-        "perspectives": "Usuarios en redes sospechaban de un renderizado 3D; biólogos y pastores tradicionales explican la función antipredatoria del patrón."
+        "whatHappened": "Avance en la construcción de un cable de fibra óptica gigante que conecta España.",
+        "whyItMatters": "Mejorará la velocidad de internet y la soberanía digital de la región.",
+        "perspectives": "Visión técnica positiva sobre el desarrollo de infraestructuras críticas."
       },
       "sources": [
         {
-          "name": "20Minutos Tendencias",
+          "name": "Xataka Magnet",
           "bias": "center",
-          "url": "https://www.20minutos.es/gonzoo/una-explicacion-biologica-lucha-un-pueblo-indigena-verdad-detras-video-viral-unos-renos-andando-espiral_7079439_0.html",
-          "originalTitle": "Una explicación biológica y la lucha de un pueblo indígena: la verdad detrás del vídeo viral de unos renos andando en espiral"
+          "url": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
+          "originalTitle": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027"
         }
       ]
     },
@@ -472,36 +460,35 @@
       "id": "gta-1",
       "category": "gtavi",
       "importance": 4,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://media.vandal.net/m/12-2026/31/202612311136536_1.jpg",
+      "imageUrl": "https://media.vandal.net/m/10/104222/grand-theft-auto-vi-2026111815274997_10.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia contrastada sobre los detalles del esperado lanzamiento de Rockstar Games y la reacción pública de una marca comercial implicada sin previo aviso.",
+      "biasAnalysis": "Datos basados en estadísticas públicas de trofeos de PlayStation y logros de Xbox.",
       "es": {
-        "headline": "Una marca real aparece sin autorización previa en GTA 6 y reacciona públicamente",
-        "summary": "Una empresa de transporte urbano detecta su denominación en el material gráfico del juego y responde con ironía ante Rockstar Games.",
+        "headline": "Solo el 13% de los jugadores ha completado la historia de GTA VI tras su primer mes",
+        "summary": "Los datos de trofeos revelan que la inmensidad de Leonida está distrayendo a la mayoría de los usuarios de las misiones principales.",
         "fullArticle": [
-          "La franquicia Grand Theft Auto se ha caracterizado históricamente por satirizar corporaciones del mundo real mediante nombres ficticios que rozan el absurdo legal. No obstante, en los detalles de las últimas imágenes promocionales de Grand Theft Auto VI se ha deslizado un elemento insólito.",
-          "Aficionados al videojuego localizaron en el mobiliario urbano de Vice City carteles y rótulos correspondientes a una compañía auténtica del sector de transportes, sin ninguna alteración paródica en su tipografía.",
-          "Los responsables de la citada firma comercial reaccionaron en sus canales oficiales con evidente sentido del humor, publicando capturas del título y añadiendo la frase: 'Tenemos algunas preguntas'. La respuesta se convirtió de inmediato en tema de debate entre los seguidores de la desarrolladora.",
-          "Especialistas en propiedad intelectual recuerdan que Rockstar Games mantiene estrictos filtros legales para evitar litigios sobre marcas no registradas en sus recreaciones urbanas, por lo que el suceso podría deberse a un guiño intencionado o a una licencia en trámite.",
-          "El título continúa siendo el lanzamiento más escrutado de la historia reciente de los videojuegos, con cada fotograma analizado minuciosamente por millones de jugadores a nivel global."
+          "Ha pasado poco más de un mes desde el lanzamiento más esperado de la historia de los videojuegos, y los datos empiezan a dibujar un panorama curioso. Según las estadísticas de trofeos de PS5 y logros de Xbox, apenas un 13% de los jugadores de Grand Theft Auto VI han llegado a ver los créditos finales de la historia de Lucía y Jason.",
+          "La cifra, que podría parecer baja, es habitual en títulos de mundo abierto de esta magnitud. La mayoría de los usuarios se encuentran todavía explorando el estado de Leonida (basado en Florida), participando en actividades secundarias o simplemente disfrutando del nivel de detalle sin precedentes que Rockstar Games ha imprimido en cada rincón del mapa.",
+          "Los analistas señalan que el Capítulo 1 es donde se concentra el grueso de la población jugadora, lo que indica que el ritmo de juego es pausado. Rockstar ha diseñado una experiencia pensada para durar años, y parece que los jugadores están respondiendo saboreando el contenido en lugar de correr hacia el final.",
+          "Este fenómeno también se explica por la complejidad de algunas misiones avanzadas, que requieren una inversión de tiempo considerable. Con la llegada de nuevos contenidos previstos para el 8 de enero, es probable que el interés por completar la trama principal se reactive entre aquellos que se han quedado 'atrapados' en las infinitas distracciones de Vice City."
         ],
-        "whatHappened": "Una empresa real de transportes fue identificada dentro del metraje de GTA 6 y respondió públicamente preguntando con humor los motivos de su inclusión.",
-        "whyItMatters": "Refleja la meticulosidad del escenario de Vice City y los desafíos legales de ambientación urbana en producciones millonarias.",
-        "perspectives": "La comunidad de jugadores lo ve como un curioso huevo de pascua, mientras analistas debaten si existió error de producción o acuerdo publicitario."
+        "whatHappened": "Estadísticas muestran que pocos jugadores han terminado la trama principal de GTA VI.",
+        "whyItMatters": "Refleja el cambio en los hábitos de consumo de videojuegos, priorizando la exploración sobre la narrativa lineal.",
+        "perspectives": "Los desarrolladores lo ven como éxito de inmersión; los puristas de la narrativa se sorprenden por el bajo porcentaje."
       },
       "sources": [
         {
           "name": "Vandal",
           "bias": "center",
-          "url": "https://vandal.elespanol.com/noticia/2026365022/una-marca-real-se-cuela-en-gta-6-sin-consentimiento-y-sus-responsables-reaccionan-tenemos-preguntas/",
-          "originalTitle": "Una marca real se cuela en GTA 6 sin consentimiento y sus responsables reaccionan: 'Tenemos preguntas'"
+          "url": "https://vandal.elespanol.com/noticia/2027002004/cuantos-jugadores-han-terminado-ya-la-historia-de-gta-6-los-datos-de-trofeos-y-logros-revelan-la-sorpresa/",
+          "originalTitle": "¿Cuántos jugadores han terminado ya la historia de GTA 6?"
         }
       ]
     },
@@ -509,36 +496,35 @@
       "id": "gta-2",
       "category": "gtavi",
       "importance": 3,
-      "readMinutes": 3,
+      "readMinutes": 2,
       "bilingual": false,
-      "verdict": "contrastado",
+      "verdict": "viral_sin_confirmar",
       "imageUrl": "https://assets-prd.ignimgs.com/2026/12/31/ultimate-edition-safehouse-vehicles-03-1798731542162.jpg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información sobre ajustes técnicos de diseño visual y accesibilidad en el motor gráfico de GTA 6 tras peticiones continuadas de los jugadores.",
+      "biasAnalysis": "Información basada en filtraciones de 'dataminers' y quejas recurrentes en foros de la comunidad.",
       "es": {
-        "headline": "Rockstar planea incorporar un ajuste para mitigar el controvertido efecto de viñeta en GTA 6",
-        "summary": "Los análisis de código y quejas en la comunidad apuntan a la introducción de opciones gráficas para reducir el oscurecimiento de bordes en pantalla.",
+        "headline": "Rockstar estudia eliminar el polémico 'efecto viñeta' de GTA VI tras las quejas",
+        "summary": "Una futura actualización podría incluir un selector para reducir el oscurecimiento de los bordes de la pantalla.",
         "fullArticle": [
-          "Entre las decisiones estéticas más debatidas de las demostraciones técnicas de Grand Theft Auto VI figura la aplicación de un pronunciado efecto de viñeteado, que oscurece deliberadamente los laterales y esquinas de la imagen para aportar un tono cinematográfico.",
-          "Buena parte de la comunidad de jugadores había expresado su disconformidad con esta técnica visual, argumentando que en monitores de alta definición y sesiones prolongadas puede llegar a resultar intrusiva o entorpecer la visión del entorno urbano.",
-          "Informaciones extraídas por analistas de datos en los archivos de compilación señalan que Rockstar Games tiene previsto habilitar un conmutador deslizante en el menú de accesibilidad gráfica que permitirá graduar o suprimir por completo esta capa.",
-          "La medida sigue la estela de actualizaciones de calidad de vida que los grandes estudios suelen implementar tras escuchar el retorno directo de la comunidad en los meses previos a sus estrenos.",
-          "El debate técnico pone de manifiesto la continua fricción entre las intenciones artísticas cinematográficas de los directores y las exigencias de comodidad visual de los usuarios."
+          "A pesar del éxito arrollador de GTA VI, no todo ha sido perfecto. Una de las críticas visuales más repetidas por la comunidad es el uso agresivo del 'efecto viñeta', un sombreado en los bordes de la pantalla que busca dar un toque cinematográfico pero que muchos jugadores encuentran molesto y distractivo durante la conducción o los tiroteos.",
+          "Filtraciones recientes provenientes de 'dataminers' sugieren que Rockstar Games ha tomado nota de estas quejas. En el código de las últimas versiones internas del juego se han encontrado referencias a un nuevo interruptor en el menú de opciones que permitiría ajustar la intensidad de este efecto o desactivarlo por completo.",
+          "Este tipo de ajustes post-lanzamiento son comunes en la industria actual, donde el 'feedback' de los usuarios en redes sociales llega directamente a los equipos de desarrollo. Rockstar ya realizó cambios similares en Red Dead Redemption 2, ajustando el desenfoque de movimiento y el HDR tras las peticiones de los fans.",
+          "Se espera que esta opción llegue junto con el parche de contenido del 8 de enero. De confirmarse, sería una victoria para los jugadores que priorizan la claridad visual sobre las decisiones artísticas de estilo 'film noir' que el estudio implementó originalmente para reforzar la atmósfera del juego."
         ],
-        "whatHappened": "Filtraciones técnicas indican que Rockstar permitirá configurar o desactivar el efecto viñeta en GTA 6 para atender las quejas de los usuarios.",
-        "whyItMatters": "Mejora la experiencia visual y personalización de pantalla en el título más anticipado de la década.",
-        "perspectives": "Los diseñadores defienden la viñeta como estética fotográfica; los usuarios reclaman claridad visual y libertad de configuración."
+        "whatHappened": "Rockstar podría añadir una opción para quitar un efecto visual molesto en GTA VI.",
+        "whyItMatters": "Muestra la capacidad de los jugadores para influir en el diseño final de un producto AAA.",
+        "perspectives": "Jugadores celebran la posible opción; artistas defienden la visión original del juego."
       },
       "sources": [
         {
-          "name": "IGN Games",
+          "name": "IGN España",
           "bias": "center",
-          "url": "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
-          "originalTitle": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect"
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSGx0ZEI5cGVDYVluNnAtVTcwRTZjNlJJWWVUdWpYNWh1WUV0WEdLdXJxT05GWkNIRk1ydHZvay1VNGZqZVNsRXlxR0NKRmduMkhrVTNfV2xwU1FGQno4RHhQYWZYXzV6bkRXOFd4RWd5QTlCamxlTXJ4ajdYY0FTdWdEVkE2dkR5MlVTX3VVR0tVYlI5R3M5eEdzSThQeHQtOFJOOGFOLU56WEM2VDYySWxVMEU0UEFkamVmeGtHbGpyX1BKUXhUbUc3azJNLUphNnJHbGo0Q3lxS3RHTUlJ",
+          "originalTitle": "GTA VI podría solucionar uno de los problemas visuales más criticados"
         }
       ]
     },
@@ -549,33 +535,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://i.blogs.es/bbf208/imagen-de-chatgpt-2-ene-2027-10_38_07/1024_2000.jpeg",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Noticia sobre marco regulatorio tecnológico estadounidense y global al inicio del año 2027, con datos precisos de las directivas que entran en vigor.",
+      "biasAnalysis": "Noticia de política tecnológica internacional. Se centra en las implicaciones legales y comerciales del veto estadounidense.",
       "es": {
-        "headline": "Entran en vigor las nuevas normativas de 2027 que imponen límites a la IA y los algoritmos para menores",
-        "summary": "El 1 de enero activa exigencias de transparencia a los modelos masivos de IA y restricciones a los feeds adictivos en redes sociales en varias legislaciones.",
+        "headline": "EE. UU. prohíbe por ley los coches conectados chinos hasta el año 2042",
+        "summary": "La nueva normativa, firmada por Trump, entra en vigor con el objetivo de proteger la seguridad nacional y los datos de los ciudadanos.",
         "fullArticle": [
-          "El cambio de año a 2027 inaugura un paquete trascendental de regulaciones tecnológicas que prometen alterar el modelo de negocio de las grandes plataformas digitales y los laboratorios de inteligencia artificial.",
-          "Entre las medidas más destacadas que entran en aplicación inmediata sobresalen las restricciones severas a los algoritmos de recomendación automatizada dirigidos a menores de edad, obligando a sustituirlos por muros cronológicos neutrales para evitar dependencias psicológicas.",
-          "Asimismo, los desarrolladores de modelos fundacionales de inteligencia artificial deberán cumplir con estrictas auditorías sobre el consumo energético de sus centros de datos y reportar públicamente el uso de marcas de agua indelebles para certificar contenidos manipulados o deepfakes.",
-          "Las empresas tecnológicas han intensificado sus gabinetes jurídicos durante los últimos meses para adaptar sus aplicaciones a estos nuevos baremos y evitar sanciones que en algunos territorios pueden ascender a porcentajes considerables de su facturación.",
-          "Expertos del sector consideran que 2027 será el año en que la regulación formal pondrá a prueba el vertiginoso ritmo de innovación comercial que la industria sostuvo sin apenas cortapisas en el lustro anterior."
+          "Estados Unidos ha dado un paso sin precedentes en la guerra comercial y tecnológica con China. Desde este 1 de enero de 2027, ha entrado en vigor la 'Connected Vehicle Security Act', una ley que prohíbe la venta y circulación de vehículos vinculados a empresas chinas que utilicen sistemas de conectividad avanzada. La prohibición tiene una vigencia inicial de 15 años.",
+          "El argumento principal de la administración Trump es la seguridad nacional. Según el texto legal, los coches modernos son 'ordenadores con ruedas' capaces de recopilar ingentes cantidades de datos biométricos, geolocalización y grabaciones de audio y vídeo, que podrían ser interceptados por el gobierno chino a través de puertas traseras en el software.",
+          "Esta medida contrasta radicalmente con la política de la Unión Europea. Mientras que Bruselas ha optado por imponer aranceles elevados para proteger su industria, no ha llegado a prohibir la tecnología china, permitiendo que marcas como BYD o MG sigan ganando cuota de mercado en el continente.",
+          "Las consecuencias para el mercado global son inciertas. Los fabricantes chinos ya están buscando formas de triangular su producción a través de terceros países, mientras que las empresas tecnológicas estadounidenses celebran una ley que les otorga un monopolio de facto sobre la infraestructura de los vehículos inteligentes en Norteamérica durante las próximas dos décadas."
         ],
-        "whatHappened": "Diversas normativas tecnológicas entran en vigor este 1 de enero con restricciones a feeds adictivos para niños y mayores exigencias de control a modelos de IA.",
-        "whyItMatters": "Protege la salud mental de los jóvenes y obliga a las grandes tecnológicas a transparentar el origen y huella energética de la IA.",
-        "perspectives": "Reguladores y familias celebran los límites legales; las corporaciones advierten de que un exceso de trabas burocráticas frenará la innovación."
+        "whatHappened": "EE. UU. veta legalmente los coches chinos por sospechas de espionaje a través de su conectividad.",
+        "whyItMatters": "Fragmenta el mercado automovilístico mundial y acelera la desvinculación tecnológica entre las dos potencias.",
+        "perspectives": "EE. UU. prioriza seguridad; China denuncia proteccionismo ilegal; Europa mantiene una vía intermedia."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "Xataka",
           "bias": "center",
-          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-          "originalTitle": "Meet the new tech laws of 2027"
+          "url": "https://www.xataka.com/movilidad/coche-chino-que-europa-compra-eeuu-prohibe-ley-2042",
+          "originalTitle": "El coche chino que Europa compra, EEUU lo prohíbe por ley hasta 2042"
         }
       ]
     },
@@ -586,33 +571,32 @@
       "readMinutes": 3,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
       "biasDistribution": {
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "biasAnalysis": "Información contrastada corporativa sobre privacidad de datos que examina la filtración involuntaria de información sensible por parte de una gran firma de IA.",
+      "biasAnalysis": "Reporte técnico sobre ciberseguridad. La fuente es primaria y la empresa ha admitido el fallo.",
       "es": {
-        "headline": "Anthropic admite el envío involuntario de títulos de chat y ubicaciones de Claude a terceros",
-        "summary": "La compañía desarrolladora del asistente de IA confirma que compartió datos de navegación y localización con una plataforma antifraude durante dos años.",
+        "headline": "Una brecha de seguridad en Plaud expone grabaciones privadas de miles de usuarios",
+        "summary": "La popular marca de grabadoras con IA admite que un hacker accedió a transcripciones y audios confidenciales.",
         "fullArticle": [
-          "La empresa de inteligencia artificial Anthropic, reconocida por su insistencia en el desarrollo ético y seguro de modelos computacionales, ha admitido públicamente que transmitió involuntariamente títulos de conversaciones de usuarios y datos de localización geográfica a la empresa externa Sift.",
-          "La práctica se prolongó durante más de dos años y tuvo su origen en la integración de herramientas destinadas a la prevención del fraude cibernético y el abuso de servidores. Sin embargo, en un comunicado de actualización técnica, la dirección admitió que el volumen de datos transferido excedía lo estrictamente necesario.",
-          "Según explicaron portavoces de la compañía, los títulos de las conversaciones en Claude pueden en ocasiones contener detalles personales o laborales sensibles que los usuarios introducen al encabezar sus solicitudes, comprometiendo involuntariamente su privacidad.",
-          "Anthropic ha confirmado la interrupción de estos envíos de metadatos y la solicitud formal de borrado de todos los registros históricos almacenados en los servidores de la empresa colaboradora.",
-          "El incidente reabre la preocupación sobre la gestión de la privacidad en las herramientas de IA generativa, especialmente entre empresas que utilizan estos sistemas para procesar documentación confidencial de trabajo."
+          "Plaud, una de las empresas líderes en dispositivos de grabación asistidos por inteligencia artificial, ha confirmado un grave incidente de seguridad. Un atacante externo logró vulnerar sus servidores, accediendo a una base de datos que contenía grabaciones de audio, transcripciones automáticas y resúmenes generados por IA de miles de usuarios en todo el mundo.",
+          "La compañía ha enviado un comunicado a los afectados pidiendo disculpas y asegurando que ya han cerrado la brecha. Sin embargo, el daño potencial es elevado, ya que muchos de estos dispositivos se utilizan en entornos profesionales para registrar reuniones de negocios, consultas médicas o entrevistas confidenciales.",
+          "Este incidente pone de relieve los riesgos de la 'nube' en la era de la IA. Aunque el procesamiento de estos audios suele requerir servidores potentes fuera del dispositivo, la centralización de datos tan sensibles los convierte en un objetivo prioritario para los cibercriminales. Expertos en privacidad recomiendan ahora el uso de modelos de IA locales que no requieran subir información a internet.",
+          "Plaud ha anunciado que ofrecerá servicios de monitorización de identidad a los usuarios comprometidos, pero la confianza en la marca ha quedado seriamente dañada. Este caso podría acelerar la creación de normativas más estrictas sobre cómo las empresas de 'hardware' inteligente deben gestionar la privacidad de las conversaciones grabadas."
         ],
-        "whatHappened": "Anthropic reconoció que durante dos años envió por error títulos de conversaciones y datos de ubicación de sus usuarios de Claude a una plataforma externa.",
-        "whyItMatters": "Compromete la privacidad en uno de los chatbots más populares y utilizados en entornos profesionales.",
-        "perspectives": "Anthropic califica el fallo de error operativo ya subsanado; activistas de privacidad reclaman auditorías externas independientes en el sector."
+        "whatHappened": "Robo de datos masivo en una empresa de grabadoras inteligentes.",
+        "whyItMatters": "Afecta a la privacidad de conversaciones privadas y profesionales que se creían seguras.",
+        "perspectives": "Usuarios exigen más seguridad local; la industria defiende la eficiencia de la nube a pesar de los riesgos."
       },
       "sources": [
         {
           "name": "The Verge",
           "bias": "center",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "originalTitle": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "originalTitle": "Plaud says a hacker may have accessed your private recordings"
         }
       ]
     },
@@ -620,41 +604,41 @@
       "id": "dep-1",
       "category": "deportes",
       "importance": 3,
-      "readMinutes": 2,
+      "readMinutes": 1,
       "bilingual": false,
       "verdict": "contrastado",
-      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/SCBSYILY4VBHPCK5JZAG3Z6GNM.jpg?auth=b632b0cb4471fed71425b94e3238e4f95cfbc5b4c7be75bbce4c3767332bd8c5",
+      "imageUrl": "https://img.asmedia.epimg.net/resizer/v2/WOV2D4I6KJJ6FB3MEKUL4EZ4QY.jpg?auth=aef6afd15f7221c5e7fe9cbcceb3a0833d237c31adfd2cee465e253359a9d0f2",
       "biasDistribution": {
         "left": 0,
         "center": 2,
         "right": 0
       },
-      "biasAnalysis": "Crónica factual de mercado deportivo y calendario que sintetiza los movimientos de plantilla y la agenda competitiva del mes de enero.",
+      "biasAnalysis": "Información deportiva estándar sobre resultados y previsiones de liga.",
       "es": {
-        "headline": "Johnny Davis refuerza al Real Madrid en un enero cargado de competiciones",
-        "summary": "El escolta estadounidense confirma su incorporación al conjunto blanco mientras el deporte español se prepara para un calendario sin respiro.",
+        "headline": "El Atlético de Madrid busca el liderato en Vallecas en el primer duelo de 2027",
+        "summary": "LaLiga EA Sports se reanuda con un derbi madrileño vibrante y la Premier League ofrece un Brighton-United decisivo.",
         "fullArticle": [
-          "El Real Madrid de baloncesto ha cerrado el fichaje del escolta estadounidense Johnny Davis, de 24 años y 1,93 metros de altura, quien confirmó su traspaso tras disputar su último compromiso con el Körfez de Turquía. Davis calificó su llegada al club como una oportunidad irrepetible en su trayectoria profesional.",
-          "La contratación llega en un momento estratégico de la temporada, cuando la plantilla de baloncesto afronta una exigente fase regular de la Euroliga y la preparación inminente para la Copa del Rey.",
-          "Por su parte, el fútbol arranca el mes de enero con un calendario asfixiante que apenas dejará dos días sin competición oficial en toda España, encadenando derbis ligueros, eliminatorias de Copa del Rey y los torneos de Supercopa.",
-          "La apertura del mercado invernal el 1 de enero ha puesto en alerta a las secretarías técnicas de LaLiga, que peinan el mercado internacional en busca de piezas ofensivas para encarar el tramo decisivo del campeonato."
+          "El fútbol de élite no descansa en este inicio de año. El Rayo Vallecano recibe hoy al Atlético de Madrid en un Estadio de Vallecas que ha colgado el cartel de 'no hay billetes'. Los de Simeone buscan una victoria que los consolide en la lucha por el título, mientras que el Rayo intenta alejarse de los puestos de peligro en una temporada muy irregular.",
+          "En el panorama internacional, la Premier League centra todas las miradas con el enfrentamiento entre el Brighton y el Manchester United. Ambos equipos llegan con la necesidad de sumar puntos para no descolgarse de las plazas europeas. Además, el mercado de fichajes de invierno ya está en ebullición, con rumores que sitúan a varias estrellas de LaLiga en la órbita de clubes ingleses.",
+          "Por otro lado, el Real Madrid ha presentado su plan de formación para la joven promesa JJ Gabriel, quien empezará a rodar con el Juvenil A pero con la vista puesta en el Castilla. El club blanco sigue apostando por la captación de talento joven para asegurar el relevo generacional en su plantilla.",
+          "La jornada se completa con la Copa de España de Fútbol Sala, donde el Quesos El Hidalgo Manzanares ha logrado un billete histórico tras una victoria agónica en el último suspiro. El deporte español arranca 2027 con una intensidad máxima en todas sus disciplinas."
         ],
-        "whatHappened": "Johnny Davis confirmó su fichaje por el Real Madrid de baloncesto en una jornada que da inicio a un intenso mes de competiciones y mercado de fichajes.",
-        "whyItMatters": "El fichaje potencia la plantilla madridista en un mes clave con derbis y títulos en juego en las principales disciplinas.",
-        "perspectives": "El cuerpo técnico blanco confía en el impacto inmediato del exterior estadounidense ante el calendario más exigente de la temporada."
+        "whatHappened": "Reinicio de las competiciones ligueras tras el parón de Año Nuevo.",
+        "whyItMatters": "Marca el ritmo de la competición para el segundo tramo de la temporada.",
+        "perspectives": "Neutral: Enfoque en resultados y actualidad de fichajes."
       },
       "sources": [
         {
           "name": "AS Deportes",
           "bias": "center",
-          "url": "https://as.com/baloncesto/acb/el-madrid-ronda-a-johnny-davis-f202701-n/",
-          "originalTitle": "Johnny Davis confirma su fichaje por el Madrid"
+          "url": "https://as.com/futbol/primera/rayo-vallecano-atletico-de-madrid-en-directo-laliga-ea-sports-hoy-en-vivo-f202701-d/",
+          "originalTitle": "Rayo Vallecano - Atlético de Madrid, en directo"
         },
         {
-          "name": "AS Deportes",
+          "name": "Marca",
           "bias": "center",
-          "url": "https://as.com/futbol/primera/un-enero-de-locura-f202701-n/ ",
-          "originalTitle": "Un enero de locura"
+          "url": "https://www.marca.com/futbol/premier-league/2026/12/30/arbeloa-luchador-estare-listo-proxima-batalla.html",
+          "originalTitle": "El Arbeloa más espartano: 'Soy un luchador...'"
         }
       ]
     }
